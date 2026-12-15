@@ -93,6 +93,7 @@ function arcSafeProgress(p,defaults){
  o.reading=rdValidate(p.reading);
  o.vocabulary=volValidate(p.vocabulary);
  o.sentences=sentValidate(p.sentences);
+ o.wizard=wizValidate(p.wizard);
  o.round=arcRoundValid(p.round)?p.round:null;
  return o;
 }
