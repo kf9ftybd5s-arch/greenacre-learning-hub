@@ -13,6 +13,25 @@ function diagram(d){
  return '<div class="worked">'+d.steps.map((s,i)=>'<div class="step" style="animation-delay:'+(i*.09)+'s"><b>'+(i+1)+'</b><span>'+esc(s)+'</span></div>').join("")+'</div>';
 }
 function deckSlides(d){
+ const e=d.subject==="Maths"?extraMaths(d):null;
+ if(e)return [
+ {type:"intro",tag:"Welcome",title:d.title},
+ {type:"quiz",tag:"Retrieval starter",title:"Let's remember",q:d.recall},
+ {type:"quiz",tag:"Retrieval starter",title:"Warm up your maths brain",q:e.qs[0]},
+ {type:"concept",tag:"Learn",title:"The key idea"},
+ {type:"strategy",tag:"Learn · Remember the method",title:"Your maths toolkit",tip:e.tip},
+ ...d.steps.map((_,i)=>({type:"worked",tag:"I do · Worked example 1",title:"Example 1 · Step "+(i+1)+" of 3",step:i})),
+ {type:"quiz",tag:"We do · Guided practice",title:"Your turn",q:d.guided},
+ {type:"quiz",tag:"We do · Build confidence",title:"Try another",q:e.qs[1]},
+ ...e.steps.map((_,i)=>({type:"workedExtra",tag:"I do · Worked example 2",title:"Example 2 · Step "+(i+1)+" of 3",step:i,extra:e})),
+ {type:"quiz",tag:"We do · Apply the method",title:"Use the new example",q:e.qs[2]},
+ {type:"mistake",tag:"Think carefully",title:"Watch out for this!"},
+ {type:"quiz",tag:"We do · Apply your learning",title:"Solve a new challenge",q:e.qs[3]},
+ {type:"transfer",tag:"You do · Independent mini-task",title:"Try it yourself"},
+ {type:"transfer",tag:"You do · Reason and explain",title:"Explain your thinking",task:e.task,answer:e.answer},
+ {type:"quiz",tag:"Exit check",title:"One final question",q:e.qs[4]},
+ {type:"finish",tag:"Ready",title:"Now practise independently"}
+ ];
  return [
  {type:"intro",tag:"Welcome",title:d.title},
  {type:"quiz",tag:"Retrieval starter",title:"Let's remember",q:d.recall},
@@ -29,9 +48,11 @@ function slideMarkup(d,s,answers,revealed,idx){
  if(s.type==="intro")return (d.subject==="Maths"?'<div class="introArt">'+mcontext(d)+'</div>':'<div class="heroIcon" aria-hidden="true">'+subjectIcon(d.subject)+'</div>')+'<p class="eyebrow">Unit · '+esc(d.unit)+' · Lesson '+d.number+'</p><h1>'+esc(d.title)+'</h1><p class="goal"><strong>Learning objective</strong><br>'+esc(d.goal)+'</p><p>Use the Next button to learn, practise and check your understanding at your own pace.</p>';
  if(s.type==="concept")return heading+(d.subject==="Maths"?'<div class="mathConcept"><p class="conceptText">'+esc(d.concept)+'</p>'+motionWidget(d,0,true)+'</div>':'<div class="conceptGrid"><div class="conceptText"><p>'+esc(d.concept)+'</p></div><div class="visualPanel">'+diagram(d)+'</div></div>');
  if(s.type==="worked")return heading+'<div class="problem">'+esc(d.problem)+'</div>'+(d.subject==="Maths"?'<div class="workedMotionGrid">'+motionWidget(d,s.step,false):'')+'<div class="worked">'+d.steps.map((step,i)=>i<=s.step?'<div class="step '+(i===s.step?"current":"")+'"><b>'+(i+1)+'</b><span>'+esc(step)+'</span></div>':'<div class="step pending"><b>'+(i+1)+'</b><span>Reveal on the next slide</span></div>').join("")+'</div>'+(d.subject==="Maths"?'</div>':'')+'<p>Read the highlighted step. Explain why it works before moving on.</p>';
+ if(s.type==="strategy")return heading+'<div class="notice"><strong>Your strategy</strong><p>'+esc(s.tip)+'</p></div><p>Read the strategy aloud. Use it to explain the next worked example.</p>';
+ if(s.type==="workedExtra"){let e=s.extra;return heading+'<div class="problem">'+esc(e.problem)+'</div><div class="workedMotionGrid">'+extraWorkedWidget(e,s.step)+'<div class="worked">'+e.steps.map((step,i)=>i<=s.step?'<div class="step '+(i===s.step?"current":"")+'"><b>'+(i+1)+'</b><span>'+esc(step)+'</span></div>':'<div class="step pending"><b>'+(i+1)+'</b><span>Reveal on the next slide</span></div>').join("")+'</div></div><p>Watch the highlighted step, then explain why it works.</p>'}
  if(s.type==="quiz"){let selected=answers[idx],q=s.q,ok=selected===q.correct;return heading+'<p class="question">'+esc(q.prompt)+'</p><p>Choose one answer. If it is not correct, try again.</p><div class="options">'+q.a.map((a,i)=>'<button type="button" class="option '+(selected===i?(ok?"correct":"wrong"):"")+'" data-option="'+i+'" aria-pressed="'+(selected===i)+'">'+esc(a)+'</button>').join("")+'</div><div id="quizFeedback" class="feedback '+(selected===undefined?"":ok?"good":"retry")+'" aria-live="polite">'+(selected===undefined?"Choose an answer to check your thinking.":ok?"Correct! "+esc(q.why):"Not quite. Think again and choose another answer. You can go back to the worked example.")+'</div>'+(ok&&d.subject==="Maths"?'<div class="mathCelebrate" aria-hidden="true">'+Array.from({length:10},(_,i)=>'<i style="--spark-x:'+((i%5-2)*33)+'px;--spark-y:'+(-35-Math.floor(i/5)*34)+'px;--spark-delay:'+(i*22)+'ms"></i>').join("")+'<span>★ Great work!</span></div>':'')}
  if(s.type==="mistake")return heading+'<div class="notice"><strong>Important reminder</strong><p>'+esc(d.misconception)+'</p></div><p>Say the rule in your own words. Can you explain why it matters?</p>';
- if(s.type==="transfer")return heading+'<p class="question">'+esc(d.task)+'</p><p>Use paper if you need to draw, calculate or plan. Work out your own answer before checking.</p><button id="showTransfer" class="primary" type="button" aria-expanded="'+Boolean(revealed[idx])+'">'+(revealed[idx]?"Hide model answer":"Reveal model answer")+'</button><div id="transferAnswer" class="selfAnswer" '+(revealed[idx]?"":"hidden")+'><strong>Model answer or guidance</strong><p>'+esc(d.answer)+'</p><p>Compare it with your own thinking.</p></div>';
+ if(s.type==="transfer")return heading+'<p class="question">'+esc(s.task||d.task)+'</p><p>Use paper if you need to draw, calculate or plan. Work out your own answer before checking.</p><button id="showTransfer" class="primary" type="button" aria-expanded="'+Boolean(revealed[idx])+'">'+(revealed[idx]?"Hide model answer":"Reveal model answer")+'</button><div id="transferAnswer" class="selfAnswer" '+(revealed[idx]?"":"hidden")+'><strong>Model answer or guidance</strong><p>'+esc(s.answer||d.answer)+'</p><p>Compare it with your own thinking.</p></div>';
  return heading+'<div class="heroSlide"><div class="heroIcon" aria-hidden="true">🌟</div><p class="goal">You have reached the end of the teaching presentation. Revisit any slide if you need more help.</p><p>Next, complete the existing green practice questions, red written activities and save your work.</p><a class="btn primary" href="index.html#lesson/'+esc(d.id)+'">Go to independent practice →</a><p class="help">Your original practice tab is still open if you launched this from a lesson. You can switch back to it instead.</p></div>';
 }
 function launchDeck(d){
@@ -39,7 +60,7 @@ function launchDeck(d){
  document.title=d.title+" · Elephant Learning Hub";
  $("deckMeta").textContent=d.subject+" · "+d.unit+" · Lesson "+d.number;
  $("practiceLink").href="index.html#lesson/"+d.id;
- $("jumpSlide").innerHTML=SLIDE_NAMES.map((name,i)=>'<option value="'+i+'">'+(i+1)+". "+esc(name)+'</option>').join("");
+ $("jumpSlide").innerHTML=slides.map((s,i)=>'<option value="'+i+'">'+(i+1)+". "+esc(s.type==="intro"?"Learning objective":s.title)+'</option>').join("");
  function stopSpeaking(){try{if(typeof speechSynthesis!=="undefined")speechSynthesis.cancel()}catch(e){}}
  function render(focus=true){
   const s=slides[index],el=$("slide");el.className="slide "+(s.type==="intro"?"heroSlide":"");el.innerHTML=slideMarkup(d,s,answers,revealed,index);
@@ -47,7 +68,7 @@ function launchDeck(d){
   $("progressFill").style.width=((index+1)/slides.length*100)+"%";$("progressTrack").setAttribute("aria-valuenow",String(index+1));$("progressTrack").setAttribute("aria-valuemax",String(slides.length));
   $("prevSlide").disabled=index===0;$("nextSlide").disabled=index===slides.length-1;$("nextSlide").textContent=index===slides.length-1?"Finished ✓":"Next →";$("jumpSlide").value=String(index);$("deckStatus").textContent="";
   el.querySelectorAll("[data-option]").forEach(b=>{b.onclick=()=>{answers[index]=Number(b.dataset.option);render(false);const choice=el.querySelector('[data-option="'+answers[index]+'"]');if(choice)choice.focus()}});
-  if(d.subject==="Maths")wireMathMotion(el);
+  if(d.subject==="Maths"){wireMathMotion(el);if(s.type==="workedExtra"){const replay=$("replayExtraMotion");if(replay)replay.onclick=()=>{$("extraMotionCanvas").innerHTML=extraMathsVisual(s.extra,s.step)}}}
   const show=$("showTransfer");if(show)show.onclick=()=>{revealed[index]=!revealed[index];render(false);$("showTransfer").focus()};
   if(focus){stopSpeaking();el.focus({preventScroll:true});window.scrollTo({top:0,behavior:"instant"})}
  }
@@ -61,7 +82,7 @@ function launchDeck(d){
 }
 function deckLibrary(){
  $("deckMeta").textContent="Choose a presentation";$("slideCounter").textContent="";$("progressTrack").hidden=true;$("slideControls").hidden=true;$("readSlide").hidden=true;$("fullScreen").hidden=true;
- $("slide").innerHTML='<h1>Teaching presentation library</h1><p>Choose any of the current-term teaching lessons.</p>'+["Maths","English","Science"].map(s=>'<h2>'+subjectIcon(s)+' '+s+'</h2><div class="deckGrid">'+TEACH_DECKS.filter(d=>d.subject===s).map(d=>'<article><p class="eyebrow">'+esc(d.unit)+' · Lesson '+d.number+'</p><h3>'+esc(d.title)+'</h3><a class="btn primary" href="?lesson='+esc(d.id)+'">Open presentation →</a></article>').join("")+'</div>').join("");
+ $("slide").innerHTML='<h1>Teaching presentation library</h1><p>Choose any of the current-term teaching lessons.</p>'+["Maths","English","Science"].map(s=>'<h2>'+subjectIcon(s)+' '+s+'</h2><div class="deckGrid">'+TEACH_DECKS.filter(d=>d.subject===s).map(d=>'<article><p class="eyebrow">'+esc(d.unit)+' · Lesson '+d.number+'</p><h3>'+esc(d.title)+'</h3><p class="eyebrow">'+deckSlides(d).length+' slides</p><a class="btn primary" href="?lesson='+esc(d.id)+'">Open presentation →</a></article>').join("")+'</div>').join("");
 }
 const chosen=TEACH_DECKS.find(d=>d.id===new URLSearchParams(location.search).get("lesson"));
 if(chosen)launchDeck(chosen);else deckLibrary();
