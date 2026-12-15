@@ -13,6 +13,7 @@ function resumeInfo(r){
  if(kind==="challenge"&&level===undefined){let p=MASTERY.find(x=>x.id===id);return p?info(p.title,"Mastery Challenges","Previously saved reasoning is available."):null}
  if(kind==="workshop"&&level===undefined){let p=WORKSHOPS.find(x=>x.id===id);return p?info(p.title,"Writing Workshop","Previously saved planning and writing are available."):null}
  if(kind==="assess"&&level===undefined){let p=ASSESSMENTS.find(x=>x.unit===id);if(!p)return null;let saved=typeof ext!=="undefined"&&ext.assessment[id]?.draft;return info(p.title+" assessment","Assessment Centre",saved?"Your saved assessment draft is available. Press Continue saved attempt.":"Open the assessment. Only explicitly saved attempts or drafts are retained.")}
+ if(r==="mission")return info("My daily learning mission","Practise & Revise","Return to today’s mission. Saved mission answers are retained.");
  if(r==="times")return info("Times tables","Practise & Revise","Choose a new round. Previous completed results are retained.");
  if(r==="spelling")return info("Spelling Studio","Practise & Revise","Choose a spelling list. Previously saved results are retained.");
  if(kind!=="tools")return null;
