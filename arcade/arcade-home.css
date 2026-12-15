@@ -23,3 +23,64 @@
 @media(max-width:560px){.arcAdventureNav{align-items:stretch;flex-direction:column}.arcAdventureTools{display:grid;grid-template-columns:1fr 1fr}.arcAdventureNav button{width:100%}.arcAdventureLevels{grid-template-columns:1fr}.arcAdventureLevels .arcAdventureLevel{min-height:58px}}
 @media(prefers-reduced-motion:reduce){.arcAdventureNav button,.arcAdventureLevel{transition:none!important}}
 body.reduce .arcAdventureNav button,body.reduce .arcAdventureLevel{transition:none!important}
+
+/* Stage 4 — child-facing progress, separate from detailed records. */
+.arcPupilProgress{max-width:1040px;margin:auto;display:grid;gap:17px}
+.arcPupilProgress>button:first-child{justify-self:start}
+.arcPupilHero{display:flex;align-items:center;gap:22px;background:linear-gradient(125deg,#294d68,#413665);border:1px solid #b4a3e455;border-radius:24px;padding:clamp(16px,3vw,28px)}
+.arcPupilHeroCopy{flex:1;min-width:0}
+.arcPupilHero h1{font-size:clamp(2rem,4.5vw,3.1rem);margin-bottom:6px}
+.arcPupilAvatar{font-size:4rem;flex:none;display:grid;place-items:center;min-width:80px}
+.arcPupilAvatar .hub3d{width:94px;height:94px}
+.arcPupilLevel{max-width:420px;display:grid;gap:6px}
+.arcPupilProgress progress{display:block;width:100%;height:12px;accent-color:#8ee6aa}
+.arcPupilPanel{padding:clamp(13px,2.5vw,22px);background:#172640;border:1px solid var(--line);border-radius:20px;min-width:0}
+.arcPupilPanel h2,.arcPupilWorld h2{font-size:clamp(1.15rem,2.5vw,1.55rem);margin:0 0 10px}
+.arcPupilTreasure{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center}
+.arcPupilStat{display:grid;justify-items:center;align-content:start;gap:4px;padding:10px 5px;background:#223552;border-radius:14px}
+.arcPupilStat>span{font-size:2rem}
+.arcPupilStat>strong{font-size:clamp(1.25rem,3.2vw,2rem);color:#ffe197}
+.arcPupilStat>small{font-size:.88rem;color:#e2e9fa}
+.arcPupilStarNote{grid-column:1/-1;font-size:.85rem;color:var(--muted);margin:3px 0 0}
+.arcPupilGoal{background:linear-gradient(135deg,#203b4b,#1b2b47)}
+.arcPupilGoal>p{font-size:1.1rem;font-weight:700;margin-bottom:8px}
+.arcPupilNext{margin-top:12px;width:100%;display:flex;align-items:center;text-align:left;gap:12px;background:#a0ead8;color:#153343;border:0;min-height:65px}
+.arcPupilNext:hover{background:#c0f6e8}
+.arcPupilNext>span:first-child{font-size:1.65rem}
+.arcPupilNext>span:nth-child(2){flex:1;display:grid;gap:2px}
+.arcPupilNext small{font-size:.82rem;font-weight:600}
+.arcPupilSectionHead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px;margin-bottom:10px}
+.arcPupilSectionHead h2{margin:0}
+.arcPupilSectionHead>span{font-size:.85rem;color:#b9c7e5}
+.arcPupilWorlds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.arcPupilWorld{min-width:0;background:#182b43;border:1px solid #63cbb455;border-radius:16px;padding:12px}
+.arcPupilWorld:nth-child(2){background:#282943;border-color:#bea0ff55}
+.arcPupilWorld>header{display:flex;gap:10px;align-items:center}
+.arcPupilWorld>header>span{font-size:1.8rem}
+.arcPupilWorld h2{margin:0}
+.arcPupilWorld header p{margin:2px 0 7px;font-size:.86rem;color:#d7e3f6}
+.arcPupilTiles{display:grid;gap:7px;margin-top:12px}
+.arcPupilTile{display:flex;align-items:center;text-align:left;gap:9px;min-height:74px;border-left:4px solid var(--tile-colour);border-radius:12px;padding:8px 10px;background:#243650;min-width:0;width:100%;white-space:normal}
+.arcPupilTileIcon{flex:none;width:40px;display:grid;place-items:center;font-size:1.8rem}
+.arcPupilTileIcon svg{width:40px;height:40px}
+.arcPupilTileName{flex:1;min-width:0;display:grid;gap:1px}
+.arcPupilTileName>strong{font-size:.96rem;overflow-wrap:anywhere}
+.arcPupilTileName>small{font-size:.78rem;font-weight:500;color:#d2ddf2}
+.arcPupilStars{display:flex;gap:5px;font-size:1.35rem;line-height:1.2}
+.arcPupilStars .earned{color:var(--star-colour);text-shadow:0 0 10px #ffffff22}
+.arcPupilStars .unearned{color:#a1b2ce}
+.arcPupilTileName .arcPupilSkill{color:#ffe197}
+.arcPupilBadges{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
+.arcPupilBadge{display:grid;align-content:start;justify-items:center;gap:5px;text-align:center;background:#243650;border:1px solid #ffda7a44;border-radius:14px;padding:12px 8px;overflow-wrap:anywhere}
+.arcPupilBadge>span{font-size:2rem}
+.arcPupilBadge>strong{font-size:.92rem}
+.arcPupilBadge>small{font-size:.78rem;color:#c3d0e8}
+.arcPupilEmpty{padding:14px 0;color:#d7e3f6}
+.arcPupilExtras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.arcPupilDetails{background:#142039;border:1px solid var(--line);border-radius:12px;padding:10px 13px}
+.arcPupilDetails summary{cursor:pointer;min-height:40px;padding:8px 0;font-weight:700;color:#dce6fb}
+.arcPupilDetails .actions{margin:6px 0 10px}
+@media(max-width:650px){.arcPupilWorlds{grid-template-columns:1fr}.arcPupilBadges{grid-template-columns:repeat(2,minmax(0,1fr))}.arcPupilHero{gap:12px}.arcPupilAvatar{min-width:52px;font-size:2.8rem}.arcPupilAvatar .hub3d{width:64px;height:64px}.arcPupilStat>span{font-size:1.5rem}.arcPupilStat>small{font-size:.76rem}}
+@media(max-width:360px){.arcPupilTreasure{gap:5px}.arcPupilExtras{grid-template-columns:1fr}.arcPupilHero{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.arcPupilProgress *{animation:none!important;transition:none!important}}
+body.reduce .arcPupilProgress *{animation:none!important;transition:none!important}
