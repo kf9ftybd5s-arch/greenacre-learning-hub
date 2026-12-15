@@ -20,17 +20,17 @@ const ARC_CURRICULUM=[
 ];
 function arcReviewDay(day,gap){let date=new Date(day+"T00:00:00Z");date.setUTCDate(date.getUTCDate()+gap);return date.toISOString().slice(0,10)}
 function arcReviewMeta(state,q,day){return state.review[qkey(q)]||{stage:0,due:day,misses:1}}
-function arcReviewOutcome(state,q,correct,day){
+function arcReviewOutcome(state,q,correct,day,independent=true){
  if(q.mode==="open"||q.modelOrder)return;
  const key=qkey(q),old=state.review[key];
  if(!correct){state.review[key]={stage:0,due:arcReviewDay(day,1),misses:Math.min(999,(old?.misses||0)+1)};if(!state.mistakes.some(x=>qkey(x)===key))state.mistakes.push(cleanQ(q))}
- else if(state.mistakes.some(x=>qkey(x)===key)){let m=arcReviewMeta(state,q,day);if(day>=m.due){let next=m.stage+1;if(next>=ARC_REVIEW_GAPS.length){delete state.review[key];state.mistakes=state.mistakes.filter(x=>qkey(x)!==key)}else state.review[key]={stage:next,due:arcReviewDay(day,ARC_REVIEW_GAPS[next]),misses:m.misses}}}
+ else if(independent&&state.mistakes.some(x=>qkey(x)===key)){let m=arcReviewMeta(state,q,day);if(day>=m.due){let next=m.stage+1;if(next>=ARC_REVIEW_GAPS.length){delete state.review[key];state.mistakes=state.mistakes.filter(x=>qkey(x)!==key)}else state.review[key]={stage:next,due:arcReviewDay(day,ARC_REVIEW_GAPS[next]),misses:m.misses}}}
  if(state.mistakes.length>200){let removed=state.mistakes.splice(0,state.mistakes.length-200);removed.forEach(x=>delete state.review[qkey(x)])}
 }
 function arcDue(state,day){return state.mistakes.filter(q=>!q.modelOrder&&q.mode!=="open"&&arcReviewMeta(state,q,day).due<=day).sort((a,b)=>arcReviewMeta(state,a,day).due.localeCompare(arcReviewMeta(state,b,day).due)||arcReviewMeta(state,b,day).misses-arcReviewMeta(state,a,day).misses)}
-function arcEvidence(state,q,correct){if(q.mode==="open"||q.modelOrder)return;let rows=state.evidence[q.gid]||(state.evidence[q.gid]=[]);rows.push({level:q.level,correct:!!correct,topic:q.topic});if(rows.length>18)rows.splice(0,rows.length-18)}
+function arcEvidence(state,q,correct,independent=true){if(q.mode==="open"||q.modelOrder||!independent)return;let rows=state.evidence[q.gid]||(state.evidence[q.gid]=[]);rows.push({level:q.level,correct:!!correct,topic:q.topic});if(rows.length>18)rows.splice(0,rows.length-18)}
 function arcSuggestedLevel(state,id,base){let recent=(state.evidence[id]||[]).filter(x=>x.level===base).slice(-5);if(recent.length<4)return base;let n=recent.filter(x=>x.correct).length;return n/recent.length>=.8?Math.min(2,base+1):n/recent.length<=.4?Math.max(0,base-1):base}
-function arcNextLevel(level,results){let recent=results.filter(x=>x.level===level).slice(-3);if(recent.length<3)return level;let n=recent.filter(x=>x.correct).length;return n===3?Math.min(2,level+1):n<=1?Math.max(0,level-1):level}
+function arcNextLevel(level,results){let recent=[];for(let i=results.length-1;i>=0&&results[i].level===level&&recent.length<3;i--)recent.push(results[i]);if(recent.length<3)return level;let n=recent.filter(x=>x.correct).length;return n===3?Math.min(2,level+1):n<=1?Math.max(0,level-1):level}
 function arcChooseLearning(id,level,used,state,day){
  let due=arcDue(state,day).filter(q=>q.gid===id&&q.level===level);
  let list=unique([...due,...pool(id,level),...dynamicMath(id,level),...arcReasoning(id,level)],500).filter(q=>!used.some(x=>qkey(x)===qkey(q)));
@@ -67,3 +67,22 @@ function arcWorked(q){
 }
 function arcWorkedMarkup(q){return '<div class="arcWorked"><strong>Worked solution</strong><ol>'+arcWorked(q).map((s,i)=>'<li style="--step:'+i+'">'+esc(s)+'</li>').join("")+'</ol><p>Explain the method in your own words.</p></div>'}
 function arcVocabMarkup(q){let v=ARC_VOCAB[q.topic];return v?'<details class="arcVocab"><summary>Word help · '+esc(q.topic)+'</summary><p>'+esc(v)+'</p><button type="button" onclick="speak(this.previousElementSibling.textContent)">Read word help</button></details>':""}
+
+function arcWrongFeedback(q,value){
+ const v=q.visual||[],n=Number(value),p=q.prompt;let m=p.match(/^(\d+) × (\d+) = \?$/);
+ if(m&&Number.isFinite(n)&&n===+m[1]+ +m[2]&&String(n)!==q.answer)return "You may have added the factors. Multiplication means equal groups, not adding the two factors once.";
+ if(v[0]==="rect"&&q.topic==="Perimeter"&&n===v[1]*v[2]&&String(n)!==q.answer)return "That calculation finds the area. Perimeter measures the distance around all four sides.";
+ if(v[0]==="rect"&&q.topic==="Area"&&n===2*(v[1]+v[2])&&String(n)!==q.answer)return "That calculation finds the perimeter. Area counts square units inside the rectangle.";
+ if(q.topic==="Comparing fractions")return "Compare the size of the equal parts as well as how many parts are shaded.";
+ if(q.topic==="Fractions of quantities")return "Find the value of one equal part before multiplying or reconstructing the whole.";
+ if(q.topic==="24-hour time")return "Check whether the time is before or after midday, then keep the minutes unchanged.";
+ if(q.topic==="Possession")return "Identify the owner first. Check whether it is one owner or more than one, then position the apostrophe.";
+ if(q.topic==="Homophones")return "Say the complete sentence aloud. Words may sound the same but have different meanings.";
+ if(q.passage)return "Look for evidence in the passage rather than guessing from the answer choices.";
+ return arcClue(q)
+}
+function arcExtensionPrompt(q){
+ if(q.level!==2||q.mode==="open")return "";
+ let p=q.gid<8?"Can you explain why your method works, or find a different method?":q.gid===11?"Which detail from the text supports your answer? Could another interpretation be reasonable?":"Explain the rule or meaning, then make a new example of your own.";
+ return '<p class="arcExtension"><strong>Think deeper:</strong> '+esc(p)+' <span class="small">Optional · discuss or explain aloud.</span></p>'
+}
