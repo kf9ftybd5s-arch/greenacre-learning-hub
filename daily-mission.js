@@ -3,14 +3,15 @@
 // Only a date, curriculum ID, question indices and answer outcomes are stored locally.
 const MISSION_KEY="elephantMissionV1";
 const MISSION_SUBJECTS=["Maths","English","Science"];
-let missionMemory={},missionStorageOK=true;
+let missionMemory={},missionStorageOK=true,missionUnsaved=false;
 function missionRead(){
+ if(missionUnsaved)return missionMemory;
  try{const raw=JSON.parse(localStorage.getItem(MISSION_KEY)||"null");if(raw&&typeof raw==="object"&&!Array.isArray(raw))missionMemory=raw;else missionMemory={};missionStorageOK=true}catch(e){missionStorageOK=false}
  return missionMemory;
 }
 function missionWrite(records){
  missionMemory=Object.fromEntries(Object.entries(records).filter(([day])=>/^\d{4}-\d{2}-\d{2}$/.test(day)).sort(([a],[b])=>b.localeCompare(a)).slice(0,60));
- try{localStorage.setItem(MISSION_KEY,JSON.stringify(missionMemory));missionStorageOK=true;return true}catch(e){missionStorageOK=false;return false}
+ try{localStorage.setItem(MISSION_KEY,JSON.stringify(missionMemory));missionStorageOK=true;missionUnsaved=false;return true}catch(e){missionStorageOK=false;missionUnsaved=true;return false}
 }
 function missionDayIndex(day){return Math.floor(Date.parse(day+"T00:00:00Z")/86400000)}
 function missionFocus(day,records,done){

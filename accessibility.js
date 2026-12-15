@@ -55,7 +55,7 @@ function hubAccessEnhance(){
   const button=document.createElement("button");button.type="button";button.className="hubAccessReadQuestion";button.textContent="Read question";button.setAttribute("aria-label","Read this question and answer choices aloud");
   button.onclick=()=>{hubAccessSpeak(hubAccessQuestionText(panel,h));const s=panel.querySelector(".hubAccessLocalStatus");if(s)s.textContent=document.getElementById("hubAccessSpeechStatus")?.textContent||""};
   const status=document.createElement("span");status.className="hubAccessLocalStatus";status.setAttribute("role","status");
-  if(h.tagName==="LEGEND"){h.after(button,status)}else{h.append(document.createTextNode(" "),button,status)}
+  h.after(button,status)
  });
 }
 function hubAccessInit(){
