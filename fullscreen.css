@@ -1,0 +1,11 @@
+/* Consistent full-screen control on both site themes. */
+[data-site-fullscreen]{display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;min-height:42px}
+.siteFullscreenIcon{flex:none;display:inline-block;vertical-align:middle}
+#hubNav .hubAccessHeaderActions{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:6px}
+#hubNav .siteFullscreenButton{background:#386c55;border:1px solid #ffffff55;color:#fff;border-radius:10px;font-weight:750;padding:7px 10px;margin:0;line-height:1.2}
+#bar .siteFullscreenButton{font-weight:750}
+[data-site-fullscreen][aria-pressed=true]{box-shadow:inset 0 -3px currentColor}
+.siteFullscreenNotice{position:fixed;bottom:16px;right:16px;z-index:10000;width:min(420px,calc(100vw - 32px));padding:13px 16px;background:#24364c;color:#fff;border:1px solid #9fbbcd;border-radius:12px;box-shadow:0 5px 20px #0005;font:600 15px/1.5 system-ui,sans-serif}
+.siteFullscreenNotice[hidden]{display:none}
+@media(max-width:650px){#hubNav .siteFullscreenButton{font-size:.77rem;padding:5px 7px;min-height:38px}.siteFullscreenIcon{width:17px;height:17px}}
+@media print{[data-site-fullscreen],.siteFullscreenNotice{display:none!important}}
