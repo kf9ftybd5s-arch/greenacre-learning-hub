@@ -84,3 +84,33 @@ body.reduce .arcAdventureNav button,body.reduce .arcAdventureLevel{transition:no
 @media(max-width:360px){.arcPupilTreasure{gap:5px}.arcPupilExtras{grid-template-columns:1fr}.arcPupilHero{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){.arcPupilProgress *{animation:none!important;transition:none!important}}
 body.reduce .arcPupilProgress *{animation:none!important;transition:none!important}
+
+/* Stage 5 — fewer everyday choices; adult tools and cosmetic controls stay accessible. */
+.bar .arcSimpleProgress,.bar .arcSimpleOptions,.bar .hubAccessButton{min-height:44px;white-space:normal;font-size:.9rem;padding:8px 12px}
+.bar .logo{min-height:44px}
+.bar .logo b{font-size:1rem}
+.arcHomeAdultLinks,.arcOptionsLinks{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:5px 0}
+.arcHomeAdultLinks button,.arcOptionsLinks button{background:transparent;border:1px solid var(--line);font-size:.85rem;min-height:44px;padding:8px 12px;color:var(--muted)}
+.arcHomeAdultLinks a,.arcOptionsLinks a{color:#c6d8ee;display:inline-flex;align-items:center;min-height:44px;font-size:.88rem}
+.arcOptionalActivities{background:#16243e;border:1px solid var(--line);border-radius:14px;padding:8px 13px}
+.arcOptionalActivities summary,.arcGameCustomise summary,.arcAdultData summary,.arcExtraModes summary{cursor:pointer;padding:10px 0;min-height:44px;font-weight:700;color:#dce6fb}
+.arcOptionalGrid,.arcOptionsGrid,.arcAdultGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.arcOptionalGrid button,.arcAdultGrid button,.arcAdultGrid a{min-height:58px;display:grid;gap:4px;align-content:center;text-align:left;white-space:normal}
+.arcOptionalGrid small,.arcAdultGrid small{display:block;font-size:.8rem;color:var(--muted);font-weight:500}
+.arcSimpleModal .checks{margin:12px 0}
+.arcOptionsLinks{border-top:1px solid var(--line);padding-top:10px}
+.arcAdultCentre{max-width:900px;margin:auto;display:grid;gap:15px}
+.arcAdultCentre>button:first-child{justify-self:start}
+.arcAdultCentre h1{font-size:clamp(1.8rem,4vw,2.7rem)}
+.arcAdultSection h2{font-size:1.4rem}
+.arcAdultGrid a{background:#263958;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--text);padding:12px 17px;font-weight:750}
+.arcAdultGrid a:hover{background:#354d74}
+.arcAdultGrid a:focus-visible,.arcHomeAdultLinks a:focus-visible,.arcOptionsLinks a:focus-visible{outline:3px solid #fdd779;outline-offset:3px}
+.arcAdultData{margin-top:15px;border-top:1px solid var(--line);padding-top:6px}
+.arcAdultData p{color:var(--muted)}
+.arcGameCustomise{margin:8px 0 12px;border:1px solid var(--line);border-radius:12px;background:#15213c;padding:2px 12px}
+.arcGameCustomise summary{font-size:.9rem}
+.arcGameCustomise>div{margin-top:0}
+.arcExtraModes{margin-top:12px}
+@media(max-width:620px){.bar .logo{flex:1 1 100%;justify-content:center}.bar .logo b{font-size:.95rem}.bar .arcSimpleProgress,.bar .arcSimpleOptions,.bar .hubAccessButton{flex:1 1 0;min-width:0;font-size:.78rem;padding:6px 5px}.bar .spacer{display:none}}
+@media(max-width:380px){.arcOptionalGrid,.arcAdultGrid{grid-template-columns:1fr}}
