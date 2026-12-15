@@ -21,13 +21,14 @@ function renderReportPages(blocks){
   const W=620,H=877,margin=40,bottom=H-44,content=W-2*margin,scale=2;
   const stack='"Comic Sans MS","Comic Sans","Chalkboard SE","Chalkboard","Comic Neue","Arial Rounded MT Bold",ui-rounded,system-ui,sans-serif';
   let pages=[],canvas,ctx,y,page=0;
+  const logo=document.getElementById("hubSchoolLogo"),hasLogo=!!(logo&&logo.complete&&logo.naturalWidth>0);
   function font(size,bold=false){ctx.font=(bold?"bold ":"")+size+"px "+stack}
   function ink(col="#172e26"){ctx.fillStyle=col}
   function line(text,x,y,size=12,bold=false,col="#172e26"){font(size,bold);ink(col);ctx.fillText(text,x,y)}
   function newPage(){
     if(canvas){line("Elephant Learning Hub  •  Independent practice report",margin,H-22,9,false,"#53675b");line("Page "+page,W-margin-42,H-22,9,false,"#53675b");pages.push(canvas.toDataURL("image/jpeg",.91))}
     canvas=document.createElement("canvas");canvas.width=W*scale;canvas.height=H*scale;ctx=canvas.getContext("2d");if(!ctx)throw Error("Canvas unavailable");ctx.scale(scale,scale);ctx.fillStyle="#ffffff";ctx.fillRect(0,0,W,H);page++;y=34;
-    if(page>1){line("Elephant Learning Report",margin,y,12,true,"#24654e");y+=12;ctx.fillStyle="#cddbd1";ctx.fillRect(margin,y,content,1);y+=17}else y=margin;
+    if(page>1){if(hasLogo){ctx.drawImage(logo,margin,24,42,42);line("Elephant Learning Report",margin+54,49,12,true,"#24654e");y=71}else{line("Elephant Learning Report",margin,y,12,true,"#24654e");y+=12}ctx.fillStyle="#cddbd1";ctx.fillRect(margin,y,content,1);y+=17}else{y=margin;if(hasLogo){ctx.drawImage(logo,margin,y,76,76);y+=88}}
   }
   function ensure(h){if(y+h>bottom)newPage()}
   function wrap(text,width,size,bold=false){
@@ -64,7 +65,7 @@ function renderReportPages(blocks){
     let headLines=Math.max(...header.map(c=>c.length));ensure(headLines*step+2*pad+step+2*pad);drawPart(header,0,headLines,true);
     for(let r of rows.slice(1)){
       let cells=formatted(r,false),n=Math.max(...cells.map(c=>c.length)),offset=0;
-      while(offset<n){let room=Math.floor((bottom-y-2*pad)/step);if(room<1||(offset===0&&n<=Math.floor((bottom-92-headLines*step-4*pad)/step)&&n>room)){newPage();drawPart(header,0,headLines,true);room=Math.floor((bottom-y-2*pad)/step)}if(room<1)throw Error("Table page too small");let take=Math.min(n-offset,room);drawPart(cells,offset,take,false);offset+=take}
+      while(offset<n){let room=Math.floor((bottom-y-2*pad)/step);if(room<1||(offset===0&&n<=Math.floor((bottom-116-headLines*step-4*pad)/step)&&n>room)){newPage();drawPart(header,0,headLines,true);room=Math.floor((bottom-y-2*pad)/step)}if(room<1)throw Error("Table page too small");let take=Math.min(n-offset,room);drawPart(cells,offset,take,false);offset+=take}
     }
     y+=12;
   }
