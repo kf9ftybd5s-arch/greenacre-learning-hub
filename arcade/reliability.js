@@ -87,6 +87,7 @@ function arcSafeProgress(p,defaults){
  o.geometry=geoValidate(p.geometry);
  o.timeTravel=timeValidate(p.timeTravel);
  o.park=parkValidate(p.park);
+ o.spelling=spellValidate(p.spelling);
  o.round=arcRoundValid(p.round)?p.round:null;
  return o;
 }
