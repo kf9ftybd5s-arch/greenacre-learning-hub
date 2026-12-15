@@ -122,3 +122,7 @@ body.reduce .arcPupilProgress *{animation:none!important;transition:none!importa
 .arcQuickNote{font-size:.88rem;line-height:1.45;color:var(--muted);margin:8px 0}
 .arcQuickPrompt{border-left:3px solid #8ee6aa;padding-left:10px;line-height:1.45}
 @media(max-width:480px){.arcQuickSteps{padding-left:1.7rem;gap:4px}.arcQuickSteps li{padding-top:3px;padding-bottom:3px}}
+
+/* Restore the main Learning Hub link in the shared arcade header. */
+.bar .arcadeHubLink{white-space:nowrap;justify-content:center;min-height:44px}
+@media(max-width:620px){.bar .logo{flex:1 1 0;min-width:0;justify-content:flex-start}.bar .arcadeHubLink{flex:0 0 auto;font-size:.8rem;padding:6px 9px}.bar .arcSimpleProgress,.bar .arcSimpleOptions,.bar .hubAccessButton{flex:1 1 28%}}
