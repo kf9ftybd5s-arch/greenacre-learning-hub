@@ -58,7 +58,8 @@
  #hubNav.siteMenuOpen .sharedNav .sharedNavTab,#bar.siteMenuOpen .sharedNav .sharedNavTab{flex-direction:row;justify-content:flex-start;min-height:47px;gap:8px;font-size:.92rem;padding:8px 10px;text-align:left}
  #hubNav.siteMenuOpen .sharedNav .sharedNavTab:last-child,#bar.siteMenuOpen .sharedNav .sharedNavTab:last-child{grid-column:1/-1}
  #bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedArcLocal>button{display:none}
- #bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedArcLocal{margin-top:0}\n #bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedArcLocal:has(.sharedLessonReturn){margin-top:6px}
+ #bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedArcLocal{display:none}
+ #bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedArcLocal.hasLessonReturn{display:flex;margin-top:6px}
  #bar .sharedArcLocal .sharedLessonReturn{min-height:44px;flex:1;justify-content:center}
  #bar.siteMenuOpen .sharedArcLocal>button{min-height:44px;flex:1;justify-content:center}
  .homeChoose .sharedHomeTiles,.homeChoose .sharedHomeLinks{display:none}
