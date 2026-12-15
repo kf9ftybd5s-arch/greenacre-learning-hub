@@ -1,0 +1,11 @@
+/* Locally hosted, scalable illustrated assets. */
+.illustratedIcon{display:inline-block;width:1.28em;height:1.28em;vertical-align:-.24em;flex-shrink:0;overflow:visible;filter:drop-shadow(0 2px 2px #152e3a32);pointer-events:none;object-fit:contain}
+.illustratedIcon use{pointer-events:none}
+button>.illustratedIcon,a>.illustratedIcon{margin-right:.13em}
+h1>.illustratedIcon,h2>.illustratedIcon,h3>.illustratedIcon{margin-right:.12em}
+.vocabIcon>.illustratedIcon{width:1.55em;height:1.55em}
+.arcDressedAvatar>.illustratedIcon{width:1.35em;height:1.35em}
+.arcHomeMascot .arcAccessory svg,.arcPupilAvatar .arcAccessory svg,.arcShopPreview>.arcDressedAvatar .arcAccessory svg{width:1.2em;height:1.2em;max-width:none;max-height:none}
+.avatargrid button>.illustratedIcon{width:1.65em;height:1.65em}
+.arcHomeResumeIcon>.illustratedIcon{width:44px;height:44px}
+@media print{.illustratedIcon{filter:none}}
