@@ -19,6 +19,7 @@ function resumeInfo(r){
  if(kind!=="tools")return null;
  const unit=GROUPS.find(x=>x.id===level);
  if(extra!==undefined&&id!=="sentences")return null;
+ if(id==="mistakes"&&level&&extra===undefined){let u=DATA.find(x=>x.id===level);return u?info(u.title+" · Mistake practice","Practise & Revise","Return to the saved questions for this skill."):null}
  if(id==="maths"&&level&&extra===undefined){let t=LT_MATHS.find(x=>x[0]===level);return t?info(t[1],"Maths Toolkit","Return to the tool. Saved explanations are retained; controls may reset."):null}
  if(id==="sentences"&&unit?.s==="English"&&extra){let p=[...LEARNING_TOOLS_DATA.sentences,...LEARNING_TOOLS_DATA.edits].find(x=>x.unit===level&&x.id===extra);return p?info(p.title||"Sentence construction","Sentence Builder","Return to the activity. Saved work is retained; the puzzle may restart."):null}
  if(id==="vocabulary"&&unit&&extra===undefined)return info(unit.title+" · Vocabulary","Vocabulary Explorer","Return to your word bank and flashcards.");

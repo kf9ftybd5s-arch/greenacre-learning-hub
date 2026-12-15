@@ -15,12 +15,7 @@ function missionWrite(records){
 function missionDayIndex(day){return Math.floor(Date.parse(day+"T00:00:00Z")/86400000)}
 function missionFocus(day,records,done){
  const subject=MISSION_SUBJECTS[((missionDayIndex(day)%3)+3)%3];
- const lessons=GROUPS.filter(g=>g.s===subject).flatMap(g=>g.lessons).map(id=>DATA.find(u=>u.id===id)).filter(u=>u&&u.qs.length>=6);
- const past=Object.values(records).filter(x=>x&&x.completed===true&&typeof x.focus==="string");
- const lastSeen=id=>past.filter(x=>x.focus===id).length;
- // Prioritise unfinished curriculum lessons, then rotate the least-practised lesson.
- const pool=lessons.filter(u=>!done[u.id]);const choices=pool.length?pool:lessons;
- return choices.slice().sort((a,b)=>lastSeen(a.id)-lastSeen(b.id))[0];
+ return recRank(subject,day,records,done,store.attempts||{},ltRead().mistakes||{})[0].u;
 }
 function missionQuestions(m){
  const u=DATA.find(x=>x.id===m.focus);if(!u)return [];
@@ -39,9 +34,8 @@ function missionValid(m,day){
 function missionGet(day=rewardDate()){
  const records=missionRead(),old=records[day];if(missionValid(old,day))return old;
  const u=missionFocus(day,records,store.done||{});
- const n=u.qs.length,indices=[0,1,Math.floor((n-1)*.4),Math.floor((n-1)*.6),n-2,n-1];
- // All current lessons have at least ten questions; retain six distinct indices for future banks.
- const picks=[...new Set(indices)];for(let i=0;picks.length<6&&i<n;i++)if(!picks.includes(i))picks.push(i);picks.sort((a,b)=>a-b);
+ const evidence=recEvidence(u,records,store.attempts||{},ltRead().mistakes||{},day);
+ const picks=recQuestionIndices(u,evidence,day);
  const m={day,focus:u.id,indices:picks,answers:[],confidence:"",completed:false};
  missionWrite({...records,[day]:m});return m;
 }
@@ -49,7 +43,7 @@ function missionSave(m){let records=missionRead();return missionWrite({...record
 function missionScore(m){return m.answers.reduce((a,b)=>a+b,0)}
 function missionCard(){
  const m=missionGet(),u=DATA.find(x=>x.id===m.focus),n=m.answers.length+(m.completed?1:0);
- return '<section class="homeDaily missionHome" aria-labelledby="missionHomeTitle">'+hubIcon("target","large")+'<div><p class="eyebrow">Your suggested learning for today</p><h2 id="missionHomeTitle">My daily learning mission</h2><p>'+esc(u.s)+' · '+esc(u.title)+' · About 15–20 minutes, at your own pace.</p><p class="missionHomeStatus">'+(m.completed?"Mission complete! Great effort.":n?"Your mission is in progress.":"Warm up, practise one skill, then reflect.")+'</p><progress max="11" value="'+n+'" aria-label="Daily mission progress"></progress></div><a class="btn" href="#mission">'+(m.completed?"View mission":n?"Continue mission":"Start mission")+' <span aria-hidden="true">→</span></a></section>';
+ return '<section class="homeDaily missionHome" aria-labelledby="missionHomeTitle">'+hubIcon("target","large")+'<div><p class="eyebrow">Your suggested learning for today</p><h2 id="missionHomeTitle">My daily learning mission</h2><p>'+esc(u.s)+' · '+esc(u.title)+' · About 15–20 minutes, at your own pace.</p><p class="missionHomeStatus">'+(m.completed?"Mission complete! Great effort.":n?"Your mission is in progress.":"Warm up, practise one skill, then reflect.")+'</p><progress max="11" value="'+n+'" aria-label="Daily mission progress"></progress><a class="recSmallLink" href="#recommendations">See my recommended skills →</a></div><a class="btn" href="#mission">'+(m.completed?"View mission":n?"Continue mission":"Start mission")+' <span aria-hidden="true">→</span></a></section>';
 }
 function missionPage(){return '<div class="lesson"><a href="#home">← Home</a><p class="eyebrow section">One small step every day</p><h1>My daily learning mission</h1><p>Take your time. Read the examples, try each question, and reflect on what you learned.</p><div id="missionBody"></div><p class="muted">Mission results are separate from full lessons, assessments and school reward requests. They are saved only on this browser when storage is available.</p><p><a href="#tools/daily">Try the original 20-question daily challenge instead →</a></p></div>'}
 function wireMission(){
@@ -60,7 +54,7 @@ function wireMission(){
  const render=()=>{
  let i=m.answers.length,step=i<4?1:i<10?2:3;
  let header='<section class="card missionSteps"><div class="missionStepRow">'+["Warm up","Focus skill","Reflect"].map((t,j)=>'<span class="'+(j+1===step&&!m.completed?"current":j+1<step||m.completed?"done":"")+'">'+(j+1)+'. '+t+'</span>').join("")+'</div><progress max="11" value="'+(i+Number(m.completed))+'" aria-label="Mission progress"></progress><p class="muted" role="status">'+esc(m.day)+' · '+i+' of 10 questions answered'+(saved?" · Saved on this browser":" · Storage unavailable; progress may be temporary")+'</p></section>';
- if(m.completed){wrap.innerHTML=header+'<section class="card missionComplete"><h2>Mission complete!</h2><p class="scoreBig">'+missionScore(m)+' / 10</p><p>First-attempt answers · '+esc(u.title)+'</p><p>Reflection: '+esc(m.confidence)+'</p><p>Well done for making time to learn. You can stop here or explore another activity.</p><a class="btn" href="#home">Back to home</a><a class="btn alt" href="#lesson/'+esc(u.id)+'">Explore the full lesson</a></section>';return}
+ if(m.completed){wrap.innerHTML=header+'<section class="card missionComplete"><h2>Mission complete!</h2><p class="scoreBig">'+missionScore(m)+' / 10</p><p>First-attempt answers · '+esc(u.title)+'</p><p>Reflection: '+esc(m.confidence)+'</p><p>Well done for making time to learn. You can stop here or explore another activity.</p><a class="btn" href="#home">Back to home</a><a class="btn alt" href="#lesson/'+esc(u.id)+'">Explore the full lesson</a><p><a href="#recommendations">See my recommended skills →</a></p></section>';return}
  if(i===10){wrap.innerHTML=header+'<section class="card"><h2>Step 3 · Reflect</h2><p>Think about today’s focus: '+esc(u.title)+'. Can you explain one thing you learned to someone at home?</p><fieldset class="missionConfidence"><legend>How do you feel about this skill?</legend>'+["Need more practice","Getting there","Feeling confident"].map((x,j)=>'<label class="answerChoice"><input type="radio" name="missionConfidence" value="'+j+'" '+(m.confidence===x?"checked":"")+'> '+esc(x)+'</label>').join("")+'</fieldset><button id="missionFinish" '+(!m.confidence?"disabled":"")+'>Finish my mission</button></section>';
  const values=["Need more practice","Getting there","Feeling confident"];wrap.querySelectorAll('input[name="missionConfidence"]').forEach(b=>b.onchange=()=>{m.confidence=values[+b.value];saved=missionSave(m);by("missionFinish").disabled=false});
  by("missionFinish").onclick=()=>{if(!m.confidence||m.answers.length!==10)return;m.completed=true;saved=missionSave(m);render()};return}
