@@ -6,3 +6,20 @@
 
 /* Optional practice modes */
 .arcModePage{max-width:760px}.arcModeHeading{display:flex;align-items:center;gap:14px;padding:8px 0}.arcModeHeading>span{width:70px;flex:none}.arcModeHeading svg{width:70px;height:70px}.arcModeAdventure{min-height:60px;font-size:1.2rem}.arcModePanel h2,.arcModeLinked h2{font-size:1.3rem;margin-bottom:10px}.arcModePanel .levels{margin-bottom:14px}.arcModeGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.arcModeGrid button{display:grid;gap:5px;text-align:left;min-height:86px;white-space:normal}.arcModeGrid small{font-size:.85rem;font-weight:500;color:var(--muted)}.arcModeLinked button{margin-top:12px;width:100%}.arcModePage details .panel{margin-top:8px}.arcModePage .arcHomeMore p{margin:8px 0}@media(max-width:480px){.arcModeGrid{grid-template-columns:1fr}.arcModeGrid button{min-height:65px}.arcModeHeading>span,.arcModeHeading svg{width:48px;height:48px}}
+
+/* Stage 3 — shared adventure navigation, independent of each game's theme. */
+.arcAdventureNav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:12px 0 16px;padding:10px;border:1px solid var(--line);border-radius:16px;background:#15213c}
+.arcAdventureNav button{min-height:46px;padding:9px 13px;font-size:.92rem;white-space:normal}
+.arcAdventureNav .arcAdventureExit{background:#31476c}
+.arcAdventureTools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.arcAdventureDifficulty{margin:16px 0}
+.arcAdventureDifficulty h2{font-size:1.15rem;margin:0 0 8px}
+.arcAdventureLevels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.arcAdventureLevels .arcAdventureLevel{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;min-height:92px;text-align:left;border:2px solid var(--level-colour);background:#1a2b47;color:#f5f7ff;padding:10px 12px;white-space:normal;line-height:1.35}
+.arcAdventureLevel strong{color:var(--level-colour);font-size:1rem}
+.arcAdventureLevel span,.arcAdventureLevel small{font-size:.82rem;font-weight:600}
+.arcAdventureLevels .arcAdventureLevel[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--level-colour);background:#263d56}
+.arcAdventureLevel .arcAdventureSelected{color:var(--level-colour);font-size:.75rem;font-weight:800}
+@media(max-width:560px){.arcAdventureNav{align-items:stretch;flex-direction:column}.arcAdventureTools{display:grid;grid-template-columns:1fr 1fr}.arcAdventureNav button{width:100%}.arcAdventureLevels{grid-template-columns:1fr}.arcAdventureLevels .arcAdventureLevel{min-height:58px}}
+@media(prefers-reduced-motion:reduce){.arcAdventureNav button,.arcAdventureLevel{transition:none!important}}
+body.reduce .arcAdventureNav button,body.reduce .arcAdventureLevel{transition:none!important}
