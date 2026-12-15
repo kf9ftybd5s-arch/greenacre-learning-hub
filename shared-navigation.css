@@ -1,0 +1,36 @@
+/* One navigation pattern, two existing visual themes. */
+#hubNav .sharedNav,#bar .sharedNav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:8px 0 0;margin:0;border-top:1px solid #ffffff26;max-height:none;overflow:visible}
+#hubNav .sharedNav .sharedNavTab,#bar .sharedNav .sharedNavTab{display:flex;align-items:center;justify-content:center;gap:7px;min-height:46px;padding:7px 6px;border-radius:11px;font-size:.94rem;line-height:1.2;font-weight:750;white-space:normal;text-align:center;text-decoration:none;color:inherit;min-width:0;margin:0;border:1px solid transparent}
+#hubNav .sharedNav .sharedNavTab{color:#f1f8f3}#hubNav .sharedNav .sharedNavTab.active,#hubNav .sharedNav .sharedNavTab:hover{background:#386c55;box-shadow:inset 0 -3px #f6d688}
+#bar .sharedNav .sharedNavTab.active,#bar .sharedNav .sharedNavTab:hover{background:#2b4568;border-color:#8ebed25c;box-shadow:inset 0 -3px #8de0cf}
+.sharedNavTab .hub3d{width:28px;height:28px;margin:0;flex:none}
+#hubNav .sharedNav .sharedNavTab:last-child{grid-column:auto}
+#hubNav #navToggle{display:none}
+#bar.sharedArcBar{display:block;padding:9px max(12px,calc((100vw - 1120px)/2));color:#f5f7ff}
+.sharedArcBrandRow{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#bar .sharedArcBrandRow .logo{flex:0 1 auto;min-width:0;justify-content:flex-start;font-size:1rem;text-align:left;white-space:normal}
+.sharedArcActions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+#bar .sharedArcActions button{min-height:42px;flex:none;margin:0}
+.sharedArcLocal{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:7px}
+#bar .sharedArcLocal button,#bar .sharedArcLocal a{min-height:36px;padding:5px 9px;font-size:.83rem;border:1px solid #ffffff24;border-radius:9px;text-decoration:none;color:#e8f3ff;display:inline-flex;align-items:center;gap:5px;line-height:1.25}
+#bar .sharedArcLocal .hub3d{width:22px;height:22px;margin:0}
+#bar .sharedArcLocal .sharedLessonReturn{background:#244c4b;border-color:#8bd3b3;color:#e4fff1;font-weight:800}
+.sharedCrossLinks{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.sharedCrossLinks .btn{margin:0}
+.sharedJourney{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.sharedJourney>div{flex:1;min-width:180px}
+.sharedJourney h2{margin:0 0 5px}.sharedJourney p{margin:0}
+.sharedJourney>.hub3d{width:64px;height:64px}
+.sharedNavTab:focus-visible,.sharedArcLocal a:focus-visible,.sharedArcLocal button:focus-visible{outline:3px solid #f6d688;outline-offset:2px}
+@media(max-width:650px){
+ #hubNav .sharedNav,#bar .sharedNav{gap:3px}
+ #hubNav .sharedNav .sharedNavTab,#bar .sharedNav .sharedNavTab{flex-direction:column;gap:3px;font-size:.77rem;padding:5px 2px;min-height:58px;overflow-wrap:anywhere}
+ .sharedNavTab .hub3d{width:24px;height:24px}
+ #bar.sharedArcBar{padding:6px 8px}
+ #bar .sharedArcBrandRow .logo{font-size:.88rem}
+ #bar .sharedArcActions button{font-size:.76rem;min-height:38px;padding:5px 7px}
+ .sharedArcLocal{gap:4px;margin-top:4px}
+ #bar .sharedArcLocal button,#bar .sharedArcLocal a{min-height:33px;font-size:.75rem;padding:4px 6px}
+}
+@media(max-width:380px){#bar .sharedArcBrandRow .logo img{width:32px;height:32px}.sharedArcActions{gap:4px}}
+@media print{#bar.sharedArcBar,#hubHeader{display:none!important}}
