@@ -29,12 +29,13 @@
  // Preserve the original Hub artwork for equivalent decorative Arcade objects.
  const arcade=!!document.querySelector('script[src*="worlds.js"]');
  const hubBase=new URL("ui-icons.svg?v=1",document.currentScript.src).href;
- const hubArt={"🏆":"trophy","🐘":"elephant","⭐":"star","🌟":"star","🪙":"coin","🎮":"arcade","🏎":"race","🏰":"castle","🤖":"robot","🍕":"pizza","🎡":"fair","🚀":"rocket","🔍":"search","🔎":"search","🌋":"volcano","🪄":"wand","🏠":"home","📖":"book","🎲":"die","🎯":"target","💡":"bulb"};
+ const arcadeBase=new URL("arcade/artwork.svg?v=1",document.currentScript.src).href;
+ const hubArt={"🏆":"trophy","🐘":"elephant","⭐":"star","🌟":"star","🪙":"coin","🎮":"arcade","🏎":"race","🏰":"castle","🤖":"robot","🍕":"pizza","🎡":"fair","🚀":"rocket","🔍":"search","🔎":"search","🌋":"volcano","🪄":"wand","🏠":"home","📖":"book","🎲":"die","🎯":"target","💡":"bulb","📚":"subjects","🔢":"calculator","📅":"calendar","🎓":"cap","✏":"pencil","✍":"writing","🌍":"globe","🔬":"science","🧪":"lab","📊":"progress","📈":"progress","📄":"report","⚙":"settings","🛍":"bag","🗺":"map","🏗":"geometry","🧱":"blocks","⏰":"clock","🔊":"speaker","✉":"mail","▶":"presentation","⬇":"download","🌳":"tree","🌲":"tree"};
  function arcadeArt(k,decorative){
   const art=illustration(ART[k]),id=arcade&&decorative&&hubArt[k];
-  if(id){
-   art.setAttribute("viewBox","0 0 96 96");
-   const use=art.firstChild,href=hubBase+"#"+id;
+  if(arcade){
+   if(id)art.setAttribute("viewBox","0 0 96 96");
+   const use=art.firstChild,href=id?hubBase+"#"+id:arcadeBase+"#"+ART[k].id;
    use.setAttribute("href",href);use.setAttributeNS(xlink,"xlink:href",href);
   }
   return art;
@@ -49,16 +50,16 @@
   const x=Number(rawX),y=Number(rawY),size=parseFloat(el.getAttribute("font-size")||getComputedStyle(el).fontSize);
   if(!Number.isFinite(x)||!Number.isFinite(y)||!Number.isFinite(size)||size<=0)return;
   const anchor=el.getAttribute("text-anchor")||getComputedStyle(el).textAnchor||"start";
-  const art=arcadeArt(k,!!el.closest(".arcWorldArt"));
-  art.setAttribute("class","arcadeSvgArt");art.setAttribute("x",String(x-(anchor==="middle"?size/2:anchor==="end"?size:0)));art.setAttribute("y",String(y-size*.85));
-  art.setAttribute("width",String(size));art.setAttribute("height",String(size));art.setAttribute("pointer-events","none");
-  for(const attr of ["transform","opacity","aria-hidden","clip-path","mask","filter"])if(el.hasAttribute(attr))art.setAttribute(attr,el.getAttribute(attr));
-  el.replaceWith(art);
+  const art=arcadeArt(k,!!el.closest(".arcWorldArt")),use=art.firstChild;
+  use.setAttribute("class","arcadeSvgArt");use.setAttribute("x",String(x-(anchor==="middle"?size/2:anchor==="end"?size:0)));use.setAttribute("y",String(y-size*.85));
+  use.setAttribute("width",String(size));use.setAttribute("height",String(size));use.setAttribute("pointer-events","none");
+  for(const attr of ["transform","opacity","aria-hidden","clip-path","mask","filter"])if(el.hasAttribute(attr))use.setAttribute(attr,el.getAttribute(attr));
+  el.replaceWith(use);
  }
  function scan(root){
   if(root.nodeType===3){if(arcade&&root.parentElement?.localName==="text")replaceSvgText(root.parentElement);else replaceText(root);return}
   if(root.nodeType!==1)return;
-  if(arcade){if(root.localName==="text")replaceSvgText(root);else for(const el of root.querySelectorAll("svg text"))replaceSvgText(el)}
+  if(arcade){if(root.localName==="text")replaceSvgText(root);else for(const el of root.querySelectorAll("text"))if(el.namespaceURI===ns)replaceSvgText(el)}
   if(root.closest(blocked))return;
   const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];
   while(walker.nextNode())nodes.push(walker.currentNode);
