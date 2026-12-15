@@ -13,6 +13,7 @@ function diagram(d){
  return '<div class="worked">'+d.steps.map((s,i)=>'<div class="step" style="animation-delay:'+(i*.09)+'s"><b>'+(i+1)+'</b><span>'+esc(s)+'</span></div>').join("")+'</div>';
 }
 function deckSlides(d){
+ if(d.subject==="English"){const english=englishDeck(d);if(english)return englishSlides(d,english)}
  const e=d.subject==="Maths"?extraMaths(d):null;
  if(e)return [
  {type:"intro",tag:"Welcome",title:d.title},
@@ -45,7 +46,8 @@ function deckSlides(d){
 }
 function slideMarkup(d,s,answers,revealed,idx){
  let heading='<span class="stage">'+esc(s.tag)+'</span><h2>'+esc(s.title)+'</h2>';
- if(s.type==="intro")return (d.subject==="Maths"?'<div class="introArt">'+mcontext(d)+'</div>':'<div class="heroIcon" aria-hidden="true">'+subjectIcon(d.subject)+'</div>')+'<p class="eyebrow">Unit · '+esc(d.unit)+' · Lesson '+d.number+'</p><h1>'+esc(d.title)+'</h1><p class="goal"><strong>Learning objective</strong><br>'+esc(d.goal)+'</p><p>Use the Next button to learn, practise and check your understanding at your own pace.</p>';
+ if(s.type==="intro")return (d.subject==="Maths"?'<div class="introArt">'+mcontext(d)+'</div>':d.subject==="English"&&s.extra?'<div class="introArt englishIntro">'+englishScene(s.extra)+'</div>':'<div class="heroIcon" aria-hidden="true">'+subjectIcon(d.subject)+'</div>')+'<p class="eyebrow">Unit · '+esc(d.unit)+' · Lesson '+d.number+'</p><h1>'+esc(d.title)+'</h1><p class="goal"><strong>Learning objective</strong><br>'+esc(d.goal)+'</p><p>Use the Next button to learn, practise and check your understanding at your own pace.</p>';
+ if(s.type.startsWith("eng"))return englishMarkup(d,s,heading);
  if(s.type==="concept")return heading+(d.subject==="Maths"?'<div class="mathConcept"><p class="conceptText">'+esc(d.concept)+'</p>'+motionWidget(d,0,true)+'</div>':'<div class="conceptGrid"><div class="conceptText"><p>'+esc(d.concept)+'</p></div><div class="visualPanel">'+diagram(d)+'</div></div>');
  if(s.type==="worked")return heading+'<div class="problem">'+esc(d.problem)+'</div>'+(d.subject==="Maths"?'<div class="workedMotionGrid">'+motionWidget(d,s.step,false):'')+'<div class="worked">'+d.steps.map((step,i)=>i<=s.step?'<div class="step '+(i===s.step?"current":"")+'"><b>'+(i+1)+'</b><span>'+esc(step)+'</span></div>':'<div class="step pending"><b>'+(i+1)+'</b><span>Reveal on the next slide</span></div>').join("")+'</div>'+(d.subject==="Maths"?'</div>':'')+'<p>Read the highlighted step. Explain why it works before moving on.</p>';
  if(s.type==="strategy")return heading+'<div class="notice"><strong>Your strategy</strong><p>'+esc(s.tip)+'</p></div><p>Read the strategy aloud. Use it to explain the next worked example.</p>';
@@ -69,6 +71,7 @@ function launchDeck(d){
   $("prevSlide").disabled=index===0;$("nextSlide").disabled=index===slides.length-1;$("nextSlide").textContent=index===slides.length-1?"Finished ✓":"Next →";$("jumpSlide").value=String(index);$("deckStatus").textContent="";
   el.querySelectorAll("[data-option]").forEach(b=>{b.onclick=()=>{answers[index]=Number(b.dataset.option);render(false);const choice=el.querySelector('[data-option="'+answers[index]+'"]');if(choice)choice.focus()}});
   if(d.subject==="Maths"){wireMathMotion(el);if(s.type==="workedExtra"){const replay=$("replayExtraMotion");if(replay)replay.onclick=()=>{$("extraMotionCanvas").innerHTML=extraMathsVisual(s.extra,s.step)}}}
+  if(d.subject==="English"&&(s.type==="engWrite"||s.type==="engEdit"))wireEnglishWriting(el,d,s);
   const show=$("showTransfer");if(show)show.onclick=()=>{revealed[index]=!revealed[index];render(false);$("showTransfer").focus()};
   if(focus){stopSpeaking();el.focus({preventScroll:true});window.scrollTo({top:0,behavior:"instant"})}
  }
