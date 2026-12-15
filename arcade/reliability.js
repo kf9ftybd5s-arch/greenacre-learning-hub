@@ -42,7 +42,9 @@ function arcRoundValid(r){
  if(!r||r.version!==1||!r.session)return false;
  const s=r.session,u=r.ui;if(!u||!arcInt(s.id,-2,14)||!arcInt(s.level,0,2)||!Array.isArray(s.items)||!arcInt(s.items.length,1,11)||!s.items.every(arcQuestion)||!arcInt(s.pos,0,s.items.length-1)||!arcInt(s.completed,0,s.items.length)||!arcInt(s.correct,0,s.completed)||!arcInt(s.open,0,s.completed)||s.ended!==false||!arcText(s.title,200)||!Number.isFinite(s.started))return false;
  if(s.id>=0&&s.items.some(q=>q.gid!==s.id))return false;
- if(s.kind!==undefined&&(!["normal","boss","timed"].includes(s.kind)||s.kind!=="normal"&&(s.id<0||s.items.length!==5)))return false;
+ if(s.kind!==undefined&&(!["normal","boss","timed","adaptive"].includes(s.kind)||["boss","timed"].includes(s.kind)&&(s.id<0||s.items.length!==5)||s.kind==="adaptive"&&(s.id<0||s.items.length!==10)))return false;
+ if(s.learningResults!==undefined&&(!Array.isArray(s.learningResults)||s.learningResults.length>11||s.learningResults.some(x=>!x||!arcInt(x.level,0,2)||typeof x.correct!=="boolean")))return false;
+ if(u.hintStage!==undefined&&!arcInt(u.hintStage,0,2))return false;
  if(s.activeMs!==undefined&&(!Number.isFinite(s.activeMs)||s.activeMs<0||s.activeMs>86400000))return false;
  if(s.day!==undefined&&!/^\d{4}-\d{2}-\d{2}$/.test(s.day))return false;
  if(typeof u.finished!=="boolean"||s.completed!==s.pos+Number(u.finished)||!arcInt(u.attempt,0,100000)||!arcText(u.draft)||!arcText(u.typed)||!arcInt(u.clockH,1,12)||!arcInt(u.clockM,0,55)||u.clockM%5!==0)return false;
@@ -72,6 +74,8 @@ function arcSafeProgress(p,defaults){
  if(Array.isArray(p.mistakes))o.mistakes=p.mistakes.filter(arcQuestion).slice(-200);
  if(Array.isArray(p.writing))o.writing=p.writing.filter(w=>w&&arcText(w.title)&&arcText(w.prompt)&&arcText(w.text,100000)&&arcText(w.at,100)).map(w=>({title:w.title,prompt:w.prompt,text:w.text,at:w.at}));
  if(p.worldRecords&&typeof p.worldRecords==="object")for(const [k,v] of Object.entries(p.worldRecords)){if(/^(?:[0-9]|1[0-4])\|[012]\|(boss|timed)$/.test(k)&&v&&v.total===5&&arcInt(v.score,0,5)){if(k.endsWith("|boss"))o.worldRecords[k]={score:v.score,total:5};else if(v.score===5&&arcInt(v.ms,1,86400000))o.worldRecords[k]={score:5,total:5,ms:v.ms}}}
+ if(p.evidence&&typeof p.evidence==="object")for(let [id,rows] of Object.entries(p.evidence)){if(/^(?:[0-9]|1[0-4])$/.test(id)&&Array.isArray(rows))o.evidence[id]=rows.filter(x=>x&&arcInt(x.level,0,2)&&typeof x.correct==="boolean"&&arcText(x.topic,300)).slice(-18)}
+ if(p.review&&typeof p.review==="object")for(let q of o.mistakes){let k=q.gid+"|"+q.prompt+"|"+q.answer+"|"+(q.title||"")+"|"+JSON.stringify(q.visual||"")+"|"+JSON.stringify(q.items||""),v=p.review[k];if(v&&arcInt(v.stage,0,3)&&/^\d{4}-\d{2}-\d{2}$/.test(v.due)&&arcInt(v.misses,1,999))o.review[k]={stage:v.stage,due:v.due,misses:v.misses}}
  o.round=arcRoundValid(p.round)?p.round:null;
  return o;
 }

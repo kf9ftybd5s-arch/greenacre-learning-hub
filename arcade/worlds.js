@@ -46,10 +46,10 @@ function arcWorld(id,completed,total,correct){
 }
 function arcWorldName(id){return ARC_WORLDS[id]||ARC_WORLDS[0]}
 function arcTimeText(ms){let s=Math.floor(Math.max(0,ms)/1000);return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")}
-function arcRoundKind(s){return ["boss","timed"].includes(s?.kind)?s.kind:"normal"}
+function arcRoundKind(s){return ["boss","timed","adaptive"].includes(s?.kind)?s.kind:"normal"}
 function arcBestKey(id,level,kind){return id+"|"+level+"|"+kind}
 function arcBestUpdate(records,s,ms){
- if(!s||s.id<0||arcRoundKind(s)==="normal")return;
+ if(!s||s.id<0||!["boss","timed"].includes(arcRoundKind(s)))return;
  const kind=arcRoundKind(s),k=arcBestKey(s.id,s.level,kind),old=records[k];
  if(kind==="boss"){if(!s.items.some(q=>q.mode==="open"))records[k]={score:Math.max(old?.score||0,s.correct),total:5};return}
  if(s.correct===s.items.length&&s.open===0&&Number.isFinite(ms)&&ms>0){let duration=Math.min(86400000,Math.max(1,Math.round(ms)));records[k]={score:s.correct,total:5,ms:Math.min(old?.ms||Infinity,duration)}}
