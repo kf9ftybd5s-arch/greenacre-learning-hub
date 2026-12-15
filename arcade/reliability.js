@@ -5,6 +5,14 @@ const ARC_VNUM={groups:2,place:1,line:2,bars:3,percent:1,rect:2,angle:1,polygon:
 function arcInt(x,min,max){return Number.isInteger(x)&&x>=min&&x<=max}
 function arcText(x,max=12000){return typeof x==="string"&&x.length<=max}
 function arcStrings(x,max=30){return Array.isArray(x)&&x.length<=max&&x.every(v=>arcText(v))}
+function arcTimeAdventure(q,kind){return !!q&&q.gid===6&&q.kind===kind&&(kind===5?arcInt(q.max,4,6)&&arcInt(q.x,0,q.max)&&arcInt(q.y,0,q.max):arcInt(q.h,1,12)&&arcInt(q.m,0,59)&&arcInt(q.n,0,719))}
+function arcClockControl(q){return q?.mode==="clock"||arcTimeAdventure(q,0)}
+function arcGridControl(q){return q?.mode==="grid"||arcTimeAdventure(q,5)}
+function arcReadingControl(q){return !!q&&q.gid===11&&Array.isArray(q.lines)&&q.lines.length===4&&q.lines.every(x=>arcText(x,1500))&&arcInt(q.evidence,0,3)&&Array.isArray(q.options)}
+function arcReviewPrompt(q){return arcTimeAdventure(q,1)?"Read the analogue clock. Enter the time as h:mm.":q.prompt}
+function arcReviewVisual(q){return arcTimeAdventure(q,1)?["clock",q.h,q.m]:q.visual}
+function arcReviewComplete(q,evidence){return !arcReadingControl(q)||arcInt(evidence,0,3)}
+function arcReviewMark(q,value,evidence){return correctAnswer(q,value)&&(!arcReadingControl(q)||evidence===q.evidence)}
 function arcVisual(v){
  if(!Array.isArray(v))return false;
  if(v[0]==="chart")return v.length===2&&Array.isArray(v[1])&&v[1].length===4&&v[1].every(n=>arcInt(n,0,10));
@@ -35,6 +43,7 @@ function arcQuestion(q){
  if(q.mode==="pizza"&&q.visual?.[0]!=="pizza")return false;
  if(q.mode==="grid"&&!/^(?:10|[0-9]),(?:10|[0-9])$/.test(q.answer))return false;
  for(const k of ["passage","title","genre","explain","starter"])if(q[k]!==undefined&&!arcText(q[k]))return false;
+ if(q.gid===11&&q.lines!==undefined&&!arcReadingControl(q))return false;
  for(const k of ["wordbank","criteria"])if(q[k]!==undefined&&!arcStrings(q[k]))return false;
  return true;
 }
@@ -47,8 +56,9 @@ function arcRoundValid(r){
  if(u.hintStage!==undefined&&!arcInt(u.hintStage,0,2))return false;
  if(s.activeMs!==undefined&&(!Number.isFinite(s.activeMs)||s.activeMs<0||s.activeMs>86400000))return false;
  if(s.day!==undefined&&!/^\d{4}-\d{2}-\d{2}$/.test(s.day))return false;
- if(typeof u.finished!=="boolean"||s.completed!==s.pos+Number(u.finished)||!arcInt(u.attempt,0,100000)||!arcText(u.draft)||!arcText(u.typed)||!arcInt(u.clockH,1,12)||!arcInt(u.clockM,0,55)||u.clockM%5!==0)return false;
+ if(typeof u.finished!=="boolean"||s.completed!==s.pos+Number(u.finished)||!arcInt(u.attempt,0,100000)||!arcText(u.draft)||!arcText(u.typed)||!arcInt(u.clockH,1,12)||!arcInt(u.clockM,0,arcTimeAdventure(s.items[s.pos],0)?59:55)||(!arcTimeAdventure(s.items[s.pos],0)&&u.clockM%5!==0))return false;
  const q=s.items[s.pos];
+ if(u.readingEvidence!==undefined&&u.readingEvidence!==null&&(!arcReadingControl(q)||!arcInt(u.readingEvidence,0,3)))return false;
  if(!Array.isArray(q._options)||!arcStrings(q._options)||JSON.stringify(q._options.slice().sort())!==JSON.stringify((q.options||[]).slice().sort()))return false;
  if(!Array.isArray(q._items)||q._items.length!==(q.items||[]).length||q._items.some(x=>!x||!arcInt(x.i,0,q.items.length-1)||x.v!==q.items[x.i])||new Set(q._items.map(x=>x.i)).size!==q._items.length)return false;
  if(u.choice!==null&&!arcInt(u.choice,0,q._options.length-1))return false;
