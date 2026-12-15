@@ -16,7 +16,7 @@
 :where(button,a,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #a36b12;outline-offset:3px}
 #hubNav :focus-visible,.bar :focus-visible{outline-color:#f6d688}
 #main:focus,#deckMain:focus,#app:focus{outline:none}
-#main :where(button:not(.gridCell),select,summary,input:not([type=range]):not([type=radio]):not([type=checkbox])),#deckMain :where(button,select),#app :where(.actions button,.choices button){min-height:44px}
+#main :where(button:not(.gridCell):not(.ltCell),select,summary,input:not([type=range]):not([type=radio]):not([type=checkbox])),#deckMain :where(button,select),#app :where(.actions button,.choices button){min-height:44px}
 #main .answerChoice,#main .rewardConsent{min-height:44px}
 html[data-access-size=large]{font-size:112.5%}
 html[data-access-size=largest]{font-size:125%}
@@ -37,3 +37,10 @@ html[data-access-motion=reduce] :where(.mathCelebrate i,.confetti){display:none!
 @media(max-width:700px){.hubAccessHeaderActions{gap:5px}.hubAccessButton{font-size:.82rem;padding:7px 9px}.hubAccessDialog{padding:16px}.hubAccessDialog .hubAccessActions button{flex:1 1 115px}}
 @media(max-width:400px){#hubHeader .hubBrandRow{align-items:flex-start;flex-wrap:wrap}#hubHeader .hubAccessHeaderActions{flex:1 0 100%;justify-content:space-between}#hubHeader .hubBrand{max-width:100%}#hubHeader .hubBrand span{min-width:0}.hubAccessHeaderActions .hubAccessButton{flex:1}}
 @media print{.hubAccessButton,.hubAccessDialog,.hubAccessReadQuestion,.hubAccessLocalStatus,.hubAccessSR,.hubAccessSkip{display:none!important}html[data-access-size] body{font-size:initial}}
+
+/* Keep high-contrast text legible on dark hero surfaces and grid cells square. */
+html[data-access-contrast=strong] #main .hero .eyebrow{color:#ffdf92!important}
+html[data-access-contrast=strong] #main .hero p{color:#fff!important}
+html[data-access-size]:not([data-access-size=normal]) #main .hubAccessReadQuestion{font-size:.85rem}
+#main .ltSquareGrid .ltCell:focus-visible{outline:3px solid #a36b12;outline-offset:-3px;position:relative;z-index:1}
+#app .question:focus-visible{outline:3px solid #f6d688;outline-offset:4px}
