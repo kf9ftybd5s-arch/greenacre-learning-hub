@@ -1,0 +1,39 @@
+/* Shared accessibility settings. No external fonts or services. */
+.hubAccessButton{display:inline-flex!important;align-items:center;justify-content:center;gap:5px;min-height:44px;white-space:normal;border:1px solid currentColor;border-radius:10px;font:inherit;font-weight:700;padding:8px 12px;margin:0;cursor:pointer}
+#hubHeader .hubAccessButton{background:#32634e;color:white}
+.hubAccessHeaderActions{display:flex;align-items:center;justify-content:flex-end;gap:7px;flex-wrap:wrap}
+.hubAccessDialog{box-sizing:border-box;width:min(94vw,490px);max-height:90vh;max-height:90dvh;overflow:auto;border:2px solid #8cba9d;border-radius:18px;background:#fff;color:#173b31;padding:22px;font:inherit;line-height:1.5;box-shadow:0 16px 60px #0005}
+.hubAccessDialog::backdrop{background:#142b24b8}
+.hubAccessDialog h2{font-size:1.4rem;margin:0 0 8px}.hubAccessDialog p{margin:8px 0 12px;color:#315344}
+.hubAccessDialog label{display:block;font-weight:700;margin:12px 0 3px}.hubAccessDialog select{display:block;width:100%;max-width:none;background:white;color:#173b31;border:1px solid #799f86;border-radius:8px;min-height:44px;padding:9px;font:inherit;margin:0}
+.hubAccessActions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.hubAccessDialog button,.hubAccessReadQuestion{background:#fff!important;color:#174d36!important;border:1px solid #8db49a!important;border-radius:9px;min-height:44px;padding:8px 11px;font:inherit;cursor:pointer;font-weight:700}
+.hubAccessDialog .hubAccessDone{background:#24654e!important;color:white!important;flex:1}
+.hubAccessReadQuestion{display:inline-flex;font-size:.85rem;vertical-align:middle;margin:4px 4px 4px 0;line-height:1.3}.hubAccessLocalStatus{display:block;font-size:.82rem;color:#345c49;font-weight:400}
+.hubAccessLocalStatus:empty{display:none}
+.hubAccessSR,.hubAccessSkip:not(:focus){position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+.hubAccessSkip:focus{position:fixed;top:8px;left:8px;z-index:9999;padding:12px;background:#fff;color:#173b31;border:2px solid #24654e}
+:where(button,a,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #a36b12;outline-offset:3px}
+#hubNav :focus-visible,.bar :focus-visible{outline-color:#f6d688}
+#main:focus,#deckMain:focus,#app:focus{outline:none}
+#main :where(button:not(.gridCell),select,summary,input:not([type=range]):not([type=radio]):not([type=checkbox])),#deckMain :where(button,select),#app :where(.actions button,.choices button){min-height:44px}
+#main .answerChoice,#main .rewardConsent{min-height:44px}
+html[data-access-size=large]{font-size:112.5%}
+html[data-access-size=largest]{font-size:125%}
+html[data-access-size=large] body{font-size:max(1rem,18px)}
+html[data-access-size=largest] body{font-size:max(1rem,20px)}
+html[data-access-size]:not([data-access-size=normal]) :where(input,textarea,select,button){font-size:inherit}
+html[data-access-font=plain] body,html[data-access-font=plain] :where(button,input,select,textarea,svg text){font-family:Arial,Verdana,system-ui,sans-serif!important}
+html[data-access-contrast=strong] #main{color:#102b21}
+html[data-access-contrast=strong] #main :where(.muted,.card p,.homeTile p,.homeContinueNote,.eyebrow,.tag,.missionSteps p,.ltFeedback){color:#173b31!important}
+html[data-access-contrast=strong] #main :where(.card,.option,.answerChoice,.homeTile,.skillDiagram){border-color:#4b765c}
+html[data-access-contrast=strong] #deckMain :where(.help,.eyebrow,.muted){color:#173b31!important}
+html[data-access-contrast=strong] #app :where(.muted,.small,.notice,.eyebrow,.footer){color:#f0f5ff!important}
+html[data-access-motion=reduce] *,html[data-access-motion=reduce] *::before,html[data-access-motion=reduce] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html[data-access-motion=reduce] :where(.mathMove,.mathPop,.mathTrace,.mathRotate){opacity:1;transform:none}
+html[data-access-motion=reduce] .mathRotate{transform:rotate(var(--to))}
+html[data-access-motion=reduce] :where(.mathCelebrate i,.confetti){display:none!important}
+@media(prefers-reduced-motion:reduce){.hubAccessDialog,.hubAccessButton{animation:none!important;transition:none!important}}
+@media(max-width:700px){.hubAccessHeaderActions{gap:5px}.hubAccessButton{font-size:.82rem;padding:7px 9px}.hubAccessDialog{padding:16px}.hubAccessDialog .hubAccessActions button{flex:1 1 115px}}
+@media(max-width:400px){#hubHeader .hubBrandRow{align-items:flex-start;flex-wrap:wrap}#hubHeader .hubAccessHeaderActions{flex:1 0 100%;justify-content:space-between}#hubHeader .hubBrand{max-width:100%}#hubHeader .hubBrand span{min-width:0}.hubAccessHeaderActions .hubAccessButton{flex:1}}
+@media print{.hubAccessButton,.hubAccessDialog,.hubAccessReadQuestion,.hubAccessLocalStatus,.hubAccessSR,.hubAccessSkip{display:none!important}html[data-access-size] body{font-size:initial}}

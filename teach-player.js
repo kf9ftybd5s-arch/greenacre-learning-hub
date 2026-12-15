@@ -77,9 +77,9 @@ function launchDeck(d){
  }
  function go(n){index=Math.max(0,Math.min(slides.length-1,n));render()}
  $("prevSlide").onclick=()=>go(index-1);$("nextSlide").onclick=()=>go(index+1);$("jumpSlide").onchange=()=>go(Number($("jumpSlide").value));$("restartSlide").onclick=()=>{for(let k in answers)delete answers[k];for(let k in revealed)delete revealed[k];go(0)};
- $("readSlide").onclick=()=>{try{if(typeof speechSynthesis==="undefined"||typeof SpeechSynthesisUtterance==="undefined")throw Error("Speech unavailable");stopSpeaking();let utter=new SpeechSynthesisUtterance($("slide").innerText);utter.lang="en-GB";utter.rate=.86;speechSynthesis.speak(utter);$("deckStatus").textContent="Reading the current slide aloud."}catch(e){$("deckStatus").textContent="Read aloud is not supported on this device."}};
+ $("readSlide").onclick=()=>{try{if(typeof speechSynthesis==="undefined"||typeof SpeechSynthesisUtterance==="undefined")throw Error("Speech unavailable");stopSpeaking();let utter=new SpeechSynthesisUtterance($("slide").innerText);utter.lang="en-GB";utter.rate=hubAccessRate();speechSynthesis.speak(utter);$("deckStatus").textContent="Reading the current slide aloud."}catch(e){$("deckStatus").textContent="Read aloud is not supported on this device."}};
  $("fullScreen").onclick=async()=>{try{if(document.fullscreenElement){await document.exitFullscreen()}else if(document.documentElement.requestFullscreen){await document.documentElement.requestFullscreen()}else throw Error("Unavailable")}catch(e){$("deckStatus").textContent="Full screen is not available in this browser. You can still use the slides normally."}};
- document.addEventListener("keydown",e=>{if(e.altKey||e.ctrlKey||e.metaKey||["INPUT","SELECT","TEXTAREA","BUTTON","A"].includes(e.target?.tagName))return;if(e.key==="ArrowRight"){e.preventDefault();go(index+1)}else if(e.key==="ArrowLeft"){e.preventDefault();go(index-1)}});
+ document.addEventListener("keydown",e=>{if(document.getElementById("hubAccessDialog")?.open||e.altKey||e.ctrlKey||e.metaKey||["INPUT","SELECT","TEXTAREA","BUTTON","A"].includes(e.target?.tagName))return;if(e.key==="ArrowRight"){e.preventDefault();go(index+1)}else if(e.key==="ArrowLeft"){e.preventDefault();go(index-1)}});
  render(false);
  return {slides,go,answers,revealed,getIndex:()=>index};
 }
