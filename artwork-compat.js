@@ -11,6 +11,7 @@
   return available.has(id)?"#"+id:null;
  }
  function fix(use){
+  if(use.namespaceURI!==ns||use.localName!=="use")return;
   const href=use.getAttribute("href")||use.getAttributeNS(xlink,"href");
   const local=localReference(href);
   if(!local)return;
