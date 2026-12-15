@@ -76,6 +76,7 @@ function arcSafeProgress(p,defaults){
  if(p.worldRecords&&typeof p.worldRecords==="object")for(const [k,v] of Object.entries(p.worldRecords)){if(/^(?:[0-9]|1[0-4])\|[012]\|(boss|timed)$/.test(k)&&v&&v.total===5&&arcInt(v.score,0,5)){if(k.endsWith("|boss"))o.worldRecords[k]={score:v.score,total:5};else if(v.score===5&&arcInt(v.ms,1,86400000))o.worldRecords[k]={score:5,total:5,ms:v.ms}}}
  if(p.evidence&&typeof p.evidence==="object")for(let [id,rows] of Object.entries(p.evidence)){if(/^(?:[0-9]|1[0-4])$/.test(id)&&Array.isArray(rows))o.evidence[id]=rows.filter(x=>x&&arcInt(x.level,0,2)&&typeof x.correct==="boolean"&&arcText(x.topic,300)).slice(-18)}
  if(p.review&&typeof p.review==="object")for(let q of o.mistakes){let k=q.gid+"|"+q.prompt+"|"+q.answer+"|"+(q.title||"")+"|"+JSON.stringify(q.visual||"")+"|"+JSON.stringify(q.items||""),v=p.review[k];if(v&&arcInt(v.stage,0,3)&&/^\d{4}-\d{2}-\d{2}$/.test(v.due)&&arcInt(v.misses,1,999))o.review[k]={stage:v.stage,due:v.due,misses:v.misses}}
+ o.motivation=arcMotivationValidate(p.motivation);
  o.round=arcRoundValid(p.round)?p.round:null;
  return o;
 }

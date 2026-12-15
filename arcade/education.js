@@ -24,7 +24,7 @@ function arcReviewOutcome(state,q,correct,day,independent=true){
  if(q.mode==="open"||q.modelOrder)return;
  const key=qkey(q),old=state.review[key];
  if(!correct){state.review[key]={stage:0,due:arcReviewDay(day,1),misses:Math.min(999,(old?.misses||0)+1)};if(!state.mistakes.some(x=>qkey(x)===key))state.mistakes.push(cleanQ(q))}
- else if(independent&&state.mistakes.some(x=>qkey(x)===key)){let m=arcReviewMeta(state,q,day);if(day>=m.due){let next=m.stage+1;if(next>=ARC_REVIEW_GAPS.length){delete state.review[key];state.mistakes=state.mistakes.filter(x=>qkey(x)!==key)}else state.review[key]={stage:next,due:arcReviewDay(day,ARC_REVIEW_GAPS[next]),misses:m.misses}}}
+ else if(independent&&state.mistakes.some(x=>qkey(x)===key)){let m=arcReviewMeta(state,q,day);if(day>=m.due){let next=m.stage+1;if(next>=ARC_REVIEW_GAPS.length){delete state.review[key];state.mistakes=state.mistakes.filter(x=>qkey(x)!==key);if(state.motivation)state.motivation.reviewed=Math.min(1e6,state.motivation.reviewed+1)}else state.review[key]={stage:next,due:arcReviewDay(day,ARC_REVIEW_GAPS[next]),misses:m.misses}}}
  if(state.mistakes.length>200){let removed=state.mistakes.splice(0,state.mistakes.length-200);removed.forEach(x=>delete state.review[qkey(x)])}
 }
 function arcDue(state,day){return state.mistakes.filter(q=>!q.modelOrder&&q.mode!=="open"&&arcReviewMeta(state,q,day).due<=day).sort((a,b)=>arcReviewMeta(state,a,day).due.localeCompare(arcReviewMeta(state,b,day).due)||arcReviewMeta(state,b,day).misses-arcReviewMeta(state,a,day).misses)}

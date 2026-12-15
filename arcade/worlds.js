@@ -17,7 +17,7 @@ const ARC_WORLDS=[
  ["Sentence Builder","Build the word tower","Construction block","Arrange words and sentences to build a strong structure.","🧱","#b9dbe9"],
  ["Writing Wizard","Complete the spellbook","Spellbook page","Plan, write and compare your own responses with models.","✨","#d9b5ff"]
 ];
-function arcWorld(id,completed,total,correct){
+function arcWorld(id,completed,total,correct,theme="classic"){
  id=arcInt(id,0,14)?id:0;const w=ARC_WORLDS[id],p=Math.max(0,Math.min(1,completed/Math.max(1,total))),n=Math.min(10,Math.max(0,Math.floor(p*10))),c=w[5];
  const line=(x1,y1,x2,y2,stroke="#a6c9db",sw=2)=>'<path d="M'+x1+' '+y1+' L'+x2+' '+y2+'" stroke="'+stroke+'" stroke-width="'+sw+'" stroke-linecap="round"/>';
  const rect=(x,y,width,height,fill,rx=5)=>'<rect x="'+x+'" y="'+y+'" width="'+width+'" height="'+height+'" rx="'+rx+'" fill="'+fill+'"/>';
@@ -42,7 +42,7 @@ function arcWorld(id,completed,total,correct){
  if(id===12){art=poly("12,135 108,56 142,25 178,25 216,63 308,135","#6d4c58")+poly("142,25 178,25 168,49 155,54","#e99475")+tiles((i,on)=>{let x=34+i*26,y=123-i*8;return poly((x-8)+","+y+" "+x+","+(y-9)+" "+(x+8)+","+y+" "+x+","+(y+9),on?c:"#7c6577")})+emoji(160,20,"💎",19)}
  if(id===13){art=rect(22,122,276,15,"#46566b")+tiles((i,on)=>{let row=Math.floor(i/4),x=56+(i%4)*54+row*8,y=101-row*30;return rect(x,y,49,25,on?c:"#3c4b63",3)+ (on?label(x+24,y+17,"✓",12,"#203951"):"")})+emoji(278,34,"🔨",24)}
  if(id===14){art=poly("20,36 154,25 160,48 166,25 300,36 300,123 166,114 160,132 154,114 20,123","#8e6b9d")+rect(28,40,125,78,"#e9ddf3",3)+rect(167,40,125,78,"#e9ddf3",3)+tiles((i,on)=>line(39+(i>=5?139:0),53+(i%5)*12,140+(i>=5?139:0),53+(i%5)*12,on?"#72529d":"#c7b9d5",3))+emoji(160,27,"✨",22)}
- return '<svg class="arcWorldArt" viewBox="0 0 320 144" width="320" role="img" aria-label="'+w[1]+': '+completed+' of '+total+' challenges completed"><rect width="320" height="144" rx="13" fill="#192b47"/>'+art+'</svg>';
+ return '<svg class="arcWorldArt" viewBox="0 0 320 144" width="320" role="img" aria-label="'+w[1]+': '+completed+' of '+total+' challenges completed"><rect width="320" height="144" rx="13" fill="'+(theme==="forest"?"#203e37":theme==="sunset"?"#49354e":theme==="aurora"?"#263c59":"#192b47")+'"/>'+art+'</svg>';
 }
 function arcWorldName(id){return ARC_WORLDS[id]||ARC_WORLDS[0]}
 function arcTimeText(ms){let s=Math.floor(Math.max(0,ms)/1000);return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")}
