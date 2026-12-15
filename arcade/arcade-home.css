@@ -114,3 +114,11 @@ body.reduce .arcPupilProgress *{animation:none!important;transition:none!importa
 .arcExtraModes{margin-top:12px}
 @media(max-width:620px){.bar .logo{flex:1 1 100%;justify-content:center}.bar .logo b{font-size:.95rem}.bar .arcSimpleProgress,.bar .arcSimpleOptions,.bar .hubAccessButton{flex:1 1 0;min-width:0;font-size:.78rem;padding:6px 5px}.bar .spacer{display:none}}
 @media(max-width:380px){.arcOptionalGrid,.arcAdultGrid{grid-template-columns:1fr}}
+
+/* Stage 6 — short, numbered help steps and clear action cues. */
+.arcQuickSteps{list-style:decimal;margin:8px 0 12px;padding-left:2.1rem;display:grid;gap:6px}
+.arcQuickSteps li{padding:4px 4px 4px 2px;line-height:1.45}
+.arcQuickSteps li::marker{color:#a3e8d1;font-weight:800;font-size:1.05em}
+.arcQuickNote{font-size:.88rem;line-height:1.45;color:var(--muted);margin:8px 0}
+.arcQuickPrompt{border-left:3px solid #8ee6aa;padding-left:10px;line-height:1.45}
+@media(max-width:480px){.arcQuickSteps{padding-left:1.7rem;gap:4px}.arcQuickSteps li{padding-top:3px;padding-bottom:3px}}
