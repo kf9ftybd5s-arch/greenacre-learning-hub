@@ -90,6 +90,7 @@ function arcSafeProgress(p,defaults){
  o.spelling=spellValidate(p.spelling);
  o.grammar=gramValidate(p.grammar);
  o.punctuation=puncValidate(p.punctuation);
+ o.reading=rdValidate(p.reading);
  o.round=arcRoundValid(p.round)?p.round:null;
  return o;
 }
