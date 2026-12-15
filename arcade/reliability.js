@@ -84,6 +84,7 @@ function arcSafeProgress(p,defaults){
  o.kingdom=kingdomValidate(p.kingdom);
  o.quest=questValidate(p.quest);
  o.factory=factoryValidate(p.factory);
+ o.geometry=geoValidate(p.geometry);
  o.round=arcRoundValid(p.round)?p.round:null;
  return o;
 }
