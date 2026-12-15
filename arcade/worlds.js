@@ -24,7 +24,13 @@ function arcWorld(id,completed,total,correct,theme="classic"){
  const circle=(x,y,r,fill)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'"/>';
  const poly=(pts,fill)=>'<polygon points="'+pts+'" fill="'+fill+'"/>';
  const label=(x,y,t,size=12,fill="#e9f4ff")=>'<text x="'+x+'" y="'+y+'" fill="'+fill+'" font-size="'+size+'" text-anchor="middle">'+t+'</text>';
- const emoji=(x,y,t,size=28)=>label(x,y,t,size);
+ const worldObjects={"🏎":["arcade","art-racing-car"],"🏁":["arcade","art-chequered-flag"],"🚩":["arcade","art-triangular-flag"],"🧭":["arcade","art-compass"],"🎁":["arcade","art-wrapped-gift"],"🏗":["hub","geometry"],"🚂":["arcade","art-locomotive"],"🕰":["arcade","art-mantelpiece-clock"],"🦊":["arcade","pet-fox"],"🔥":["arcade","art-fire"],"✦":["arcade","star-gold"],"🔎":["hub","search"],"💎":["arcade","art-gem-stone"],"🔨":["arcade","art-hammer"],"✨":["arcade","art-sparkles"]};
+ const emoji=(x,y,t,size=28)=>{
+  const key=String(t).replace(/[\uFE0E\uFE0F]/g,""),d=worldObjects[key];
+  if(!d)return label(x,y,t,size);
+  const href=(d[0]==="hub"?"../ui-icons.svg?v=1#":"artwork.svg?v=1#")+d[1];
+  return '<use href="'+href+'" x="'+(x-size/2)+'" y="'+(y-size*.85)+'" width="'+size+'" height="'+size+'" pointer-events="none"/>';
+ };
  const tiles=(f)=>Array.from({length:10},(_,i)=>f(i,i<n)).join("");
  let art="";
  if(id===0){art=rect(16,68,288,47,"#36445b",16)+line(23,91,299,91,"#f5e7aa",2)+tiles((i,on)=>rect(25+i*27,107,22,5,on?c:"#52637c",2))+emoji(27+258*p,90,"🏎️",30)+emoji(292,57,"🏁",24)}
@@ -42,7 +48,10 @@ function arcWorld(id,completed,total,correct,theme="classic"){
  if(id===12){art=poly("12,135 108,56 142,25 178,25 216,63 308,135","#6d4c58")+poly("142,25 178,25 168,49 155,54","#e99475")+tiles((i,on)=>{let x=34+i*26,y=123-i*8;return poly((x-8)+","+y+" "+x+","+(y-9)+" "+(x+8)+","+y+" "+x+","+(y+9),on?c:"#7c6577")})+emoji(160,20,"💎",19)}
  if(id===13){art=rect(22,122,276,15,"#46566b")+tiles((i,on)=>{let row=Math.floor(i/4),x=56+(i%4)*54+row*8,y=101-row*30;return rect(x,y,49,25,on?c:"#3c4b63",3)+ (on?label(x+24,y+17,"✓",12,"#203951"):"")})+emoji(278,34,"🔨",24)}
  if(id===14){art=poly("20,36 154,25 160,48 166,25 300,36 300,123 166,114 160,132 154,114 20,123","#8e6b9d")+rect(28,40,125,78,"#e9ddf3",3)+rect(167,40,125,78,"#e9ddf3",3)+tiles((i,on)=>line(39+(i>=5?139:0),53+(i%5)*12,140+(i>=5?139:0),53+(i%5)*12,on?"#72529d":"#c7b9d5",3))+emoji(160,27,"✨",22)}
- return '<svg class="arcWorldArt" viewBox="0 0 320 144" width="320" role="img" aria-label="'+w[1]+': '+completed+' of '+total+' challenges completed"><rect width="320" height="144" rx="13" fill="'+(theme==="forest"?"#203e37":theme==="sunset"?"#49354e":theme==="aurora"?"#263c59":"#192b47")+'"/>'+art+'</svg>';
+ const sky=theme==="forest"?["#547f69","#192f2b"]:theme==="sunset"?["#88658b","#352945"]:theme==="aurora"?["#526d9d","#182744"]:["#3b557e","#17263f"];
+ const bgid="arcSceneBg"+id;
+ const backdrop='<defs><linearGradient id="'+bgid+'" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="'+sky[0]+'"/><stop offset="1" stop-color="'+sky[1]+'"/></linearGradient></defs><rect width="320" height="144" rx="13" fill="url(#'+bgid+')"/><circle cx="273" cy="24" r="37" fill="'+c+'" opacity=".08"/><circle cx="37" cy="23" r="25" fill="'+c+'" opacity=".06"/><path d="M0 125Q57 100 115 123T230 121T320 115V144H0Z" fill="#101c31" opacity=".26"/><rect x="1" y="1" width="318" height="142" rx="12" fill="none" stroke="'+c+'" stroke-opacity=".28"/>';
+ return '<svg class="arcWorldArt" viewBox="0 0 320 144" width="320" role="img" aria-label="'+w[1]+': '+completed+' of '+total+' challenges completed">'+backdrop+art+'</svg>';
 }
 function arcWorldName(id){return ARC_WORLDS[id]||ARC_WORLDS[0]}
 function arcTimeText(ms){let s=Math.floor(Math.max(0,ms)/1000);return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")}
