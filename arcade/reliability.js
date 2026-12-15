@@ -106,6 +106,7 @@ function arcSafeProgress(p,defaults){
  o.vocabulary=volValidate(p.vocabulary);
  o.sentences=sentValidate(p.sentences);
  o.wizard=wizValidate(p.wizard);
+ o.homeLast=p.homeLast&&arcInt(p.homeLast.id,-1,14)&&arcInt(p.homeLast.level,0,2)?{id:p.homeLast.id,level:p.homeLast.level}:null;
  o.round=arcRoundValid(p.round)?p.round:null;
  return o;
 }
