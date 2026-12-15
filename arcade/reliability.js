@@ -79,6 +79,7 @@ function arcSafeProgress(p,defaults){
  o.motivation=arcMotivationValidate(p.motivation);
  // Credit old completed rounds with positive scores; do not invent question-level evidence.
  if(!p.motivation){for(const [k,v] of Object.entries(o.records)){if(v>0)arcJourney(o.motivation,+k.split("|")[0]).rounds=1}for(const [k,v] of Object.entries(o.worldRecords)){if(v.score>0)arcJourney(o.motivation,+k.split("|")[0]).rounds=1}}
+ o.chef=chefValidate(p.chef);
  o.round=arcRoundValid(p.round)?p.round:null;
  return o;
 }
