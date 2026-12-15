@@ -56,7 +56,7 @@ function mprotractor(angle,stage,construct=false){
  b+=mpath("M320 246 H524","none",M_COL.ink,5)+mcircle(x,y,5,M_COL.ink)+mtext(320,279,"Vertex / centre",16)+mtext(520,269,"0°",17);
  let end=mangle(x,y,199,angle),mark=mangle(x,y,r,angle);
  if(!construct||stage===2)b+=mtrace(mpath("M"+x+" "+y+" L"+end.join(" "),"none","#267c56",7));
- if(stage>=1)b+=mpop(mcircle(mark[0],mark[1],6,M_COL.gold),300);
+ if(stage>=1){b+=mpop(mcircle(mark[0],mark[1],6,M_COL.gold),300);if(!construct){let t=mangle(x,y,147,angle),v=mangle(x,y,121,angle);b+=mtext(t[0],t[1]+5,String(angle),13,"#235947")+mtext(v[0],v[1]+5,String(180-angle),12,"#9a5c2d")}}
  if(stage===2)b+=mpop(mtext(320,32,angle+"°",26),500);
  return b;
 }
@@ -99,6 +99,12 @@ function motionFrame(id,stage=0,value=null){
   if(s===2)b+=mpop(mpath("M150 91 H174 V67","none","#a35c23",5))+mtext(210,109,"90°",20);
   label=["Top and bottom: parallel.","Top and left meet at a corner.","The corner is a right angle: perpendicular."][s];break;
  case "m6sort":{
+  if(value==="venn"){
+    b='<circle cx="255" cy="143" r="113" fill="#d9efe1" fill-opacity=".85" stroke="#347b56" stroke-width="3"/><circle cx="385" cy="143" r="113" fill="#f8e8b9" fill-opacity=".70" stroke="#b28a40" stroke-width="3"/>'+mtext(190,20,"Four equal sides",18)+mtext(450,20,"Four right angles",18);
+    if(s>=1)b+=mmove(mrect(292,114,56,56,c.green,c.ink,0),-145,91,120);
+    if(s>=2)b+=mmove(mrect(397,125,78,35,c.gold,c.ink,0),90,85,170);
+    label=["Read both Venn rules. The overlapping part means both.","Square: place in the overlap.","Non-square rectangle: place in right angles only."][s];break;
+  }
   const labels=["Both","Right angles only","Equal sides only","Neither"];b=mtext(320,25,"Four equal sides?",18)+mtext(245,49,"Yes",17)+mtext(445,49,"No",17)+mtext(85,91,"Right angles?",15)+mtext(85,119,"Yes",16)+mtext(85,221,"No",16);
   for(let r=0;r<2;r++)for(let k=0;k<2;k++)b+=mrect(145+k*200,61+r*103,200,103,"#eef6ef",c.ink,0)+mtext(245+k*200,155+r*103,labels[r*2+k],13);
   if(s>=1)b+=mmove(mrect(215,81,60,60,c.green,c.ink,0),-160,95,100);
@@ -124,12 +130,12 @@ function motionFrame(id,stage=0,value=null){
   if(s===2)b+=mmove(mcircle(400,120,9,c.green),-160,0,100)+mpath("M320 120 H400","none","#b07830",4)+mtext(360,107,"2 squares",14);
   label=["Original point: two squares left of the mirror.","Keep the reflected point on the same row.","Reflection: two squares to the right."][s];break;
  case "m71":{
-  for(let j=0;j<2;j++){let x=165+j*310,y=108,r=76;for(let i=0;i<5;i++)b+=mpop(mpath(msector(x,y,r,90-i*72,90-(i+1)*72),i===0?c.green:"#f4c77d","#996332",2),i*85)}
-  if(s>=1){for(let j=0;j<5;j++){let x=96+j*112;b+=mtext(x,225,"Person "+(j+1),14);for(let k=0;k<2;k++)b+=mmove(mrect(x-24+k*25,239,22,30,c.green,c.ink,3),j<2?-30:30,-92,70*(j*2+k))}}
+  for(let j=0;j<2;j++){let x=165+j*310,y=108,r=76;for(let i=0;i<5;i++)b+=mpop(mpath(msector(x,y,r,90-i*72,90-(i+1)*72),s===0?"#f4c77d":"#f4eee3","#996332",2),i*85)}
+  if(s>=1){for(let j=0;j<5;j++){let x=96+j*112;b+=mtext(x,225,"Person "+(j+1),14);for(let k=0;k<2;k++){let cx=x-15+k*30,cy=266;b+=mmove(mpath(msector(cx,cy,29,126,54),k===0?c.green:c.gold,"#996332",2),165+k*310-cx,108-cy,70*(j*2+k))}}}
   label=["Two identical pizzas, each cut into five equal slices.","Each person receives one slice from each pizza.","Each person gets 2/5 of one pizza."][s];break;}
  case "m7eq":{
   b=mbar(70,62,500,5,3,c.gold)+mtext(320,48,"3/5",22);
-  if(s>=1)b+=mbar(70,170,500,15,s===1?9:9,c.green)+mtext(320,155,"9/15",22)+mpath("M370 51 V237","none","#a46a2c",2,'stroke-dasharray="6 4"');
+  if(s>=1){b+=mbar(70,170,500,5,3,c.green)+mtext(320,155,"Same bar, split into 15",19);for(let i=1;i<15;i++)if(i%3!==0){let x=70+i*500/15;b+=mtrace(mpath("M"+x+" 170 V222","none",c.ink,2),i*65)}b+=mpath("M370 51 V237","none","#a46a2c",2,'stroke-dasharray="6 4"');if(s===2)b+=mpop(mtext(320,269,"3/5 = 9/15",26),600)}
   label=["Three of five equal pieces shaded.","Split every fifth into three equal pieces.","3/5 = 9/15: same amount of chocolate."][s];break;}
  case "m7compare":
   b=mbar(70,63,500,7,4,c.gold)+mtext(320,47,"4/7",22)+mbar(70,172,500,9,4,c.green)+mtext(320,156,"4/9",22);
@@ -172,13 +178,16 @@ function motionFrame(id,stage=0,value=null){
 }
 function motionWidget(d,stage=0,interactive=false){
  const f=motionFrame(d.id,stage),info=MOTION_INFO[d.id];if(!info)return "";
- const slider=interactive&&["m82","m8bench","m83"].includes(d.id);
- return '<section class="mathMotion" data-motion-id="'+esc(d.id)+'" data-motion-stage="'+stage+'" data-interactive="'+(interactive?"yes":"no")+'"><div class="motionTop"><strong>'+esc(info[0])+'</strong><span>Watch the maths</span></div><div class="motionCanvas">'+f.svg+'</div><p class="motionCaption" aria-live="polite">'+esc(f.label)+'</p><div class="motionControls">'+(interactive?'<button type="button" class="secondary" data-motion-action="back" '+(stage===0?"disabled":"")+'>← Step</button><span class="motionStep">Step '+(stage+1)+' / 3</span><button type="button" class="primary" data-motion-action="next" '+(stage===2?"disabled":"")+'>Next step →</button>':'')+'<button type="button" class="secondary" data-motion-action="replay">↻ Replay movement</button></div>'+(slider?'<div class="angleLab"><label for="motionAngle">Explore another opening</label><input id="motionAngle" data-motion-angle type="range" min="5" max="180" step="5" value="'+(d.id==="m82"?35:d.id==="m8bench"?145:90)+'"><span data-angle-readout>Move the slider to change the angle.</span></div>':'')+'</section>';
+ const slider=interactive&&["m82","m8bench","m83"].includes(d.id),sort=interactive&&d.id==="m6sort",fraction=interactive&&["m71","m7eq","m7compare"].includes(d.id);
+ return '<section class="mathMotion" data-motion-id="'+esc(d.id)+'" data-motion-stage="'+stage+'" data-interactive="'+(interactive?"yes":"no")+'"><div class="motionTop"><strong>'+esc(info[0])+'</strong><span>Watch the maths</span></div><div class="motionCanvas">'+f.svg+'</div><p class="motionCaption" aria-live="polite">'+esc(f.label)+'</p><div class="motionControls">'+(interactive?'<button type="button" class="secondary" data-motion-action="back" '+(stage===0?"disabled":"")+'>← Step</button><span class="motionStep">Step '+(stage+1)+' / 3</span><button type="button" class="primary" data-motion-action="next" '+(stage===2?"disabled":"")+'>Next step →</button>':'')+'<button type="button" class="secondary" data-motion-action="replay">↻ Replay movement</button></div>'+(slider?'<div class="angleLab"><label for="motionAngle">Explore another opening</label><input id="motionAngle" data-motion-angle type="range" min="5" max="180" step="5" value="'+(d.id==="m82"?35:d.id==="m8bench"?145:90)+'"><span data-angle-readout>Move the slider to change the angle.</span></div>':'')+(sort?'<div class="angleLab"><label for="sortDiagram">Choose a sorting diagram</label><select id="sortDiagram" data-motion-sort><option value="carroll">Carroll diagram</option><option value="venn">Venn diagram</option></select><p>Try sorting a non-square rhombus: which region fits?</p><div class="sortChoices"><button type="button" class="secondary" data-sort-answer="equal">Four equal sides only</button><button type="button" class="secondary" data-sort-answer="both">Both rules</button><button type="button" class="secondary" data-sort-answer="neither">Neither</button></div><p data-sort-feedback aria-live="polite"></p></div>':'')+(fraction?'<div class="angleLab"><strong>Try your own fraction</strong><p>Tap the pieces to shade them, then read the fraction.</p><label for="fractionParts">Equal parts</label><select id="fractionParts" data-fraction-parts>'+[2,3,4,5,6,8,10,12].map(n=>'<option value="'+n+'" '+(n===4?'selected':'')+'>'+n+'</option>').join("")+'</select><div class="tapFraction" data-fraction-bar></div><p data-fraction-readout aria-live="polite"></p></div>':'')+'</section>';
 }
 function wireMathMotion(root){
  const wrap=root.querySelector(".mathMotion");if(!wrap)return;
- let stage=Number(wrap.dataset.motionStage),angle=null,id=wrap.dataset.motionId;
- function redraw(){let f=motionFrame(id,stage,angle);wrap.querySelector(".motionCanvas").innerHTML=f.svg;wrap.querySelector(".motionCaption").textContent=f.label;let label=wrap.querySelector(".motionStep");if(label)label.textContent="Step "+(stage+1)+" / 3";let back=wrap.querySelector('[data-motion-action="back"]'),next=wrap.querySelector('[data-motion-action="next"]');if(back)back.disabled=stage===0;if(next)next.disabled=stage===2}
+ let stage=Number(wrap.dataset.motionStage),angle=null,id=wrap.dataset.motionId,sortMode=null;
+ function redraw(){let f=motionFrame(id,stage,sortMode||angle);wrap.querySelector(".motionCanvas").innerHTML=f.svg;wrap.querySelector(".motionCaption").textContent=f.label;let label=wrap.querySelector(".motionStep");if(label)label.textContent="Step "+(stage+1)+" / 3";let back=wrap.querySelector('[data-motion-action="back"]'),next=wrap.querySelector('[data-motion-action="next"]');if(back)back.disabled=stage===0;if(next)next.disabled=stage===2}
  wrap.querySelectorAll("[data-motion-action]").forEach(b=>{b.onclick=()=>{if(b.dataset.motionAction==="back"){stage=Math.max(0,stage-1);angle=null}else if(b.dataset.motionAction==="next"){stage=Math.min(2,stage+1);angle=null}redraw()}});
  let slider=wrap.querySelector("[data-motion-angle]");if(slider)slider.oninput=()=>{angle=Number(slider.value);redraw();wrap.querySelector("[data-angle-readout]").textContent=angle+"° · "+(angle===90?"right":angle===180?"straight":angle<90?"acute":"obtuse")};
+ let sort=wrap.querySelector("[data-motion-sort]");if(sort)sort.onchange=()=>{sortMode=sort.value==="venn"?"venn":null;redraw()};
+ wrap.querySelectorAll("[data-sort-answer]").forEach(b=>b.onclick=()=>{const ok=b.dataset.sortAnswer==="equal";wrap.querySelector("[data-sort-feedback]").textContent=ok?"Correct! A non-square rhombus has four equal sides but no right angles.":"Try again: a non-square rhombus has four equal sides but no right angles."});
+ let parts=wrap.querySelector("[data-fraction-parts]"),bar=wrap.querySelector("[data-fraction-bar]");if(parts&&bar){let selected=new Set();function draw(){let n=Number(parts.value)||4;bar.innerHTML=Array.from({length:n},(_,i)=>'<button type="button" data-piece="'+i+'" aria-label="Part '+(i+1)+'" aria-pressed="'+selected.has(i)+'" class="'+(selected.has(i)?"shaded":"")+'">'+(i+1)+'</button>').join("");wrap.querySelector("[data-fraction-readout]").textContent=selected.size+"/"+n+" of the whole is shaded.";bar.querySelectorAll("[data-piece]").forEach(b=>b.onclick=()=>{let i=Number(b.dataset.piece);if(selected.has(i))selected.delete(i);else selected.add(i);draw();let next=bar.querySelector('[data-piece="'+i+'"]');if(next)next.focus()})}parts.onchange=()=>{selected.clear();draw()};draw()}
 }
