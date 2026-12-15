@@ -13,7 +13,7 @@ function mathsSkillVisual(u){
  case "m6p":
  b=path("M31 85 L70 18 L109 85 Z",green)+path("M133 47 L168 19 L203 47 L190 87 L146 87 Z",gold)+path("M224 52 L245 18 L285 18 L306 52 L285 87 L245 87 Z",blue)+txt(70,105,"3 sides")+txt(168,105,"5 sides")+txt(265,105,"6 sides");caption="Count straight sides and vertices of each closed outline.";break;
  case "m6q":
- b=rect(20,22,62,62,green)+rect(110,33,88,44,gold)+path("M250 16 L292 53 L250 90 L208 53 Z",blue)+txt(51,106,"Square")+txt(154,106,"Rectangle")+txt(250,106,"Rhombus");caption="The square is also a rectangle and a rhombus; the other examples are non-square.";break;
+ b=rect(20,22,62,62,green)+rect(110,32,90,54,gold)+path("M250 16 L292 53 L250 90 L208 53 Z",blue)+txt(51,106,"Square")+txt(155,106,"5 cm × 3 cm",11)+txt(250,106,"Rhombus");caption="The worked example is the middle 5 cm by 3 cm rectangle. A square is also a rectangle and a rhombus; the diamond-shaped example is a non-square rhombus.";break;
  case "m6l":
  b=path("M25 30 H133 M25 71 H133")+path("M185 53 H290 M237 10 V96 M237 53 H249 V41")+txt(79,100,"Parallel")+txt(237,112,"Perpendicular");caption="Parallel lines never meet. Perpendicular lines meet at 90°.";break;
  case "m6sort":
