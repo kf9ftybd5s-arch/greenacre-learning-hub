@@ -34,3 +34,51 @@
 }
 @media(max-width:380px){#bar .sharedArcBrandRow .logo img{width:32px;height:32px}.sharedArcActions{gap:4px}}
 @media print{#bar.sharedArcBar,#hubHeader{display:none!important}}
+
+/* Phone layout: return to the compact earlier header and direct subject tiles. */
+.sharedMenuButton{display:none}
+.homePhoneTiles{display:none}
+@media(max-width:700px){
+ #hubHeader{padding:8px 12px;position:relative}
+ #bar.sharedArcBar{padding:8px 12px;position:relative}
+ #hubNav .hubBrandRow,#bar .sharedArcBrandRow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px}
+ #hubNav .hubBrand,#bar .sharedArcBrandRow .logo{grid-column:1;grid-row:1;min-width:0;max-width:100%;margin:0;padding:0;gap:8px}
+ #hubNav .hubBrand>span{min-width:0}
+ #hubNav .hubBrand strong{font-size:clamp(.93rem,3.8vw,1.12rem);line-height:1.25;overflow-wrap:break-word}
+ #hubNav .hubBrand small{font-size:.68rem;line-height:1.3}
+ #hubNav .schoolLogo,#bar .arcadeSchoolLogo{flex:none;width:46px;height:46px}
+ #bar .sharedArcBrandRow .logo b{font-size:1rem;line-height:1.2}
+ #hubNav[data-mobile-menu-ready=true] .sharedMenuButton,#bar[data-mobile-menu-ready=true] .sharedMenuButton{display:inline-flex;grid-column:2;grid-row:1;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:76px;padding:7px 10px;margin:0;font-size:.9rem;line-height:1.2;color:#fff;border:1px solid #ffffff55;border-radius:10px}
+ #hubNav .sharedMenuButton{background:#32634e}
+ #bar .sharedMenuButton{background:#293d5b}
+ #hubNav[data-mobile-menu-ready=true]:not(.siteMenuOpen) .hubAccessHeaderActions,#bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedArcActions,#hubNav[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedNav,#bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedNav{display:none}
+ #hubNav.siteMenuOpen .hubAccessHeaderActions,#bar.siteMenuOpen .sharedArcActions{display:flex;grid-column:1/-1;grid-row:2;width:100%;gap:6px;justify-content:stretch}
+ #hubNav.siteMenuOpen .hubAccessHeaderActions>button,#bar.siteMenuOpen .sharedArcActions>button{flex:1 1 auto;min-height:44px;font-size:.82rem;padding:7px 8px;margin:0}
+ #hubNav.siteMenuOpen .sharedNav,#bar.siteMenuOpen .sharedNav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding-top:8px;margin-top:8px}
+ #hubNav.siteMenuOpen .sharedNav .sharedNavTab,#bar.siteMenuOpen .sharedNav .sharedNavTab{flex-direction:row;justify-content:flex-start;min-height:47px;gap:8px;font-size:.92rem;padding:8px 10px;text-align:left}
+ #hubNav.siteMenuOpen .sharedNav .sharedNavTab:last-child,#bar.siteMenuOpen .sharedNav .sharedNavTab:last-child{grid-column:1/-1}
+ #bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedArcLocal>button{display:none}
+ #bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedArcLocal{margin-top:0}\n #bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedArcLocal:has(.sharedLessonReturn){margin-top:6px}
+ #bar .sharedArcLocal .sharedLessonReturn{min-height:44px;flex:1;justify-content:center}
+ #bar.siteMenuOpen .sharedArcLocal>button{min-height:44px;flex:1;justify-content:center}
+ .homeChoose .sharedHomeTiles,.homeChoose .sharedHomeLinks{display:none}
+ .homeChoose .homePhoneTiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .homePhoneTiles .homeTile{min-height:143px}
+ .homeHero.hero{padding:18px;gap:12px}
+ .homeHero.hero>div:first-child{min-width:0}
+ .homeHero h1{font-size:clamp(1.65rem,6.8vw,2.2rem)}
+ .arcHomeWelcome>div:first-child{min-width:0;overflow-wrap:anywhere}
+ .arcHomeWorldCard{min-width:0}
+ .arcHomeWorldCard svg.arcWorldCardArt{width:100%;height:clamp(84px,24vw,120px)}
+ .arcHomeWorld .arcHomeGame{min-width:0;white-space:normal}
+ .arcHomeWorld .arcHomeGame strong{overflow-wrap:break-word}
+}
+@media(max-width:340px){
+ #hubNav .schoolLogo,#bar .arcadeSchoolLogo{width:38px;height:38px}
+ #hubNav .hubBrand small{font-size:.61rem}
+ .homeChoose .homePhoneTiles{grid-template-columns:1fr}
+ .homePhoneTiles .homeTile{min-height:0}
+ #hubNav.siteMenuOpen .sharedNav,#bar.siteMenuOpen .sharedNav{grid-template-columns:1fr}
+ .arcHomeWorlds{grid-template-columns:1fr}
+}
+@media print{.sharedMenuButton{display:none!important}}
