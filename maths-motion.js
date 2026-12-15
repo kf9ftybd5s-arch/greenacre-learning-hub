@@ -90,7 +90,7 @@ function motionFrame(id,stage=0,value=null){
   label=["A closed shape has straight edges.","Count the five straight sides.","Pentagon: 5 sides and 5 vertices."][s];break;}
  case "m6q":{
   b=mrect(232,60,176,176,c.blue,c.ink,0);
-  if(s>=1)b+=mpop(mpath("M310 60 H330 M310 236 H330 M232 138 V158 M408 138 V158","none","#226b48",5));
+  if(s>=1)b+=mpop(mpath("M320 49 V71 M320 225 V247 M221 148 H243 M397 148 H419","none","#226b48",5));
   if(s===2)for(let [x,y,dx,dy] of [[232,60,1,1],[408,60,-1,1],[232,236,1,-1],[408,236,-1,-1]])b+=mpop(mpath("M"+(x+dx*22)+" "+y+" V"+(y+dy*22)+" H"+x,"none","#a46a22",4));
   label=["Four sides → quadrilateral.","Four equal sides → rhombus.","Four right angles too → square and rectangle."][s];break;}
  case "m6l":
@@ -159,11 +159,12 @@ function motionFrame(id,stage=0,value=null){
  case "m8turn":
   b=mclock([90,270,270][s]);label=["A quarter turn is 90°.","Three quarters = 270° clockwise.","North → east → south → west."][s];break;
  case "m81":
-  b=mopening(95,215,180,35,"#2d8b5f",200,0,true)+mopening(440,215,100,110,"#b97c36",82,0,true);
-  label=["Locate both vertices.","Imagine aligning one ray and the vertex.","110° is wider despite its shorter rays."][s];break;
+  if(s===0)b=mopening(95,215,180,35,"#2d8b5f",200,0,true)+mopening(440,215,100,110,"#b97c36",82,0,true);
+  else {let x=294,y=239,p=mangle(x,y,200,35),q=mangle(x,y,100,110);b=mpath(msector(x,y,58,0,110),"#f4d9a0","none",0)+mpath(msector(x,y,44,0,35),"#94d8b0","none",0)+mmove(mpath("M"+x+" "+y+" H"+(x+200)+" M"+x+" "+y+" L"+p.join(" "),"none","#2d8b5f",6),-199,-24,70)+mmove(mpath("M"+x+" "+y+" H"+(x+100)+" M"+x+" "+y+" L"+q.join(" "),"none","#b97c36",7),146,-24,170)+mcircle(x,y,6,c.ink)+mtext(461,103,"35° · longer rays",18,"#256943")+mtext(194,115,"110° · shorter rays",18,"#8f5b26");if(s===2)b+=mpop(mtext(320,289,"110° > 35°",27),950)}
+  label=["Locate both vertices.","Move the angles until the vertices and one ray line up.","110° is wider despite its shorter rays."][s];break;
  case "m82": case "m8bench": case "m83":{
   let a=value!==null?Math.max(5,Math.min(180,Number(value)||90)):id==="m82"?[35,90,125][s]:id==="m8bench"?145:[90,135,135][s];
-  b=mopening(320,246,200,a,"#287d51",200,0,true)+mpath("M320 246 V46","none","#b48c43",2,'stroke-dasharray="7 7"')+mtext(350,43,"90° benchmark",15);
+  b=mopening(320,246,200,a,"#287d51",200,0,id!=="m83"||value!==null||s!==1)+mpath("M320 246 V46","none","#b48c43",2,'stroke-dasharray="7 7"')+mtext(350,43,"90° benchmark",15);
   label=value!==null?(a===90?"Right angle":a===180?"Straight angle":a<90?"Acute angle":"Obtuse angle")+" · "+a+"°":id==="m82"?["35° is acute.","90° is a right angle.","125° is obtuse."][s]:id==="m8bench"?["145° is larger than 90°.","145° is smaller than 180°.","145° is obtuse and closer to 180°."][s]:["90° and 180° are useful benchmarks.","Half of the 90° gap is 45°.","90° + 45° = 135°."][s];break;}
  case "m8measure": case "m8draw":{
   let a=id==="m8measure"?130:60;b=mprotractor(a,s,id==="m8draw");
