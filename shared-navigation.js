@@ -53,3 +53,37 @@ function hubQuizState(u,choices){
  choices.forEach((row,i)=>{if(row.length){seen.add(i);tries+=row.length;if(row[0]===u.qs[i].correct)first.add(i);if(row.includes(u.qs[i].correct))passed.add(i)}});
  return {passed,first,seen,tries};
 }
+
+/* Compact phone menu: preserve the same five destinations on every screen. */
+function sharedMobileMenu(root){
+ if(!root||root.dataset.mobileMenuReady==="true")return;
+ const toggle=root.querySelector("[data-shared-menu]");
+ if(!toggle)return;
+ root.dataset.mobileMenuReady="true";
+ const setOpen=open=>{
+  root.classList.toggle("siteMenuOpen",open);
+  toggle.setAttribute("aria-expanded",String(open));
+  toggle.querySelector("[data-menu-label]").textContent=open?"Close":"Menu";
+ };
+ const close=()=>setOpen(false);
+ setOpen(false);
+ toggle.addEventListener("click",()=>setOpen(toggle.getAttribute("aria-expanded")!=="true"));
+ root.addEventListener("click",e=>{
+  if(e.target.closest?.(".sharedNav a,.sharedArcLocal a,.sharedArcLocal button"))close();
+ });
+ document.addEventListener("click",e=>{if(!root.contains(e.target))close()});
+ document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"&&toggle.getAttribute("aria-expanded")==="true"&&!document.querySelector("dialog[open],.modalbg")){
+   close();toggle.focus();
+  }
+ });
+ window.addEventListener("hashchange",close);
+ window.addEventListener("pageshow",close);
+ if(typeof matchMedia==="function"){
+  const mq=matchMedia("(max-width: 700px)");
+  if(mq.addEventListener)mq.addEventListener("change",close);else if(mq.addListener)mq.addListener(close);
+ }
+}
+function sharedMobileMenuButton(controls){
+ return '<button type="button" class="sharedMenuButton" data-shared-menu aria-expanded="false" aria-controls="'+controls+'"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span data-menu-label>Menu</span></button>';
+}
