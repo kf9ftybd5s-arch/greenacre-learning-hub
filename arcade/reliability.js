@@ -12,7 +12,9 @@ function arcReadingControl(q){return !!q&&q.gid===11&&Array.isArray(q.lines)&&q.
 function arcReviewPrompt(q){return arcTimeAdventure(q,1)?"Read the analogue clock. Enter the time as h:mm.":q.prompt}
 function arcReviewVisual(q){return arcTimeAdventure(q,1)?["clock",q.h,q.m]:q.visual}
 function arcReviewComplete(q,evidence){return !arcReadingControl(q)||arcInt(evidence,0,3)}
-function arcReviewMark(q,value,evidence){return correctAnswer(q,value)&&(!arcReadingControl(q)||evidence===q.evidence)}
+const ARC_READING_ALTERNATIVES=[["A garden visitor","Why can visiting several flowers help plants?",[1,2]],["The library note","Why could Sam not borrow his favourite book?",[1,2]],["A night-time rescue","Why would the vet wait before releasing the owl?",[1,3]],["The broken bridge","Why did the guide choose a longer path?",[0,1]],["The science notebook","What difference might have contributed to the pale plants?",[1,2]],["An unusual warning","Why might a harmless species benefit from resembling a dangerous one?",[1,2]],["An unusual warning","What does 'mimicry' describe here?",[2,3]]];
+function arcReadingAccept(q,evidence){if(!arcInt(evidence,0,3))return false;if(evidence===q.evidence)return true;return ARC_READING_ALTERNATIVES.some(([title,prompt,indices])=>q.title===title&&q.prompt===prompt&&indices.includes(evidence))}
+function arcReviewMark(q,value,evidence){return correctAnswer(q,value)&&(!arcReadingControl(q)||arcReadingAccept(q,evidence))}
 function arcVisual(v){
  if(!Array.isArray(v))return false;
  if(v[0]==="chart")return v.length===2&&Array.isArray(v[1])&&v[1].length===4&&v[1].every(n=>arcInt(n,0,10));
