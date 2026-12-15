@@ -81,6 +81,7 @@ function arcSafeProgress(p,defaults){
  if(!p.motivation){for(const [k,v] of Object.entries(o.records)){if(v>0)arcJourney(o.motivation,+k.split("|")[0]).rounds=1}for(const [k,v] of Object.entries(o.worldRecords)){if(v.score>0)arcJourney(o.motivation,+k.split("|")[0]).rounds=1}}
  o.chef=chefValidate(p.chef);
  o.turbo=turboValidate(p.turbo);
+ o.kingdom=kingdomValidate(p.kingdom);
  o.round=arcRoundValid(p.round)?p.round:null;
  return o;
 }
