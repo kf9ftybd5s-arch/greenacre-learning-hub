@@ -23,7 +23,7 @@ const games=[
 ];
 const a=read("arcade/index.html"),helper=["reliability.js","worlds.js","education.js","motivation.js",...games.map(g=>g[0]+".js")].map(p=>read("arcade/"+p)).join("\n");
 const src=a.slice(a.indexOf("const BANKS="),a.indexOf("function openRequestedGame()"));
-const extra='let lastHtml="";page=function(html){lastHtml=html};header=function(){};toast=function(){};sound=function(){};confetti=function(){};return {get state(){return S},get html(){return lastHtml},get view(){return view},go,arcPlayAdventure,arcGameModes,arcadeHomeEntries,arcPupilProgressModel,arcPupilOpen,arcChooseAdventureLevel,save,run:(str)=>eval(str)};';
+const extra='let lastHtml="";page=function(html){lastHtml=html};header=function(){};toast=function(){};sound=function(){};confetti=function(){};return {get state(){return S},get html(){return lastHtml},get view(){return view},go,arcPlayAdventure,arcGameModes,arcadeHomeEntries,arcPupilProgressModel,arcPupilOpen,arcChooseAdventureLevel,arcResetRun,arcResetSaved,arcRestartAdventure,arcRestartPractice,arcadeHomeContinue,save,run:(str)=>eval(str)};';
 const fn=new Function("localStorage","document","window","confirm","hubIcon","hubAccessStop","resumeArcade","rewardDate","UI_ICON_MAP","location","history","requestAnimationFrame","arcHubNext","arcTeacherLinks","arcTeacherLinkUpdate","arcLinkedRound","linkFind","arcLinkMarkup","arcLinkedSkill",helper+"\n"+src+"\n"+extra);
 function env(mem={}){
  const els=new Map();
@@ -62,4 +62,30 @@ y.go("dashboard");ok(y.html.includes("Blue: collected")&&y.html.includes("Red: n
 y.go("adult");ok(y.html.includes("Export progress backup")&&y.html.includes("Restore or reset progress"),"adult tools");
 let records=0,choices=0;
 for(const bank of y.run("BANKS"))for(const q of bank){records++;ok(q.prompt&&q.answer&&q.hint&&[0,1,2].includes(q.level),"question record");if(q.options){choices+=q.options.length;ok(new Set(q.options).size===q.options.length&&q.options.includes(q.answer),"answer option record")}}
-console.log(JSON.stringify({checks,levels,marked,reloads,records,choices},null,2));
+
+let resetChecks=0;
+const rok=(v,m)=>{ok(v,m);resetChecks++};
+for(let id=0;id<games.length;id++)for(let l=0;l<3;l++){
+ const [name,p,key,group,n,solve]=games[id];
+ let mem={},z=env(mem);z.arcPlayAdventure(id,l);
+ const qfn=p==="chef"?"chefCurrentOrder":p+"Question",action="(()=>{let q="+qfn+"(),r="+p+"Current();"+solve+"})()";
+ z.run(action);
+ const other=(l+1)%3,otherBefore=JSON.stringify(z.state[key][group][other]);
+ z.state[key].completed[l]=2;z.state[key].best[l]=id===14?6:n;
+ const earned=JSON.stringify({xp:z.state.xp,coins:z.state.coins,stats:z.state.stats,writing:z.state.writing,badges:z.state.badges,best:z.state[key].best,completed:z.state[key].completed});
+ rok(z.html.includes("arcRestartAdventure("+id+")"),name+" reset button");
+ z.arcRestartAdventure(id);
+ const r=z.state[key][group][l];
+ rok((id===2?r.sites.every(site=>!site.result):r.results.length===0&&r.pos===0)&&z.state[key].level===l,name+" in-game reset");
+ rok(JSON.stringify(z.state[key][group][other])===otherBefore,name+" other level kept");
+ rok(JSON.stringify({xp:z.state.xp,coins:z.state.coins,stats:z.state.stats,writing:z.state.writing,badges:z.state.badges,best:z.state[key].best,completed:z.state[key].completed})===earned,name+" earned data kept");
+ z.run(action);z.go("home");
+ rok(z.arcadeHomeContinue().includes("arcResetSaved("+id+","+l+")"),name+" saved reset button");
+ z.arcResetSaved(id,l);
+ rok(!z.arcadeHomeEntries(z.state).some(e=>e.id===id&&e.level===l),name+" removed from list");
+ z=env(mem);rok(!z.arcadeHomeEntries(z.state).some(e=>e.id===id&&e.level===l),name+" reset persists");
+ rok(z.state[key].completed[l]===2&&z.state[key].best[l]===(id===14?6:n),name+" history kept after reload");
+}
+let z=env();z.run("startGame(0)");rok(z.html.includes("arcRestartPractice()"),"practice reset button");z.arcRestartPractice();rok(z.run("session.pos===0&&session.completed===0"),"practice restart");z.go("home");let saved=z.arcadeHomeEntries(z.state).find(e=>e.id===-1);rok(!!saved,"practice saved");z.arcResetSaved(-1,saved.level);rok(z.state.round===null&&!z.arcadeHomeEntries(z.state).some(e=>e.id===-1),"practice removed");
+
+console.log(JSON.stringify({checks,levels,marked,reloads,records,choices,resetChecks},null,2));
