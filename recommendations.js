@@ -22,6 +22,7 @@ function recEvidence(u,records,attempts,mistakes,day){
  return {a,as,last,ms,ratio,lowConfidence,misses,open,history,recent,latestIsMission};
 }
 function recRank(subject,day,records,done,attempts,mistakes){
+ const arcade=linkRead(LINK_ARCADE_KEY);
  const candidates=recLessons(subject).map((u,order)=>{
   const e=recEvidence(u,records,attempts,mistakes,day),known=e.ratio!==null,weak=known&&e.ratio<.6,develop=known&&e.ratio<.8;
   let type,priority,reason;
@@ -38,7 +39,7 @@ function recRank(subject,day,records,done,attempts,mistakes){
   // Reduce repetition after a completed mission, without suppressing substantial difficulties.
   if(e.recent<4)priority-=e.recent===1?26:e.recent===2?18:10;
   priority-=Math.min(e.history.length,8)*2;
-  return {u,e,type,priority,reason,order};
+  const linked=linkEvidenceForLesson(u.id,arcade);if(linked.priority){priority+=linked.priority;reason+=" Related Arcade practice suggests revisiting this skill ("+linked.misses+" saved revision questions"+(linked.n?", "+linked.correct+"/"+linked.n+" recent independent answers":"")+").";}return {u,e,type,priority,reason,order,linked};
  });
  return candidates.sort((a,b)=>b.priority-a.priority||a.order-b.order);
 }
@@ -62,7 +63,7 @@ function recAction(r){return r.e.misses?"#tools/mistakes/"+r.u.id:"#lesson/"+r.u
 function recActionLabel(r){return r.e.misses?"Practise my mistakes":r.type==="learn"?"Open lesson":r.type==="extend"?"Explore challenge":"Revisit lesson"}
 function recPage(){
  const c=recContext(),items=MISSION_SUBJECTS.map(s=>recForSubject(s,c)).filter(Boolean);
- return '<div class="lesson"><a href="#home">← Home</a><p class="eyebrow section">Your next steps</p><h1>Recommended for me</h1><p>Choose one suggested skill. These suggestions are based on saved practice on this browser and are not grades.</p>'+items.map(r=>'<article class="card section recCard"><p class="eyebrow">'+esc(r.u.s)+" · "+esc(recLabel(r))+'</p><h2>'+esc(r.u.title)+'</h2><p>'+esc(r.reason)+'</p>'+(r.e.a?'<p class="muted">Latest full lesson: '+r.e.a.first+'/'+r.e.a.total+' first try.</p>':"")+(r.e.last?'<p class="muted">Latest focus mission: '+r.e.last.answers.slice(4).reduce((n,x)=>n+x,0)+'/6 first try.</p>':"")+'<a class="btn" href="'+esc(recAction(r))+'">'+esc(recActionLabel(r))+'</a>'+(r.e.misses?'<a class="btn alt" href="#lesson/'+esc(r.u.id)+'">Read the worked example</a>':"")+'</article>').join("")+'<p><a href="#mission">Return to today’s learning mission</a> · <a href="#tools/mastery">See my skills map</a></p></div>';
+ return '<div class="lesson"><a href="#home">← Home</a><p class="eyebrow section">Your next steps</p><h1>Recommended for me</h1><p>Choose one suggested skill. These suggestions are based on saved practice on this browser and are not grades.</p>'+items.map(r=>'<article class="card section recCard"><p class="eyebrow">'+esc(r.u.s)+" · "+esc(recLabel(r))+'</p><h2>'+esc(r.u.title)+'</h2><p>'+esc(r.reason)+'</p>'+(r.e.a?'<p class="muted">Latest full lesson: '+r.e.a.first+'/'+r.e.a.total+' first try.</p>':"")+(r.e.last?'<p class="muted">Latest focus mission: '+r.e.last.answers.slice(4).reduce((n,x)=>n+x,0)+'/6 first try.</p>':"")+'<a class="btn" href="'+esc(recAction(r))+'">'+esc(recActionLabel(r))+'</a>'+(r.e.misses?'<a class="btn alt" href="#lesson/'+esc(r.u.id)+'">Read the worked example</a>':"")+'</article>').join("")+hubArcNext()+'<p><a href="#mission">Return to today’s learning mission</a> · <a href="#tools/mastery">See my skills map</a></p></div>';
 }
 function recReportMarkup(){
  const c=recContext(),items=MISSION_SUBJECTS.map(s=>recForSubject(s,c)).filter(r=>r&&r.type==="review");
