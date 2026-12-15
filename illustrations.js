@@ -21,13 +21,45 @@
   const text=node.nodeValue;if(!text)return;
   const matches=[...text.matchAll(pictograph)].filter(m=>ART[key(m[0])]);if(!matches.length)return;
   const f=document.createDocumentFragment();let pos=0;
-  for(const m of matches){if(m.index>pos)f.appendChild(document.createTextNode(text.slice(pos,m.index)));f.appendChild(illustration(ART[key(m[0])]));pos=m.index+m[0].length}
+  for(const m of matches){if(m.index>pos)f.appendChild(document.createTextNode(text.slice(pos,m.index)));f.appendChild(arcadeArt(key(m[0]),!!node.parentElement.closest('[aria-hidden="true"]')));pos=m.index+m[0].length}
   if(pos<text.length)f.appendChild(document.createTextNode(text.slice(pos)));
   node.replaceWith(f);
  }
+
+ // Preserve the original Hub artwork for equivalent decorative Arcade objects.
+ const arcade=!!document.querySelector('script[src*="worlds.js"]');
+ const hubBase=new URL("ui-icons.svg?v=1",document.currentScript.src).href;
+ const hubArt={"🏆":"trophy","🐘":"elephant","⭐":"star","🌟":"star","🪙":"coin","🎮":"arcade","🏎":"race","🏰":"castle","🤖":"robot","🍕":"pizza","🎡":"fair","🚀":"rocket","🔍":"search","🔎":"search","🌋":"volcano","🪄":"wand","🏠":"home","📖":"book","🎲":"die","🎯":"target","💡":"bulb"};
+ function arcadeArt(k,decorative){
+  const art=illustration(ART[k]),id=arcade&&decorative&&hubArt[k];
+  if(id){
+   art.setAttribute("viewBox","0 0 96 96");
+   const use=art.firstChild,href=hubBase+"#"+id;
+   use.setAttribute("href",href);use.setAttributeNS(xlink,"xlink:href",href);
+  }
+  return art;
+ }
+ // Standalone SVG pictographs are actual images too, including pizza toppings.
+ // Leave numeric labels, words, mathematical symbols and all game data untouched.
+ function replaceSvgText(el){
+  if(!arcade||el.localName!=="text"||el.children.length)return;
+  const k=key(el.textContent.trim());if(!ART[k])return;
+  const rawX=el.getAttribute("x"),rawY=el.getAttribute("y");
+  if(rawX===null||rawY===null||rawX.trim()===""||rawY.trim()==="")return;
+  const x=Number(rawX),y=Number(rawY),size=parseFloat(el.getAttribute("font-size")||getComputedStyle(el).fontSize);
+  if(!Number.isFinite(x)||!Number.isFinite(y)||!Number.isFinite(size)||size<=0)return;
+  const anchor=el.getAttribute("text-anchor")||getComputedStyle(el).textAnchor||"start";
+  const art=arcadeArt(k,!!el.closest(".arcWorldArt"));
+  art.setAttribute("class","arcadeSvgArt");art.setAttribute("x",String(x-(anchor==="middle"?size/2:anchor==="end"?size:0)));art.setAttribute("y",String(y-size*.85));
+  art.setAttribute("width",String(size));art.setAttribute("height",String(size));art.setAttribute("pointer-events","none");
+  for(const attr of ["transform","opacity","aria-hidden","clip-path","mask","filter"])if(el.hasAttribute(attr))art.setAttribute(attr,el.getAttribute(attr));
+  el.replaceWith(art);
+ }
  function scan(root){
-  if(root.nodeType===3){replaceText(root);return}
-  if(root.nodeType!==1||root.closest(blocked))return;
+  if(root.nodeType===3){if(arcade&&root.parentElement?.localName==="text")replaceSvgText(root.parentElement);else replaceText(root);return}
+  if(root.nodeType!==1)return;
+  if(arcade){if(root.localName==="text")replaceSvgText(root);else for(const el of root.querySelectorAll("svg text"))replaceSvgText(el)}
+  if(root.closest(blocked))return;
   const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];
   while(walker.nextNode())nodes.push(walker.currentNode);
   for(const node of nodes)replaceText(node);
@@ -35,7 +67,7 @@
  function start(){
   scan(document.body);
   new MutationObserver(records=>{
-   for(const record of records){if(record.type==="characterData"){replaceText(record.target);continue}for(const node of record.addedNodes)scan(node)}
+   for(const record of records){if(record.type==="characterData"){scan(record.target);continue}for(const node of record.addedNodes)scan(node)}
   }).observe(document.body,{childList:true,subtree:true,characterData:true});
  }
  if(document.body)start();else document.addEventListener("DOMContentLoaded",start,{once:true});
