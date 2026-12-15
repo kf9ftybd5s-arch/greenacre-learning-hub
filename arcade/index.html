@@ -64,7 +64,7 @@ function arcadeHomeEntries(state){
    let progress=id===2?(run.sites||[]).filter(x=>x.result).length:run.results?.length||0;
    if(progress>=total)continue;
    let recent=last?.id===id&&last.level===level;
-   let touched=progress>0||!!run.tries||!!run.hint||!!run.entry||!!run.cut||!!run.quantity||!!run.order?.length||!!run.tiles?.length||!!run.cells?.length||!!run.selected?.length||!!run.slots?.length||!!run.draws?.length||run.drafts?.some(x=>x.trim())||run.evidence!=null||run.point!=null||(id===0&&run.lane!==1)||(id===6&&(run.h!==12||run.m!==0))||(id===2&&run.sites?.some(x=>x.tries||x.hint||x.entry));
+   let touched=progress>0||!!run.tries||!!run.hint||!!run.entry||!!run.cut||!!run.quantity||!!run.digits?.some(v=>v!=="")||!!run.order?.length||!!run.tiles?.length||!!run.cells?.length||!!run.selected?.length||!!run.slots?.length||!!run.draws?.length||run.drafts?.some(x=>x.trim())||run.evidence!=null||run.point!=null||(id===0&&run.lane!==1)||(id===6&&(run.h!==12||run.m!==0))||(id===2&&(run.selected!==0||run.sites?.some(x=>x.tries||x.hint||x.entry)));
    if(touched||recent)entries.push({id,level,title:G[id][0],progress,total,recent,preferred:level===game.level});
   }
  });
@@ -142,10 +142,15 @@ function arcAdventureLevels(id,current,themes){
  return '<section class="arcAdventureDifficulty" aria-label="Game difficulty"><h2>Choose your level</h2><div class="arcAdventureLevels" role="group" aria-label="Choose difficulty">'+themes.map((theme,i)=>{
  const detail=String(theme[1]).replace(/^(Green|Blue|Red)\s*·\s*/i,'');
  const extra=/^(confidence|challenge|master)$/i.test(detail)?'':'<small>'+esc(detail)+'</small>';
- return '<button type="button" class="arcAdventureLevel" style="--level-colour:'+LC[i]+'" aria-pressed="'+(i===current)+'" onclick="arcPlayAdventure('+id+','+i+')"><strong>'+esc(LEVELS[i])+'</strong><span>'+esc(theme[2])+' '+esc(theme[0])+'</span>'+extra+(i===current?'<span class="arcAdventureSelected">✓ Current level</span>':'')+'</button>';
+ return '<button type="button" id="arcAdventureLevel'+i+'" class="arcAdventureLevel" style="--level-colour:'+LC[i]+'" aria-pressed="'+(i===current)+'" onclick="arcChooseAdventureLevel('+id+','+i+')"><strong>'+esc(LEVELS[i])+'</strong><span>'+esc(theme[2])+' '+esc(theme[0])+'</span>'+extra+(i===current?'<span class="arcAdventureSelected">✓ Current level</span>':'')+'</button>';
  }).join('')+'</div></section>';
 }
 
+function arcChooseAdventureLevel(id,level){
+ if(!arcInt(id,0,14)||!arcInt(level,0,2))return;
+ arcPlayAdventure(id,level);
+ $("arcAdventureLevel"+level)?.focus({preventScroll:true});
+}
 function arcPlayAdventure(id,level){
  if(!arcInt(id,0,14)||(level!==undefined&&!arcInt(level,0,2)))return;
  arcLinkedSkill=null;
@@ -243,14 +248,22 @@ function arcPupilMilestone(model){
  return next?{target:next,text:next===1?"Finish your first adventure!":"Collect "+next+" adventure stars!"}:{target:45,text:"All 45 adventure stars collected!"};
 }
 function arcPupilStars(row){
- return '<span class="arcPupilStars" role="img" aria-label="'+row.count+' of 3 level completion stars">'+row.levels.map((done,i)=>'<span aria-hidden="true" class="'+(done?'earned':'unearned')+'" style="--star-colour:'+LC[i]+'">'+(done?'★':'☆')+'</span>').join('')+'</span>';
+ return '<span class="arcPupilStars" role="img" aria-label="'+row.count+' of 3 level completion stars. '+row.levels.map((done,i)=>ARCADE_HOME_LEVELS[i]+': '+(done?'collected':'not yet collected')).join('; ')+'">'+row.levels.map((done,i)=>'<span aria-hidden="true" class="'+(done?'earned':'unearned')+'" style="--star-colour:'+LC[i]+'">'+(done?'★':'☆')+'</span>').join('')+'</span>';
+}
+function arcPupilOpen(id){
+ if(!arcInt(id,0,14))return;
+ const saved=arcadeHomeEntries(S).find(x=>x.id===id);
+ if(saved){arcadeHomeResume(saved.id,saved.level);return}
+ const row=arcPupilProgressModel(S).rows[id],game=S[ARCADE_HOME_GAMES[id][0]],current=game.level;
+ const next=row.levels[current]&&row.count<3?row.levels.indexOf(false):current;
+ arcPlayAdventure(id,next);
 }
 function arcPupilMap(model){
  return '<div class="arcPupilWorlds">'+[["Maths",0,8],["English",8,15]].map(([name,start,end])=>{
   const rows=model.rows.slice(start,end),count=rows.reduce((n,r)=>n+r.count,0);
   return '<section class="arcPupilWorld" aria-label="'+name+' adventure progress"><header><span aria-hidden="true">'+(start===0?'🔢':'📚')+'</span><div><h2>'+name+' World</h2><p>'+count+' of '+(rows.length*3)+' stars</p></div></header><progress max="'+(rows.length*3)+'" value="'+count+'" aria-label="'+name+' completion stars"></progress><div class="arcPupilTiles">'+rows.map(r=>{
    const g=G[r.id],status=r.count===3?"All levels finished":r.count?"Keep exploring":r.explored?"Practised":"Ready to play";
-   return '<button type="button" class="arcPupilTile" onclick="arcPlayAdventure('+r.id+')" style="--tile-colour:'+g[3]+'"><span class="arcPupilTileIcon" aria-hidden="true">'+gameIcon(g,"medium")+'</span><span class="arcPupilTileName"><strong>'+esc(g[0])+'</strong><small>'+status+'</small>'+arcPupilStars(r)+(r.skill?'<small class="arcPupilSkill">🏅 Skill badge earned</small>':'')+'</span><span aria-hidden="true">›</span></button>';
+   return '<button type="button" class="arcPupilTile" onclick="arcPupilOpen('+r.id+')" style="--tile-colour:'+g[3]+'"><span class="arcPupilTileIcon" aria-hidden="true">'+gameIcon(g,"medium")+'</span><span class="arcPupilTileName"><strong>'+esc(g[0])+'</strong><small>'+status+'</small>'+arcPupilStars(r)+(r.skill?'<small class="arcPupilSkill">🏅 Skill badge earned</small>':'')+'</span><span aria-hidden="true">›</span></button>';
   }).join('')+'</div></section>';
  }).join('')+'</div>';
 }
