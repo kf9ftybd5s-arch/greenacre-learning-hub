@@ -51,7 +51,7 @@ function arcBestKey(id,level,kind){return id+"|"+level+"|"+kind}
 function arcBestUpdate(records,s,ms){
  if(!s||s.id<0||arcRoundKind(s)==="normal")return;
  const kind=arcRoundKind(s),k=arcBestKey(s.id,s.level,kind),old=records[k];
- if(kind==="boss"){records[k]={score:Math.max(old?.score||0,s.correct),total:5};return}
+ if(kind==="boss"){if(!s.items.some(q=>q.mode==="open"))records[k]={score:Math.max(old?.score||0,s.correct),total:5};return}
  if(s.correct===s.items.length&&s.open===0&&Number.isFinite(ms)&&ms>0){let duration=Math.min(86400000,Math.max(1,Math.round(ms)));records[k]={score:s.correct,total:5,ms:Math.min(old?.ms||Infinity,duration)}}
 }
 // Optional manipulatives supplement the answer entry; they never mark a question.
