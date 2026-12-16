@@ -343,6 +343,7 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
  throw Error("Worksheet page exceeds its printable area: "+r.id+" "+kind+" "+(index+1));
 }
 function resourceRenderImages(r,kind,maxPages=Infinity,start=0,opts={}){
+ if(typeof resourcePrepareDensity==="function")resourcePrepareDensity(r,opts.doc||document);
  const total=kind==="answers"?r.answers?.length:r.pages?.length;
  if(!total||start<0||start>=total)throw Error("No printable pages");
  const length=Math.min(maxPages,total-start),pages=[];let width=0,height=0;
@@ -355,6 +356,7 @@ function resourceDownload(r,kind,open=false){
  catch(e){if(url)URL.revokeObjectURL(url);a.remove();throw e}
 }
 function resourcePreviewText(r,kind){
+ if(typeof resourcePrepareDensity==="function")resourcePrepareDensity(r);
  const feedbackText=p=>'<p>Overall score: ___ / '+r.marks+'</p>'+p.feedback.map(g=>'<h5>'+resourceEsc(g.title)+' — ___ / '+g.marks+'</h5><p>Questions '+resourceEsc(g.refs.join(", "))+'</p><p>'+resourceEsc(g.action)+'</p>').join("");
  return kind==="answers"?r.answers.map((p,i)=>'<section><h4>Page '+(i+1)+'</h4>'+(r.pages[i].kind==='feedback'?feedbackText(r.pages[i]):'')+'<ul>'+p.map(x=>'<li>'+resourceEsc(x)+'</li>').join("")+'</ul></section>').join(""):r.pages.map((p,i)=>'<section><h4>Page '+(i+1)+' · '+resourceEsc((p.sourceTitle?p.sourceTitle+' · ':'')+p.label)+'</h4><p style="white-space:pre-line">'+resourceEsc(p.intro)+'</p>'+(p.readingText?'<h5>Read the text</h5><p>'+resourceEsc(p.readingText)+'</p>':'')+(p.kind==='feedback'?'<p>My score: ___ / '+r.marks+'</p><p>One skill I understand well; one mistake I can correct; one topic to practise next.</p>':'')+(p.strategy&&!r.marks?'<p><strong>Strategy:</strong> '+resourceEsc(p.strategy)+'</p>':'')+(p.coach&&!r.marks?'<h5>Worked example</h5><p>'+resourceEsc(p.coach)+'</p>':'')+((p.entries||[]).map(e=>'<p>'+resourceEsc(e.title)+' — page '+resourceEsc(e.page)+'</p>').join(''))+((p.blocks||[]).map(b=>'<h5>'+resourceEsc(b.label)+'</h5><p>'+resourceEsc(b.text)+'</p>').join(''))+'<ol>'+p.items.map(x=>'<li>'+resourceEsc(x[0])+(x[2]?" ["+x[2]+"]":"")+'</li>').join("")+'</ol></section>').join("");
 }
