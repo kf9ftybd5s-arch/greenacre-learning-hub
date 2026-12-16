@@ -2746,14 +2746,14 @@ const T1A_LESSONS=[
         "why": "Supports the request."
       },
       {
-        "q": "Which is an opinion?",
+        "q": "Which sentence clearly states a request to the headteacher?",
         "a": [
-          "A minute has 60 seconds.",
-          "I think reading corners are helpful.",
-          "There are seven days in a week."
+          "Please consider a lunchtime reading club.",
+          "Our school has a library.",
+          "Books have pages."
         ],
-        "correct": 1,
-        "why": "I think signals judgement."
+        "correct": 0,
+        "why": "The first sentence directly names the requested action."
       },
       {
         "q": "Persuasion: audience, purpose and viewpoint: Which is respectful?",
@@ -2828,114 +2828,114 @@ const T1A_LESSONS=[
     "id": "t1adevices",
     "s": "English",
     "topic": "Term 1A · Persuasive writing",
-    "title": "Persuasive techniques and developed reasons",
-    "goal": "Use rhetorical questions, modal verbs and supporting examples.",
-    "lesson": "Rhetorical questions invite thought. Modal verbs express possibility or obligation. Develop reasons with explanations and examples.",
-    "example": "Wouldn't it be wonderful if everyone had a place to play? A games area could help pupils stay active. For example, they could practise catching and throwing.",
-    "challenge": "Improve: We should have more books. Books are good.",
-    "model": "More books could offer interesting choices. Animal stories, for example, may encourage reluctant readers.",
-    "extension": "Write a paragraph using a rhetorical question, modal verb and developed reason.",
-    "extensionModel": "Wouldn't a calm space at break be great? A reading corner could help pupils relax because they could enjoy a quiet activity.",
+    "title": "Rhetorical questions, emotive language and lists",
+    "goal": "Use rhetorical questions, emotive language, direct address, repetition and lists of three to support an argument.",
+    "lesson": "A rhetorical question invites thought rather than demanding an answer. Emotive language appeals to feelings; a list of three or repetition can make a point memorable. Use devices to support relevant reasons, not to replace evidence.",
+    "example": "Imagine a playground where every pupil belongs. Wouldn't it be wonderful to have more choice? A small games station could offer friendly games, cheerful conversations and welcoming spaces.",
+    "challenge": "Identify the direct address, rhetorical question and list of three in the example. Explain one intended effect.",
+    "model": "Imagine addresses the reader; Wouldn't it be wonderful…? invites reflection; friendly games, cheerful conversations and welcoming spaces form a list of three. They help the reader picture a positive breaktime.",
+    "extension": "Write a persuasive paragraph about caring for shared spaces using direct address and repetition or a list of three. Include a real reason.",
+    "extensionModel": "Imagine a school where everyone looks after shared areas. We can make our rooms cleaner, safer and more welcoming by returning equipment and picking up litter. Accept a relevant reason and appropriate devices.",
     "qs": [
       {
-        "q": "Which is rhetorical?",
+        "q": "What is the effect of 'Imagine a playground where everyone belongs'?",
         "a": [
-          "Wouldn’t a cleaner playground be wonderful?",
-          "What is the exact time?",
-          "What is 6 + 4?"
+          "It helps the reader picture a benefit.",
+          "It proves every pupil agrees.",
+          "It gives an exact cost."
         ],
         "correct": 0,
-        "why": "Invites reflection."
+        "why": "Imagery encourages the reader to imagine the proposal."
       },
       {
-        "q": "Which is a modal verb?",
+        "q": "Which is a rhetorical question?",
         "a": [
-          "bright",
-          "could",
-          "table"
+          "What is 6 + 4?",
+          "Wouldn’t a cleaner playground be wonderful?",
+          "What is the exact time?"
         ],
         "correct": 1,
-        "why": "Could expresses possibility."
+        "why": "It invites reflection rather than an information answer."
       },
       {
-        "q": "Which develops a reason?",
+        "q": "Which phrase uses a list of three?",
         "a": [
-          "It is good. It is good.",
-          "I like it because I like it.",
-          "It encourages teamwork because pupils cooperate."
+          "A safe place",
+          "Active and enjoyable",
+          "Safe, active and enjoyable"
         ],
         "correct": 2,
-        "why": "Explain how."
+        "why": "Three linked qualities create a memorable pattern."
       },
       {
-        "q": "Which uses emotive language?",
+        "q": "Which phrase appeals to feelings?",
         "a": [
           "A welcoming space for lonely pupils",
           "A space with four walls",
           "A square of paper"
         ],
         "correct": 0,
-        "why": "Appeals to feelings."
+        "why": "Welcoming and lonely appeal to feelings."
       },
       {
-        "q": "Which adds another point?",
+        "q": "Which example uses deliberate repetition?",
         "a": [
-          "Under",
-          "Furthermore",
-          "Yesterday"
+          "The school is open today.",
+          "More choice, more movement, more chances to join.",
+          "A ball, a bat and a bag."
         ],
         "correct": 1,
-        "why": "Adds an argument."
+        "why": "Repeating more draws attention to the benefits."
       },
       {
-        "q": "Which introduces an example?",
+        "q": "Why might a writer use 'you'?",
         "a": [
-          "Before lunch",
-          "In the drawer",
-          "For example"
+          "To hide the audience",
+          "To make a claim automatically true",
+          "To address readers directly"
         ],
         "correct": 2,
-        "why": "Signals evidence or illustration."
+        "why": "Direct address involves the reader."
       },
       {
-        "q": "Which avoids exaggeration?",
+        "q": "Which effect might the phrase 'small steps, big difference' have?",
         "a": [
-          "It could help more pupils participate.",
-          "It will make every child happy forever.",
-          "Nobody will ever disagree."
+          "It makes the proposal memorable.",
+          "It proves the exact outcome.",
+          "It tells the date."
         ],
         "correct": 0,
-        "why": "Avoid impossible guarantees."
+        "why": "Contrasting phrases can be memorable."
       },
       {
-        "q": "Strongest reason for shade?",
+        "q": "Which rhetorical question suits a book swap?",
         "a": [
-          "I own a pencil.",
-          "Shade gives pupils a cooler place to rest.",
-          "The fence is painted."
+          "How many sides has a triangle?",
+          "Wouldn't it be exciting to discover a new story?",
+          "What is your exact date of birth?"
         ],
         "correct": 1,
-        "why": "Relevant benefit."
+        "why": "The question relates to the proposed activity."
       },
       {
-        "q": "Which acknowledges a concern?",
+        "q": "Which version uses persuasive devices without overclaiming?",
         "a": [
-          "Everyone else is foolish.",
-          "There is no other opinion.",
-          "Some may worry about cost; we could reuse materials."
+          "Every pupil will definitely become happy forever.",
+          "The pencil is on the table.",
+          "Imagine a calmer break; a reading area could help."
         ],
         "correct": 2,
-        "why": "Responds respectfully."
+        "why": "Imagery supports a realistic possibility."
       },
       {
-        "q": "Which asks for action?",
+        "q": "What is the best reason to choose a persuasive device?",
         "a": [
-          "Please consider starting the club.",
-          "The sky is blue.",
-          "I ate breakfast."
+          "It supports the purpose and suits the reader.",
+          "It makes the paragraph longer.",
+          "It replaces all evidence."
         ],
         "correct": 0,
-        "why": "Clear request."
+        "why": "Devices support, not replace, meaningful arguments."
       }
     ],
     "halfTerm": "Term 1A",
@@ -4879,7 +4879,7 @@ const T1A_LESSONS=[
       ],
       [
         "Write 8,062 with 7 thousands and remaining hundreds, tens and ones.",
-        "7,000 + 1,000 + 60 + 2, or 7,000 + 10 hundreds + 60 + 2."
+        "7,000 + 10 hundreds + 60 + 2."
       ],
       [
         "Exchange 2 thousands into hundreds and 4 hundreds into tens.",
