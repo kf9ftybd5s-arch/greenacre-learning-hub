@@ -25,12 +25,16 @@ const RESOURCE_EXTRA_BANK={
  "working scientifically":[["Name one thing to keep the same when comparing how quickly identical ice cubes melt in two locations.",1,"E.g. starting cube size or container type."],["Why repeat a measurement?",2,"To check consistency and reduce the effect of random variation."],["Explain the difference between a prediction and a result.",2,"Prediction is what you expect; a result is what you observe or measure."]]
 };
 function resourceExtraKey(r,p){
- const t=(r.title+" "+r.topic+" "+(r.collection||"")+" "+(p.sourceTitle||"")).toLowerCase();
- if(r.subject==="Maths"){
+ const t=((p.sourceTitle||"")+" "+(p.label||"")).toLowerCase();
+ const fallback=(r.title+" "+r.topic+" "+(r.collection||"")).toLowerCase();
+ return resourceMatchKey(r.subject,t)||resourceMatchKey(r.subject,fallback);
+}
+function resourceMatchKey(subject,t){
+ if(subject==="Maths"){
   if(/round|divid/.test(t))return "round";if(/place value|partition/.test(t))return "place value";if(/addition|subtract/.test(t))return "addition";if(/multiplication|multiple|factor/.test(t))return "multiplication";if(/odd|even/.test(t))return "odd";if(/probability|chance/.test(t))return "probability";if(/fraction/.test(t))return "fraction";if(/angle|turn/.test(t))return "angle";if(/shape|geometry|polygon|symmetry/.test(t))return "shape";if(/time|timetable/.test(t))return "time";if(/number system|sequence|negative|square number/.test(t))return "numbers";
  }
- if(r.subject==="English"){if(/diary/.test(t))return "diary";if(/persuasi/.test(t))return "persuasi";if(/spelling|punctuation|grammar|sentence skills/.test(t))return "spag";if(/reading|inference|comprehension/.test(t))return "reading";}
- if(r.subject==="Science"){if(/skeleton|bone|joint|movement/.test(t))return "skeleton";if(/health|disease|medicine|infection/.test(t))return "health";if(/energy|sound|heat/.test(t))return "energy";if(/material|particle|melting|solid|liquid/.test(t))return "material";if(/working scientifically|investigat|fair test/.test(t))return "working scientifically";}
+ if(subject==="English"){if(/diary/.test(t))return "diary";if(/persuasi/.test(t))return "persuasi";if(/spelling|punctuation|grammar|sentence skills/.test(t))return "spag";if(/reading|inference|comprehension/.test(t))return "reading";}
+ if(subject==="Science"){if(/energy|sound|heat/.test(t))return "energy";if(/skeleton|bone|joint/.test(t))return "skeleton";if(/health|disease|medicine|infection/.test(t))return "health";if(/material|particle|melting|solid|liquid/.test(t))return "material";if(/working scientifically|investigat|fair test/.test(t))return "working scientifically";}
  return "";
 }
 function resourceExtraCandidates(r,p,index){
@@ -71,6 +75,29 @@ function resourceExtraCandidates(r,p,index){
   else if(r.subject==="Science")add("Write one scientific question about today's topic and give a possible answer or a way to investigate it safely.",3,"Accept a relevant scientific question with an accurate answer or a safe, sensible method.");
   else add("Write one new example applying the skill from this page. Explain what makes it successful.",3,"Accept an example that follows the skill or model on this page, with a relevant explanation.");
  }
+ // Distinct page-specific recall/application tasks, useful when the shared bank is exhausted.
+ const anchor=p.items.find(q=>typeof q[0]==="string"&&q[0].length>8&&q[0].length<180&&!/^(?:draw|colour|cut|copy|trace|match)\b/i.test(q[0]))?.[0];
+ if(anchor){
+  const label="Question 1";
+  const n=p.items.findIndex(q=>q[0]===anchor)+1;
+  const ref="question "+n;
+  if(r.subject==="Maths"){
+   add("Revisit "+ref+": "+anchor+" Show a different way to check your answer.",2,"Use a suitable inverse, calculation, diagram or explanation to check the original answer.");
+   add("Create a similar problem to "+ref+" using different numbers or shapes. Solve it.",3,"Accept a valid new problem and correct solution using the same mathematical skill.");
+  }else if(r.subject==="Science"){
+   add("Revisit "+ref+": "+anchor+" Explain the science in your own words.",2,"Accept an accurate explanation consistent with the original answer and learning objective.");
+   add("Give a real-life example that helps explain your answer to "+ref+".",2,"Accept a relevant example linked accurately to the science in the question.");
+  }else if(r.subject==="English"||r.subject==="SPaG"){
+   add("Revisit "+ref+": "+anchor+" Explain what makes your response successful.",2,"Accept a clear explanation consistent with the original question's skill and answer guidance.");
+   add("Improve one of your written responses by adding a precise word or useful detail. Write the improved version.",3,"Accept a meaningful improvement to an existing response, with accurate punctuation and grammar.");
+  }else if(r.subject==="Phonics"){
+   add("Choose three words from "+ref+" or its example. Read them, cover them and write them from memory.",2,"Check the chosen spellings against the source words.");
+   add("Read one of the words you have practised and write a short phrase containing it.",2,"Accept an accurately spelled target word in a meaningful phrase.");
+  }else if(r.subject==="EAL"){
+   add("Use a word from "+ref+" to write a new short sentence. Read it aloud.",2,"Accept a meaningful sentence using the target vocabulary.");
+   add("Write a short question and answer using one word you have learnt on this page.",3,"Accept a relevant question and response; allow beginner-level sentences.");
+  }
+ }
  return result.filter(x=>!original.includes(x.q));
 }
 function resourcePrepareDensity(r,doc=document){
@@ -78,7 +105,7 @@ function resourcePrepareDensity(r,doc=document){
  // Do not turn adult guidance, game boards, covers or cut-out cards into worksheets.
  if(!["Worksheet pack","Knowledge organiser","Revision workbook","Holiday pack","Illustrated reading","Investigation","Puzzle","Independent project"].includes(r.type)||/adult|teacher|intervention guide/i.test(r.title))return;
  RESOURCE_DENSITY_DONE.add(r);
- const used=new Set(r.pages.flatMap(p=>(p.items||[]).map(q=>q[0])));let added=0;
+ const used=new Set(r.pages.flatMap(p=>(p.items||[]).map(q=>q[0]+"|shared")));let added=0;
  const measure=(kind,i)=>{let info=null;try{const c=resourceRenderPage(r,kind,i,doc,{scale:0.5,audit:x=>info=x});c.width=0;c.height=0;return info}catch{return null}};
  for(let i=0;i<r.pages.length;i++){
   const p=r.pages[i];if(["cover","contents","feedback","cards","board"].includes(p.kind)||!Array.isArray(p.items)||!p.items.length||!Array.isArray(r.answers[i]))continue;
@@ -86,12 +113,12 @@ function resourcePrepareDensity(r,doc=document){
   const candidates=resourceExtraCandidates(r,p,i);
   let count=0;
   for(const x of candidates){
-   if(count>=4||used.has(x.q))continue;
+   if(count>=4||used.has(x.q+"|"+( /\b(?:this page|on this page|question \d+|your written responses|one of the words you have practised)\b/i.test(x.q)?i:"shared")))continue;
    const n=p.items.length+1;
    p.items.push([x.q,x.lines]);r.answers[i].push(n+". "+x.a);
    const after=measure("pupil",i),answer=measure("answers",i);
    if(!after||after.density<1||after.limit-after.bottom<18||!answer||answer.density<.95){p.items.pop();r.answers[i].pop();continue}
-   used.add(x.q);count++;added++;
+   used.add(x.q+"|"+( /\b(?:this page|on this page|question \d+|your written responses|one of the words you have practised)\b/i.test(x.q)?i:"shared"));count++;added++;
    if(after.limit-after.bottom<100)break;
   }
  }
