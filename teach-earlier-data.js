@@ -523,7 +523,7 @@ const EARLY_LEGACY=[
           "Library"
         ],
         "correct": 1,
-        "why": "Whispered means spoke quietly."
+        "why": "‘Whispered’ means ‘spoke quietly’."
       },
       {
         "q": "A kitten hid when thunder boomed. How might it feel?",
@@ -675,7 +675,7 @@ const EARLY_LEGACY=[
         "why": "Dim refers to low light."
       },
       {
-        "q": "Which verb gives most detail?",
+        "q": "Which verb tells us that someone moved unsteadily?",
         "a": [
           "Went",
           "Was",
@@ -731,7 +731,7 @@ const EARLY_LEGACY=[
           "moon"
         ],
         "correct": 0,
-        "why": "Bright describes moon."
+        "why": "‘Bright’ describes the noun ‘moon’."
       },
       {
         "q": "Which is past continuous?",
@@ -741,7 +741,7 @@ const EARLY_LEGACY=[
           "I played."
         ],
         "correct": 1,
-        "why": "Was or were + -ing."
+        "why": "Use ‘was’ or ‘were’ followed by a verb ending in -ing."
       },
       {
         "q": "The birds ___ singing yesterday.",
@@ -751,7 +751,7 @@ const EARLY_LEGACY=[
           "were"
         ],
         "correct": 2,
-        "why": "Birds is plural."
+        "why": "‘Birds’ is a plural noun, so use ‘were’."
       },
       {
         "q": "Noun in “The bright star twinkled”?",
@@ -801,7 +801,7 @@ const EARLY_LEGACY=[
           "reads"
         ],
         "correct": 2,
-        "why": "Third person singular takes reads."
+        "why": "In the present simple, the third-person singular form is ‘reads’."
       },
       {
         "q": "Which is a conjunction?",
@@ -821,7 +821,7 @@ const EARLY_LEGACY=[
           "The fox moved."
         ],
         "correct": 1,
-        "why": "Quiet describes fox and slowly describes moved."
+        "why": "‘Quiet’ describes the noun ‘fox’, and ‘slowly’ describes the verb ‘moved’."
       }
     ],
     "challenge": "Write a past continuous sentence with an adjective and adverb.",
@@ -860,7 +860,7 @@ const EARLY_LEGACY=[
           "where are you going."
         ],
         "correct": 1,
-        "why": "A question needs a capital and question mark."
+        "why": "A question begins with a capital letter and ends with a question mark."
       },
       {
         "q": "Contraction for do not?",
@@ -870,7 +870,7 @@ const EARLY_LEGACY=[
           "don't"
         ],
         "correct": 2,
-        "why": "The apostrophe replaces o."
+        "why": "The apostrophe marks the missing ‘o’ in ‘not’."
       },
       {
         "q": "One girl owns the bag. Which is correct?",
@@ -880,7 +880,7 @@ const EARLY_LEGACY=[
           "the girls' bag"
         ],
         "correct": 0,
-        "why": "Add apostrophe and s for singular possession."
+        "why": "Add an apostrophe and ‘s’ to show singular possession."
       },
       {
         "q": "Which is a complete sentence?",
@@ -890,7 +890,7 @@ const EARLY_LEGACY=[
           "The dog barked loudly."
         ],
         "correct": 2,
-        "why": "It has a subject and complete verb."
+        "why": "It has a subject and a verb and expresses a complete thought."
       },
       {
         "q": "Which needs a question mark?",
@@ -910,7 +910,7 @@ const EARLY_LEGACY=[
           "cant'"
         ],
         "correct": 1,
-        "why": "The apostrophe replaces letters."
+        "why": "The apostrophe marks the missing letters."
       },
       {
         "q": "Two girls own bags together. Which is correct?",
@@ -920,7 +920,7 @@ const EARLY_LEGACY=[
           "The girls' bags"
         ],
         "correct": 2,
-        "why": "Plural possession takes apostrophe after s."
+        "why": "For a plural noun ending in ‘s’, place the apostrophe after the ‘s’."
       },
       {
         "q": "Correct direct speech?",
@@ -930,7 +930,7 @@ const EARLY_LEGACY=[
           "Hello, said Mia."
         ],
         "correct": 0,
-        "why": "The comma is inside speech marks."
+        "why": "The comma comes before the closing speech mark."
       },
       {
         "q": "Which uses capitals correctly?",
@@ -940,7 +940,7 @@ const EARLY_LEGACY=[
           "we visited Bangkok."
         ],
         "correct": 1,
-        "why": "Sentence start and proper noun."
+        "why": "Use capital letters at the start of a sentence and for proper nouns."
       },
       {
         "q": "Which is a clear warning?",
@@ -956,7 +956,7 @@ const EARLY_LEGACY=[
     "challenge": "Write a two-line conversation with correct direct speech punctuation.",
     "model": "“Are you ready?” asked Ben.\n“Almost,” replied Ana.",
     "extension": "Correct: yesterday ben said “i cant find my brothers bag” (one brother). Explain the punctuation.",
-    "extensionModel": "Yesterday Ben said, “I can't find my brother's bag.” Use capitals, contraction, singular possession and speech marks.",
+    "extensionModel": "Yesterday, Ben said, “I can't find my brother's bag.” Use capitals, contraction, singular possession and speech marks.",
     "readingText": "On Friday, Ella found a small notebook beside the gate. The notebook's cover was torn. “Is this yours?” she asked a friend. “I can't find mine,” he replied. They checked the name inside and returned it to the owner's bag.",
     "readingQuestions": [
       [
@@ -999,7 +999,7 @@ const EARLY_LEGACY=[
           "they're"
         ],
         "correct": 0,
-        "why": "Their shows possession."
+        "why": "‘Their’ shows possession."
       },
       {
         "q": "Plural of city?",
@@ -1009,7 +1009,7 @@ const EARLY_LEGACY=[
           "citys"
         ],
         "correct": 1,
-        "why": "Change consonant + y to ies."
+        "why": "When a noun ends in a consonant followed by ‘y’, change the ‘y’ to ‘ies’ to form the plural."
       },
       {
         "q": "Which means do again?",
@@ -1039,7 +1039,7 @@ const EARLY_LEGACY=[
           "They're"
         ],
         "correct": 2,
-        "why": "They're means they are."
+        "why": "‘They’re’ is a contraction of ‘they are’."
       },
       {
         "q": "Put the books over ___.",
@@ -1049,7 +1049,7 @@ const EARLY_LEGACY=[
           "they're"
         ],
         "correct": 0,
-        "why": "There indicates place."
+        "why": "‘There’ can indicate a place."
       },
       {
         "q": "I can ___ the birds.",
@@ -1059,7 +1059,7 @@ const EARLY_LEGACY=[
           "here"
         ],
         "correct": 1,
-        "why": "Hear means perceive sound."
+        "why": "‘Hear’ means to perceive sound."
       },
       {
         "q": "Plural of baby?",
@@ -1069,7 +1069,7 @@ const EARLY_LEGACY=[
           "Babies"
         ],
         "correct": 2,
-        "why": "Change consonant + y to ies."
+        "why": "When a noun ends in a consonant followed by ‘y’, change the ‘y’ to ‘ies’ to form the plural."
       },
       {
         "q": "Which prefix means before?",
@@ -1185,7 +1185,7 @@ const EARLY_LEGACY=[
         "a": [
           "Buy this now!",
           "Mix flour and water.",
-          "First we boarded the bus."
+          "First, we boarded the bus."
         ],
         "correct": 2,
         "why": "A recount sequences past events."
