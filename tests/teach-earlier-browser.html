@@ -7,6 +7,59 @@ try{
  d=await load("../teach.html?lesson=t1acount");assert(d.getElementById("slide").textContent.includes("Counting across zero"),"Maths opens");assert(d.querySelector(".earlySvg"),"Number model");d.getElementById("nextSlide").click();assert(d.querySelector("[data-option]"),"Quiz");d.querySelector("[data-option]").click();assert(d.getElementById("quizFeedback").textContent.length>0,"Feedback");jump(d,3);assert(d.querySelector("[data-early-replay]"),"Replay visual");d.querySelector("[data-early-replay]").click();assert(d.querySelector(".earlySvg"),"Replay works");assert(d.getElementById("practiceLink").href.endsWith("#lesson/t1acount"),"Return to original lesson");
  d=await load("../teach.html?lesson=t1afamily");assert(d.getElementById("slide").textContent.includes("families"),"English opens");jump(d,19);let field=d.getElementById("engResponse");assert(field,"Extended writing field");field.value="A fictional family shares a meal and helps each other.";field.dispatchEvent(new f.contentWindow.Event("input",{bubbles:true}));assert(d.getElementById("engSaveStatus").textContent.includes("Saved"),"Writing saved");jump(d,21);assert(d.getElementById("engResponse").value===field.value,"Edit restores draft");d=await load("../teach.html?lesson=t1afamily&reopen=1");jump(d,19);assert(d.getElementById("engResponse").value.includes("fictional family"),"Reload restores draft");d.getElementById("engResponse").value="";d.getElementById("engResponse").dispatchEvent(new f.contentWindow.Event("input",{bubbles:true}));
  d=await load("../teach.html?lesson=u16");assert(d.getElementById("slide").textContent.includes("Energy transfers"),"Term 1B Science opens");assert(d.querySelector(".earlySvg"),"Energy model");d=await load("../teach.html?lesson=m6p");assert(d.getElementById("slide").textContent.includes("Recognising polygons"),"Term 2A original retained");
+ // Final system smoke test using an isolated browser pupil; no real data or external submissions.
+ d=await load("../index.html#lessons");let w=f.contentWindow;
+ const go=async(hash)=>{w.location.hash=hash;await new Promise(resolve=>setTimeout(resolve,45));return f.contentDocument};
+ const read=expr=>w.eval(expr);
+ const click=(sel)=>{const b=d.querySelector(sel);assert(b&&!b.disabled,"Available control "+sel);b.click()};
+ const txt=()=>d.getElementById("main").textContent;
+ assert(d.querySelectorAll('a[href$="/SPaG"]').length>=3,"SPaG visible beneath all terms");
+ for(const term of ["Term 1A","Term 1B","Term 2A"]){
+  for(const subject of ["Maths","English","Science","SPaG"]){
+   d=await go("#lessons/term/"+encodeURIComponent(term)+"/"+subject);
+   assert(txt().includes(term)&&txt().includes(subject)&&d.querySelector('a[href^="#unit/"]'),term+" "+subject+" opens");
+  }
+ }
+ const allUnits=read('[...GROUPS,...T1A_UNITS].map(g=>({id:g.id,lessons:g.lessons}))');
+ for(const g of allUnits){
+  d=await go("#unit/"+g.id);
+  assert(d.querySelector('a[href="#assess/'+g.id+'"]'),"Assessment link "+g.id);
+  assert(g.lessons.every(id=>d.querySelector('a[href="#lesson/'+id+'"]')),"Every lesson linked "+g.id);
+ }
+ const pupilLessons=["badd-1","bread-1","science2-2","spag2a-2"];
+ for(const id of pupilLessons){
+  d=await go("#lesson/"+id);
+  const qs=read('DATA.find(u=>u.id==='+JSON.stringify(id)+').qs.map(q=>({correct:q.correct,n:q.a.length}))');
+  assert(d.querySelector("a.teachBtn"),"Teach Me linked "+id);
+  click('.option[data-q="0"][data-a="'+((qs[0].correct+1)%qs[0].n)+'"]');
+  assert(d.getElementById("q0").querySelector(".feedback").textContent.includes("Not quite"),"Wrong answer feedback "+id);
+  qs.forEach((q,i)=>click('.option[data-q="'+i+'"][data-a="'+q.correct+'"]'));
+  d.getElementById("draft").value="Fictional pupil test answer.";
+  click("#save");click("#finish");
+  assert(read('store.done['+JSON.stringify(id)+']')===true,"Lesson completion "+id);
+  assert(read('store.attempts['+JSON.stringify(id)+'].first')===qs.length-1,"First attempt score "+id);
+ }
+ d=await go("#assess/spag2a");assert(txt().includes("Question 1 of 20"),"Assessment auto opens");
+ const correct=read('ASSESSMENTS.find(a=>a.unit==="spag2a").qs.map(q=>q.correct)');
+ const attempt=async(n)=>{for(let i=0;i<20;i++){click('[data-jump="'+i+'"]');click('[data-choice="'+(i<n?correct[i]:(correct[i]+1)%3)+'"]')}click("#assessSubmit");click("#assessConfirm")};
+ await attempt(14);assert(txt().includes("14 / 20")&&d.getElementById("assessRestart"),"14/20 fails and retry offered");
+ click("#assessRestart");assert(txt().includes("0 of 20 answered"),"Retry clears answers");
+ click('[data-choice="'+correct[0]+'"]');click("#assessNext");d=await load("../index.html?qa=resume#assess/spag2a");w=f.contentWindow;
+ assert(txt().includes("Question 2 of 20")&&txt().includes("1 of 20 answered"),"Assessment resume after reload");
+ await attempt(15);assert(txt().includes("15 / 20")&&txt().includes("you passed"),"15/20 passes");
+ assert(read('ext.assessment.spag2a.attempts.slice(-2).map(a=>a.correct).join(",")')==="14,15","Attempt history retained");
+ d=await go("#report");assert(txt().includes("SPaG")&&txt().includes("Fictional pupil test answer."),"Learning report includes test pupil's work");
+ d=await go("#progress");assert(txt().includes("SPaG"),"Progress includes SPaG");
+ for(const hash of ["#home","#lessons","#academies","#resources","#resources/term/Term%202A/SPaG","#rewards","#daily-report","#assessment/SPaG","#phonics-academy","#eal-academy","#practice","#recommendations"]){
+  d=await go(hash);assert(d.getElementById("main").textContent.trim().length>50,"Route renders "+hash);
+ }
+ d=await go("#resources/term/Term%202A/SPaG");assert(d.getElementById("resourceFilter-subject").value==="SPaG","Resource subject filter");
+ const resource=read('RESOURCE_CATALOG.find(r=>r.id==="later-worksheet-spag2a-2").id');
+ const print=read('(()=>{const r=RESOURCE_CATALOG.find(x=>x.id==='+JSON.stringify(resource)+');resourcePrepareDensity(r);return {pupil:resourceRenderPage(r,"pupil",0,document,{scale:1}).width,answer:resourceRenderPage(r,"answers",0,document,{scale:1}).width,extra:r.extraPracticeCount||0}})()');
+ assert(print.pupil>0&&print.answer>0,"Real canvas pupil and answer pages");
+ d=await load("../teach.html?lesson=spag2a-2");assert(d.getElementById("slide").textContent.includes("Fronted adverbials"),"New SPaG presentation opens");jump(d,5);assert(d.querySelector("[data-option]"),"SPaG interactive teaching quiz");
+ d=await load("../teach.html?lesson=science3-5");assert(d.getElementById("slide").textContent.includes("Solids and liquids"),"New Science presentation opens");
+
  out.dataset.status="pass";out.textContent=JSON.stringify({status:"PASS",checks});
 }catch(e){out.dataset.status="fail";out.textContent=JSON.stringify({status:"FAIL",error:String(e),checks});}
 })();
