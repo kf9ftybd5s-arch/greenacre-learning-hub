@@ -4194,7 +4194,7 @@ const RESOURCE_CATALOG=[
             "page": 7
           },
           {
-            "title": "Reading comprehension",
+            "title": "Reading comprehension · classroom story",
             "page": 8
           },
           {
@@ -4210,7 +4210,7 @@ const RESOURCE_CATALOG=[
             "page": 18
           },
           {
-            "title": "Reading comprehension",
+            "title": "Reading comprehension · Mars rover",
             "page": 21
           },
           {
@@ -4729,7 +4729,7 @@ const RESOURCE_CATALOG=[
       },
       {
         "label": "Reading comprehension · Red · Infer and explain",
-        "intro": "Refer back to the text on page 1. Give evidence for your answers.",
+        "intro": "Refer back to the rover text on page 21. Give evidence for your answers.",
         "items": [
           [
             "Why might scientists prefer a rover to explore a dangerous area?",
@@ -13085,7 +13085,7 @@ const RESOURCE_CATALOG=[
       },
       {
         "label": "Red · Infer and explain",
-        "intro": "Refer back to the text on page 1. Give evidence for your answers.",
+        "intro": "Refer back to the rover text on page 7. Give evidence for your answers.",
         "items": [
           [
             "Why might scientists prefer a rover to explore a dangerous area?",
@@ -18835,7 +18835,7 @@ const RESOURCE_CATALOG=[
         "3. [2 marks] A and B; 1 each.",
         "4. [2 marks] Correct rectangle (1); opposite sides marked (1).",
         "5. [1 mark] 4.",
-        "6. [3 marks] They leave gaps when placed edge-to-edge without overlapping; clear explanation (3), partial credit for gaps (1) and no overlap condition (1)."
+        "6. [3 marks] Touching circles have curved edges (1); spaces remain between the circles (1); filling those spaces using identical circles alone would require overlap (1). Accept equivalent reasoning."
       ]
     ]
   },

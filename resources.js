@@ -9,7 +9,7 @@ function resourceFilename(r,kind){return "greenacre-"+r.id+(kind==="answers"?(r.
 
 const RESOURCE_TYPE_ORDER=["Knowledge organiser","Worksheet pack","Illustrated reading","Puzzle","Board game","Flashcards","Activity cards","Investigation","Independent project","Holiday pack","Revision workbook","Assessment"];
 const RESOURCE_ACTIVITY_TYPES=["Illustrated reading","Puzzle","Board game","Flashcards","Activity cards","Investigation","Independent project","Holiday pack"];
-const RESOURCE_SHORTCUTS=[["Knowledge organiser","book","Learn the key ideas"],["Worksheet pack","pencil","Practise the skills"],["Activities","practice","Games, projects & activities"],["Revision workbook","book","Revision workbooks"],["Assessment","assessment","Check your learning"]];
+const RESOURCE_SHORTCUTS=[["Knowledge organiser","book","Learn the key ideas"],["Worksheet pack","pencil","Practise the skills"],["Activities","arcade","Games, projects & activities"],["Revision workbook","book","Revision workbooks"],["Assessment","assessment","Check your learning"]];
 const RESOURCE_COLLECTION_ORDER=["Place value","Addition & subtraction","Multiplication & factors","Odd & even","Probability","2D shapes & sorting","Reading & sentence skills","Reading & inference","Diary writing","Persuasive writing","Skeletons & movement","Health & disease","Energy","Maths readiness","Reading & writing readiness","Working scientifically","2D shapes","Fractions","Angles","Adventures","Going places","Materials","Travel vocabulary","Phonics sounds","Mixed revision"];
 function resourceTopic(r){return r.collection||r.topic||"Extra practice"}
 function resourceTypeMatches(r,type){return !type||(type==="Activities"?RESOURCE_ACTIVITY_TYPES.includes(r.type):r.type===type)}
