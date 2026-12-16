@@ -28,7 +28,7 @@ function arcReviewOutcome(state,q,correct,day,independent=true){
  if(state.mistakes.length>200){let removed=state.mistakes.splice(0,state.mistakes.length-200);removed.forEach(x=>delete state.review[qkey(x)])}
 }
 function arcDue(state,day){return state.mistakes.filter(q=>!q.modelOrder&&q.mode!=="open"&&arcReviewMeta(state,q,day).due<=day).sort((a,b)=>arcReviewMeta(state,a,day).due.localeCompare(arcReviewMeta(state,b,day).due)||arcReviewMeta(state,b,day).misses-arcReviewMeta(state,a,day).misses)}
-function arcEvidence(state,q,correct,independent=true){if(q.mode==="open"||q.modelOrder||!independent)return;let rows=state.evidence[q.gid]||(state.evidence[q.gid]=[]);rows.push({level:q.level,correct:!!correct,topic:q.topic});if(rows.length>18)rows.splice(0,rows.length-18)}
+function arcEvidence(state,q,correct,independent=true){if(q.mode==="open"||q.modelOrder||!independent)return;if(typeof dailyArcRecord==="function"&&typeof S!=="undefined"&&state===S)dailyArcRecord(q,!!correct);let rows=state.evidence[q.gid]||(state.evidence[q.gid]=[]);rows.push({level:q.level,correct:!!correct,topic:q.topic});if(rows.length>18)rows.splice(0,rows.length-18)}
 function arcSuggestedLevel(state,id,base){let recent=(state.evidence[id]||[]).filter(x=>x.level===base).slice(-5);if(recent.length<4)return base;let n=recent.filter(x=>x.correct).length;return n/recent.length>=.8?Math.min(2,base+1):n/recent.length<=.4?Math.max(0,base-1):base}
 function arcNextLevel(level,results){let recent=[];for(let i=results.length-1;i>=0&&results[i].level===level&&recent.length<3;i--)recent.push(results[i]);if(recent.length<3)return level;let n=recent.filter(x=>x.correct).length;return n===3?Math.min(2,level+1):n<=1?Math.max(0,level-1):level}
 function arcChooseLearning(id,level,used,state,day){
