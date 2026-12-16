@@ -30,10 +30,20 @@ function resourceNumericAudit(records){
  return {checks,errors};
 }
 const languagePacks=RESOURCE_CATALOG.filter(r=>r.id.startsWith("language-"));
-assert.equal(languagePacks.filter(r=>r.subject==="Phonics"&&r.type==="Worksheet pack").length,64);
+assert.equal(languagePacks.filter(r=>r.subject==="Phonics"&&r.type==="Worksheet pack").length,65);
 assert.equal(languagePacks.filter(r=>r.subject==="EAL"&&r.type==="Worksheet pack").length,10);
 assert(languagePacks.filter(r=>r.subject==="EAL").every(r=>r.pages.every(p=>p.diagram?.startsWith("lang-pics|"))));
 assert(languagePacks.filter(r=>r.type==="Worksheet pack").every(r=>r.pages.length===3&&r.pages[0].coach&&r.guideId));
+const depth=RESOURCE_CATALOG.filter(r=>r.id.startsWith("depth-"));
+assert.equal(depth.length,39);
+assert.equal(depth.filter(r=>r.id.startsWith("depth-phonics-reader-")).length,12);
+assert(depth.filter(r=>r.id.startsWith("depth-phonics-reader-")).every(r=>r.pages.filter(p=>p.readingText).length===2&&r.listen?.mode==="after-reading"));
+assert.equal(depth.filter(r=>r.id.startsWith("depth-eal-workbook-")).length,10);
+assert(depth.filter(r=>r.id.startsWith("depth-eal-workbook-")).every(r=>r.pages.length===7&&r.pages.every(p=>p.diagram?.startsWith("lang-pics|"))&&r.listen?.words.length===4));
+assert.equal(depth.filter(r=>r.type==="Assessment").length,4);
+assert.equal(depth.filter(r=>["Activity cards","Flashcards"].includes(r.type)).length,13);
+assert(resourceCard(depth.find(r=>r.id==="depth-eal-workbook-school")).includes("data-language-mystery"));
+assert(!resourceCard(depth.find(r=>r.id==="depth-phonics-reader-1")).includes("data-language-mystery"));
 const numeric=resourceNumericAudit(RESOURCE_CATALOG);assert.deepEqual(numeric.errors,[]);assert(numeric.checks.length>50);
 const ids=new Set(),termNames=new Set(RESOURCE_TERMS.map(x=>x[0]));let pages=0,questions=0,compact=0,marks=0,assessmentQuestions=0,collections=0;
 const html=resourceLibraryPage();for(const id of ["resourceCollectionGrid","resourceResults","resourceMore","resourceSearch","resourceFilter-topic","resourceAllTopics","resourceAllTerms","resourceReset","resourceBreadcrumb","resourceJourney","resourceSearchAll","resourceActiveFilters"])assert(html.includes('id="'+id+'"'),id);
