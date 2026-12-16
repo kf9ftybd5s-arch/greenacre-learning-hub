@@ -57,7 +57,7 @@ try{
  const resource=read('RESOURCE_CATALOG.find(r=>r.id==="later-worksheet-spag2a-2").id');
  const print=read('(()=>{const r=RESOURCE_CATALOG.find(x=>x.id==='+JSON.stringify(resource)+');resourcePrepareDensity(r);return {pupil:resourceRenderPage(r,"pupil",0,document,{scale:1}).width,answer:resourceRenderPage(r,"answers",0,document,{scale:1}).width,extra:r.extraPracticeCount||0}})()');
  assert(print.pupil>0&&print.answer>0,"Real canvas pupil and answer pages");
- d=await load("../teach.html?lesson=spag2a-2");assert(d.getElementById("slide").textContent.includes("Fronted adverbials"),"New SPaG presentation opens");jump(d,5);assert(d.querySelector("[data-option]"),"SPaG interactive teaching quiz");
+ d=await load("../teach.html?lesson=spag2a-2");assert(d.getElementById("slide").textContent.includes("Fronted adverbials"),"New SPaG presentation opens");const quizSlide=[...d.getElementById("jumpSlide").options].find(o=>o.textContent.includes("Try the first question"));assert(quizSlide,"SPaG quiz listed in slide navigation");jump(d,Number(quizSlide.value));assert(d.querySelector("[data-option]"),"SPaG interactive teaching quiz");d.querySelector("[data-option]").click();assert(d.getElementById("quizFeedback")?.textContent.length>0,"SPaG quiz responds to a pupil answer");
  d=await load("../teach.html?lesson=science3-5");assert(d.getElementById("slide").textContent.includes("Solids and liquids"),"New Science presentation opens");
 
  out.dataset.status="pass";out.textContent=JSON.stringify({status:"PASS",checks});
