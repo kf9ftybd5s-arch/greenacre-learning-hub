@@ -2617,7 +2617,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "A bag contains 3 red and 6 blue counters. Which colour is more likely? Explain.",
+            "A bag contains 3 red and 6 blue identical-sized counters. One is picked at random. Which colour is more likely? Explain.",
             3,
             2
           ]
@@ -2920,7 +2920,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "What does Nina's final action suggest about her character?",
+            "What does Nina's final action suggest about her character? Give evidence.",
             3,
             2
           ],
@@ -7028,7 +7028,7 @@ const RESOURCE_CATALOG=[
             1
           ],
           [
-            "Name a pair of parallel sides on A.",
+            "Describe one pair of parallel sides on shape A.",
             2
           ],
           [
@@ -9567,7 +9567,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "coach": "A balloon changes shape when squeezed because the gas inside can be compressed. Its particles themselves do not shrink."
+        "coach": "Air in a sealed syringe can be compressed because its particles are far apart. The particles themselves do not shrink. This is a model example; no practical is required."
       },
       {
         "label": "Blue · Apply independently",
@@ -10902,7 +10902,7 @@ const RESOURCE_CATALOG=[
             1
           ],
           [
-            "A pupil says all germs cause illness. Explain why this is not true.",
+            "A pupil says all microorganisms cause illness. Explain why this is not true.",
             4,
             4
           ]
@@ -11047,7 +11047,7 @@ const RESOURCE_CATALOG=[
             "drawing"
           ],
           [
-            "Name two shapes with four right angles.",
+            "Name two different types of quadrilateral with four right angles.",
             2,
             2
           ],
@@ -11148,7 +11148,7 @@ const RESOURCE_CATALOG=[
       [
         "1. [1 mark] 6.",
         "2. [2 marks] Correct shape (1), correct opposite-side markings (1).",
-        "3. [2 marks] Square and rectangle (non-square rectangle accepted). 1 each.",
+        "3. [2 marks] Square and non-square rectangle; 1 each.",
         "4. [1 mark] Yellow.",
         "5. [2 marks] One section each (1); all sections are equal (1).",
         "6. [2 marks] Any valid example e.g. 24; 1 for even and >20, 1 for multiple of 3."
@@ -11393,7 +11393,7 @@ const RESOURCE_CATALOG=[
             1
           ],
           [
-            "How much further did the car travel at 15 cm than at 5 cm?",
+            "How much further did the car travel at 15 cm than at 5 cm? Show your calculation.",
             2,
             2
           ],
@@ -11570,7 +11570,7 @@ const RESOURCE_CATALOG=[
             "drawing"
           ],
           [
-            "A pupil says all rectangles have four equal sides. Explain the mistake.",
+            "A pupil says all rectangles have four equal sides. Explain the mistake and give an example or drawing.",
             4,
             4
           ]
@@ -16575,7 +16575,7 @@ const RESOURCE_CATALOG=[
             1
           ],
           [
-            "Name a pair of parallel sides on A.",
+            "Describe one pair of parallel sides on shape A.",
             2
           ],
           [
@@ -19666,7 +19666,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "coach": "A balloon changes shape when squeezed because the gas inside can be compressed. Its particles themselves do not shrink.",
+        "coach": "Air in a sealed syringe can be compressed because its particles are far apart. The particles themselves do not shrink. This is a model example; no practical is required.",
         "sourceTitle": "Particle detectives",
         "sourceLabel": "Green · Build confidence"
       },
@@ -22838,7 +22838,7 @@ const RESOURCE_CATALOG=[
             1
           ],
           [
-            "How much longer did B take than A?",
+            "How much longer did B take than A? Show your calculation.",
             2,
             2
           ],

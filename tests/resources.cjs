@@ -13,6 +13,23 @@ assert.equal(resourceTemplateResponse({subject:"English"},{},["Write a paragraph
 assert.equal(resourceTemplateResponse({subject:"Science"},{},["Draw a model.",3]),"drawing");
 assert.equal(resourceTemplateResponse({subject:"Science"},{},["Record results.",5,0,"melting-results"]),"melting-results");
 for(const r of RESOURCE_CATALOG.filter(r=>r.type==="Worksheet pack")){assert(r.premium,r.id);assert(r.guideId,r.id);assert(r.pages.some(p=>p.coach||p.kind==="guide"&&p.blocks?.some(b=>b.label==="WORKED EXAMPLE")),r.id)}
+function resourceNumericAudit(records){
+ const checks=[],errors=[];const num=s=>Number(s.replaceAll(",",""));
+ for(const r of records.filter(x=>x.subject==="Maths"))for(let i=0;i<r.pages.length;i++)for(let j=0;j<r.pages[i].items.length;j++){
+ const q=r.pages[i].items[j][0],a=r.answers[i][j].replace(/^\d+\.\s*(?:\[\d+ marks?\]\s*)?/,"");let m,expected,mode="";
+ if((m=q.match(/^(?:(?:Calculate|Find|Work out)\s+)?([\d,]+)\s*([+\-−×÷])\s*([\d,]+)(?:[.?]|$)/i))){const x=num(m[1]),y=num(m[3]);expected=m[2]==="+"?x+y:/[-−]/.test(m[2])?x-y:m[2]==="×"?x*y:x/y;mode="arithmetic"}
+ else if((m=q.match(/^(?:Find\s+)?(\d+)\/(\d+) of ([\d,]+)(?:\b)/i))){expected=+m[1]/+m[2]*num(m[3]);mode="fraction of quantity"}
+ else if((m=q.match(/^Round ([\d,]+) to (?:the )?nearest (10|100|1,000|hundred|ten|thousand)(?!\d| and)/i))){const step=({hundred:100,ten:10,thousand:1000})[m[2]]||num(m[2]);expected=Math.round(num(m[1])/step)*step;mode="rounding"}
+ else if((m=q.match(/^(?:Find |What is )?([\d,]+) (more|less) than ([\d,]+)/i))){expected=num(m[3])+(m[2].toLowerCase()==="more"?1:-1)*num(m[1]);mode="place-value change"}
+ if(!mode||!Number.isInteger(expected))continue;
+ // A numeric answer may be presented as a calculation; accept the final equality or a leading number.
+ const lead=a.match(/^(-?[\d,]+)(?!\/)/),eq=[...a.matchAll(/=\s*(-?[\d,]+)(?!\/)/g)].map(x=>num(x[1]));
+ const pass=(lead&&num(lead[1])===expected)||eq.includes(expected);
+ const result={id:r.id,page:i+1,question:j+1,mode,expected,pass:!!pass};checks.push(result);if(!pass)errors.push({...result,q,a});
+ }
+ return {checks,errors};
+}
+const numeric=resourceNumericAudit(RESOURCE_CATALOG);assert.deepEqual(numeric.errors,[]);assert(numeric.checks.length>50);
 const ids=new Set(),termNames=new Set(RESOURCE_TERMS.map(x=>x[0]));let pages=0,questions=0,compact=0,marks=0,assessmentQuestions=0,collections=0;
 const html=resourceLibraryPage();for(const id of ["resourceCollectionGrid","resourceResults","resourceMore","resourceSearch","resourceFilter-topic","resourceAllTopics","resourceAllTerms","resourceReset","resourceBreadcrumb","resourceJourney","resourceSearchAll","resourceActiveFilters"])assert(html.includes('id="'+id+'"'),id);
 assert(!html.includes("undefined"));
@@ -22,7 +39,7 @@ for(const r of RESOURCE_CATALOG){
  assert.equal(r.pages.length,r.answers.length,r.id);assert(resourceFilename(r,"pupil").endsWith(".pdf"));assert(!resourceCard(r).includes("undefined"),r.id);
  if(r.guideId)assert(RESOURCE_CATALOG.some(g=>g.id===r.guideId&&g.type==="Knowledge organiser"),r.id);
  if(r.marks){assert.equal(r.pages.reduce((n,p)=>n+p.items.reduce((s,q)=>s+q[2],0),0),r.marks);marks+=r.marks;
- const feedback=r.pages.at(-1);assert.equal(feedback.kind,"feedback",r.id);assert.equal(feedback.feedback.reduce((s,g)=>s+g.marks,0),r.marks);const refs=feedback.feedback.flatMap(g=>g.refs);assert.equal(new Set(refs).size,refs.length);assert.equal(refs.length,r.pages.slice(0,-1).reduce((n,p)=>n+p.items.length,0));for(const g of feedback.feedback)assert(RESOURCE_CATALOG.some(x=>x.id===g.guideId&&x.type==="Knowledge organiser"),g.guideId);
+ const feedback=r.pages.at(-1);assert.equal(feedback.kind,"feedback",r.id);assert.equal(feedback.feedback.reduce((s,g)=>s+g.marks,0),r.marks);const expected=new Map(r.pages.slice(0,-1).flatMap((p,i)=>p.items.map((q,j)=>[String.fromCharCode(65+i)+(j+1),q[2]])));for(const g of feedback.feedback)assert.equal(g.refs.reduce((n,ref)=>n+(expected.get(ref)||0),0),g.marks,r.id);const refs=feedback.feedback.flatMap(g=>g.refs);assert.equal(new Set(refs).size,refs.length);assert.equal(refs.length,r.pages.slice(0,-1).reduce((n,p)=>n+p.items.length,0));for(const g of feedback.feedback)assert(RESOURCE_CATALOG.some(x=>x.id===g.guideId&&x.type==="Knowledge organiser"),g.guideId);
  }
  if(r.type==="Revision workbook"){assert.equal(r.pages[0].kind,"cover");assert.equal(r.pages[1].kind,"contents");for(const e of r.pages[1].entries)assert(e.page>=3&&e.page<=r.pages.length);assert.equal(r.pages.at(-1).sourceTitle,"My revision plan");assert.equal(r.pages.at(-2).label,"Independent check · new questions")}
  for(let i=0;i<r.pages.length;i++){

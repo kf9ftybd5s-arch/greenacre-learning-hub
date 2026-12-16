@@ -52,6 +52,7 @@ function resourceDrawModel(ctx,key,x,y,w){
  else if(key==="space"){let a=w/6,b=w/2,c=w*5/6;C(a,35,23);for(let i=0;i<8;i++){let t=i*Math.PI/4;L(a+27*Math.cos(t),35+27*Math.sin(t),a+32*Math.cos(t),35+32*Math.sin(t))}C(b,35,20);P([[b-15,25],[b-3,20],[b+8,25],[b+3,35],[b-9,40],[b-15,34]]);C(c,35,12);C(c-3,33,3);["Sun","Earth","Moon"].forEach((s,i)=>T(s,(i+.5)*w/3,75,12,true));T("Not to scale",center,88,10);h=100}
  else if(key==="waterfall"){P([[40,68],[120,10],[185,38],[230,20],[270,68]]);L(185,38,185,62);L(196,35,196,65);L(207,31,207,65);ctx.beginPath();ctx.ellipse(204,68,64,9,0,0,Math.PI*2);ctx.stroke();L(335,64,335,20);P([[335,8],[315,33],[355,33]]);P([[335,22],[309,49],[361,49]]);T("mountain",110,84);T("waterfall",210,84);T("tree",335,84);h=96}
  else if(["digraph","vowels","blending"].includes(key)){const arr=key==="digraph"?[["sh","ship"],["ch","chop"],["th","thin"],["ng","ring"]]:key==="vowels"?[["ay","play"],["ee","green"],["igh","night"],["ow","snow"]]:[["st","stop"],["fr","frog"],["sl","slip"]];let cw=w/arr.length;arr.forEach(([gr,word],i)=>{let c=(i+.5)*cw;R(i*cw+7,5,cw-14,57);T(gr,c,27,19,true);T(word,c,50,14);});h=72}
+ else throw Error("Unknown resource diagram: "+key);
  ctx.restore();return h;
 }
 function resourceDrawAnswerArea(ctx,format,x,y,w,h){
@@ -64,6 +65,6 @@ function resourceDrawAnswerArea(ctx,format,x,y,w,h){
  else if(format==="comic"){const gap=8,cw=(w-gap)/2,ch=(h-gap)/2;["Opening","Problem","Climax","Resolution"].forEach((s,i)=>{const xx=(i%2)*(cw+gap),yy=Math.floor(i/2)*(ch+gap);ctx.strokeRect(xx,yy,cw,ch);T(s,xx+cw/2,yy+14)})}
  else if(format==="carroll"){const cw=w/3,rh=h/3;ctx.strokeRect(0,0,w,h);for(let i=1;i<3;i++){L(i*cw,0,i*cw,h);L(0,i*rh,w,i*rh)}T("Multiple of 3",cw*1.5,rh*.6);T("Not a multiple of 3",cw*2.5,rh*.6);T("Even",cw*.5,rh*1.6);T("Not even",cw*.5,rh*2.6)}
  else if(format==="venn"){ctx.strokeRect(0,0,w,h);let r=Math.min(h*.36,w*.18),cy=h*.55,cx=w/2;for(const c of [cx-r*.65,cx+r*.65]){ctx.beginPath();ctx.arc(c,cy,r,0,2*Math.PI);ctx.stroke()}T("Even",cx-r,13);T("Multiple of 3",cx+r,13);T("Outside both",w-53,h-8)}
- else ctx.strokeRect(0,0,w,h);
+ else if(format==="drawing")ctx.strokeRect(0,0,w,h);else throw Error("Unknown response format: "+format);
  ctx.restore();
 }
