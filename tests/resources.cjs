@@ -1,24 +1,26 @@
 "use strict";
-// Run from the repository root: node tests/resources.cjs
+// Run from repository root: node tests/resources.cjs
 const fs=require("node:fs"),assert=require("node:assert/strict"),vm=require("node:vm");
-const read=p=>fs.readFileSync(p,"utf8");
-const ctx=vm.createContext({console});
+const read=p=>fs.readFileSync(p,"utf8"),ctx=vm.createContext({console,hubIcon:()=>"<svg></svg>"});
 for(const path of ["resources-data.js","resources-diagrams.js","resources.js"])vm.runInContext(read(path),ctx,{filename:path});
-const {RESOURCE_CATALOG,RESOURCE_TERMS,resourceMatches,resourceRenderPage,resourceFilename}=vm.runInContext("({RESOURCE_CATALOG,RESOURCE_TERMS,resourceMatches,resourceRenderPage,resourceFilename})",ctx);
-function mockDoc(mult=1){
- const ctx={font:"14px Arial",setTransform(){},fillRect(){},fillText(){},beginPath(){},moveTo(){},lineTo(){},stroke(){},save(){},restore(){},translate(){},arc(){},ellipse(){},closePath(){},strokeRect(){},measureText(s){const size=Number(this.font.match(/([0-9.]+)px/)[1]);let width=0;for(const ch of String(s))width+=/[ilI1.,'!:;| ]/.test(ch)?.29:/[MW@%]/.test(ch)?.85:/[A-Z0-9]/.test(ch)?.64:.53;return {width:width*size*mult*(this.font.startsWith("bold")?1.06:1)}}};
- return {createElement(){return {getContext(){return ctx}}}};
-}
-const ids=new Set(),termNames=new Set(RESOURCE_TERMS.map(x=>x[0]));let pages=0,questions=0,compact=0,marks=0;
+const {RESOURCE_CATALOG,RESOURCE_TERMS,RESOURCE_SUBJECTS,resourceTopic,resourceMatches,resourceCollections,resourceCard,resourceLibraryPage,resourceRenderPage,resourceRenderImages,resourceFilename}=vm.runInContext("({RESOURCE_CATALOG,RESOURCE_TERMS,RESOURCE_SUBJECTS,resourceTopic,resourceMatches,resourceCollections,resourceCard,resourceLibraryPage,resourceRenderPage,resourceRenderImages,resourceFilename})",ctx);
+function mockDoc(mult=1.13){const ctx={font:"14px Arial",setTransform(){},fillRect(){},fillText(){},beginPath(){},moveTo(){},lineTo(){},stroke(){},save(){},restore(){},translate(){},arc(){},ellipse(){},closePath(){},strokeRect(){},measureText(s){const size=Number(this.font.match(/([0-9.]+)px/)[1]);let width=0;for(const ch of String(s))width+=/[ilI1.,'!:;| ]/.test(ch)?.29:/[MW@%]/.test(ch)?.85:/[A-Z0-9]/.test(ch)?.64:.53;return{width:width*size*mult*(this.font.startsWith("bold")?1.06:1)}}};return{createElement(){return{getContext(){return ctx},toDataURL(){return "data:image/jpeg;base64,FAKE"}}}}}
+const ids=new Set(),termNames=new Set(RESOURCE_TERMS.map(x=>x[0]));let pages=0,questions=0,compact=0,marks=0,assessmentQuestions=0,collections=0;
+const html=resourceLibraryPage();for(const id of ["resourceCollectionGrid","resourceResults","resourceMore","resourceSearch","resourceFilter-topic","resourceAllTopics","resourceAllTerms","resourceReset","resourceBreadcrumb"])assert(html.includes('id="'+id+'"'),id);
+assert(!html.includes("undefined"));
 for(const r of RESOURCE_CATALOG){
  assert(!ids.has(r.id),r.id);ids.add(r.id);assert(termNames.has(r.halfTerm),r.id);
- assert(resourceMatches(r,{term:r.halfTerm}));assert(!resourceMatches(r,{term:"invalid term"}));
- assert.equal(r.pages.length,r.answers.length,r.id);
- assert(resourceFilename(r,"pupil").endsWith(".pdf"));
+ assert(resourceMatches(r,{term:r.halfTerm,subject:r.subject,topic:resourceTopic(r),type:r.type}));assert(!resourceMatches(r,{term:"invalid term"}));
+ assert.equal(r.pages.length,r.answers.length,r.id);assert(resourceFilename(r,"pupil").endsWith(".pdf"));assert(!resourceCard(r).includes("undefined"),r.id);
+ if(r.guideId)assert(RESOURCE_CATALOG.some(g=>g.id===r.guideId&&g.type==="Knowledge organiser"),r.id);
  if(r.marks){assert.equal(r.pages.reduce((n,p)=>n+p.items.reduce((s,q)=>s+q[2],0),0),r.marks);marks+=r.marks}
+ if(r.type==="Revision workbook"){assert.equal(r.pages[0].kind,"cover");assert.equal(r.pages[1].kind,"contents");for(const e of r.pages[1].entries)assert(e.page>=3&&e.page<=r.pages.length)}
  for(let i=0;i<r.pages.length;i++){
-  assert.equal(r.pages[i].items.length,r.answers[i].length,r.id);assert(!r.pages[i].objectives||r.pages[i].objectives.length===r.pages[i].items.length,r.id);questions+=r.pages[i].items.length;
-  for(const kind of ["pupil","answers"]){resourceRenderPage(r,kind,i,mockDoc(1.13),{audit:a=>{assert(a.bottom<=a.limit);if(a.density<1)compact++}});pages++}
+  const p=r.pages[i];assert.equal(p.items.length,r.answers[i].length,r.id);questions+=p.items.length;
+  if(r.marks){assert.equal(p.objectives.length,p.items.length,r.id);assessmentQuestions+=p.items.length}
+  for(const kind of ["pupil","answers"]){resourceRenderPage(r,kind,i,mockDoc(),{audit:a=>{assert(a.bottom<=a.limit);if(a.density<1)compact++}});pages++}
  }
 }
-console.log({packs:ids.size,pages,questions,marks,compact});
+for(const [term] of RESOURCE_TERMS)for(const subject of ["",...RESOURCE_SUBJECTS.map(x=>x[0])]){const groups=resourceCollections({term,subject});assert.equal(groups.reduce((n,g)=>n+g.records.length,0),RESOURCE_CATALOG.filter(r=>resourceMatches(r,{term,subject})).length);collections++}
+const book=RESOURCE_CATALOG.find(r=>r.id==="workbook-maths-t2b"),range=resourceRenderImages(book,"pupil",3,book.pages.length-3,{doc:mockDoc(),scale:1.5});assert.equal(range.pages.length,3);assert.equal(range.width,930);
+console.log({packs:ids.size,pages,questions,marks,assessmentQuestions,compact,collectionChecks:collections});
