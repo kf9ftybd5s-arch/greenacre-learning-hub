@@ -6,3 +6,19 @@
 .dailyReportActions{display:flex;flex-wrap:wrap;gap:6px}.dailyReportActions>*{margin:0}
 @media(max-width:500px){.dailyFinishCard{padding:12px;gap:10px}.dailyFinishCard>.hub3d{width:42px;height:42px}.dailyFinishButton{width:100%;text-align:center}.dailyReportActions>*{flex:1 1 100%}}
 @media print{.dailyFinishCard{display:none!important}}
+
+/* Visible, calm reminder; preserve the phone card grid and existing menu. */
+.dailyFinishCard{border:1px solid #b3cbbd;background:linear-gradient(120deg,#edf7ef,#fff);box-shadow:0 3px 10px #173b3110}
+.dailyFinishCard.dailyFinishReady{border:2px solid #c7a45b;background:linear-gradient(120deg,#fff4d9,#f7fff5)}
+.dailyFinishCard h2{color:#173b31}.dailyFinishCard p{color:#38584b}
+.dailyFinishButton{display:inline-flex;align-items:center;justify-content:center;gap:6px;line-height:1.3;white-space:normal;text-align:center;margin:0}
+.dailyFinishButton .hub3d{width:24px;height:24px;margin:0}
+.dailyFinishButton:hover{background:#1b513e}
+.dailyFinishButton:focus-visible{outline:3px solid #ab7c24;outline-offset:3px}
+.dailyFinishCard.panel{background:linear-gradient(120deg,#1e3945,#17283e);border-color:#597b91}
+.dailyFinishCard.panel.dailyFinishReady{border-color:#f2cf81;background:linear-gradient(120deg,#344637,#20394a)}
+.dailyFinishCard.panel h2{color:#f6fbff}.dailyFinishCard.panel p{color:#d6e6eb}
+.dailyFinishCard.panel .dailyFinishButton{background:#8de0bd;color:#173b31!important}
+.dailyFinishCard.panel .dailyFinishButton:hover{background:#b4f2d5}
+.dailyFinishResult{margin:16px auto;max-width:780px;text-align:left}
+@media(max-width:500px){.dailyFinishCard{margin:12px 0;padding:11px;gap:9px}.dailyFinishCard h2{font-size:1rem}.dailyFinishCard p{font-size:.84rem;line-height:1.4}.dailyFinishButton{font-size:.9rem;padding:8px 10px}.dailyFinishCard>.hub3d{width:40px;height:40px}}
