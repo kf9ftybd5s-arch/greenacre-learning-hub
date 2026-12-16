@@ -192,6 +192,7 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
      if(guide||read)panel(guide?"DISCOVER":theme.introLabel,p.intro,"tint");
      else{const rows=wrap(p.intro,13.5,false,W-2*M-15);ctx.fillStyle=accent;ctx.fillRect(M,y,3,rows.length*13.5*1.37*density+2);paragraph(p.intro,13.5,false,9,10)}
     }
+    if(p.coach&&!r.marks)panel("WORKED EXAMPLE / THINK ALOUD",p.coach,"plain");
     if(p.diagram){
      if(!r.marks&&p.kind!=="guide"&&!cards&&!board){paragraph(theme.modelLabel,9.5,true,2,0,accent)}
      y+=resourceDrawModel(ctx,p.diagram,M,y,W-2*M)+8*density
@@ -245,7 +246,7 @@ function resourceDownload(r,kind,open=false){
  catch(e){if(url)URL.revokeObjectURL(url);a.remove();throw e}
 }
 function resourcePreviewText(r,kind){
- return kind==="answers"?r.answers.map((p,i)=>'<section><h4>Page '+(i+1)+'</h4><ul>'+p.map(x=>'<li>'+resourceEsc(x)+'</li>').join("")+'</ul></section>').join(""):r.pages.map((p,i)=>'<section><h4>Page '+(i+1)+' · '+resourceEsc((p.sourceTitle?p.sourceTitle+' · ':'')+p.label)+'</h4><p style="white-space:pre-line">'+resourceEsc(p.intro)+'</p>'+((p.entries||[]).map(e=>'<p>'+resourceEsc(e.title)+' — page '+resourceEsc(e.page)+'</p>').join(''))+((p.blocks||[]).map(b=>'<h5>'+resourceEsc(b.label)+'</h5><p>'+resourceEsc(b.text)+'</p>').join(''))+'<ol>'+p.items.map(x=>'<li>'+resourceEsc(x[0])+(x[2]?" ["+x[2]+"]":"")+'</li>').join("")+'</ol></section>').join("");
+ return kind==="answers"?r.answers.map((p,i)=>'<section><h4>Page '+(i+1)+'</h4><ul>'+p.map(x=>'<li>'+resourceEsc(x)+'</li>').join("")+'</ul></section>').join(""):r.pages.map((p,i)=>'<section><h4>Page '+(i+1)+' · '+resourceEsc((p.sourceTitle?p.sourceTitle+' · ':'')+p.label)+'</h4><p style="white-space:pre-line">'+resourceEsc(p.intro)+'</p>'+(p.coach?'<h5>Worked example</h5><p>'+resourceEsc(p.coach)+'</p>':'')+((p.entries||[]).map(e=>'<p>'+resourceEsc(e.title)+' — page '+resourceEsc(e.page)+'</p>').join(''))+((p.blocks||[]).map(b=>'<h5>'+resourceEsc(b.label)+'</h5><p>'+resourceEsc(b.text)+'</p>').join(''))+'<ol>'+p.items.map(x=>'<li>'+resourceEsc(x[0])+(x[2]?" ["+x[2]+"]":"")+'</li>').join("")+'</ol></section>').join("");
 }
 
 function resourcePreviewBody(r,kind,start=0){

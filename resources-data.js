@@ -30,18 +30,23 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw a rectangle. Mark one pair of parallel sides with arrows.",
-            4
+            4,
+            0,
+            "drawing"
           ],
           [
             "Draw a square. Mark all of its right angles.",
-            4
+            4,
+            0,
+            "drawing"
           ],
           [
             "A shape has 6 straight sides. What is its name?",
             1
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "A quadrilateral has four sides. Trace each side and count each corner once; a right-angle marker looks like a tiny square."
       },
       {
         "label": "Blue · Apply independently",
@@ -83,7 +88,9 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw two different quadrilaterals. Describe one similarity and one difference.",
-            5
+            5,
+            0,
+            "drawing"
           ],
           [
             "A shape has 4 equal sides but no right angles. Could it be a square? Explain.",
@@ -127,7 +134,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1B",
     "collection": "2D shapes & sorting",
-    "guideId": "guide-t1b-shapes"
+    "guideId": "guide-t1b-shapes",
+    "premium": true
   },
   {
     "id": "english-inference",
@@ -161,7 +169,9 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "evidence-chain",
+        "coach": "Text: Ben hid his drawing. Inference: He may feel shy. Evidence: he hid it. Join your idea and clue using because."
       },
       {
         "label": "Blue · Apply independently",
@@ -237,7 +247,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1B",
     "collection": "Reading & inference",
-    "guideId": "guide-t1b-reading"
+    "guideId": "guide-t1b-reading",
+    "premium": true
   },
   {
     "id": "science-energy",
@@ -272,10 +283,13 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw a simple energy transfer diagram for a battery-powered fan.",
-            4
+            4,
+            0,
+            "drawing"
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "A wind-up toy transfers energy from its wound spring to movement and heating of the surroundings."
       },
       {
         "label": "Blue · Apply independently",
@@ -360,7 +374,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1B",
     "collection": "Energy",
-    "guideId": "guide-t1b-energy"
+    "guideId": "guide-t1b-energy",
+    "premium": true
   },
   {
     "id": "phonics-digraphs",
@@ -398,7 +413,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "diagram": "digraph"
+        "diagram": "digraph",
+        "coach": "Say sh as one sound in shell: sh-e-ll. Blend the sounds, read the word, then cover it and spell it."
       },
       {
         "label": "Apply and write",
@@ -444,7 +460,9 @@ const RESOURCE_CATALOG=[
     "parentTip": "Say pure sounds where possible; dictate the answer-list words without showing them.",
     "updated": "2026-12-16",
     "halfTerm": "Anytime & holidays",
-    "collection": "Digraphs"
+    "collection": "Digraphs",
+    "premium": true,
+    "guideId": "guide-digraphs"
   },
   {
     "id": "eal-school",
@@ -479,10 +497,13 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw and label three classroom objects.",
-            5
+            5,
+            0,
+            "drawing"
           ]
         ],
-        "diagram": "classroom"
+        "diagram": "classroom",
+        "coach": "Say: This is my bag. I carry my books in it. Use This is my ___ to name another object."
       },
       {
         "label": "Sentence practice",
@@ -528,7 +549,9 @@ const RESOURCE_CATALOG=[
     "parentTip": "Model one sentence, then encourage the child to say their own.",
     "updated": "2026-12-16",
     "halfTerm": "Anytime & holidays",
-    "collection": "School vocabulary"
+    "collection": "School vocabulary",
+    "premium": true,
+    "guideId": "guide-school-words"
   },
   {
     "id": "maths-place-value",
@@ -570,7 +593,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "3,508 = 3,000 + 500 + 8. The zero shows that there are no tens. Compare from the largest place first."
       },
       {
         "label": "Blue · Apply independently",
@@ -654,7 +678,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1A",
     "collection": "Place value",
-    "guideId": "guide-t1a-place"
+    "guideId": "guide-t1a-place",
+    "premium": true
   },
   {
     "id": "maths-add-subtract",
@@ -696,7 +721,9 @@ const RESOURCE_CATALOG=[
             "grid"
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "column-addition",
+        "coach": "Example: 258 + 167 = 425. Add ones, then tens, then hundreds; regroup 10 ones as a ten. Check: 425 − 167 = 258."
       },
       {
         "label": "Blue · Apply independently",
@@ -776,7 +803,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1B",
     "collection": "Addition & subtraction",
-    "guideId": "guide-t1b-calculation"
+    "guideId": "guide-t1b-calculation",
+    "premium": true
   },
   {
     "id": "maths-multiples",
@@ -814,7 +842,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "4 × 5 = 20. Both 4 and 5 divide 20 exactly, so they are factors. 20 is a multiple of both."
       },
       {
         "label": "Blue · Apply independently",
@@ -899,7 +928,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1B",
     "collection": "Multiplication & factors",
-    "guideId": "guide-t1b-factors"
+    "guideId": "guide-t1b-factors",
+    "premium": true
   },
   {
     "id": "maths-parity",
@@ -937,7 +967,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "9 + 6 = 15. The odd group leaves one unpaired object; adding an even group leaves that one unpaired."
       },
       {
         "label": "Blue · Apply independently",
@@ -1015,7 +1046,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1B",
     "collection": "Odd & even",
-    "guideId": "guide-t1b-parity"
+    "guideId": "guide-t1b-parity",
+    "premium": true
   },
   {
     "id": "maths-probability",
@@ -1050,10 +1082,13 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw a spinner with four equal sections, two red and two blue.",
-            4
+            4,
+            0,
+            "drawing"
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "A fair spinner with three equal sections, X, X and Y, is more likely to land on X. A likely result is not guaranteed."
       },
       {
         "label": "Blue · Apply independently",
@@ -1136,7 +1171,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1B",
     "collection": "Probability",
-    "guideId": "guide-t1b-probability"
+    "guideId": "guide-t1b-probability",
+    "premium": true
   },
   {
     "id": "maths-depth",
@@ -1166,7 +1202,9 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "diagram": "factor-pairs",
+        "coach": "Find factor pairs systematically: for 16, try 1, 2, 3 and 4 as smaller factors. Valid pairs: 1×16, 2×8, 4×4."
       },
       {
         "label": "Reason and prove",
@@ -1206,7 +1244,9 @@ const RESOURCE_CATALOG=[
     "parentTip": "Ask how the child knows all possibilities have been found.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
-    "collection": "Mixed reasoning"
+    "collection": "Mixed reasoning",
+    "premium": true,
+    "guideId": "guide-number-reasoning"
   },
   {
     "id": "english-spag",
@@ -1244,7 +1284,9 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "sentence-parts",
+        "coach": "Before lunch, the small cat was sleeping quietly. Notice the comma after the time phrase, adjective small and adverb quietly."
       },
       {
         "label": "Blue · Apply independently",
@@ -1330,7 +1372,9 @@ const RESOURCE_CATALOG=[
     "parentTip": "Encourage the child to reread sentences aloud.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
-    "collection": "Spelling, punctuation and grammar"
+    "collection": "Spelling, punctuation and grammar",
+    "premium": true,
+    "guideId": "guide-spag"
   },
   {
     "id": "english-diary",
@@ -1364,7 +1408,9 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "diary-timeline",
+        "coach": "Model: 12 May. I stepped onto the beach at dawn. Later, I heard a rustle and froze. That evening, I felt proud of myself."
       },
       {
         "label": "Blue · Apply independently",
@@ -1449,7 +1495,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1B",
     "collection": "Diary writing",
-    "guideId": "guide-t1b-diary"
+    "guideId": "guide-t1b-diary",
+    "premium": true
   },
   {
     "id": "english-persuasive",
@@ -1483,7 +1530,9 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "argument-chain",
+        "coach": "Opinion: Our library needs more seating. Reason: More children could read comfortably. Request: Please consider adding two benches."
       },
       {
         "label": "Blue · Apply independently",
@@ -1554,7 +1603,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1B",
     "collection": "Persuasive writing",
-    "guideId": "guide-t1b-persuasive"
+    "guideId": "guide-t1b-persuasive",
+    "premium": true
   },
   {
     "id": "english-reading-space",
@@ -1588,7 +1638,9 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "rover-model",
+        "coach": "A robot sent a photo to its team. Fact: it sent a photo. Inference: the team probably wanted to see what the robot had found."
       },
       {
         "label": "Blue · Apply independently",
@@ -1664,7 +1716,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1B",
     "collection": "Reading & inference",
-    "guideId": "guide-t1b-reading"
+    "guideId": "guide-t1b-reading",
+    "premium": true
   },
   {
     "id": "english-spelling",
@@ -1706,7 +1759,9 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "word-building",
+        "coach": "re- means again: rebuild. -ful means full of: joyful. When adding -ing to hope, drop the final e: hoping."
       },
       {
         "label": "Blue · Apply independently",
@@ -1788,7 +1843,9 @@ const RESOURCE_CATALOG=[
     "parentTip": "Say the word aloud and ask the child to check the spelling.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
-    "collection": "Spelling"
+    "collection": "Spelling",
+    "premium": true,
+    "guideId": "guide-spelling"
   },
   {
     "id": "science-skeletons",
@@ -1827,10 +1884,13 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw an arm and label the elbow joint.",
-            4
+            4,
+            0,
+            "drawing"
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "The knee is a joint. When muscles contract, they pull on bones and movement can occur at a joint."
       },
       {
         "label": "Blue · Apply independently",
@@ -1914,7 +1974,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1A",
     "collection": "Skeletons & movement",
-    "guideId": "guide-t1a-skeleton"
+    "guideId": "guide-t1a-skeleton",
+    "premium": true
   },
   {
     "id": "science-health",
@@ -1952,7 +2013,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "After playing outside, wash your hands with soap and water before eating. This helps remove microorganisms."
       },
       {
         "label": "Blue · Apply independently",
@@ -2032,7 +2094,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1A",
     "collection": "Health & disease",
-    "guideId": "guide-t1a-health"
+    "guideId": "guide-t1a-health",
+    "premium": true
   },
   {
     "id": "science-energy-investigation",
@@ -2066,7 +2129,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "Example test: change the height of a ramp, measure the distance travelled and keep the car and release method the same."
       },
       {
         "label": "Blue · Apply independently",
@@ -2145,7 +2209,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1B",
     "collection": "Energy",
-    "guideId": "guide-t1b-energy"
+    "guideId": "guide-t1b-energy",
+    "premium": true
   },
   {
     "id": "phonics-vowels",
@@ -2183,7 +2248,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "diagram": "vowels"
+        "diagram": "vowels",
+        "coach": "Blend r-ay → ray, s-ee → see, h-igh → high and l-ow → low. Each highlighted spelling represents one sound."
       },
       {
         "label": "Read and write",
@@ -2230,7 +2296,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Anytime & holidays",
     "collection": "Phonics sounds",
-    "guideId": "guide-phonics-vowels"
+    "guideId": "guide-phonics-vowels",
+    "premium": true
   },
   {
     "id": "phonics-blending",
@@ -2264,7 +2331,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "diagram": "blending"
+        "diagram": "blending",
+        "coach": "Blend s-t-e-p → step. The s and t each have their own sound. Say all the sounds in order without adding an extra vowel."
       },
       {
         "label": "Sentence writing",
@@ -2309,7 +2377,9 @@ const RESOURCE_CATALOG=[
     "parentTip": "Say each sound, blend, then reread the whole word.",
     "updated": "2026-12-16",
     "halfTerm": "Anytime & holidays",
-    "collection": "Blending and spelling"
+    "collection": "Blending and spelling",
+    "premium": true,
+    "guideId": "guide-blending"
   },
   {
     "id": "eal-space",
@@ -2340,10 +2410,13 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw and label the Earth, Sun and Moon.",
-            5
+            5,
+            0,
+            "drawing"
           ]
         ],
-        "diagram": "space"
+        "diagram": "space",
+        "coach": "Say: The Sun is a star. Earth is a planet. Start a sentence with The ___ is a ___."
       },
       {
         "label": "Simple sentences",
@@ -2388,7 +2461,9 @@ const RESOURCE_CATALOG=[
     "parentTip": "Point to the pictures and encourage speaking before writing.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1B",
-    "collection": "Earth and beyond"
+    "collection": "Earth and beyond",
+    "premium": true,
+    "guideId": "guide-space-words"
   },
   {
     "id": "eal-nature",
@@ -2426,7 +2501,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "diagram": "waterfall"
+        "diagram": "waterfall",
+        "coach": "Model: The river is wide and quiet. The two adjectives help the reader imagine the place."
       },
       {
         "label": "Connected writing",
@@ -2467,7 +2543,9 @@ const RESOURCE_CATALOG=[
     "parentTip": "Ask the child to add an adjective or reason, without rewriting their work.",
     "updated": "2026-12-16",
     "halfTerm": "Anytime & holidays",
-    "collection": "Natural world"
+    "collection": "Natural world",
+    "premium": true,
+    "guideId": "guide-natural-words"
   },
   {
     "id": "assessment-maths-t1",
@@ -3180,6 +3258,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "diagram": "column-addition",
         "sourceTitle": "Calculation and inverse guide",
         "sourceLabel": "Discover · key ideas"
       },
@@ -3377,7 +3456,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "3,508 = 3,000 + 500 + 8. The zero shows that there are no tens. Compare from the largest place first."
       },
       {
         "label": "Place value · Blue · Apply independently",
@@ -3428,7 +3508,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I explain my method without help?"
       },
       {
         "label": "Addition and subtraction · Green · Build confidence",
@@ -3459,7 +3540,9 @@ const RESOURCE_CATALOG=[
             "grid"
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "column-addition",
+        "coach": "Example: 258 + 167 = 425. Add ones, then tens, then hundreds; regroup 10 ones as a ten. Check: 425 − 167 = 258."
       },
       {
         "label": "Addition and subtraction · Blue · Apply independently",
@@ -3509,7 +3592,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I explain my method without help?"
       },
       {
         "label": "Multiplication and factors · Green · Build confidence",
@@ -3536,7 +3620,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "4 × 5 = 20. Both 4 and 5 divide 20 exactly, so they are factors. 20 is a multiple of both."
       },
       {
         "label": "Multiplication and factors · Blue · Apply independently",
@@ -3589,7 +3674,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I explain my method without help?"
       },
       {
         "label": "Odd and even numbers · Green · Build confidence",
@@ -3616,7 +3702,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "9 + 6 = 15. The odd group leaves one unpaired object; adding an even group leaves that one unpaired."
       },
       {
         "label": "Odd and even numbers · Blue · Apply independently",
@@ -3663,7 +3750,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I explain my method without help?"
       },
       {
         "label": "Probability · Green · Build confidence",
@@ -3687,10 +3775,13 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw a spinner with four equal sections, two red and two blue.",
-            4
+            4,
+            0,
+            "drawing"
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "A fair spinner with three equal sections, X, X and Y, is more likely to land on X. A likely result is not guaranteed."
       },
       {
         "label": "Probability · Blue · Apply independently",
@@ -3741,7 +3832,8 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I explain my method without help?"
       },
       {
         "label": "Geometry · Green · Build confidence",
@@ -3761,18 +3853,23 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw a rectangle. Mark one pair of parallel sides with arrows.",
-            4
+            4,
+            0,
+            "drawing"
           ],
           [
             "Draw a square. Mark all of its right angles.",
-            4
+            4,
+            0,
+            "drawing"
           ],
           [
             "A shape has 6 straight sides. What is its name?",
             1
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "A quadrilateral has four sides. Trace each side and count each corner once; a right-angle marker looks like a tiny square."
       },
       {
         "label": "Geometry · Blue · Apply independently",
@@ -3814,7 +3911,9 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw two different quadrilaterals. Describe one similarity and one difference.",
-            5
+            5,
+            0,
+            "drawing"
           ],
           [
             "A shape has 4 equal sides but no right angles. Could it be a square? Explain.",
@@ -3825,7 +3924,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I explain my method without help?"
       },
       {
         "label": "Sorting and geometry · Green · Build confidence",
@@ -3849,7 +3949,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "shapes",
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "For rules 'even' and 'greater than 10', the number 12 belongs in the overlap. The number 7 belongs outside both."
       },
       {
         "label": "Sorting and geometry · Blue · Apply independently",
@@ -3887,7 +3988,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I explain my method without help?"
       },
       {
         "label": "Mixed mini-check",
@@ -4263,6 +4365,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "diagram": "sentence-parts",
         "sourceTitle": "Reading and sentence toolkit",
         "sourceLabel": "Discover · key ideas"
       },
@@ -4297,6 +4400,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "diagram": "evidence-chain",
         "sourceTitle": "Reading between the lines guide",
         "sourceLabel": "Discover · key ideas"
       },
@@ -4331,6 +4435,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "diagram": "diary-timeline",
         "sourceTitle": "Explorer's diary guide",
         "sourceLabel": "Discover · key ideas"
       },
@@ -4365,6 +4470,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "diagram": "argument-chain",
         "sourceTitle": "Persuasive letter guide",
         "sourceLabel": "Discover · key ideas"
       },
@@ -4411,7 +4517,9 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "evidence-chain",
+        "coach": "Text: Ben hid his drawing. Inference: He may feel shy. Evidence: he hid it. Join your idea and clue using because."
       },
       {
         "label": "Reading comprehension · Blue · Apply independently",
@@ -4457,7 +4565,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I check my evidence, spelling and punctuation?"
       },
       {
         "label": "Spelling, punctuation and grammar · Green · Build confidence",
@@ -4484,7 +4593,9 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "sentence-parts",
+        "coach": "Before lunch, the small cat was sleeping quietly. Notice the comma after the time phrase, adjective small and adverb quietly."
       },
       {
         "label": "Spelling, punctuation and grammar · Blue · Apply independently",
@@ -4538,7 +4649,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I check my evidence, spelling and punctuation?"
       },
       {
         "label": "Diary writing · Green · Plan your diary",
@@ -4561,7 +4673,9 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "diary-timeline",
+        "coach": "Model: 12 May. I stepped onto the beach at dawn. Later, I heard a rustle and froze. That evening, I felt proud of myself."
       },
       {
         "label": "Diary writing · Blue · Apply independently",
@@ -4614,7 +4728,8 @@ const RESOURCE_CATALOG=[
             6
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I check my evidence, spelling and punctuation?"
       },
       {
         "label": "Persuasive writing · Green · Plan and persuade",
@@ -4637,7 +4752,9 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "argument-chain",
+        "coach": "Opinion: Our library needs more seating. Reason: More children could read comfortably. Request: Please consider adding two benches."
       },
       {
         "label": "Persuasive writing · Blue · Apply independently",
@@ -4679,7 +4796,8 @@ const RESOURCE_CATALOG=[
             5
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I check my evidence, spelling and punctuation?"
       },
       {
         "label": "Reading comprehension · Green · Read and retrieve",
@@ -4702,7 +4820,9 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "rover-model",
+        "coach": "A robot sent a photo to its team. Fact: it sent a photo. Inference: the team probably wanted to see what the robot had found."
       },
       {
         "label": "Reading comprehension · Blue · Apply independently",
@@ -4779,7 +4899,9 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "diagram": "word-building",
+        "coach": "re- means again: rebuild. -ful means full of: joyful. When adding -ing to hope, drop the final e: hoping."
       },
       {
         "label": "Spelling · Blue · Apply independently",
@@ -4829,7 +4951,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I check my evidence, spelling and punctuation?"
       },
       {
         "label": "Mixed mini-check",
@@ -5277,10 +5400,13 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw an arm and label the elbow joint.",
-            4
+            4,
+            0,
+            "drawing"
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "The knee is a joint. When muscles contract, they pull on bones and movement can occur at a joint."
       },
       {
         "label": "Living things and skeletons · Blue · Apply independently",
@@ -5331,7 +5457,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I use evidence and scientific words?"
       },
       {
         "label": "Medicines and infectious disease · Green · Build confidence",
@@ -5358,7 +5485,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "After playing outside, wash your hands with soap and water before eating. This helps remove microorganisms."
       },
       {
         "label": "Medicines and infectious disease · Blue · Apply independently",
@@ -5407,7 +5535,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I use evidence and scientific words?"
       },
       {
         "label": "Energy · Green · Build confidence",
@@ -5431,10 +5560,13 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw a simple energy transfer diagram for a battery-powered fan.",
-            4
+            4,
+            0,
+            "drawing"
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "A wind-up toy transfers energy from its wound spring to movement and heating of the surroundings."
       },
       {
         "label": "Energy · Blue · Apply independently",
@@ -5487,7 +5619,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I use evidence and scientific words?"
       },
       {
         "label": "Energy · Green · Plan a fair test",
@@ -5510,7 +5643,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "Example test: change the height of a ramp, measure the distance travelled and keep the car and release method the same."
       },
       {
         "label": "Energy · Blue · Apply independently",
@@ -5559,7 +5693,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "reflect": "Can I use evidence and scientific words?"
       },
       {
         "label": "Mixed mini-check",
@@ -5796,7 +5931,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "shapes",
-        "pathway": "Green"
+        "pathway": "Green",
+        "coach": "For rules 'even' and 'greater than 10', the number 12 belongs in the overlap. The number 7 belongs outside both."
       },
       {
         "label": "Blue · Apply independently",
@@ -5861,7 +5997,8 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1B",
     "collection": "2D shapes & sorting",
-    "guideId": "guide-t1b-shapes"
+    "guideId": "guide-t1b-shapes",
+    "premium": true
   },
   {
     "id": "holiday-revision-mini",
@@ -5986,7 +6123,8 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "coach": "Imagine extending the two edges of a ruler. They never meet in a plane. Lines that meet at 90° are perpendicular."
       },
       {
         "label": "Blue · Apply independently",
@@ -6053,7 +6191,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Maths readiness",
-    "guideId": "guide-t2a-maths"
+    "guideId": "guide-t2a-maths",
+    "premium": true
   },
   {
     "id": "maths-t2a-fractions",
@@ -6096,7 +6235,8 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "coach": "Three equal parts make a whole. One selected part is 1/3; two selected parts are 2/3."
       },
       {
         "label": "Blue · Apply independently",
@@ -6165,7 +6305,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Maths readiness",
-    "guideId": "guide-t2a-maths"
+    "guideId": "guide-t2a-maths",
+    "premium": true
   },
   {
     "id": "maths-t2b-time",
@@ -6206,7 +6347,8 @@ const RESOURCE_CATALOG=[
             "How many minutes are in one hour?",
             1
           ]
-        ]
+        ],
+        "coach": "From 8:45 to 9:00 is 15 minutes; from 9:00 to 9:10 is 10 minutes. Total duration: 25 minutes."
       },
       {
         "label": "Blue · Apply independently",
@@ -6266,7 +6408,9 @@ const RESOURCE_CATALOG=[
         "3. 100 minutes, or 1 hour 40 minutes."
       ]
     ],
-    "collection": "Time"
+    "collection": "Time",
+    "premium": true,
+    "guideId": "guide-time"
   },
   {
     "id": "maths-t2b-symmetry",
@@ -6305,7 +6449,8 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "coach": "A mirror line matches every point on one side with a point the same distance away on the other side. The shape must fit exactly."
       },
       {
         "label": "Blue · Apply independently",
@@ -6373,7 +6518,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "2D shapes",
-    "guideId": "guide-t2b-shapes"
+    "guideId": "guide-t2b-shapes",
+    "premium": true
   },
   {
     "id": "maths-t1a-number-detectives",
@@ -6414,7 +6560,8 @@ const RESOURCE_CATALOG=[
             "Write the number with 3 thousands, 0 hundreds, 8 tens and 2 ones.",
             2
           ]
-        ]
+        ],
+        "coach": "Compare 5,318 and 5,381. Thousands and hundreds match, so compare the tens: 1 ten is less than 8 tens."
       },
       {
         "label": "Blue · Apply independently",
@@ -6480,7 +6627,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Place value",
-    "guideId": "guide-t1a-place"
+    "guideId": "guide-t1a-place",
+    "premium": true
   },
   {
     "id": "english-t1a-story-clues",
@@ -6521,7 +6669,8 @@ const RESOURCE_CATALOG=[
             "Why did Pip fetch a towel?",
             2
           ]
-        ]
+        ],
+        "coach": "Text: A child ran to get a blanket for a cold kitten. Inference: the child is caring. The blanket is your evidence."
       },
       {
         "label": "Blue · Apply independently",
@@ -6582,7 +6731,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Reading & sentence skills",
-    "guideId": "guide-t1a-reading"
+    "guideId": "guide-t1a-reading",
+    "premium": true
   },
   {
     "id": "english-t1a-sentence-builder",
@@ -6622,7 +6772,9 @@ const RESOURCE_CATALOG=[
             "Write a question about school.",
             2
           ]
-        ]
+        ],
+        "diagram": "sentence-parts",
+        "coach": "Build a sentence: The children + played + in the park. Use a capital letter and a full stop."
       },
       {
         "label": "Blue · Apply independently",
@@ -6683,7 +6835,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Reading & sentence skills",
-    "guideId": "guide-t1a-reading"
+    "guideId": "guide-t1a-reading",
+    "premium": true
   },
   {
     "id": "science-t1a-skeleton-types",
@@ -6724,7 +6877,8 @@ const RESOURCE_CATALOG=[
             "Name one job of a human skeleton.",
             2
           ]
-        ]
+        ],
+        "coach": "A bird has an internal skeleton and a backbone. An insect has no backbone and has a hard outer covering."
       },
       {
         "label": "Blue · Apply independently",
@@ -6785,7 +6939,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Skeletons & movement",
-    "guideId": "guide-t1a-skeleton"
+    "guideId": "guide-t1a-skeleton",
+    "premium": true
   },
   {
     "id": "english-t1b-natural-wonders",
@@ -6826,7 +6981,8 @@ const RESOURCE_CATALOG=[
             "Find one clue that her brother was fascinated.",
             2
           ]
-        ]
+        ],
+        "coach": "Model sensory detail: Silver mist drifted over the lake. The adjective silver and verb drifted create a picture."
       },
       {
         "label": "Blue · Apply independently",
@@ -6887,7 +7043,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Reading & inference",
-    "guideId": "guide-t1b-reading"
+    "guideId": "guide-t1b-reading",
+    "premium": true
   },
   {
     "id": "science-t1b-energy-devices",
@@ -6928,7 +7085,8 @@ const RESOURCE_CATALOG=[
             "Name another output a torch may produce.",
             2
           ]
-        ]
+        ],
+        "coach": "A moving bicycle transfers energy by movement; friction at its brakes transfers energy by heating."
       },
       {
         "label": "Blue · Apply independently",
@@ -6991,7 +7149,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Energy",
-    "guideId": "guide-t1b-energy"
+    "guideId": "guide-t1b-energy",
+    "premium": true
   },
   {
     "id": "maths-t2a-multiplication-refresh",
@@ -7032,7 +7191,8 @@ const RESOURCE_CATALOG=[
             "Calculate 7 × 8.",
             1
           ]
-        ]
+        ],
+        "coach": "5 × 7 = 35. Divide the product by one factor to find the other: 35 ÷ 5 = 7."
       },
       {
         "label": "Blue · Apply independently",
@@ -7098,7 +7258,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Maths readiness",
-    "guideId": "guide-t2a-maths"
+    "guideId": "guide-t2a-maths",
+    "premium": true
   },
   {
     "id": "english-t2a-language-bridge",
@@ -7138,7 +7299,9 @@ const RESOURCE_CATALOG=[
             "Add two adjectives to: a path.",
             2
           ]
-        ]
+        ],
+        "diagram": "tense-change",
+        "coach": "Present: I take a map. Past: I took a map. Direct speech: 'Come here,' said Mum. Check the punctuation."
       },
       {
         "label": "Blue · Apply independently",
@@ -7204,7 +7367,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Reading & writing readiness",
-    "guideId": "guide-t2a-english"
+    "guideId": "guide-t2a-english",
+    "premium": true
   },
   {
     "id": "science-t2a-observations",
@@ -7238,14 +7402,15 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Which is an observation: The stone is grey OR The stone is old?",
+            "Which is a direct visual observation: The stone is grey OR The stone is old?",
             2
           ],
           [
             "Name a tool for measuring temperature.",
             1
           ]
-        ]
+        ],
+        "coach": "Observation: The leaf is green. Prediction: It may wilt tomorrow. An observation describes what you notice now."
       },
       {
         "label": "Blue · Apply independently",
@@ -7306,7 +7471,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Working scientifically",
-    "guideId": "guide-t2a-science"
+    "guideId": "guide-t2a-science",
+    "premium": true
   },
   {
     "id": "maths-t2b-tessellation",
@@ -7384,7 +7550,8 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "coach": "A repeating pattern must meet edge-to-edge. Check around a corner: angles must total 360° for a flat, gap-free tiling."
       },
       {
         "label": "Blue · Apply independently",
@@ -7490,7 +7657,8 @@ const RESOURCE_CATALOG=[
             "Which is greater, 1/4 or 3/4?",
             1
           ]
-        ]
+        ],
+        "coach": "On a line from 0 to 1 divided into five equal intervals, the second tick after 0 is 2/5. Move right to find larger fractions."
       },
       {
         "label": "Blue · Apply independently",
@@ -7558,7 +7726,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Fractions",
-    "guideId": "guide-t2b-fractions"
+    "guideId": "guide-t2b-fractions",
+    "premium": true
   },
   {
     "id": "maths-t2b-fraction-amounts",
@@ -7599,7 +7768,8 @@ const RESOURCE_CATALOG=[
             "Find 1/4 of 20.",
             2
           ]
-        ]
+        ],
+        "coach": "Find 2/5 of 15: 15 ÷ 5 = 3, then 3 × 2 = 6. Divide into equal groups first, then select the required groups."
       },
       {
         "label": "Blue · Apply independently",
@@ -7665,7 +7835,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Fractions",
-    "guideId": "guide-t2b-fractions"
+    "guideId": "guide-t2b-fractions",
+    "premium": true
   },
   {
     "id": "maths-t2b-angle-lab",
@@ -7743,7 +7914,8 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "coach": "An angle of 60° is acute; 110° is obtuse. Compare the opening with a right angle, not the length of the rays."
       },
       {
         "label": "Blue · Apply independently",
@@ -7859,7 +8031,8 @@ const RESOURCE_CATALOG=[
             "How many degrees is a half-turn?",
             1
           ]
-        ]
+        ],
+        "coach": "Face south and turn 90° anticlockwise: you face east. Draw a compass arrow to track each turn separately."
       },
       {
         "label": "Blue · Apply independently",
@@ -7928,7 +8101,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Angles",
-    "guideId": "guide-t2b-angles"
+    "guideId": "guide-t2b-angles",
+    "premium": true
   },
   {
     "id": "english-t2b-adventure-reading",
@@ -7969,7 +8143,8 @@ const RESOURCE_CATALOG=[
             "Which word suggests the note was difficult to read?",
             1
           ]
-        ]
+        ],
+        "coach": "Text: The door creaked and Jo froze. Inference: Jo may be frightened because she stopped moving when she heard the noise."
       },
       {
         "label": "Blue · Apply independently",
@@ -8030,7 +8205,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Adventures",
-    "guideId": "guide-t2b-adventure"
+    "guideId": "guide-t2b-adventure",
+    "premium": true
   },
   {
     "id": "english-t2b-adventure-writer",
@@ -8102,7 +8278,8 @@ const RESOURCE_CATALOG=[
             "Write a problem your hero can solve safely.",
             3
           ]
-        ]
+        ],
+        "coach": "Opening: a rainy campsite. Problem: a lost torch. Climax: the group follows a familiar path with an adult. Ending: the torch is found."
       },
       {
         "label": "Blue · Apply independently",
@@ -8233,7 +8410,8 @@ const RESOURCE_CATALOG=[
             "Give directions from the station to the park through the library.",
             2
           ]
-        ]
+        ],
+        "coach": "Use action verbs and order: Leave the gate, turn left at the tree, then follow the path. Name each landmark clearly."
       },
       {
         "label": "Blue · Apply independently",
@@ -8340,7 +8518,8 @@ const RESOURCE_CATALOG=[
             "Who climbed the steps with Robin?",
             1
           ]
-        ]
+        ],
+        "coach": "Dear Sam, We explored a forest yesterday. The tall trees sheltered us from the rain. I loved the birdsong! From Jo."
       },
       {
         "label": "Blue · Apply independently",
@@ -8396,7 +8575,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Going places",
-    "guideId": "guide-t2b-travel"
+    "guideId": "guide-t2b-travel",
+    "premium": true
   },
   {
     "id": "science-t2b-particles",
@@ -8472,7 +8652,8 @@ const RESOURCE_CATALOG=[
             "In which state are particles usually far apart?",
             1
           ]
-        ]
+        ],
+        "coach": "A balloon changes shape when squeezed because the gas inside can be compressed. Its particles themselves do not shrink."
       },
       {
         "label": "Blue · Apply independently",
@@ -8581,7 +8762,8 @@ const RESOURCE_CATALOG=[
             "Give another example of a solid.",
             1
           ]
-        ]
+        ],
+        "coach": "A stone keeps its shape when moved to a new container. Oil flows and takes the shape of the container."
       },
       {
         "label": "Blue · Apply independently",
@@ -8642,7 +8824,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Materials",
-    "guideId": "guide-t2b-materials"
+    "guideId": "guide-t2b-materials",
+    "premium": true
   },
   {
     "id": "science-t2b-melting",
@@ -8683,7 +8866,8 @@ const RESOURCE_CATALOG=[
             "Does melting make a new substance?",
             2
           ]
-        ]
+        ],
+        "coach": "If chocolate melts, it changes from solid to liquid without forming a new substance. Cooling can make it solid again."
       },
       {
         "label": "Blue · Apply independently",
@@ -8756,7 +8940,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Materials",
-    "guideId": "guide-t2b-materials"
+    "guideId": "guide-t2b-materials",
+    "premium": true
   },
   {
     "id": "english-t2a-reading-ready",
@@ -8797,7 +8982,8 @@ const RESOURCE_CATALOG=[
             "What did the note say?",
             2
           ]
-        ]
+        ],
+        "coach": "A prediction uses a clue. Text: A trail of muddy prints crossed the floor. Prediction: Someone may have come inside from the rain."
       },
       {
         "label": "Blue · Apply independently",
@@ -8858,7 +9044,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Reading & writing readiness",
-    "guideId": "guide-t2a-english"
+    "guideId": "guide-t2a-english",
+    "premium": true
   },
   {
     "id": "science-t2a-fair-testing",
@@ -8894,7 +9081,8 @@ const RESOURCE_CATALOG=[
             "What could you measure?",
             2
           ]
-        ]
+        ],
+        "coach": "To compare paper towel absorbency, use pieces of equal size and the same amount of water. Change only the towel type."
       },
       {
         "label": "Blue · Apply independently",
@@ -8955,7 +9143,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Working scientifically",
-    "guideId": "guide-t2a-science"
+    "guideId": "guide-t2a-science",
+    "premium": true
   },
   {
     "id": "maths-t2b-equivalent",
@@ -9033,7 +9222,8 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "coach": "2/7 = 4/14 because both numerator and denominator are multiplied by 2. The same fraction of the whole is selected."
       },
       {
         "label": "Blue · Apply independently",
@@ -9141,7 +9331,8 @@ const RESOURCE_CATALOG=[
             "Measure angle C.",
             2
           ]
-        ]
+        ],
+        "coach": "To draw 50°, draw a ray, centre the protractor on its endpoint, read from the correct zero, mark 50° and draw the second ray."
       },
       {
         "label": "Blue · Apply independently",
@@ -9202,7 +9393,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Angles",
-    "guideId": "guide-t2b-angles"
+    "guideId": "guide-t2b-angles",
+    "premium": true
   },
   {
     "id": "phonics-t2a-vowel-review",
@@ -9243,7 +9435,8 @@ const RESOURCE_CATALOG=[
             "Write a word with ow as in snow.",
             2
           ]
-        ]
+        ],
+        "coach": "Say and blend: tr-ay, b-ee, s-igh, bl-ow. The ow spelling here represents the sound in snow."
       },
       {
         "label": "Blue · Apply independently",
@@ -9304,7 +9497,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Vowel sounds",
-    "guideId": "guide-phonics-vowels"
+    "guideId": "guide-phonics-vowels",
+    "premium": true
   },
   {
     "id": "eal-t2b-travel-words",
@@ -9345,7 +9539,8 @@ const RESOURCE_CATALOG=[
             "Complete: I go to the ______ to learn.",
             1
           ]
-        ]
+        ],
+        "coach": "Say: I travelled to the market by bus. I saw fruit stalls. Use travelled to, by and saw to describe a different trip."
       },
       {
         "label": "Blue · Apply independently",
@@ -9413,7 +9608,8 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "collection": "Travel vocabulary",
-    "guideId": "guide-eal-travel"
+    "guideId": "guide-eal-travel",
+    "premium": true
   },
   {
     "id": "assessment-maths-t1a",
@@ -10967,6 +11163,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
+        "coach": "3,508 = 3,000 + 500 + 8. The zero shows that there are no tens. Compare from the largest place first.",
         "sourceTitle": "Place value to 10,000",
         "sourceLabel": "Green · Build confidence"
       },
@@ -11049,6 +11246,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "coach": "Compare 5,318 and 5,381. Thousands and hundreds match, so compare the tens: 1 ten is less than 8 tens.",
         "sourceTitle": "Number detectives",
         "sourceLabel": "Green · Build confidence"
       },
@@ -11262,6 +11460,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "diagram": "sentence-parts",
         "sourceTitle": "Reading and sentence toolkit",
         "sourceLabel": "Discover · key ideas"
       },
@@ -11288,6 +11487,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "coach": "Text: A child ran to get a blanket for a cold kitten. Inference: the child is caring. The blanket is your evidence.",
         "sourceTitle": "The unexpected visitor",
         "sourceLabel": "Green · Build confidence"
       },
@@ -11356,6 +11556,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "diagram": "sentence-parts",
+        "coach": "Build a sentence: The children + played + in the park. Use a capital letter and a full stop.",
         "sourceTitle": "Sentence workshop",
         "sourceLabel": "Green · Build confidence"
       },
@@ -11588,10 +11790,13 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw an arm and label the elbow joint.",
-            4
+            4,
+            0,
+            "drawing"
           ]
         ],
         "pathway": "Green",
+        "coach": "The knee is a joint. When muscles contract, they pull on bones and movement can occur at a joint.",
         "sourceTitle": "Bones, muscles and movement",
         "sourceLabel": "Green · Build confidence"
       },
@@ -11674,6 +11879,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "coach": "A bird has an internal skeleton and a backbone. An insect has no backbone and has a hard outer covering.",
         "sourceTitle": "Animal skeleton explorers",
         "sourceLabel": "Green · Build confidence"
       },
@@ -11781,6 +11987,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
+        "coach": "After playing outside, wash your hands with soap and water before eating. This helps remove microorganisms.",
         "sourceTitle": "Keeping healthy",
         "sourceLabel": "Green · Build confidence"
       },
@@ -12042,6 +12249,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "diagram": "column-addition",
         "sourceTitle": "Calculation and inverse guide",
         "sourceLabel": "Discover · key ideas"
       },
@@ -12075,6 +12283,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
+        "diagram": "column-addition",
+        "coach": "Example: 258 + 167 = 425. Add ones, then tens, then hundreds; regroup 10 ones as a ten. Check: 425 − 167 = 258.",
         "sourceTitle": "Add, subtract and check",
         "sourceLabel": "Green · Build confidence"
       },
@@ -12194,6 +12404,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
+        "coach": "4 × 5 = 20. Both 4 and 5 divide 20 exactly, so they are factors. 20 is a multiple of both.",
         "sourceTitle": "Multiples, factors and multiplication",
         "sourceLabel": "Green · Build confidence"
       },
@@ -12316,6 +12527,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
+        "coach": "9 + 6 = 15. The odd group leaves one unpaired object; adding an even group leaves that one unpaired.",
         "sourceTitle": "Odd and even patterns",
         "sourceLabel": "Green · Build confidence"
       },
@@ -12428,10 +12640,13 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw a spinner with four equal sections, two red and two blue.",
-            4
+            4,
+            0,
+            "drawing"
           ]
         ],
         "pathway": "Green",
+        "coach": "A fair spinner with three equal sections, X, X and Y, is more likely to land on X. A likely result is not guaranteed.",
         "sourceTitle": "Chance and fair games",
         "sourceLabel": "Green · Build confidence"
       },
@@ -12544,11 +12759,15 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw a rectangle. Mark one pair of parallel sides with arrows.",
-            4
+            4,
+            0,
+            "drawing"
           ],
           [
             "Draw a square. Mark all of its right angles.",
-            4
+            4,
+            0,
+            "drawing"
           ],
           [
             "A shape has 6 straight sides. What is its name?",
@@ -12556,6 +12775,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
+        "coach": "A quadrilateral has four sides. Trace each side and count each corner once; a right-angle marker looks like a tiny square.",
         "sourceTitle": "2D shapes and properties",
         "sourceLabel": "Green · Build confidence"
       },
@@ -12601,7 +12821,9 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw two different quadrilaterals. Describe one similarity and one difference.",
-            5
+            5,
+            0,
+            "drawing"
           ],
           [
             "A shape has 4 equal sides but no right angles. Could it be a square? Explain.",
@@ -12640,6 +12862,7 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "shapes",
         "pathway": "Green",
+        "coach": "For rules 'even' and 'greater than 10', the number 12 belongs in the overlap. The number 7 belongs outside both.",
         "sourceTitle": "Sort shapes with Carroll and Venn diagrams",
         "sourceLabel": "Green · Build confidence"
       },
@@ -12954,6 +13177,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "diagram": "evidence-chain",
         "sourceTitle": "Reading between the lines guide",
         "sourceLabel": "Discover · key ideas"
       },
@@ -12979,6 +13203,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
+        "diagram": "evidence-chain",
+        "coach": "Text: Ben hid his drawing. Inference: He may feel shy. Evidence: he hid it. Join your idea and clue using because.",
         "sourceTitle": "Read between the lines",
         "sourceLabel": "Green · Build confidence"
       },
@@ -13055,6 +13281,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
+        "diagram": "rover-model",
+        "coach": "A robot sent a photo to its team. Fact: it sent a photo. Inference: the team probably wanted to see what the robot had found.",
         "sourceTitle": "A rover on Mars",
         "sourceLabel": "Green · Read and retrieve"
       },
@@ -13132,6 +13360,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "coach": "Model sensory detail: Silver mist drifted over the lake. The adjective silver and verb drifted create a picture.",
         "sourceTitle": "A rainbow after the storm",
         "sourceLabel": "Green · Build confidence"
       },
@@ -13209,6 +13438,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "diagram": "diary-timeline",
         "sourceTitle": "Explorer's diary guide",
         "sourceLabel": "Discover · key ideas"
       },
@@ -13234,6 +13464,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
+        "diagram": "diary-timeline",
+        "coach": "Model: 12 May. I stepped onto the beach at dawn. Later, I heard a rustle and froze. That evening, I felt proud of myself.",
         "sourceTitle": "Write an explorer's diary",
         "sourceLabel": "Green · Plan your diary"
       },
@@ -13328,6 +13560,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "diagram": "argument-chain",
         "sourceTitle": "Persuasive letter guide",
         "sourceLabel": "Discover · key ideas"
       },
@@ -13353,6 +13586,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
+        "diagram": "argument-chain",
+        "coach": "Opinion: Our library needs more seating. Reason: More children could read comfortably. Request: Please consider adding two benches.",
         "sourceTitle": "Write a letter to improve your school",
         "sourceLabel": "Green · Plan and persuade"
       },
@@ -13649,10 +13884,13 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Draw a simple energy transfer diagram for a battery-powered fan.",
-            4
+            4,
+            0,
+            "drawing"
           ]
         ],
         "pathway": "Green",
+        "coach": "A wind-up toy transfers energy from its wound spring to movement and heating of the surroundings.",
         "sourceTitle": "Energy in everyday life",
         "sourceLabel": "Green · Build confidence"
       },
@@ -13736,6 +13974,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
+        "coach": "Example test: change the height of a ramp, measure the distance travelled and keep the car and release method the same.",
         "sourceTitle": "Investigate a moving toy car",
         "sourceLabel": "Green · Plan a fair test"
       },
@@ -13816,6 +14055,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "coach": "A moving bicycle transfers energy by movement; friction at its brakes transfers energy by heating.",
         "sourceTitle": "Energy detectives",
         "sourceLabel": "Green · Build confidence"
       },
@@ -14075,6 +14315,7 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
+        "coach": "Imagine extending the two edges of a ruler. They never meet in a plane. Lines that meet at 90° are perpendicular.",
         "sourceTitle": "Shape detectives",
         "sourceLabel": "Green · Build confidence"
       },
@@ -14152,6 +14393,7 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
+        "coach": "Three equal parts make a whole. One selected part is 1/3; two selected parts are 2/3.",
         "sourceTitle": "Fraction explorers",
         "sourceLabel": "Green · Build confidence"
       },
@@ -14228,6 +14470,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "coach": "5 × 7 = 35. Divide the product by one factor to find the other: 35 ÷ 5 = 7.",
         "sourceTitle": "Multiplication mission",
         "sourceLabel": "Green · Build confidence"
       },
@@ -14482,6 +14725,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "diagram": "tense-change",
+        "coach": "Present: I take a map. Past: I took a map. Direct speech: 'Come here,' said Mum. Check the punctuation.",
         "sourceTitle": "Language launchpad",
         "sourceLabel": "Green · Build confidence"
       },
@@ -14555,6 +14800,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "coach": "A prediction uses a clue. Text: A trail of muddy prints crossed the floor. Prediction: Someone may have come inside from the rain.",
         "sourceTitle": "The lantern mystery",
         "sourceLabel": "Green · Build confidence"
       },
@@ -14773,7 +15019,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Which is an observation: The stone is grey OR The stone is old?",
+            "Which is a direct visual observation: The stone is grey OR The stone is old?",
             2
           ],
           [
@@ -14781,6 +15027,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "coach": "Observation: The leaf is green. Prediction: It may wilt tomorrow. An observation describes what you notice now.",
         "sourceTitle": "Science observation lab",
         "sourceLabel": "Green · Build confidence"
       },
@@ -14845,6 +15092,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "coach": "To compare paper towel absorbency, use pieces of equal size and the same amount of water. Change only the towel type.",
         "sourceTitle": "Fair test workshop",
         "sourceLabel": "Green · Build confidence"
       },
@@ -15081,6 +15329,7 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
+        "coach": "A mirror line matches every point on one side with a point the same distance away on the other side. The shape must fit exactly.",
         "sourceTitle": "Mirror magic",
         "sourceLabel": "Green · Build confidence"
       },
@@ -15160,6 +15409,7 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
+        "coach": "A repeating pattern must meet edge-to-edge. Check around a corner: angles must total 360° for a flat, gap-free tiling.",
         "sourceTitle": "Tiling the world",
         "sourceLabel": "Green · Build confidence"
       },
@@ -15264,6 +15514,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "coach": "On a line from 0 to 1 divided into five equal intervals, the second tick after 0 is 2/5. Move right to find larger fractions.",
         "sourceTitle": "Fraction number-line quest",
         "sourceLabel": "Green · Build confidence"
       },
@@ -15339,6 +15590,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "coach": "Find 2/5 of 15: 15 ÷ 5 = 3, then 3 × 2 = 6. Divide into equal groups first, then select the required groups.",
         "sourceTitle": "Fraction café",
         "sourceLabel": "Green · Build confidence"
       },
@@ -15414,6 +15666,7 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
+        "coach": "2/7 = 4/14 because both numerator and denominator are multiplied by 2. The same fraction of the whole is selected.",
         "sourceTitle": "Equivalent fraction workshop",
         "sourceLabel": "Green · Build confidence"
       },
@@ -15524,6 +15777,7 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
+        "coach": "An angle of 60° is acute; 110° is obtuse. Compare the opening with a right angle, not the length of the rays.",
         "sourceTitle": "Angle explorers",
         "sourceLabel": "Green · Build confidence"
       },
@@ -15601,6 +15855,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "coach": "Face south and turn 90° anticlockwise: you face east. Draw a compass arrow to track each turn separately.",
         "sourceTitle": "Compass challenge",
         "sourceLabel": "Green · Build confidence"
       },
@@ -15673,6 +15928,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "coach": "To draw 50°, draw a ray, centre the protractor on its endpoint, read from the correct zero, mark 50° and draw the second ray.",
         "sourceTitle": "Protractor practice",
         "sourceLabel": "Green · Build confidence"
       },
@@ -16027,6 +16283,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "coach": "Text: The door creaked and Jo froze. Inference: Jo may be frightened because she stopped moving when she heard the noise.",
         "sourceTitle": "The island message",
         "sourceLabel": "Green · Build confidence"
       },
@@ -16092,6 +16349,7 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "coach": "Opening: a rainy campsite. Problem: a lost torch. Climax: the group follows a familiar path with an adult. Ending: the torch is found.",
         "sourceTitle": "Adventure story builder",
         "sourceLabel": "Green · Build confidence"
       },
@@ -16188,6 +16446,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "coach": "Use action verbs and order: Leave the gate, turn left at the tree, then follow the path. Name each landmark clearly.",
         "sourceTitle": "Explore a town",
         "sourceLabel": "Green · Build confidence"
       },
@@ -16257,6 +16516,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "coach": "Dear Sam, We explored a forest yesterday. The tall trees sheltered us from the rain. I loved the birdsong! From Jo.",
         "sourceTitle": "Postcard from the coast",
         "sourceLabel": "Green · Build confidence"
       },
@@ -16512,6 +16772,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "coach": "A balloon changes shape when squeezed because the gas inside can be compressed. Its particles themselves do not shrink.",
         "sourceTitle": "Particle detectives",
         "sourceLabel": "Green · Build confidence"
       },
@@ -16583,6 +16844,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "coach": "A stone keeps its shape when moved to a new container. Oil flows and takes the shape of the container.",
         "sourceTitle": "Material explorers",
         "sourceLabel": "Green · Build confidence"
       },
@@ -16652,6 +16914,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "coach": "If chocolate melts, it changes from solid to liquid without forming a new substance. Cooling can make it solid again.",
         "sourceTitle": "Ice cube investigation",
         "sourceLabel": "Green · Build confidence"
       },
@@ -16819,11 +17082,11 @@ const RESOURCE_CATALOG=[
     "topic": "Place value",
     "collection": "Place value",
     "title": "Place value detective guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Place value.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -16862,14 +17125,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "place",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Compare from the largest place. If thousands match, compare hundreds, then tens, then ones.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "5,208 < 5,280 because 0 tens is less than 8 tens.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "What is 100 more than 3,950?",
+            2
+          ],
+          [
+            "Write 7,016 in expanded form.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. 20.",
         "2. 4,672."
+      ],
+      [
+        "1. 4,050.",
+        "2. 7,000 + 10 + 6."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t1a-reading",
@@ -16879,11 +17176,11 @@ const RESOURCE_CATALOG=[
     "topic": "Reading & sentence skills",
     "collection": "Reading & sentence skills",
     "title": "Reading and sentence toolkit",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Reading & sentence skills.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -16920,15 +17217,50 @@ const RESOURCE_CATALOG=[
             "Which word helps you introduce a reason: but or because?",
             1
           ]
-        ]
+        ],
+        "diagram": "sentence-parts"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "sentence-parts",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Read the question before searching for evidence. Write the answer as a complete sentence.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Text: Bea grabbed her umbrella. Inference: She expected rain because she grabbed an umbrella.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Correct: where is my coat",
+            2
+          ],
+          [
+            "Text: Alex smiled and clapped. What might Alex feel? Give a clue.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. The dog ran home.",
         "2. Because."
+      ],
+      [
+        "1. Where is my coat?",
+        "2. Happy or excited, because Alex smiled or clapped."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t1a-skeleton",
@@ -16938,11 +17270,11 @@ const RESOURCE_CATALOG=[
     "topic": "Skeletons & movement",
     "collection": "Skeletons & movement",
     "title": "Skeletons and movement guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Skeletons & movement.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -16981,14 +17313,48 @@ const RESOURCE_CATALOG=[
             2
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "animal-skeletons",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Internal skeletons support bodies from inside. Exoskeletons support and protect from outside.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Bird: backbone and internal skeleton. Crab: hard outer skeleton and no backbone.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Name one vertebrate.",
+            2
+          ],
+          [
+            "Why are joints useful?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. The skull.",
         "2. Yes, it has a backbone."
+      ],
+      [
+        "1. Example: bird or fish.",
+        "2. They allow movement where bones meet."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t1a-health",
@@ -16998,11 +17364,11 @@ const RESOURCE_CATALOG=[
     "topic": "Health & disease",
     "collection": "Health & disease",
     "title": "Healthy habits guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Health & disease.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17041,14 +17407,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "hygiene",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Wash hands before eating and after using the toilet. Cover coughs and put tissues in the bin.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Never share medicines; a responsible adult or healthcare professional should guide their use.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Name one way germs can spread.",
+            2
+          ],
+          [
+            "Why wash hands with soap?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. For example, wash hands with soap and water.",
         "2. A responsible trusted adult or healthcare professional."
+      ],
+      [
+        "1. For example, by touching a contaminated surface or through droplets.",
+        "2. It helps remove germs and reduces their transfer."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t1b-calculation",
@@ -17058,11 +17458,11 @@ const RESOURCE_CATALOG=[
     "topic": "Addition & subtraction",
     "collection": "Addition & subtraction",
     "title": "Calculation and inverse guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Addition & subtraction.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17099,15 +17499,50 @@ const RESOURCE_CATALOG=[
             "Check the answer using subtraction.",
             2
           ]
-        ]
+        ],
+        "diagram": "column-addition"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "column-addition",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Regroup ten ones as one ten, or ten tens as one hundred. Use inverse operations to check.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "358 + 176 = 534. Check: 534 − 176 = 358.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Calculate 427 + 186.",
+            2
+          ],
+          [
+            "Calculate 800 − 345.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. 504.",
         "2. 504 − 158 = 346."
+      ],
+      [
+        "1. 613.",
+        "2. 455."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t1b-factors",
@@ -17117,11 +17552,11 @@ const RESOURCE_CATALOG=[
     "topic": "Multiplication & factors",
     "collection": "Multiplication & factors",
     "title": "Multiplication, factors and multiples guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Multiplication & factors.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17160,14 +17595,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "factor-pairs",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Find factors in pairs, working upwards until the smaller factor meets the larger one.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Factor pairs of 16: 1×16, 2×8, 4×4.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "List all positive factors of 15.",
+            2
+          ],
+          [
+            "Give the first four positive multiples of 8.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. 1, 2, 3, 4, 6, 12.",
         "2. 24."
+      ],
+      [
+        "1. 1, 3, 5, 15.",
+        "2. 8, 16, 24, 32."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t1b-parity",
@@ -17177,11 +17646,11 @@ const RESOURCE_CATALOG=[
     "topic": "Odd & even",
     "collection": "Odd & even",
     "title": "Odd and even patterns guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Odd & even.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17220,14 +17689,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "pairs",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Even + even = even. Odd + odd = even. Odd + even = odd.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Two unpaired ones from two odd groups make one new pair.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Is 37 + 21 odd or even? Explain.",
+            2
+          ],
+          [
+            "Give two odd numbers with a sum of 20.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. Even.",
         "2. Yes; all objects can still be grouped into pairs."
+      ],
+      [
+        "1. Even; the two unpaired ones form a pair.",
+        "2. Examples: 9 and 11; 7 and 13."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t1b-probability",
@@ -17237,11 +17740,11 @@ const RESOURCE_CATALOG=[
     "topic": "Probability",
     "collection": "Probability",
     "title": "Chance and fairness guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Probability.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17280,14 +17783,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "spinner",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "On a fair spinner, equally sized sectors have equal chances. More sectors of a colour means a greater chance.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "A bag has 3 red and 1 blue equal counters. Red is more likely but not certain.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "A fair die has six faces. Is rolling 7 possible?",
+            2
+          ],
+          [
+            "A bag contains only yellow counters. Describe the chance of yellow.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. A.",
         "2. Yes, each has one equal section."
+      ],
+      [
+        "1. No, impossible.",
+        "2. Certain."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t1b-shapes",
@@ -17297,11 +17834,11 @@ const RESOURCE_CATALOG=[
     "topic": "2D shapes & sorting",
     "collection": "2D shapes & sorting",
     "title": "Shape properties and sorting guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in 2D shapes & sorting.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17340,14 +17877,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "shapes",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "A square is a rectangle with four equal sides. A rectangle need not be a square.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "A Venn overlap represents both rules; outside both circles represents neither.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "How many parallel pairs has a rectangle?",
+            2
+          ],
+          [
+            "Is a square a quadrilateral? Explain.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. A and B.",
         "2. Three."
+      ],
+      [
+        "1. Two.",
+        "2. Yes, it has four straight sides."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t1b-reading",
@@ -17357,11 +17928,11 @@ const RESOURCE_CATALOG=[
     "topic": "Reading & inference",
     "collection": "Reading & inference",
     "title": "Reading between the lines guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Reading & inference.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17398,15 +17969,50 @@ const RESOURCE_CATALOG=[
             "Which word introduces the evidence in the model?",
             1
           ]
-        ]
+        ],
+        "diagram": "evidence-chain"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "evidence-chain",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "An inference is a possible explanation supported by the text, not a guess without evidence.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Text: The girl pulled her coat tighter. She may be cold because she tightened her coat.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Text: Omar ran to hug his friend. What might he feel?",
+            2
+          ],
+          [
+            "Write a sentence starter for evidence.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. Gripped the rail or took a deep breath.",
         "2. Because."
+      ],
+      [
+        "1. Happy or excited, supported by running to hug his friend.",
+        "2. Example: I think ... because the text says ..."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t1b-diary",
@@ -17416,11 +18022,11 @@ const RESOURCE_CATALOG=[
     "topic": "Diary writing",
     "collection": "Diary writing",
     "title": "Explorer's diary guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Diary writing.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17457,15 +18063,50 @@ const RESOURCE_CATALOG=[
             "Write one first-person sentence showing excitement.",
             2
           ]
-        ]
+        ],
+        "diagram": "diary-timeline"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "diary-timeline",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Plan four paragraphs: arrival, events, discovery, reflection. Keep events in order.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Example: Later that day, I heard a strange sound. My hands trembled.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Change 'I find a shell' to past tense.",
+            2
+          ],
+          [
+            "Write a sentence showing excitement without using excited.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. I saw land.",
         "2. Example: I grinned and raced towards the rail."
+      ],
+      [
+        "1. I found a shell.",
+        "2. Example: I grinned and jumped in the air."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t1b-persuasive",
@@ -17475,11 +18116,11 @@ const RESOURCE_CATALOG=[
     "topic": "Persuasive writing",
     "collection": "Persuasive writing",
     "title": "Persuasive letter guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Persuasive writing.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17516,15 +18157,50 @@ const RESOURCE_CATALOG=[
             "Which word introduces a reason in the model?",
             1
           ]
-        ]
+        ],
+        "diagram": "argument-chain"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "argument-chain",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "A convincing reason explains a benefit to the intended reader. End with a polite request.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Please consider adding a book corner so pupils can read comfortably at breaktime.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Write a reason for planting more trees.",
+            2
+          ],
+          [
+            "Write a polite closing.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. Example: Please consider providing more books.",
         "2. Because."
+      ],
+      [
+        "1. Example: Trees provide shade for pupils.",
+        "2. Example: Thank you for considering my idea."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t1b-energy",
@@ -17534,11 +18210,11 @@ const RESOURCE_CATALOG=[
     "topic": "Energy",
     "collection": "Energy",
     "title": "Energy transfer guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Energy.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17577,14 +18253,48 @@ const RESOURCE_CATALOG=[
             2
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "energy-devices",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Devices often transfer energy in more than one way. Identify the useful output and other transfers.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "A fan produces useful movement; it can also transfer energy by sound and heating.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "What is the useful output of a speaker?",
+            2
+          ],
+          [
+            "Why may a device become warm?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. Light and heating.",
         "2. To check reliability or identify unusual results."
+      ],
+      [
+        "1. Sound.",
+        "2. Some energy is transferred by heating."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t2a-maths",
@@ -17594,11 +18304,11 @@ const RESOURCE_CATALOG=[
     "topic": "Maths readiness",
     "collection": "Maths readiness",
     "title": "Maths readiness guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Maths readiness.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17637,14 +18347,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "fraction-groups",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Divide a whole into equal groups before finding a fraction. Use inverse facts to check.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "2/3 of 15 = 15 ÷ 3 × 2 = 10.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Find 3/4 of 16.",
+            2
+          ],
+          [
+            "Calculate 63 ÷ 7.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. 6.",
         "2. A and B."
+      ],
+      [
+        "1. 12.",
+        "2. 9."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t2a-english",
@@ -17654,11 +18398,11 @@ const RESOURCE_CATALOG=[
     "topic": "Reading & writing readiness",
     "collection": "Reading & writing readiness",
     "title": "Adventure language readiness guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Reading & writing readiness.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17697,14 +18441,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "tense-change",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Past tense describes completed events. Use precise verbs and dialogue to build suspense.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "The gate rattled. 'Stay close,' said Dad.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Change 'I go to the gate' to past tense.",
+            2
+          ],
+          [
+            "Write one phrase that sets a mysterious scene.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. I found a key.",
         "2. The gate creaked, or the narrator gripped Dad's hand."
+      ],
+      [
+        "1. I went to the gate.",
+        "2. Example: In the moonlit garden."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t2a-science",
@@ -17714,11 +18492,11 @@ const RESOURCE_CATALOG=[
     "topic": "Working scientifically",
     "collection": "Working scientifically",
     "title": "Investigation readiness guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Working scientifically.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17757,14 +18535,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "trial-data",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Change one variable, keep relevant conditions constant, and measure in the same way.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "To compare ramp heights, use the same car and release method. Record distance in cm.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Name one thing to measure in a melting test.",
+            2
+          ],
+          [
+            "Why record units?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. 20 cm.",
         "2. For example, the car, surface or release method."
+      ],
+      [
+        "1. Time taken to melt or amount melted at a fixed time.",
+        "2. So measurements are meaningful and can be compared."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t2b-shapes",
@@ -17774,11 +18586,11 @@ const RESOURCE_CATALOG=[
     "topic": "2D shapes",
     "collection": "2D shapes",
     "title": "Shape explorer's knowledge organiser",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in 2D shapes.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17817,14 +18629,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "tile-pattern",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "A tessellation covers a flat surface with no gaps or overlaps. Reflection makes a matching mirror image.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Four 90° square corners fit around a point: 4 × 90° = 360°.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "How many symmetry lines does a non-square rectangle have?",
+            2
+          ],
+          [
+            "Can a regular hexagon tessellate on its own?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. C.",
         "2. No."
+      ],
+      [
+        "1. Two.",
+        "2. Yes, three 120° corners meet at a point."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t2b-fractions",
@@ -17834,11 +18680,11 @@ const RESOURCE_CATALOG=[
     "topic": "Fractions",
     "collection": "Fractions",
     "title": "Fraction explorer's knowledge organiser",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Fractions.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17877,14 +18723,48 @@ const RESOURCE_CATALOG=[
             2
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "quarter-line",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "To compare same-denominator fractions, compare numerators. For equal wholes, equal parts must be the same size.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "2/5 of 20 = 20 ÷ 5 × 2 = 8. To find the whole from 2/5 = 8, divide by 2 then multiply by 5.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Complete 2/3 = ___/12.",
+            2
+          ],
+          [
+            "Find 3/5 of 25.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. A and B.",
         "2. 12."
+      ],
+      [
+        "1. 8/12.",
+        "2. 15."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t2b-angles",
@@ -17894,11 +18774,11 @@ const RESOURCE_CATALOG=[
     "topic": "Angles",
     "collection": "Angles",
     "title": "Angle explorer's knowledge organiser",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Angles.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17937,14 +18817,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "compass-four",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Clockwise turns follow clock hands. Anticlockwise turns go the opposite way. Draw an arrow to track your direction.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Face west and turn 90° anticlockwise: south.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Classify 125°.",
+            2
+          ],
+          [
+            "Face south and turn 180°. Where do you face?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. C.",
         "2. 270°."
+      ],
+      [
+        "1. Obtuse.",
+        "2. North."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t2b-adventure",
@@ -17954,11 +18868,11 @@ const RESOURCE_CATALOG=[
     "topic": "Adventures",
     "collection": "Adventures",
     "title": "Adventure writer's knowledge organiser",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Adventures.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -17997,14 +18911,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "story-map",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Plan a believable problem and a resolution that links back to it. Show emotions through actions.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "The missing map was under the bench. Jo laughed with relief as she picked it up.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Write a sentence showing nervousness.",
+            2
+          ],
+          [
+            "Write a suitable time phrase to start a climax.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. The bridge creaked, or Asha gripped the rail.",
         "2. Example: A moment later."
+      ],
+      [
+        "1. Example: Her hands shook as she opened the gate.",
+        "2. Example: Suddenly, without warning."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t2b-travel",
@@ -18014,11 +18962,11 @@ const RESOURCE_CATALOG=[
     "topic": "Going places",
     "collection": "Going places",
     "title": "Travel writer's knowledge organiser",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Going places.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -18057,14 +19005,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "town-map",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Directions should be precise and sequential. Use landmarks and imperative verbs.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "From the school, go north to the library, then west to the station.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Give directions from the park to the café via the library.",
+            2
+          ],
+          [
+            "Name two features of a postcard.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. The school.",
         "2. Go or follow."
+      ],
+      [
+        "1. Go south to the library, then east to the café.",
+        "2. Any two: greeting, journey details, personal comment, sign-off."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-t2b-materials",
@@ -18074,11 +19056,11 @@ const RESOURCE_CATALOG=[
     "topic": "Materials",
     "collection": "Materials",
     "title": "Materials and particles knowledge organiser",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Materials.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -18117,14 +19099,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "melting-cycle",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Melting and solidifying are reversible changes of state for water. Particles do not become larger when heated.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Ice absorbs energy as it melts; liquid water releases energy when it freezes.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Name the change when water becomes ice.",
+            2
+          ],
+          [
+            "Why can a liquid flow?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. C.",
         "2. Solidifying (freezing for water)."
+      ],
+      [
+        "1. Freezing or solidifying.",
+        "2. Its particles can move past one another."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-phonics-vowels",
@@ -18134,11 +19150,11 @@ const RESOURCE_CATALOG=[
     "topic": "Phonics sounds",
     "collection": "Phonics sounds",
     "title": "Sound studio reference guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Phonics sounds.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -18177,14 +19193,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "vowels",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Read each grapheme as one sound, blend, then spell the word from memory.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "d-ay → day; sh-ee-p → sheep; l-igh-t → light; gr-ow → grow.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Write a word containing ay.",
+            2
+          ],
+          [
+            "Write a word containing ow with the sound in snow.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. Example: light or night.",
         "2. Example: tree or green."
+      ],
+      [
+        "1. Example: day, play or stay.",
+        "2. Example: grow, show or low."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "guide-eal-travel",
@@ -18194,11 +19244,11 @@ const RESOURCE_CATALOG=[
     "topic": "Travel vocabulary",
     "collection": "Travel vocabulary",
     "title": "Travel words and sentence guide",
-    "description": "A printable visual guide with key vocabulary, worked ideas and a quick check.",
+    "description": "Two-page visual knowledge organiser with key vocabulary, worked examples, misconceptions and a recall check. Separate answer guidance.",
     "objective": "Understand and recall the key ideas in Travel vocabulary.",
     "type": "Knowledge organiser",
     "level": "All learners",
-    "minutes": 10,
+    "minutes": 15,
     "equipment": "Pencil if completing the quick check.",
     "parentTip": "Read the guide together, then cover the examples and try the quick check. Use it as a reference during practice.",
     "updated": "2026-12-16",
@@ -18237,14 +19287,48 @@ const RESOURCE_CATALOG=[
             1
           ]
         ]
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "town-map",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Practise speaking first. Use I went to ..., I travelled by ..., and I saw ... .",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "I went to the park. I travelled by bus. I saw tall trees.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Where do you go to catch a train?",
+            2
+          ],
+          [
+            "Write a sentence using I walk to ... .",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?"
       }
     ],
     "answers": [
       [
         "1. Library.",
         "2. Accept a transport word, e.g. bus."
+      ],
+      [
+        "1. The station.",
+        "2. Example: I walk to school."
       ]
-    ]
+    ],
+    "premium": true
   },
   {
     "id": "assessment-maths-t2b-30",
@@ -20633,6 +21717,510 @@ const RESOURCE_CATALOG=[
         "1. Accept a correct clue about its function and energy transfer.",
         "2. Accept a correct clue involving movement.",
         "3. Check that the answers match the clues."
+      ]
+    ]
+  },
+  {
+    "id": "guide-digraphs",
+    "subject": "Phonics",
+    "topic": "Digraphs",
+    "collection": "Digraphs",
+    "term": "Any term",
+    "halfTerm": "Anytime & holidays",
+    "title": "Digraph detective guide",
+    "description": "Printable visual knowledge organiser with key vocabulary, a worked example and a quick check.",
+    "objective": "A digraph is two letters that represent one sound.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Read the guide together, cover the model and ask the child to explain it. Check answers afterwards.",
+    "type": "Knowledge organiser",
+    "level": "All learners",
+    "minutes": 10,
+    "updated": "2026-12-16",
+    "premium": true,
+    "provisional": false,
+    "pages": [
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas and recall",
+        "intro": "A digraph is two letters that represent one sound.",
+        "diagram": "digraph",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "sh: shell; ch: chin; th: thin; ng: ring.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Blend sh-o-p to read shop. Say th as one sound in thin.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Which two letters make the first sound in chip?",
+            2
+          ],
+          [
+            "Write a word ending in ng.",
+            2
+          ]
+        ],
+        "reflect": "Can I explain the model in my own words?"
+      }
+    ],
+    "answers": [
+      [
+        "1. ch.",
+        "2. Example: sing."
+      ]
+    ]
+  },
+  {
+    "id": "guide-blending",
+    "subject": "Phonics",
+    "topic": "Blending and spelling",
+    "collection": "Blending and spelling",
+    "term": "Any term",
+    "halfTerm": "Anytime & holidays",
+    "title": "Blending and spelling toolkit",
+    "description": "Printable visual knowledge organiser with key vocabulary, a worked example and a quick check.",
+    "objective": "Blend sounds in sequence without adding extra vowel sounds.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Read the guide together, cover the model and ask the child to explain it. Check answers afterwards.",
+    "type": "Knowledge organiser",
+    "level": "All learners",
+    "minutes": 10,
+    "updated": "2026-12-16",
+    "premium": true,
+    "provisional": false,
+    "pages": [
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas and recall",
+        "intro": "Blend sounds in sequence without adding extra vowel sounds.",
+        "diagram": "blending",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "st, fl and fr are consonant clusters: each letter represents its own sound.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "s-t-e-p → step. Say the sounds, then say the whole word.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Blend f-r-o-g. Write the word.",
+            2
+          ],
+          [
+            "Write a word beginning with fl.",
+            2
+          ]
+        ],
+        "reflect": "Can I explain the model in my own words?"
+      }
+    ],
+    "answers": [
+      [
+        "1. frog.",
+        "2. Example: flag or flat."
+      ]
+    ]
+  },
+  {
+    "id": "guide-school-words",
+    "subject": "EAL",
+    "topic": "School vocabulary",
+    "collection": "School vocabulary",
+    "term": "Any term",
+    "halfTerm": "Anytime & holidays",
+    "title": "Classroom vocabulary toolkit",
+    "description": "Printable visual knowledge organiser with key vocabulary, a worked example and a quick check.",
+    "objective": "Name objects and use them in simple sentences.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Read the guide together, cover the model and ask the child to explain it. Check answers afterwards.",
+    "type": "Knowledge organiser",
+    "level": "All learners",
+    "minutes": 10,
+    "updated": "2026-12-16",
+    "premium": true,
+    "provisional": false,
+    "pages": [
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas and recall",
+        "intro": "Name objects and use them in simple sentences.",
+        "diagram": "classroom",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "pencil • book • ruler • chair • desk • bag.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "This is a ruler. I use it to measure length.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "What do you use to write?",
+            2
+          ],
+          [
+            "Complete: Can I borrow a ___?",
+            2
+          ]
+        ],
+        "reflect": "Can I explain the model in my own words?"
+      }
+    ],
+    "answers": [
+      [
+        "1. A pencil or pen.",
+        "2. Example: pencil."
+      ]
+    ]
+  },
+  {
+    "id": "guide-space-words",
+    "subject": "EAL",
+    "topic": "Earth and beyond",
+    "collection": "Earth and beyond",
+    "term": "Term 1 revision",
+    "halfTerm": "Term 1B",
+    "title": "Space vocabulary toolkit",
+    "description": "Printable visual knowledge organiser with key vocabulary, a worked example and a quick check.",
+    "objective": "Earth is a planet, the Sun is a star and the Moon orbits Earth.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Read the guide together, cover the model and ask the child to explain it. Check answers afterwards.",
+    "type": "Knowledge organiser",
+    "level": "All learners",
+    "minutes": 10,
+    "updated": "2026-12-16",
+    "premium": true,
+    "provisional": false,
+    "pages": [
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas and recall",
+        "intro": "Earth is a planet, the Sun is a star and the Moon orbits Earth.",
+        "diagram": "space",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Earth • Sun • Moon • planet • star • orbit.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "I can see the Moon. It orbits Earth.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Which object is a star?",
+            2
+          ],
+          [
+            "Complete: We live on ___.",
+            2
+          ]
+        ],
+        "reflect": "Can I explain the model in my own words?"
+      }
+    ],
+    "answers": [
+      [
+        "1. The Sun.",
+        "2. Earth."
+      ]
+    ]
+  },
+  {
+    "id": "guide-natural-words",
+    "subject": "EAL",
+    "topic": "Natural world",
+    "collection": "Natural world",
+    "term": "Any term",
+    "halfTerm": "Anytime & holidays",
+    "title": "Natural world vocabulary toolkit",
+    "description": "Printable visual knowledge organiser with key vocabulary, a worked example and a quick check.",
+    "objective": "Describe places using nouns, adjectives and complete sentences.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Read the guide together, cover the model and ask the child to explain it. Check answers afterwards.",
+    "type": "Knowledge organiser",
+    "level": "All learners",
+    "minutes": 10,
+    "updated": "2026-12-16",
+    "premium": true,
+    "provisional": false,
+    "pages": [
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas and recall",
+        "intro": "Describe places using nouns, adjectives and complete sentences.",
+        "diagram": "waterfall",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "mountain • waterfall • tree • river • tall • cool.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "The waterfall is loud and beautiful. I can hear the water.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Name one adjective describing a river.",
+            2
+          ],
+          [
+            "Write a sentence beginning The mountain is ... .",
+            2
+          ]
+        ],
+        "reflect": "Can I explain the model in my own words?"
+      }
+    ],
+    "answers": [
+      [
+        "1. Example: wide, deep or quiet.",
+        "2. Example: The mountain is tall."
+      ]
+    ]
+  },
+  {
+    "id": "guide-number-reasoning",
+    "subject": "Maths",
+    "topic": "Mixed reasoning",
+    "collection": "Mixed reasoning",
+    "term": "Term 1 revision",
+    "halfTerm": "Term 1 overview",
+    "title": "Number reasoning toolkit",
+    "description": "Printable visual knowledge organiser with key vocabulary, a worked example and a quick check.",
+    "objective": "Work systematically and show how you know you found all possibilities.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Read the guide together, cover the model and ask the child to explain it. Check answers afterwards.",
+    "type": "Knowledge organiser",
+    "level": "All learners",
+    "minutes": 10,
+    "updated": "2026-12-16",
+    "premium": true,
+    "provisional": false,
+    "pages": [
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas and recall",
+        "intro": "Work systematically and show how you know you found all possibilities.",
+        "diagram": "factor-pairs",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "factor • multiple • sum • difference • perimeter.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Factor pairs of 16: 1×16, 2×8, 4×4. Stop when the smaller factor meets the larger.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Find all positive factors of 10.",
+            2
+          ],
+          [
+            "Two numbers total 40 and differ by 8. Find them.",
+            2
+          ]
+        ],
+        "reflect": "Can I explain the model in my own words?"
+      }
+    ],
+    "answers": [
+      [
+        "1. 1, 2, 5, 10.",
+        "2. 24 and 16."
+      ]
+    ]
+  },
+  {
+    "id": "guide-time",
+    "subject": "Maths",
+    "topic": "Time",
+    "collection": "Time",
+    "term": "Any term",
+    "halfTerm": "Anytime & holidays",
+    "title": "Time and duration toolkit",
+    "description": "Printable visual knowledge organiser with key vocabulary, a worked example and a quick check.",
+    "objective": "Read the short hour hand and the longer minute hand. Count minutes in fives around an analogue clock.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Read the guide together, cover the model and ask the child to explain it. Check answers afterwards.",
+    "type": "Knowledge organiser",
+    "level": "All learners",
+    "minutes": 10,
+    "updated": "2026-12-16",
+    "premium": true,
+    "provisional": false,
+    "pages": [
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas and recall",
+        "intro": "Read the short hour hand and the longer minute hand. Count minutes in fives around an analogue clock.",
+        "diagram": "clock-trio",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "hour • minute • duration • start • finish.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "From 8:40 to 9:00 is 20 minutes; then 10 more to 9:10. Total 30 minutes.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "How many minutes are in 2 hours?",
+            2
+          ],
+          [
+            "Find the duration from 10:50 to 11:15.",
+            2
+          ]
+        ],
+        "reflect": "Can I explain the model in my own words?"
+      }
+    ],
+    "answers": [
+      [
+        "1. 120.",
+        "2. 25 minutes."
+      ]
+    ]
+  },
+  {
+    "id": "guide-spag",
+    "subject": "English",
+    "topic": "Spelling, punctuation and grammar",
+    "collection": "Spelling, punctuation and grammar",
+    "term": "Term 1 revision",
+    "halfTerm": "Term 1 overview",
+    "title": "Sentence and punctuation toolkit",
+    "description": "Printable visual knowledge organiser with key vocabulary, a worked example and a quick check.",
+    "objective": "Build complete sentences and use punctuation to make meaning clear.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Read the guide together, cover the model and ask the child to explain it. Check answers afterwards.",
+    "type": "Knowledge organiser",
+    "level": "All learners",
+    "minutes": 10,
+    "updated": "2026-12-16",
+    "premium": true,
+    "provisional": false,
+    "pages": [
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas and recall",
+        "intro": "Build complete sentences and use punctuation to make meaning clear.",
+        "diagram": "sentence-parts",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "capital • full stop • question mark • adjective • adverb • conjunction.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "After lunch, the small cat slept quietly. The time phrase is followed by a comma.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Correct: where is the book",
+            2
+          ],
+          [
+            "Join: I stayed home. It was raining.",
+            2
+          ]
+        ],
+        "reflect": "Can I explain the model in my own words?"
+      }
+    ],
+    "answers": [
+      [
+        "1. Where is the book?",
+        "2. Example: I stayed home because it was raining."
+      ]
+    ]
+  },
+  {
+    "id": "guide-spelling",
+    "subject": "English",
+    "topic": "Spelling",
+    "collection": "Spelling",
+    "term": "Term 1 revision",
+    "halfTerm": "Term 1 overview",
+    "title": "Spelling patterns toolkit",
+    "description": "Printable visual knowledge organiser with key vocabulary, a worked example and a quick check.",
+    "objective": "Prefixes come before a base word; suffixes come after it.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Read the guide together, cover the model and ask the child to explain it. Check answers afterwards.",
+    "type": "Knowledge organiser",
+    "level": "All learners",
+    "minutes": 10,
+    "updated": "2026-12-16",
+    "premium": true,
+    "provisional": false,
+    "pages": [
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas and recall",
+        "intro": "Prefixes come before a base word; suffixes come after it.",
+        "diagram": "word-building",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "prefix • suffix • base word • homophone • plural.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "un + kind = unkind. hope + ing = hoping; drop the final e.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Add re- to start.",
+            2
+          ],
+          [
+            "Choose: I can hear / here the bell.",
+            2
+          ]
+        ],
+        "reflect": "Can I explain the model in my own words?"
+      }
+    ],
+    "answers": [
+      [
+        "1. restart.",
+        "2. hear."
       ]
     ]
   }

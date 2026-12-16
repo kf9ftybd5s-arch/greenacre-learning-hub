@@ -12,6 +12,7 @@ assert.equal(resourceTemplateResponse({subject:"Maths",marks:20},{},["Calculate 
 assert.equal(resourceTemplateResponse({subject:"English"},{},["Write a paragraph.",5]),"lines");
 assert.equal(resourceTemplateResponse({subject:"Science"},{},["Draw a model.",3]),"drawing");
 assert.equal(resourceTemplateResponse({subject:"Science"},{},["Record results.",5,0,"melting-results"]),"melting-results");
+for(const r of RESOURCE_CATALOG.filter(r=>r.type==="Worksheet pack")){assert(r.premium,r.id);assert(r.guideId,r.id);assert(r.pages.some(p=>p.coach||p.kind==="guide"&&p.blocks?.some(b=>b.label==="WORKED EXAMPLE")),r.id)}
 const ids=new Set(),termNames=new Set(RESOURCE_TERMS.map(x=>x[0]));let pages=0,questions=0,compact=0,marks=0,assessmentQuestions=0,collections=0;
 const html=resourceLibraryPage();for(const id of ["resourceCollectionGrid","resourceResults","resourceMore","resourceSearch","resourceFilter-topic","resourceAllTopics","resourceAllTerms","resourceReset","resourceBreadcrumb"])assert(html.includes('id="'+id+'"'),id);
 assert(!html.includes("undefined"));
