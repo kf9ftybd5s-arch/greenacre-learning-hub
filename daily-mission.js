@@ -27,7 +27,7 @@ function missionQuestions(m){
 }
 function missionValid(m,day){
  if(!m||m.day!==day||!Array.isArray(m.indices)||m.indices.length!==6||new Set(m.indices).size!==6||!Array.isArray(m.answers)||m.answers.length>10||!m.answers.every(x=>x===0||x===1))return false;
- const u=DATA.find(x=>x.id===m.focus);if(!u||!GROUPS.some(g=>g.lessons.includes(u.id))||m.indices.some(i=>!Number.isInteger(i)||i<0||i>=u.qs.length))return false;
+ const u=DATA.find(x=>x.id===m.focus);if(!u||!recLessons(u.s).some(candidate=>candidate.id===u.id)||m.indices.some(i=>!Number.isInteger(i)||i<0||i>=u.qs.length))return false;
  if(typeof m.completed!=="boolean"||typeof m.confidence!=="string"||!["","Need more practice","Getting there","Feeling confident"].includes(m.confidence))return false;
  if(m.completed&&(m.answers.length!==10||!m.confidence))return false;
  return true;
