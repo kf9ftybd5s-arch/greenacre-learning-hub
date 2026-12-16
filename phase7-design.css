@@ -1,0 +1,84 @@
+/* Phase 7: Greenacre design system. Screen-only refinements; printable PDFs remain unchanged. */
+:root{--p7-ink:#203a35;--p7-muted:#516762;--p7-paper:#fff;--p7-bg:#f4f7f5;--p7-line:#dce6e1;--p7-radius:20px;--p7-shadow:0 5px 20px #163b3020;--p7-accent:#286b51;--p7-pale:#e8f3ed;--p7-strong:#174a35}
+.p7Tone-maths{--p7-accent:#326bb0;--p7-pale:#e8f1fe;--p7-strong:#204c84}.p7Tone-english{--p7-accent:#7953ac;--p7-pale:#f1eafa;--p7-strong:#54377f}.p7Tone-science{--p7-accent:#397c54;--p7-pale:#e6f3e9;--p7-strong:#235e3b}.p7Tone-phonics{--p7-accent:#9a651d;--p7-pale:#fff2d9;--p7-strong:#774c13}.p7Tone-eal{--p7-accent:#267d72;--p7-pale:#e1f4ef;--p7-strong:#195c55}.p7Tone-games{--p7-accent:#a93e67;--p7-pale:#fae7ef;--p7-strong:#83284b}
+@media screen{
+ body:not(.arcadeLanding){scroll-padding-top:150px}
+ #hubHeader{background:#194738}
+ #hubNav .sharedNav,#bar .sharedNav{grid-template-columns:repeat(8,minmax(0,1fr))}
+ #hubNav .sharedNav .sharedNavTab,#bar .sharedNav .sharedNavTab{min-height:46px;font-size:clamp(.78rem,1.22vw,.91rem)}
+ #hubNav .sharedNav .sharedNavTab:last-child,#bar .sharedNav .sharedNavTab:last-child{grid-column:auto}
+ #main{max-width:1200px}
+ #main .phase7Home,#main .p7Subject{color:var(--p7-ink)}
+ .phase7Home .p7Welcome{min-height:235px;padding:clamp(22px,4vw,48px);border-radius:28px;background:linear-gradient(125deg,#153f34,#28684d 80%,#40825e)}
+ .phase7Home .p7Welcome h1{font-size:clamp(2.35rem,5vw,4rem);margin-bottom:12px}
+ .phase7Home .p7Welcome .elephant{flex:0 0 auto;max-width:36%;font-size:clamp(72px,12vw,140px)}
+ .p7Choose,.p7QuickSection,.p7Continue{margin-top:28px}
+ .p7SectionHead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:14px}
+ .p7SectionHead h2,.p7SectionHead p{margin:0}.p7SectionHead>span{font-size:.85rem;color:var(--p7-muted)}
+ .p7AreaGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+ .p7Area{min-height:160px;display:flex;align-items:center;gap:14px;position:relative;overflow:hidden;text-decoration:none;border:1px solid color-mix(in srgb,var(--p7-accent) 22%,white);border-radius:var(--p7-radius);padding:20px 16px;background:var(--p7-pale);color:var(--p7-strong);transition:transform .18s,box-shadow .18s}
+ .p7Area:hover{transform:translateY(-3px);box-shadow:var(--p7-shadow)}
+ .p7AreaIcon{flex:none;width:70px;height:70px;display:grid;place-items:center;border-radius:17px;background:#ffffffa8}
+ .p7AreaIcon .hub3d{width:56px;height:56px;margin:0}
+ .p7AreaCopy{display:grid;gap:5px;min-width:0}.p7AreaCopy strong{font-size:clamp(1.05rem,1.8vw,1.35rem);line-height:1.2;overflow-wrap:anywhere}.p7AreaCopy small{font-size:.87rem;line-height:1.4}
+ .p7AreaArrow{position:absolute;bottom:10px;right:15px;font-size:1.3rem;font-weight:800}
+ .p7QuickGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+ .p7QuickGrid .homeTile{min-height:110px;margin:0;padding:14px}.p7QuickGrid .homeTile h3{font-size:1rem}.p7QuickGrid .homeTile p{font-size:.8rem}
+ .p7Continue{border:1px solid var(--p7-line);border-radius:var(--p7-radius);padding:20px;background:#fff}
+ .p7SubjectHero{background:var(--p7-pale);color:var(--p7-strong);padding:clamp(24px,4vw,40px);border-radius:24px;margin:12px 0 20px;border:1px solid color-mix(in srgb,var(--p7-accent) 22%,white)}
+ .p7SubjectHero h1{margin:5px 0 10px}.p7SubjectHero .eyebrow{color:var(--p7-strong)}.p7SubjectHero p:last-child{margin-bottom:0}
+ .p7Breadcrumb{display:inline-block;font-weight:700;font-size:.9rem;padding:6px 0}
+ .p7SubjectActions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 28px}
+ .p7SubjectAction{display:flex;align-items:center;gap:9px;min-height:76px;border:1px solid var(--p7-line);border-radius:15px;padding:12px;text-decoration:none;background:white;color:var(--p7-strong);transition:background .15s}
+ .p7SubjectAction:hover{background:var(--p7-pale)}.p7SubjectAction .hub3d{flex:none;width:40px;height:40px;margin:0}.p7SubjectAction span{min-width:0}.p7SubjectAction strong,.p7SubjectAction small{display:block}.p7SubjectAction small{font-size:.78rem;line-height:1.3}
+ .p7SubjectUnits{scroll-margin-top:155px}.p7SubjectUnits .card{border-top:4px solid var(--p7-accent)}
+ .resourceLibrary{max-width:1160px}.resourceLibrary .resourceHero{border-radius:24px;padding:25px 30px}.resourceLibrary .resourceHero h1{font-size:clamp(2rem,4vw,2.9rem)}
+ .resourceLibrary>.resourceTermShelf,.resourceLibrary>.resourceFeatured,.resourceLibrary>.resourceFilters,.resourceLibrary>.resourceLanguageShelf,.resourceLibrary>.resourceParentGuide{margin:10px 0;padding:14px 18px}
+ .resourceLibrary>details>summary{min-height:35px;display:flex;align-items:center;gap:10px;cursor:pointer}.resourceLibrary>details>summary::after{content:"+";margin-left:auto;font-size:1.25rem}.resourceLibrary>details[open]>summary::after{content:"−"}
+ .resourceLibrary .resourceTermGrid,.resourceLibrary .resourceQuickGrid{margin-top:12px}
+ .resourceLibrary .resourceSubjects{gap:10px}.resourceLibrary .resourceSubject{min-height:80px}
+ .resourceLibrary .resourceCollections{margin:20px 0}.resourceLibrary .resourceCollectionGrid{gap:9px}
+ .resourceLibrary .resourceResultsHead{margin-top:22px}
+ .resourceLibrary .resourceGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+ .resourceLibrary .resourceGroupHeading,.resourceLibrary .resourceEmpty{grid-column:1/-1}
+ .resourceLibrary .p7ResourceCard{padding:0;border-radius:18px;overflow:hidden;border:1px solid var(--p7-line);box-shadow:0 3px 13px #183b3020}
+ .p7ResourceCover{min-height:160px;padding:18px;display:flex;gap:12px;align-items:flex-start;justify-content:space-between;background:var(--p7-pale);color:var(--p7-strong);border-bottom:4px solid var(--p7-accent)}
+ .p7CoverCopy{min-width:0;flex:1}.p7CoverCopy .eyebrow{font-size:.7rem;letter-spacing:.08em;color:var(--p7-strong);margin:0 0 9px}.p7CoverCopy h3{font-size:1.15rem;line-height:1.25;overflow-wrap:anywhere;margin:0 0 8px}.p7CoverCopy small{font-size:.8rem;line-height:1.35}
+ .p7CoverArt{flex:none;background:#ffffffa8;border-radius:13px;display:grid;place-items:center;width:48px;height:48px}.p7CoverArt .hub3d{width:38px;height:38px;margin:0}
+ .p7ResourceMeta{display:flex;align-items:center;flex-wrap:wrap;gap:5px;margin-bottom:12px}.p7ResourceMeta span{display:inline-block;font-size:.76rem;font-weight:700;border-radius:8px;padding:4px 7px;background:#eef3ef;color:#355849}
+ .p7PrimaryActions{display:grid!important;grid-template-columns:1fr 1.25fr;gap:8px}.p7PrimaryActions button{margin:0;width:100%;min-height:44px;font-size:.87rem;white-space:normal}
+ .p7ResourceDetails,.p7AnswerDetails{padding:12px 0 0;border-top:1px solid var(--p7-line);margin-top:12px}.p7ResourceDetails summary,.p7AnswerDetails summary{font-size:.88rem;line-height:1.4}.p7ResourceDetailsInner{padding-top:10px}.p7ResourceDetailsInner p,.p7AnswerDetails p{font-size:.85rem;line-height:1.5}.p7ResourceDetailsInner .resourceRelated{white-space:normal;max-width:100%;text-align:left}
+ .p7AnswerDetails .resourceFileActions{margin-top:8px}.p7AnswerDetails .resourceFileActions button{flex:1 1 120px}
+ .resourceGrid .resourceCard:has(.resourcePreview:not([hidden])){grid-column:1/-1}.resourceGrid .resourceCard:has(.resourcePreview:not([hidden])) .resourcePreviewPages{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}.resourceGrid .resourceCard:has(.resourcePreview:not([hidden])) .resourcePreviewPages img{max-width:640px;margin:auto}
+ .academyOnly .phonicsAcademy{padding:clamp(12px,2.4vw,24px);border:0;background:transparent;box-shadow:none}
+ .academyOnly #phonicsAcademy .academyHeader{background:#fff2d9;border-color:#e4d1a6;color:#774c13}.academyOnly #ealAcademy .academyHeader{background:#e1f4ef;border-color:#badfd6;color:#195c55}
+ .academyOnly .academyHeader .eyebrow{color:inherit}.academyOnly .academyHeader p{color:inherit}
+ .p7AcademyLayout{display:grid;grid-template-columns:205px minmax(0,1fr);gap:22px;margin-top:22px;align-items:start}
+ .p7AcademyNav{position:sticky;top:155px;display:flex;flex-direction:column;align-items:stretch;gap:7px;border:1px solid var(--p7-line);border-radius:16px;background:white;padding:12px;margin:0;width:100%;max-width:none}
+ .p7AcademyNav .p7NavLabel{font-size:.71rem;letter-spacing:.1em;font-weight:800;color:#516762;margin:4px 5px}
+ .p7AcademyNav button{min-height:44px;text-align:left;white-space:normal;margin:0;padding:9px 10px}
+ .p7AcademyNav button[aria-pressed=true]{background:#fff2d9;color:#774c13;outline:none;border-color:#c9954d;box-shadow:inset 4px 0 #9a651d}
+ .p7AcademyLayout .academyBody{min-width:0}.p7AcademyCrumb{display:flex;flex-wrap:wrap;align-items:center;gap:12px;color:#774c13;font-weight:700}
+ .p7AcademyLayout .academySection{margin:14px 0;background:#fff}.p7AcademyLayout .academySoundGrid{grid-template-columns:repeat(auto-fill,minmax(85px,1fr));gap:7px}
+ .p7AcademyLayout .academySound{min-height:81px}.p7AcademyLayout .academySound[aria-pressed=true]{background:#fff2d9;border-color:#b47c2f;outline:2px solid #9a651d}
+ .p7AcademyLayout .academySoundDetail{scroll-margin-top:155px}.p7AcademyLayout .academySoundDetail:focus{outline:3px solid #9a651d;outline-offset:3px}
+ .p7AcademyLayout .academySetGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #ealAcademy .academySetGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .p7EalTopic{display:grid;align-content:start;gap:9px;padding:15px!important;border-top:4px solid #267d72}
+ .p7EalTopic h3{margin:0;font-size:1.1rem;overflow-wrap:anywhere}.p7EalTopic p{font-size:.84rem;margin:3px 0}.p7EalTopicIcon{background:#e1f4ef;width:48px;height:48px;border-radius:12px;display:grid;place-items:center}.p7EalTopicIcon .hub3d{width:38px;height:38px;margin:0}
+ .p7EalTopic>button{margin:0;min-height:44px}.p7EalTopic details{padding:4px 0}.p7EalTopic details summary{font-size:.85rem}.p7EalTopic .academyResource{padding:10px!important}
+ #ealAcademy .academyTabs{max-width:none}.academyBack{scroll-margin-top:155px}
+ /* Arcade retains its own dark palette and game mechanics, but uses the same card rhythm. */
+ .arcadeLanding .arcHomeWelcome{border:1px solid #97aed84a;border-radius:23px;padding:clamp(18px,3vw,28px);background:linear-gradient(125deg,#203354,#284460);margin-bottom:18px}
+ .arcadeLanding .arcHomeWorlds{gap:15px}.arcadeLanding .arcHomeWorldCard{border-radius:20px;min-height:190px;text-align:left;padding:16px;overflow:hidden}
+ .arcadeLanding .arcHomeWorldCard strong{font-size:1.5rem}.arcadeLanding .arcHomeWorld .arcHomeGame{border-radius:18px;padding:15px;min-height:165px;transition:transform .18s,box-shadow .18s}
+ .arcadeLanding .arcHomeWorld .arcHomeGame:hover{box-shadow:0 8px 20px #0005}.arcadeLanding .arcHomeWorldHeader button{min-height:44px}
+ .arcadeLanding .p7ArcadeHeading{margin:20px 0 8px;font-size:1.1rem;color:#e2edf9}
+ .arcadeLanding .arcHomeMore{margin-top:18px;border-radius:16px}
+ .p7Area:focus-visible,.p7SubjectAction:focus-visible,.resourceLibrary button:focus-visible,.resourceLibrary a:focus-visible{outline:3px solid #a36719;outline-offset:3px}
+ button[aria-pressed=true]:focus-visible{outline:3px solid #a36719;outline-offset:3px}
+ @media(max-width:1000px){.p7AreaGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.resourceLibrary .resourceGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.p7QuickGrid{grid-template-columns:repeat(2,minmax(0,1fr))}#ealAcademy .academySetGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+ @media(max-width:700px){body:not(.arcadeLanding){scroll-padding-top:10px}#hubNav.siteMenuOpen .sharedNav,#bar.siteMenuOpen .sharedNav{grid-template-columns:repeat(2,minmax(0,1fr))}.phase7Home .p7Welcome{min-height:0;flex-direction:row;align-items:center;padding:20px}.phase7Home .p7Welcome .elephant{max-width:30%;font-size:72px}.phase7Home .p7Welcome h1{font-size:clamp(1.65rem,6.3vw,2.5rem)}.p7AreaGrid{gap:9px}.p7Area{min-height:150px;flex-direction:column;align-items:flex-start;gap:8px;padding:12px 12px 28px}.p7AreaIcon{width:46px;height:46px;border-radius:11px}.p7AreaIcon .hub3d{width:38px;height:38px}.p7AreaCopy strong{font-size:1rem}.p7AreaCopy small{font-size:.76rem}.p7SectionHead>span{display:none}.p7SubjectActions{grid-template-columns:repeat(2,minmax(0,1fr))}.p7SubjectUnits,.p7AcademyLayout .academySoundDetail{scroll-margin-top:14px}.p7AcademyLayout{grid-template-columns:minmax(0,1fr);gap:10px}.p7AcademyNav{position:static;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:7px;gap:5px}.p7AcademyNav .p7NavLabel{display:none}.p7AcademyNav button{text-align:center;font-size:.82rem;padding:8px 5px}.p7AcademyNav button[aria-pressed=true]{box-shadow:inset 0 -3px #9a651d}.p7AcademyLayout .academySoundGrid{grid-template-columns:repeat(auto-fill,minmax(72px,1fr))}.resourceLibrary .resourceHero{padding:18px}.resourceLibrary .resourceGrid{grid-template-columns:minmax(0,1fr)}.p7ResourceCover{min-height:124px}.p7CoverCopy h3{font-size:1.13rem}.p7QuickGrid .homeTile{min-height:100px}}
+ @media(max-width:380px){.p7AreaGrid,.p7QuickGrid,.p7AcademyLayout .academySetGrid,#ealAcademy .academySetGrid{grid-template-columns:minmax(0,1fr)}.p7Area{min-height:90px;flex-direction:row;align-items:center;padding:12px 26px 12px 12px}.p7AcademyNav{grid-template-columns:repeat(2,minmax(0,1fr))}.p7PrimaryActions{grid-template-columns:1fr}.p7SubjectAction{padding:8px}.p7SubjectAction .hub3d{width:30px;height:30px}}
+ @media(prefers-reduced-motion:reduce){.p7Area,.p7SubjectAction,.arcadeLanding .arcHomeGame{transition:none!important;transform:none!important}}
+}
