@@ -1,0 +1,37 @@
+name: Teach Me quality checks
+on:
+  push:
+    paths:
+      - 'teach*'
+      - 'term1a-content.js'
+      - 'index.html'
+      - 'tests/teach*'
+      - '.github/workflows/teach-quality.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  teach-quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: All-slide rendering and writing regression
+        run: node tests/teach-earlier.cjs
+      - name: Chromium navigation, quiz, replay and writing checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/teach-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/teach.html >/dev/null && break; sleep 1; done
+          browser="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          for size in 1280,900 390,844; do
+            "$browser" --headless --no-sandbox --disable-dev-shm-usage --window-size="$size" --virtual-time-budget=60000 --dump-dom http://127.0.0.1:8765/tests/teach-earlier-browser.html > "/tmp/teach-$size.html"
+            grep -o '<pre id="qa-result"[^>]*>[^<]*</pre>' "/tmp/teach-$size.html"
+            grep -q 'id="qa-result" data-status="pass"' "/tmp/teach-$size.html"
+          done
