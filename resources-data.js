@@ -7543,5 +7543,5841 @@ const RESOURCE_CATALOG=[
         "4. Solid ice → melting → liquid water → solidifying → solid ice."
       ]
     ]
+  },
+  {
+    "id": "english-t2a-reading-ready",
+    "subject": "English",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "topic": "Reading comprehension",
+    "title": "The lantern mystery",
+    "description": "Prepare for adventure stories with retrieval, inference and prediction.",
+    "type": "Worksheet pack",
+    "level": "Green / blue / red",
+    "minutes": 30,
+    "objective": "Prepare for adventure stories with retrieval, inference and prediction.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Start with Green; choose Blue or Red when ready. Review the answer booklet after independent practice.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "pages": [
+      {
+        "label": "Green · Build confidence",
+        "pathway": "Green",
+        "intro": "A lantern glowed beside the garden gate. Noor called her aunt and waited. Together, they looked along the path. A small note lay beneath the lantern. It read: 'Follow the stars to the surprise.'",
+        "diagram": "story-map",
+        "items": [
+          [
+            "What was beside the gate?",
+            1
+          ],
+          [
+            "Who did Noor call?",
+            1
+          ],
+          [
+            "Where was the note?",
+            1
+          ],
+          [
+            "What did the note say?",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Blue · Apply independently",
+        "pathway": "Blue",
+        "intro": "Read the note and story on the Green page again.",
+        "items": [
+          [
+            "Why might Noor have waited for her aunt?",
+            3
+          ],
+          [
+            "How does the note make the reader curious?",
+            3
+          ],
+          [
+            "What might the stars be? Give a sensible prediction.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Red · Reason and challenge",
+        "pathway": "Red",
+        "intro": "Plan a short adventure with a safe ending.",
+        "items": [
+          [
+            "Write an opening sentence establishing the setting.",
+            2
+          ],
+          [
+            "Write a problem and a solution in two sentences.",
+            4
+          ],
+          [
+            "Write an ending showing Noor's feelings through actions.",
+            5
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. A lantern.",
+        "2. Her aunt.",
+        "3. Beneath the lantern.",
+        "4. Follow the stars to the surprise."
+      ],
+      [
+        "1. She wanted adult help or felt unsure about the lantern.",
+        "2. It hints at a surprise without revealing it.",
+        "3. Example: paper stars marking the path."
+      ],
+      [
+        "1. Example: Moonlight lit the quiet garden.",
+        "2. Accept a linked problem and plausible solution.",
+        "3. Accept an ending that shows emotion through action."
+      ]
+    ]
+  },
+  {
+    "id": "science-t2a-fair-testing",
+    "subject": "Science",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "topic": "Working scientifically",
+    "title": "Fair test workshop",
+    "description": "Prepare for investigations by identifying variables and interpreting results.",
+    "type": "Worksheet pack",
+    "level": "Green / blue / red",
+    "minutes": 30,
+    "objective": "Prepare for investigations by identifying variables and interpreting results.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Start with Green; choose Blue or Red when ready. Review the answer booklet after independent practice.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "pages": [
+      {
+        "label": "Green · Build confidence",
+        "pathway": "Green",
+        "intro": "A fair comparison changes one thing and keeps other relevant conditions the same.",
+        "items": [
+          [
+            "Two equal toy cars roll down the same ramp. One car starts higher. What is changed?",
+            2
+          ],
+          [
+            "Name one thing to keep the same.",
+            2
+          ],
+          [
+            "What could you measure?",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Blue · Apply independently",
+        "pathway": "Blue",
+        "intro": "Example results: ramp height 5 cm, distances 23 and 25 cm; height 10 cm, distances 40 and 42 cm; height 20 cm, distances 64 and 66 cm.",
+        "diagram": "trial-data",
+        "items": [
+          [
+            "Which height produced the greatest distance in both trials?",
+            1
+          ],
+          [
+            "How far did the car travel in trial 2 at 10 cm?",
+            1
+          ],
+          [
+            "Why do we repeat a measurement?",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Red · Reason and challenge",
+        "pathway": "Red",
+        "intro": "A scientist compares paper towels using equal pieces and equal amounts of water.",
+        "items": [
+          [
+            "Suggest one thing to change.",
+            2
+          ],
+          [
+            "Name two things to keep the same.",
+            3
+          ],
+          [
+            "Explain how to record results fairly.",
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Starting height.",
+        "2. Ramp surface, car type or measuring method.",
+        "3. Distance travelled."
+      ],
+      [
+        "1. 20 cm.",
+        "2. 42 cm.",
+        "3. To check reliability or notice unusual results."
+      ],
+      [
+        "1. Type of paper towel.",
+        "2. Size, amount of water, time or testing method.",
+        "3. Use the same measurement and units for each sample, and record in a table."
+      ]
+    ]
+  },
+  {
+    "id": "maths-t2b-equivalent",
+    "subject": "Maths",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Fractions",
+    "title": "Equivalent fraction workshop",
+    "description": "Create equivalent fractions using models and scaling.",
+    "type": "Worksheet pack",
+    "level": "Green / blue / red",
+    "minutes": 30,
+    "objective": "Create equivalent fractions using models and scaling.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Start with Green; choose Blue or Red when ready. Review the answer booklet after independent practice.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Green · Build confidence",
+        "pathway": "Green",
+        "intro": "The three equal-length bars show selected parts.",
+        "diagram": "fraction-bars",
+        "items": [
+          [
+            "Write the fraction shown in A and B.",
+            2
+          ],
+          [
+            "Explain what is the same about A and B.",
+            2
+          ],
+          [
+            "Is C equivalent to A?",
+            1
+          ],
+          [
+            "Draw equal bars showing 1/3 and 2/6.",
+            5,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Blue · Apply independently",
+        "pathway": "Blue",
+        "intro": "Multiply the numerator and denominator by the same positive whole number.",
+        "items": [
+          [
+            "Complete: 2/3 = ___/9.",
+            1
+          ],
+          [
+            "Complete: 3/5 = 6/___.",
+            1
+          ],
+          [
+            "Is 4/8 equivalent to 3/6? Explain.",
+            3
+          ],
+          [
+            "Give two fractions equivalent to 2/5.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Red · Reason and challenge",
+        "pathway": "Red",
+        "intro": "Explain why the rule works.",
+        "items": [
+          [
+            "A pupil changes 2/5 into 3/6 by adding 1 to both numbers. Are they equivalent?",
+            3
+          ],
+          [
+            "Find the missing number: 5/6 = ___/24.",
+            2
+          ],
+          [
+            "Write three different fractions equal to 3/4.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. A: 1/2; B: 2/4.",
+        "2. They have the same amount shaded.",
+        "3. No, 3/4 is greater than 1/2.",
+        "4. Each bar has one third of its length shaded."
+      ],
+      [
+        "1. 6/9.",
+        "2. 6/10.",
+        "3. Yes; both simplify to 1/2.",
+        "4. Examples: 4/10 and 6/15."
+      ],
+      [
+        "1. No. 2/5 = 4/10, while 3/6 = 5/10.",
+        "2. 20/24.",
+        "3. Examples: 6/8, 9/12, 12/16."
+      ]
+    ]
+  },
+  {
+    "id": "maths-t2b-angle-measure",
+    "subject": "Maths",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Angles",
+    "title": "Protractor practice",
+    "description": "Measure and draw angles accurately using a protractor.",
+    "type": "Worksheet pack",
+    "level": "Green / blue / red",
+    "minutes": 30,
+    "objective": "Measure and draw angles accurately using a protractor.",
+    "equipment": "Pencil, ruler and protractor.",
+    "parentTip": "Start with Green; choose Blue or Red when ready. Review the answer booklet after independent practice.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Green · Build confidence",
+        "pathway": "Green",
+        "intro": "Use a protractor: put its centre over the vertex, line up one ray with zero and read the scale starting from that zero.",
+        "diagram": "angle-trio",
+        "items": [
+          [
+            "Measure angle A to the nearest degree.",
+            2
+          ],
+          [
+            "Measure angle B.",
+            2
+          ],
+          [
+            "Measure angle C.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Blue · Apply independently",
+        "pathway": "Blue",
+        "intro": "Estimate first. Then use a ruler and protractor.",
+        "items": [
+          [
+            "Draw an angle of 30°.",
+            6,
+            0,
+            "drawing"
+          ],
+          [
+            "Draw an angle of 120°.",
+            6,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Red · Reason and challenge",
+        "pathway": "Red",
+        "intro": "Check your protractor's zero before reading.",
+        "items": [
+          [
+            "A pupil measures an acute angle as 150°. What might have gone wrong?",
+            3
+          ],
+          [
+            "Draw an angle of 70° and label its vertex.",
+            6,
+            0,
+            "drawing"
+          ],
+          [
+            "What is the difference between 70° and a right angle?",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 45°; allow a 2° measuring tolerance.",
+        "2. 90°; allow 2°.",
+        "3. 135°; allow 2°."
+      ],
+      [
+        "1. 30°, allow 2° tolerance.",
+        "2. 120°, allow 2° tolerance."
+      ],
+      [
+        "1. They may have read the wrong scale, which gives 150° instead of 30°.",
+        "2. 70°, allow 2°; vertex marked.",
+        "3. 20°."
+      ]
+    ]
+  },
+  {
+    "id": "phonics-t2a-vowel-review",
+    "subject": "Phonics",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "topic": "Vowel sounds",
+    "title": "Sound detectives",
+    "description": "Review ay, ee, igh and ow using decoding, spelling and sentences.",
+    "type": "Worksheet pack",
+    "level": "Green / blue / red",
+    "minutes": 30,
+    "objective": "Review ay, ee, igh and ow using decoding, spelling and sentences.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Start with Green; choose Blue or Red when ready. Review the answer booklet after independent practice.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "pages": [
+      {
+        "label": "Green · Build confidence",
+        "pathway": "Green",
+        "intro": "Read the sound, blend the word, then say the whole word.",
+        "diagram": "vowels",
+        "items": [
+          [
+            "Write a word with ay.",
+            2
+          ],
+          [
+            "Write a word with ee.",
+            2
+          ],
+          [
+            "Write a word with igh.",
+            2
+          ],
+          [
+            "Write a word with ow as in snow.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Blue · Apply independently",
+        "pathway": "Blue",
+        "intro": "Read: We play in the bright snow. I see a green tree.",
+        "items": [
+          [
+            "Copy the word with igh.",
+            1
+          ],
+          [
+            "Find two words with ee.",
+            2
+          ],
+          [
+            "Write a new sentence using snow and play.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Red · Reason and challenge",
+        "pathway": "Red",
+        "intro": "Read your sentences aloud. Check each sound.",
+        "items": [
+          [
+            "Write two sentences using three of these words: day, light, green, grow.",
+            5
+          ],
+          [
+            "Explain how the words night and light are similar.",
+            2
+          ],
+          [
+            "Write another word that rhymes with night and uses igh.",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Example: play, day, stay.",
+        "2. Example: green, see, tree.",
+        "3. Example: night, light, bright.",
+        "4. Example: snow, grow, show."
+      ],
+      [
+        "1. Bright.",
+        "2. See, green, tree (any two).",
+        "3. Accept a complete meaningful sentence."
+      ],
+      [
+        "1. Accept two meaningful sentences using at least three listed words.",
+        "2. Both rhyme and contain igh.",
+        "3. Example: bright, fight, right, sight."
+      ]
+    ]
+  },
+  {
+    "id": "eal-t2b-travel-words",
+    "subject": "EAL",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Travel vocabulary",
+    "title": "My town and my journey",
+    "description": "Use place words, directions and simple travel sentences.",
+    "type": "Worksheet pack",
+    "level": "Green / blue / red",
+    "minutes": 30,
+    "objective": "Use place words, directions and simple travel sentences.",
+    "equipment": "Pencil and paper.",
+    "parentTip": "Start with Green; choose Blue or Red when ready. Review the answer booklet after independent practice.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Green · Build confidence",
+        "pathway": "Green",
+        "intro": "Read the map with an adult. Say: park, library, school, station, café.",
+        "diagram": "town-map",
+        "items": [
+          [
+            "Where can you borrow a book?",
+            1
+          ],
+          [
+            "Where can you catch a train?",
+            1
+          ],
+          [
+            "Where can you buy a drink?",
+            1
+          ],
+          [
+            "Complete: I go to the ______ to learn.",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Blue · Apply independently",
+        "pathway": "Blue",
+        "intro": "Use the map on the Green page. Go north, south, east or west.",
+        "items": [
+          [
+            "Complete: The park is north of the ______.",
+            1
+          ],
+          [
+            "Complete: The café is east of the ______.",
+            1
+          ],
+          [
+            "Write a sentence using I travel by...",
+            2
+          ],
+          [
+            "Write a sentence using I walk to...",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Red · Reason and challenge",
+        "pathway": "Red",
+        "intro": "Write about a real or imagined journey.",
+        "items": [
+          [
+            "Write three sentences: where you went, how you travelled, and what you saw.",
+            5
+          ],
+          [
+            "Write one question to ask a visitor.",
+            2
+          ],
+          [
+            "Draw a place and label three things you can see there.",
+            5,
+            0,
+            "drawing"
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Library.",
+        "2. Station.",
+        "3. Café.",
+        "4. School."
+      ],
+      [
+        "1. Library.",
+        "2. Library.",
+        "3. Example: I travel by bus.",
+        "4. Example: I walk to school."
+      ],
+      [
+        "1. Example: I went to the park. I travelled by bus. I saw a tree.",
+        "2. Example: Where are you going?",
+        "3. Accept relevant labelled drawings."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-maths-t1a",
+    "subject": "Maths",
+    "term": "Term 1A",
+    "halfTerm": "Term 1A",
+    "topic": "Mixed practice",
+    "title": "Term 1A Maths practice",
+    "description": "Review place value, comparing and representing whole numbers.",
+    "objective": "Review place value, comparing and representing whole numbers.",
+    "type": "Assessment",
+    "level": "Independent",
+    "minutes": 30,
+    "marks": 20,
+    "featured": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Section A · Number sense",
+        "intro": "Answer independently. Show your working.",
+        "items": [
+          [
+            "Write the value of 8 in 8,306.",
+            1,
+            1
+          ],
+          [
+            "Write 5,072 in expanded form.",
+            2,
+            2
+          ],
+          [
+            "Write the number with 4 thousands, 9 hundreds, 0 tens and 3 ones.",
+            1,
+            1
+          ],
+          [
+            "Order 2,504; 2,450; 2,540; 2,405 from smallest to largest.",
+            2,
+            2
+          ],
+          [
+            "Use 1, 4, 6 and 0 once each to make the greatest and smallest four-digit numbers.",
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "label": "Section B · Reasoning",
+        "intro": "Explain your answers.",
+        "items": [
+          [
+            "Write >, < or =: 7,091 ___ 7,109.",
+            1,
+            1
+          ],
+          [
+            "What is 10 more than 3,995?",
+            2,
+            1
+          ],
+          [
+            "What is 100 less than 6,028?",
+            2,
+            2
+          ],
+          [
+            "Give two numbers between 2,800 and 2,900 with 5 ones.",
+            2,
+            2
+          ],
+          [
+            "Explain why 4,609 is greater than 4,096.",
+            4,
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] 8,000.",
+        "2. [2 marks] 5,000 + 70 + 2. Award 1 for all non-zero parts and 1 for correct values.",
+        "3. [1 mark] 4,903.",
+        "4. [2 marks] 2,405; 2,450; 2,504; 2,540. 2 all correct; 1 for one adjacent swap.",
+        "5. [4 marks] 6,410 and 1,046. 2 each (1 for valid four-digit number using all digits, 1 for extremum)."
+      ],
+      [
+        "1. [1 mark] <.",
+        "2. [1 mark] 4,005.",
+        "3. [2 marks] 5,928.",
+        "4. [2 marks] Any two distinct valid numbers, e.g. 2,815 and 2,875. 1 each.",
+        "5. [4 marks] Both have 4 thousands (1); 6 hundreds compared with 0 hundreds (2); conclusion correct (1)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-english-t1a",
+    "subject": "English",
+    "term": "Term 1A",
+    "halfTerm": "Term 1A",
+    "topic": "Mixed practice",
+    "title": "Term 1A English skills check",
+    "description": "Check core reading and sentence-writing skills.",
+    "objective": "Check core reading and sentence-writing skills.",
+    "type": "Assessment",
+    "level": "Independent",
+    "minutes": 30,
+    "marks": 20,
+    "featured": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "pages": [
+      {
+        "label": "Section A · Reading",
+        "intro": "Milo looked out of the window at the dark clouds. He packed his raincoat before walking to school. By lunchtime the sky was bright again, and he hung the unused coat beside his bag.",
+        "items": [
+          [
+            "What did Milo see outside?",
+            1,
+            1
+          ],
+          [
+            "What did he pack?",
+            1,
+            1
+          ],
+          [
+            "Why did Milo pack the coat?",
+            2,
+            2
+          ],
+          [
+            "What changed by lunchtime?",
+            2,
+            2
+          ],
+          [
+            "How might Milo feel about bringing the coat? Give evidence.",
+            3,
+            2
+          ],
+          [
+            "Give a suitable title and explain your choice.",
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Section B · Writing and grammar",
+        "intro": "Use full sentences.",
+        "items": [
+          [
+            "Correct: my sister walks to school",
+            2,
+            2
+          ],
+          [
+            "Join: I was hungry. I ate a sandwich.",
+            2,
+            2
+          ],
+          [
+            "Write a correctly punctuated question about a journey.",
+            2,
+            2
+          ],
+          [
+            "Write three linked sentences about a rainy day.",
+            6,
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] Dark clouds.",
+        "2. [1 mark] A raincoat.",
+        "3. [2 marks] He expected rain (1), because he saw dark clouds (1).",
+        "4. [2 marks] The sky became bright (1); his coat was not needed (1).",
+        "5. [2 marks] Accept relieved or pleased to be prepared, or disappointed it was unused (1); suitable evidence (1).",
+        "6. [2 marks] Relevant title (1); linked reason (1)."
+      ],
+      [
+        "1. [2 marks] My sister walks to school. Capital (1), full stop (1).",
+        "2. [2 marks] I was hungry, so I ate a sandwich; or because I was hungry, I ate a sandwich. Suitable conjunction (1), complete sentence (1).",
+        "3. [2 marks] Meaningful question (1); capital and question mark (1).",
+        "4. [4 marks] Coherent linked ideas (2), capitals and end punctuation (1), suitable descriptive detail (1)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-science-t1a",
+    "subject": "Science",
+    "term": "Term 1A",
+    "halfTerm": "Term 1A",
+    "topic": "Mixed practice",
+    "title": "Term 1A Science practice",
+    "description": "Review skeletons, movement and keeping healthy.",
+    "objective": "Review skeletons, movement and keeping healthy.",
+    "type": "Assessment",
+    "level": "Independent",
+    "minutes": 30,
+    "marks": 20,
+    "featured": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Section A · Skeletons",
+        "intro": "Use scientific vocabulary.",
+        "diagram": "animal-skeletons",
+        "items": [
+          [
+            "Which pictured animal has a backbone?",
+            1,
+            1
+          ],
+          [
+            "Which has an exoskeleton?",
+            1,
+            1
+          ],
+          [
+            "Name two functions of the human skeleton.",
+            2,
+            2
+          ],
+          [
+            "Which bone structure protects the brain?",
+            1,
+            1
+          ],
+          [
+            "Explain how muscles help bones move.",
+            3,
+            3
+          ],
+          [
+            "Explain one difference between a fish and a crab's skeleton.",
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Section B · Health",
+        "intro": "Think about keeping yourself and others healthy.",
+        "items": [
+          [
+            "Give two ways to reduce the spread of infectious disease.",
+            2,
+            2
+          ],
+          [
+            "Explain why soap and water help reduce infection spread.",
+            3,
+            2
+          ],
+          [
+            "Who should a child ask before taking medicine?",
+            1,
+            1
+          ],
+          [
+            "Name one way to keep muscles and bones healthy.",
+            1,
+            1
+          ],
+          [
+            "A pupil says all germs cause illness. Explain why this is not true.",
+            4,
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] A, fish.",
+        "2. [1 mark] B, crab.",
+        "3. [2 marks] Any two of support, protection or movement; 1 each.",
+        "4. [1 mark] Skull.",
+        "5. [3 marks] Muscles contract (1), pull on bones (1), causing movement at joints (1).",
+        "6. [2 marks] Fish has internal skeleton (1); crab has external skeleton (1)."
+      ],
+      [
+        "1. [2 marks] Any two appropriate measures, e.g. handwashing, covering coughs. 1 each.",
+        "2. [2 marks] Help remove germs from hands (1), reducing transfer to others or surfaces (1).",
+        "3. [1 mark] A trusted adult responsible for their care, such as a parent or healthcare professional.",
+        "4. [1 mark] Appropriate physical activity or balanced diet.",
+        "5. [4 marks] Not all microorganisms cause illness (2); some are harmless or helpful (2)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-maths-t1b",
+    "subject": "Maths",
+    "term": "Term 1B",
+    "halfTerm": "Term 1B",
+    "topic": "Mixed practice",
+    "title": "Term 1B Maths practice",
+    "description": "Review operations, factors, probability and shape properties.",
+    "objective": "Review operations, factors, probability and shape properties.",
+    "type": "Assessment",
+    "level": "Independent",
+    "minutes": 30,
+    "marks": 20,
+    "featured": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Section A · Number",
+        "intro": "Show your working.",
+        "items": [
+          [
+            "Calculate 367 + 485.",
+            3,
+            2
+          ],
+          [
+            "Calculate 1,306 − 759.",
+            3,
+            2
+          ],
+          [
+            "List all positive factors of 18.",
+            2,
+            2
+          ],
+          [
+            "Find the first four positive multiples of 7.",
+            2,
+            2
+          ],
+          [
+            "Is the sum of two odd numbers odd or even? Explain.",
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Section B · Shape and chance",
+        "intro": "Read carefully.",
+        "items": [
+          [
+            "How many vertices has a hexagon?",
+            1,
+            1
+          ],
+          [
+            "Draw a non-square rectangle and mark one pair of parallel sides.",
+            4,
+            2,
+            "drawing"
+          ],
+          [
+            "Name two shapes with four right angles.",
+            2,
+            2
+          ],
+          [
+            "A fair spinner has four equal sections: two yellow, one green and one blue. Which colour is most likely?",
+            1,
+            1
+          ],
+          [
+            "Explain why green and blue are equally likely.",
+            2,
+            2
+          ],
+          [
+            "Give an even multiple of 3 greater than 20.",
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [2 marks] 852; valid method (1), answer (1).",
+        "2. [2 marks] 547; method (1), answer (1).",
+        "3. [2 marks] 1,2,3,6,9,18. 2 all correct; 1 at least four with no incorrect factors.",
+        "4. [2 marks] 7,14,21,28. 2 all correct; 1 at least two correct in order with no extras.",
+        "5. [2 marks] Even (1); unpaired ones form a pair (1)."
+      ],
+      [
+        "1. [1 mark] 6.",
+        "2. [2 marks] Correct shape (1), correct opposite-side markings (1).",
+        "3. [2 marks] Square and rectangle (non-square rectangle accepted). 1 each.",
+        "4. [1 mark] Yellow.",
+        "5. [2 marks] One section each (1); all sections are equal (1).",
+        "6. [2 marks] Any valid example e.g. 24; 1 for even and >20, 1 for multiple of 3."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-english-t1b",
+    "subject": "English",
+    "term": "Term 1B",
+    "halfTerm": "Term 1B",
+    "topic": "Mixed practice",
+    "title": "Term 1B English practice",
+    "description": "Assess reading inference, persuasive language and diary writing.",
+    "objective": "Assess reading inference, persuasive language and diary writing.",
+    "type": "Assessment",
+    "level": "Independent",
+    "minutes": 30,
+    "marks": 20,
+    "featured": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Section A · Reading",
+        "intro": "Mina held her speech tightly as she waited. Her friend smiled and nodded. Mina took a deep breath, walked to the front and began. When the class applauded, she laughed and relaxed her shoulders.",
+        "items": [
+          [
+            "What was Mina holding?",
+            1,
+            1
+          ],
+          [
+            "What did her friend do?",
+            1,
+            1
+          ],
+          [
+            "How did Mina feel at first? Give a clue.",
+            2,
+            2
+          ],
+          [
+            "How did she feel at the end? Give a clue.",
+            2,
+            2
+          ],
+          [
+            "Why might her friend's actions have helped?",
+            3,
+            2
+          ],
+          [
+            "Give a suitable title and reason.",
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Section B · Writing",
+        "intro": "Write clearly and check punctuation.",
+        "items": [
+          [
+            "Write a persuasive sentence encouraging children to save water, with a reason.",
+            3,
+            2
+          ],
+          [
+            "Change: I walk to the beach and see a boat. Use past tense.",
+            2,
+            2
+          ],
+          [
+            "Write an opening diary paragraph about an exciting day at school.",
+            9,
+            6
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] Her speech.",
+        "2. [1 mark] Smiled or nodded.",
+        "3. [2 marks] Nervous or anxious (1); held speech tightly or took a deep breath (1).",
+        "4. [2 marks] Happy, relieved or proud (1); laughed or relaxed shoulders (1).",
+        "5. [2 marks] Offered encouragement (1), helping her feel more confident (1).",
+        "6. [2 marks] Relevant title (1), reason linked to passage (1)."
+      ],
+      [
+        "1. [2 marks] Clear request (1), convincing reason (1).",
+        "2. [2 marks] I walked to the beach and saw a boat. 1 each verb.",
+        "3. [6 marks] First person (1), past tense (1), time or setting detail (1), feelings (1), coherent detail (1), accurate capitals and end punctuation (1)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-science-t1b",
+    "subject": "Science",
+    "term": "Term 1B",
+    "halfTerm": "Term 1B",
+    "topic": "Mixed practice",
+    "title": "Term 1B Science practice",
+    "description": "Review energy transfers and fair investigations.",
+    "objective": "Review energy transfers and fair investigations.",
+    "type": "Assessment",
+    "level": "Independent",
+    "minutes": 30,
+    "marks": 20,
+    "featured": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Section A · Energy",
+        "intro": "Use scientific words.",
+        "diagram": "energy-devices",
+        "items": [
+          [
+            "Which device produces useful light?",
+            1,
+            1
+          ],
+          [
+            "Which produces useful sound?",
+            1,
+            1
+          ],
+          [
+            "Which produces useful movement?",
+            1,
+            1
+          ],
+          [
+            "Give one reason a device may become warm.",
+            2,
+            1
+          ],
+          [
+            "Describe two outputs of a battery-powered torch.",
+            2,
+            2
+          ],
+          [
+            "Explain why energy is not used up when a lamp is on.",
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "label": "Section B · Investigating",
+        "intro": "Results: ramp height 5 cm, distance 20 cm; height 10 cm, distance 37 cm; height 15 cm, distance 55 cm.",
+        "items": [
+          [
+            "Which height produced the greatest distance?",
+            1,
+            1
+          ],
+          [
+            "How much further did the car travel at 15 cm than at 5 cm?",
+            2,
+            2
+          ],
+          [
+            "What was changed in this test?",
+            1,
+            1
+          ],
+          [
+            "Name two conditions to keep the same.",
+            2,
+            2
+          ],
+          [
+            "Why repeat the test?",
+            2,
+            2
+          ],
+          [
+            "Describe the pattern in the results.",
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] Torch (A).",
+        "2. [1 mark] Speaker (B).",
+        "3. [1 mark] Fan (C).",
+        "4. [1 mark] Some energy is transferred by heating.",
+        "5. [2 marks] Light and heating. 1 each.",
+        "6. [4 marks] Energy is transferred (2) to surroundings as light or heating (2)."
+      ],
+      [
+        "1. [1 mark] 15 cm.",
+        "2. [2 marks] 35 cm; subtraction method (1), answer (1).",
+        "3. [1 mark] Ramp height.",
+        "4. [2 marks] Car, ramp surface, release method or measuring method; 1 each.",
+        "5. [2 marks] To check reliability (1) and identify unusual results (1).",
+        "6. [2 marks] As height increases (1), distance increases (1)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-maths-t2a",
+    "subject": "Maths",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "topic": "Mixed practice",
+    "title": "Term 2A Maths readiness check",
+    "description": "Practise prerequisite multiplication, shapes and fraction concepts.",
+    "objective": "Practise prerequisite multiplication, shapes and fraction concepts.",
+    "type": "Assessment",
+    "level": "Independent",
+    "minutes": 30,
+    "marks": 20,
+    "featured": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "pages": [
+      {
+        "label": "Section A · Number and fractions",
+        "intro": "Show your working.",
+        "items": [
+          [
+            "Calculate 6 × 9.",
+            1,
+            1
+          ],
+          [
+            "Calculate 72 ÷ 8.",
+            1,
+            1
+          ],
+          [
+            "List all positive factors of 16.",
+            2,
+            2
+          ],
+          [
+            "Find 1/4 of 24.",
+            2,
+            2
+          ],
+          [
+            "Complete: 1/2 = ___/10.",
+            2,
+            2
+          ],
+          [
+            "Explain why 2/6 and 1/3 are equivalent.",
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Section B · Geometry",
+        "intro": "Look at the labelled shapes.",
+        "diagram": "shapes",
+        "items": [
+          [
+            "Which shape has three vertices?",
+            1,
+            1
+          ],
+          [
+            "Which two shapes have four right angles?",
+            2,
+            2
+          ],
+          [
+            "Name the type of shape D.",
+            1,
+            1
+          ],
+          [
+            "Draw two perpendicular lines and mark the right angle.",
+            4,
+            2,
+            "drawing"
+          ],
+          [
+            "A pupil says all rectangles have four equal sides. Explain the mistake.",
+            4,
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] 54.",
+        "2. [1 mark] 9.",
+        "3. [2 marks] 1,2,4,8,16. 2 all correct; 1 at least three correct with no extras.",
+        "4. [2 marks] 6; correct division (1), answer (1).",
+        "5. [2 marks] 5/10; correct numerator 5 (1), reasoning or model showing half (1).",
+        "6. [2 marks] 2/6 simplifies to 1/3 (1); same proportion of the whole (1)."
+      ],
+      [
+        "1. [1 mark] C.",
+        "2. [2 marks] A and B, 1 each.",
+        "3. [1 mark] Trapezium.",
+        "4. [2 marks] Lines meet at 90° (1), right-angle mark (1).",
+        "5. [4 marks] Rectangles have four right angles (1), opposite sides equal (1), adjacent sides need not be equal (1), example or drawing (1)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-english-t2a",
+    "subject": "English",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "topic": "Mixed practice",
+    "title": "Term 2A English readiness check",
+    "description": "Review narrative comprehension, past tense and speech punctuation.",
+    "objective": "Review narrative comprehension, past tense and speech punctuation.",
+    "type": "Assessment",
+    "level": "Independent",
+    "minutes": 30,
+    "marks": 20,
+    "featured": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "pages": [
+      {
+        "label": "Section A · Reading",
+        "intro": "A silver key lay on the picnic table. Asha picked it up and showed her uncle. A paper tag said 'Garden shed'. Her uncle smiled and led her along the path. Asha hurried beside him, wondering what they might find.",
+        "items": [
+          [
+            "What lay on the picnic table?",
+            1,
+            1
+          ],
+          [
+            "Who did Asha show?",
+            1,
+            1
+          ],
+          [
+            "What did the tag say?",
+            1,
+            1
+          ],
+          [
+            "How did Asha probably feel? Use evidence.",
+            3,
+            2
+          ],
+          [
+            "Why is the key important to the story?",
+            2,
+            2
+          ],
+          [
+            "Predict what happens next and justify your prediction.",
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Section B · Language",
+        "intro": "Use accurate punctuation.",
+        "items": [
+          [
+            "Change to past tense: I find a key and run to the gate.",
+            2,
+            2
+          ],
+          [
+            "Add speech punctuation: Look shouted Asha",
+            2,
+            2
+          ],
+          [
+            "Improve: The room was dark. Add descriptive detail.",
+            2,
+            2
+          ],
+          [
+            "Write a short adventure opening with a character and setting.",
+            6,
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] A silver key.",
+        "2. [1 mark] Her uncle.",
+        "3. [1 mark] Garden shed.",
+        "4. [2 marks] Curious or excited (1), hurried or wondered what they might find (1).",
+        "5. [2 marks] It provides a clue (1) and introduces an unanswered question or possible discovery (1).",
+        "6. [3 marks] Plausible prediction (1), uses the shed/key clue (1), explanation (1)."
+      ],
+      [
+        "1. [2 marks] I found a key and ran to the gate. 1 each verb.",
+        "2. [2 marks] “Look!” shouted Asha. Speech marks (1), end punctuation inside (1).",
+        "3. [2 marks] A relevant descriptive detail (1), complete sentence (1).",
+        "4. [4 marks] Character (1), setting (1), past tense (1), accurate sentence punctuation (1)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-science-t2a",
+    "subject": "Science",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "topic": "Mixed practice",
+    "title": "Term 2A Science readiness check",
+    "description": "Review observation, measurement and fair testing.",
+    "objective": "Review observation, measurement and fair testing.",
+    "type": "Assessment",
+    "level": "Independent",
+    "minutes": 30,
+    "marks": 20,
+    "featured": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "pages": [
+      {
+        "label": "Section A · Observation",
+        "intro": "Use scientific words.",
+        "diagram": "materials-objects",
+        "items": [
+          [
+            "Name one material a cup can be made from.",
+            1,
+            1
+          ],
+          [
+            "Give one property of glass.",
+            1,
+            1
+          ],
+          [
+            "Which is an observation: 'The spoon is shiny' or 'The spoon is expensive'?",
+            1,
+            1
+          ],
+          [
+            "Name the tool used to measure temperature.",
+            1,
+            1
+          ],
+          [
+            "Give one similarity and one difference between a wooden spoon and a metal spoon.",
+            2,
+            2
+          ],
+          [
+            "Explain why an observation is not the same as a prediction.",
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "label": "Section B · Fair tests",
+        "intro": "A child compares the water absorbed by two types of paper towel.",
+        "items": [
+          [
+            "What is changed?",
+            1,
+            1
+          ],
+          [
+            "What should be measured?",
+            2,
+            1
+          ],
+          [
+            "Name two things to keep the same.",
+            2,
+            2
+          ],
+          [
+            "Type A absorbs 15 ml. Type B absorbs 9 ml. Which absorbs more and by how much?",
+            2,
+            2
+          ],
+          [
+            "Explain why repeating and recording measurements helps.",
+            4,
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] Plastic, glass, metal or ceramic, for example.",
+        "2. [1 mark] For example, transparent, rigid or brittle.",
+        "3. [1 mark] The spoon is shiny.",
+        "4. [1 mark] Thermometer.",
+        "5. [2 marks] Any relevant similarity (1), difference (1).",
+        "6. [4 marks] An observation describes what is noticed (2); a prediction says what may happen (2)."
+      ],
+      [
+        "1. [1 mark] Type of paper towel.",
+        "2. [1 mark] Amount of water absorbed or left after fixed time.",
+        "3. [2 marks] Piece size, amount of water, time or method; 1 each.",
+        "4. [2 marks] A (1), 6 ml (1).",
+        "5. [4 marks] Repeat to check reliability (2); record in a consistent way to compare results (2)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-maths-t2b",
+    "subject": "Maths",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Mixed practice",
+    "title": "Term 2B Maths practice",
+    "description": "Check shapes, fractions, angles and turns.",
+    "objective": "Check shapes, fractions, angles and turns.",
+    "type": "Assessment",
+    "level": "Independent",
+    "minutes": 30,
+    "marks": 20,
+    "featured": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Section A · Shapes and fractions",
+        "intro": "Show working where useful.",
+        "items": [
+          [
+            "Name a polygon with eight sides.",
+            1,
+            1
+          ],
+          [
+            "How many lines of symmetry does a square have?",
+            1,
+            1
+          ],
+          [
+            "Complete: 3/4 = ___/12.",
+            2,
+            2
+          ],
+          [
+            "Find 3/5 of 35.",
+            2,
+            2
+          ],
+          [
+            "Order 1/6, 5/6, 3/6 from smallest to largest.",
+            2,
+            2
+          ],
+          [
+            "2/3 of a number is 10. Find the whole.",
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Section B · Angles and turns",
+        "intro": "Look at the angle diagrams.",
+        "diagram": "angle-trio",
+        "items": [
+          [
+            "Which angle is obtuse?",
+            1,
+            1
+          ],
+          [
+            "Which is acute?",
+            1,
+            1
+          ],
+          [
+            "How many degrees are in a half-turn?",
+            1,
+            1
+          ],
+          [
+            "A robot faces west and turns 90° clockwise. Which direction does it face?",
+            1,
+            1
+          ],
+          [
+            "Draw an angle between 90° and 180°. Label its type.",
+            4,
+            2,
+            "drawing"
+          ],
+          [
+            "Explain why identical squares tessellate around a point.",
+            3,
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] Octagon.",
+        "2. [1 mark] 4.",
+        "3. [2 marks] 9/12; equivalent method (1), answer (1).",
+        "4. [2 marks] 21; 35 ÷ 5 = 7 (1), × 3 = 21 (1).",
+        "5. [2 marks] 1/6, 3/6, 5/6. 2 all correct; 1 for one adjacent swap.",
+        "6. [2 marks] 15; divide by 2 (1), multiply by 3 (1)."
+      ],
+      [
+        "1. [1 mark] C.",
+        "2. [1 mark] A.",
+        "3. [1 mark] 180°.",
+        "4. [1 mark] North.",
+        "5. [2 marks] Valid obtuse angle (1), label obtuse (1).",
+        "6. [4 marks] Each corner is 90° (1); four corners meet (1); total 360° (1); no gap or overlap (1)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-english-t2b",
+    "subject": "English",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Mixed practice",
+    "title": "Term 2B English practice",
+    "description": "Assess Adventures and Going Places reading, grammar and writing.",
+    "objective": "Assess Adventures and Going Places reading, grammar and writing.",
+    "type": "Assessment",
+    "level": "Independent",
+    "minutes": 30,
+    "marks": 20,
+    "featured": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Section A · Reading",
+        "intro": "The ferry stopped at a small harbour. Rafi followed his aunt along a path towards the lighthouse. Halfway there, he noticed a bright scarf caught on a fence. He picked it up and asked his aunt if they could find its owner. A little girl near the lighthouse was looking around anxiously.",
+        "items": [
+          [
+            "How did Rafi arrive at the harbour?",
+            1,
+            1
+          ],
+          [
+            "Where were they walking?",
+            1,
+            1
+          ],
+          [
+            "What did he find?",
+            1,
+            1
+          ],
+          [
+            "What does Rafi's action suggest about his character? Give evidence.",
+            2,
+            2
+          ],
+          [
+            "How might the little girl feel? Give evidence.",
+            2,
+            2
+          ],
+          [
+            "Predict a sensible ending and explain how it connects to the clues.",
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Section B · Writing",
+        "intro": "Check tense, clarity and punctuation.",
+        "items": [
+          [
+            "Rewrite in past tense: I travel to town and see a bus.",
+            2,
+            2
+          ],
+          [
+            "Write two clear instructions for a visitor travelling safely.",
+            2,
+            2
+          ],
+          [
+            "Write a postcard about an imagined journey, including greeting, travel details and sign-off.",
+            9,
+            6
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] By ferry.",
+        "2. [1 mark] Towards the lighthouse.",
+        "3. [1 mark] A bright scarf.",
+        "4. [2 marks] Helpful or thoughtful (1); he picked up the scarf and wanted to find the owner (1).",
+        "5. [2 marks] Worried or upset (1); looking around anxiously (1).",
+        "6. [3 marks] Plausible ending (1), uses scarf/girl clue (1), logical connection (1)."
+      ],
+      [
+        "1. [2 marks] I travelled to town and saw a bus. 1 each verb.",
+        "2. [2 marks] Two clear relevant instructions, 1 each.",
+        "3. [6 marks] Greeting (1), transport detail (1), place detail (1), personal feeling (1), past tense and punctuation mostly accurate (1), sign-off (1)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-science-t2b",
+    "subject": "Science",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Mixed practice",
+    "title": "Term 2B Science practice",
+    "description": "Assess materials, particle models and changes of state.",
+    "objective": "Assess materials, particle models and changes of state.",
+    "type": "Assessment",
+    "level": "Independent",
+    "minutes": 30,
+    "marks": 20,
+    "featured": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Section A · States of matter",
+        "intro": "Use the three models.",
+        "diagram": "particle-states",
+        "items": [
+          [
+            "Which model represents a gas?",
+            1,
+            1
+          ],
+          [
+            "Which model represents a solid?",
+            1,
+            1
+          ],
+          [
+            "Which state flows and takes the shape of its container but keeps its volume?",
+            1,
+            1
+          ],
+          [
+            "Name one example of a solid and one liquid.",
+            2,
+            2
+          ],
+          [
+            "Explain why a gas is easier to compress than a liquid.",
+            3,
+            2
+          ],
+          [
+            "Explain how particles behave in a solid.",
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Section B · Changing state",
+        "intro": "Two identical ice cubes melt on different surfaces. One melts in 11 minutes; the other in 18 minutes.",
+        "items": [
+          [
+            "Name the change from solid to liquid.",
+            1,
+            1
+          ],
+          [
+            "Name the change from liquid to solid.",
+            1,
+            1
+          ],
+          [
+            "How much quicker was the first cube?",
+            2,
+            2
+          ],
+          [
+            "Name two things that should stay the same in a fair test.",
+            2,
+            2
+          ],
+          [
+            "Does melting ice form a new substance? Explain.",
+            2,
+            2
+          ],
+          [
+            "Why should the test be repeated?",
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] C.",
+        "2. [1 mark] A.",
+        "3. [1 mark] Liquid.",
+        "4. [2 marks] Any correct solid (1) and liquid (1).",
+        "5. [2 marks] Gas particles are farther apart (1); more empty space can be reduced (1).",
+        "6. [3 marks] Close together (1), vibrate (1), around fixed positions (1)."
+      ],
+      [
+        "1. [1 mark] Melting.",
+        "2. [1 mark] Solidifying or freezing.",
+        "3. [2 marks] 7 minutes; correct subtraction (1), answer (1).",
+        "4. [2 marks] Ice cube size, shape, start time or measuring method; 1 each.",
+        "5. [2 marks] No (1), both ice and liquid water are water (1).",
+        "6. [2 marks] Check reliability (1) and identify unusual results (1)."
+      ]
+    ]
+  },
+  {
+    "id": "workbook-maths-t1a",
+    "subject": "Maths",
+    "term": "Term 1A",
+    "halfTerm": "Term 1A",
+    "topic": "Mixed revision",
+    "title": "Term 1A Maths revision workbook",
+    "description": "Combined printable workbook containing 2 topic packs in sequence. Includes 6 learning pages and a separate answer booklet.",
+    "objective": "Read place value from left to right. A digit's position determines its value.",
+    "type": "Revision workbook",
+    "level": "Green / blue / red",
+    "minutes": 65,
+    "equipment": "Pencil and paper; ruler or protractor where needed.",
+    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "updated": "2026-12-16",
+    "featured": true,
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Place value to 10,000 · Green",
+        "intro": "Example: 3,406 = 3,000 + 400 + 6. The zero means there are no tens.",
+        "items": [
+          [
+            "Write 5,083 in words.",
+            2
+          ],
+          [
+            "What is the value of 7 in 7,216?",
+            1
+          ],
+          [
+            "Partition 4,902.",
+            2
+          ],
+          [
+            "Order from smallest to largest: 2,809; 2,890; 2,098; 2,980.",
+            2
+          ],
+          [
+            "Round 3,746 to the nearest 100.",
+            1
+          ],
+          [
+            "Write the number 1,000 greater than 6,307.",
+            1
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "Place value to 10,000 · Blue",
+        "intro": "Use the place-value chart to help you check the example; then work independently.",
+        "items": [
+          [
+            "Write the number shown in the chart in expanded form.",
+            2
+          ],
+          [
+            "Write 8,000 + 90 + 5 as a number.",
+            1
+          ],
+          [
+            "Round 6,351 to the nearest 10 and nearest 100.",
+            2
+          ],
+          [
+            "Find 100 less than 4,002.",
+            2
+          ],
+          [
+            "Insert <, > or =: 5,709 ___ 5,790.",
+            1
+          ]
+        ],
+        "diagram": "place",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Place value to 10,000 · Red",
+        "intro": "Explain using the value of each digit.",
+        "items": [
+          [
+            "Using 2, 0, 6 and 9 once each, make the largest and smallest four-digit numbers.",
+            3
+          ],
+          [
+            "A number rounds to 3,500 to the nearest hundred. Give the smallest and largest whole numbers it could be.",
+            3
+          ],
+          [
+            "Explain why 4,098 is smaller than 4,890.",
+            3
+          ],
+          [
+            "Find a four-digit number with 6 hundreds, 2 tens, 3 ones and twice as many thousands as ones.",
+            2
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Number detectives · Green",
+        "pathway": "Green",
+        "intro": "Use the place-value chart. Each column has a different value.",
+        "diagram": "place",
+        "items": [
+          [
+            "What number is shown?",
+            1
+          ],
+          [
+            "What is the value of the 6?",
+            1
+          ],
+          [
+            "Write 4,627 in expanded form.",
+            2
+          ],
+          [
+            "Write the number with 3 thousands, 0 hundreds, 8 tens and 2 ones.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Number detectives · Blue",
+        "pathway": "Blue",
+        "intro": "Read the numbers: 3,560; 3,506; 3,650; 3,605.",
+        "items": [
+          [
+            "Put the four numbers in ascending order.",
+            2
+          ],
+          [
+            "Write >, < or =: 4,209 ___ 4,290.",
+            1
+          ],
+          [
+            "Use 2, 5, 7 and 0 once each to make the largest four-digit number.",
+            2
+          ],
+          [
+            "Make the smallest four-digit number using the same digits once each.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Number detectives · Red",
+        "pathway": "Red",
+        "intro": "Explain your choices using place value.",
+        "items": [
+          [
+            "A pupil says 6,071 is larger than 6,701. Explain the mistake.",
+            3
+          ],
+          [
+            "Give two four-digit numbers between 5,300 and 5,400 with 8 ones.",
+            2
+          ],
+          [
+            "What is 100 more than 4,950? Explain.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Five thousand and eighty-three.",
+        "2. 7,000.",
+        "3. 4,000 + 900 + 2.",
+        "4. 2,098; 2,809; 2,890; 2,980.",
+        "5. 3,700.",
+        "6. 7,307."
+      ],
+      [
+        "1. 4,000 + 600 + 20 + 7.",
+        "2. 8,095.",
+        "3. 6,350; 6,400.",
+        "4. 3,902.",
+        "5. <."
+      ],
+      [
+        "1. Largest 9,620; smallest 2,069.",
+        "2. 3,450 and 3,549.",
+        "3. Both have 4 thousands; 0 hundreds is less than 8 hundreds.",
+        "4. 6,623."
+      ],
+      [
+        "1. 4,627.",
+        "2. 600.",
+        "3. 4,000 + 600 + 20 + 7.",
+        "4. 3,082."
+      ],
+      [
+        "1. 3,506; 3,560; 3,605; 3,650.",
+        "2. <.",
+        "3. 7,520.",
+        "4. 2,057."
+      ],
+      [
+        "1. Compare the hundreds: 0 hundreds is less than 7 hundreds; 6,071 < 6,701.",
+        "2. For example, 5,318 and 5,398.",
+        "3. 5,050; the hundreds regroup into a thousand."
+      ]
+    ],
+    "sourcePacks": [
+      "maths-place-value",
+      "maths-t1a-number-detectives"
+    ]
+  },
+  {
+    "id": "workbook-english-t1a",
+    "subject": "English",
+    "term": "Term 1A",
+    "halfTerm": "Term 1A",
+    "topic": "Mixed revision",
+    "title": "Term 1A English revision workbook",
+    "description": "Combined printable workbook containing 2 topic packs in sequence. Includes 6 learning pages and a separate answer booklet.",
+    "objective": "Read carefully, answer with evidence and check capital letters and punctuation.",
+    "type": "Revision workbook",
+    "level": "Green / blue / red",
+    "minutes": 60,
+    "equipment": "Pencil and paper; ruler or protractor where needed.",
+    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "updated": "2026-12-16",
+    "featured": true,
+    "provisional": true,
+    "pages": [
+      {
+        "label": "The unexpected visitor · Green",
+        "pathway": "Green",
+        "intro": "At dusk, Pip heard a scratch at the back door. A tiny dog stood on the step, its fur soaked by the rain. Pip fetched a towel and called his dad. The dog wagged its tail when they offered it water.",
+        "diagram": "dog-story",
+        "items": [
+          [
+            "When did Pip hear the scratch?",
+            1
+          ],
+          [
+            "What was on the step?",
+            1
+          ],
+          [
+            "Find a word meaning very wet.",
+            1
+          ],
+          [
+            "Why did Pip fetch a towel?",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "The unexpected visitor · Blue",
+        "pathway": "Blue",
+        "intro": "Read the story on the previous page again.",
+        "items": [
+          [
+            "What does Pip's action suggest about his character? Use evidence.",
+            3
+          ],
+          [
+            "How might the dog feel after receiving help? Give a clue.",
+            3
+          ],
+          [
+            "Write a suitable alternative title.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "The unexpected visitor · Red",
+        "pathway": "Red",
+        "intro": "Imagine what happens next.",
+        "items": [
+          [
+            "Write two sentences showing that the dog trusts Pip without using the word trust.",
+            4
+          ],
+          [
+            "Why was calling his dad sensible?",
+            3
+          ],
+          [
+            "Write a short ending explaining how the owner is found.",
+            5
+          ]
+        ]
+      },
+      {
+        "label": "Sentence workshop · Green",
+        "pathway": "Green",
+        "intro": "A sentence expresses a complete idea. Start with a capital and end with suitable punctuation.",
+        "items": [
+          [
+            "Rewrite: the birds flew over the river",
+            2
+          ],
+          [
+            "Add punctuation: Where is my pencil",
+            1
+          ],
+          [
+            "Complete the sentence: The children ______.",
+            2
+          ],
+          [
+            "Write a question about school.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Sentence workshop · Blue",
+        "pathway": "Blue",
+        "intro": "Use and, but, because or so to join ideas.",
+        "items": [
+          [
+            "Join: It was raining. We went inside.",
+            2
+          ],
+          [
+            "Join: Sam was tired. Sam finished his work.",
+            2
+          ],
+          [
+            "Improve: The cat sat. Add where and when.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Sentence workshop · Red",
+        "pathway": "Red",
+        "intro": "Read your sentences aloud. Check they make sense.",
+        "items": [
+          [
+            "Correct: my friend and i walked to the library it was closed",
+            3
+          ],
+          [
+            "Write a sentence using because to explain a choice.",
+            3
+          ],
+          [
+            "Write three linked sentences about a busy playground.",
+            5
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. At dusk.",
+        "2. A tiny, wet dog.",
+        "3. Soaked.",
+        "4. To dry the wet dog."
+      ],
+      [
+        "1. He is caring or helpful because he fetched a towel and called his dad.",
+        "2. Happier or calmer; it wagged its tail.",
+        "3. Example: The Rainy Rescue."
+      ],
+      [
+        "1. Example: The dog curled up beside Pip's feet. It followed him whenever he moved.",
+        "2. An adult can help keep Pip and the unfamiliar dog safe.",
+        "3. Accept a coherent ending, e.g. Dad checks the collar and contacts the owner."
+      ],
+      [
+        "1. The birds flew over the river.",
+        "2. Where is my pencil?",
+        "3. Example: The children played outside.",
+        "4. Example: When does school begin?"
+      ],
+      [
+        "1. It was raining, so we went inside.",
+        "2. Sam was tired, but he finished his work.",
+        "3. Example: The cat sat on the wall in the morning."
+      ],
+      [
+        "1. My friend and I walked to the library. It was closed.",
+        "2. Example: I wore a coat because it was cold.",
+        "3. Accept three coherent sentences with correct capitals and end punctuation."
+      ]
+    ],
+    "sourcePacks": [
+      "english-t1a-story-clues",
+      "english-t1a-sentence-builder"
+    ]
+  },
+  {
+    "id": "workbook-science-t1a",
+    "subject": "Science",
+    "term": "Term 1A",
+    "halfTerm": "Term 1A",
+    "topic": "Mixed revision",
+    "title": "Term 1A Science revision workbook",
+    "description": "Combined printable workbook containing 3 topic packs in sequence. Includes 9 learning pages and a separate answer booklet.",
+    "objective": "Skeletons support, protect and help movement. Vertebrates have backbones. Healthy habits help reduce the spread of disease.",
+    "type": "Revision workbook",
+    "level": "Green / blue / red",
+    "minutes": 100,
+    "equipment": "Pencil and paper; ruler or protractor where needed.",
+    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "updated": "2026-12-16",
+    "featured": true,
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Bones, muscles and movement · Green",
+        "intro": "A skeleton supports the body, protects organs and helps movement.",
+        "items": [
+          [
+            "Name the organ protected by the skull.",
+            1
+          ],
+          [
+            "Name two organs protected by the rib cage.",
+            2
+          ],
+          [
+            "What is a joint?",
+            2
+          ],
+          [
+            "Which has a backbone: a frog or a butterfly?",
+            1
+          ],
+          [
+            "Sort: cat, snail, fish, earthworm into vertebrates and invertebrates.",
+            3
+          ],
+          [
+            "Draw an arm and label the elbow joint.",
+            4
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "Bones, muscles and movement · Blue",
+        "intro": "Study this simplified human skeleton. The model shows only some of the bones.",
+        "items": [
+          [
+            "Name the bone structure labelled A.",
+            1
+          ],
+          [
+            "Name the structure labelled B.",
+            1
+          ],
+          [
+            "What is the function of structure C?",
+            2
+          ],
+          [
+            "Describe how the joint at D helps movement.",
+            3
+          ],
+          [
+            "Explain why a fish and a human are both vertebrates.",
+            2
+          ]
+        ],
+        "diagram": "skeleton",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Bones, muscles and movement · Red",
+        "intro": "Use scientific vocabulary.",
+        "items": [
+          [
+            "Why would a skull made only of soft tissue be less protective?",
+            3
+          ],
+          [
+            "Explain how muscles help bones move.",
+            3
+          ],
+          [
+            "A snail has a hard shell. Does that make it a vertebrate? Explain.",
+            3
+          ],
+          [
+            "Describe one way a bird's skeleton helps its movement.",
+            3
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Keeping healthy · Green",
+        "intro": "Some microorganisms can cause infectious diseases. Good hygiene can reduce their spread.",
+        "items": [
+          [
+            "What does infectious mean?",
+            2
+          ],
+          [
+            "Name two ways to reduce the spread of infection.",
+            3
+          ],
+          [
+            "Why should we wash hands before eating?",
+            2
+          ],
+          [
+            "Who should help a child decide whether to take medicine?",
+            2
+          ],
+          [
+            "Should children share medicine with friends? Explain.",
+            2
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "Keeping healthy · Blue",
+        "intro": "Use the infection prevention examples to explain safe choices.",
+        "items": [
+          [
+            "Name two places where germs can be transferred by touch.",
+            2
+          ],
+          [
+            "What should you do after coughing into a tissue?",
+            2
+          ],
+          [
+            "Explain why washing hands with soap is useful.",
+            3
+          ],
+          [
+            "A friend offers you their medicine. What should you do?",
+            2
+          ]
+        ],
+        "diagram": "hygiene",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Keeping healthy · Red",
+        "intro": "Explain how everyday choices protect people.",
+        "items": [
+          [
+            "Explain why covering a cough helps others.",
+            3
+          ],
+          [
+            "A pupil thinks all microorganisms are harmful. Explain why this is incorrect.",
+            3
+          ],
+          [
+            "Design a poster with three sensible ways to reduce infection.",
+            5,
+            0,
+            "drawing"
+          ],
+          [
+            "Explain why antibiotics do not treat a common cold.",
+            3
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Animal skeleton explorers · Green",
+        "pathway": "Green",
+        "intro": "A vertebrate has a backbone. An invertebrate does not.",
+        "diagram": "animal-skeletons",
+        "items": [
+          [
+            "Which pictured animal is a vertebrate?",
+            1
+          ],
+          [
+            "Which pictured animal has a hard outer skeleton?",
+            1
+          ],
+          [
+            "Is the worm a vertebrate or an invertebrate?",
+            1
+          ],
+          [
+            "Name one job of a human skeleton.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Animal skeleton explorers · Blue",
+        "pathway": "Blue",
+        "intro": "A crab has an exoskeleton. A fish has an internal skeleton.",
+        "items": [
+          [
+            "Explain one way the crab's outer skeleton helps it.",
+            3
+          ],
+          [
+            "Which bone protects the brain?",
+            1
+          ],
+          [
+            "Why do muscles and bones work together?",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Animal skeleton explorers · Red",
+        "pathway": "Red",
+        "intro": "Use scientific words to compare animals.",
+        "items": [
+          [
+            "Compare the skeleton of a human and a crab.",
+            3
+          ],
+          [
+            "A worm has no hard skeleton. How can it still move?",
+            3
+          ],
+          [
+            "A pupil says all invertebrates are soft. Explain why this is false.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Brain.",
+        "2. Heart and lungs.",
+        "3. A place where bones meet.",
+        "4. Frog.",
+        "5. Vertebrates: cat, fish. Invertebrates: snail, earthworm.",
+        "6. Recognisable arm with the joint between upper arm and forearm labelled."
+      ],
+      [
+        "1. Skull.",
+        "2. Rib cage.",
+        "3. The backbone supports the body and protects the spinal cord.",
+        "4. The elbow allows the arm to bend and straighten.",
+        "5. Both have backbones."
+      ],
+      [
+        "1. Hard bone helps shield the brain from impact.",
+        "2. Muscles contract and pull on bones at joints; pairs of muscles can move bones in opposite directions.",
+        "3. No; it does not have a backbone.",
+        "4. Examples: bones support wings; joints allow wing movement."
+      ],
+      [
+        "1. Able to spread from one organism to another, directly or indirectly.",
+        "2. Examples: washing hands, covering coughs, staying home when unwell as advised.",
+        "3. To reduce the chance of transferring harmful microorganisms to food or our mouths.",
+        "4. A trusted adult following a healthcare professional's or medicine label's instructions.",
+        "5. No; a medicine may be unsafe or unsuitable for someone else."
+      ],
+      [
+        "1. Examples: door handles, desks, hands.",
+        "2. Dispose of it appropriately and wash your hands.",
+        "3. It helps remove microorganisms from hands.",
+        "4. Do not take it; ask a trusted adult."
+      ],
+      [
+        "1. It reduces droplets spreading to nearby people and surfaces.",
+        "2. Many are harmless or useful; some help make foods or aid digestion.",
+        "3. Accept three accurate hygiene or prevention measures with clear wording.",
+        "4. A common cold is caused by viruses; antibiotics target bacteria."
+      ],
+      [
+        "1. A, the fish.",
+        "2. B, the crab.",
+        "3. Invertebrate.",
+        "4. Support, protection or helping movement."
+      ],
+      [
+        "1. It protects or supports its body.",
+        "2. Skull.",
+        "3. Muscles pull on bones to produce movement."
+      ],
+      [
+        "1. Humans have an internal skeleton; crabs have an external skeleton.",
+        "2. Muscles work with fluid pressure in its body to change shape and move.",
+        "3. Some, such as crabs and beetles, have hard exoskeletons."
+      ]
+    ],
+    "sourcePacks": [
+      "science-skeletons",
+      "science-health",
+      "science-t1a-skeleton-types"
+    ]
+  },
+  {
+    "id": "workbook-maths-t1b",
+    "subject": "Maths",
+    "term": "Term 1B",
+    "halfTerm": "Term 1B",
+    "topic": "Mixed revision",
+    "title": "Term 1B Maths revision workbook",
+    "description": "Combined printable workbook containing 6 topic packs in sequence. Includes 18 learning pages and a separate answer booklet.",
+    "objective": "Check calculations with inverse operations. Look for factors, multiples, shape properties and probability.",
+    "type": "Revision workbook",
+    "level": "Green / blue / red",
+    "minutes": 210,
+    "equipment": "Pencil and paper; ruler or protractor where needed.",
+    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "updated": "2026-12-16",
+    "featured": true,
+    "provisional": false,
+    "pages": [
+      {
+        "label": "2D shapes and properties · Green",
+        "intro": "Example: A rectangle has 4 sides, 4 vertices and 4 right angles. Opposite sides are parallel.",
+        "items": [
+          [
+            "How many sides and vertices does a pentagon have?",
+            2
+          ],
+          [
+            "Name a shape with exactly 3 sides.",
+            1
+          ],
+          [
+            "How many right angles does a rectangle have?",
+            1
+          ],
+          [
+            "Draw a rectangle. Mark one pair of parallel sides with arrows.",
+            4
+          ],
+          [
+            "Draw a square. Mark all of its right angles.",
+            4
+          ],
+          [
+            "A shape has 6 straight sides. What is its name?",
+            1
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "2D shapes and properties · Blue",
+        "intro": "Look at the labelled shapes A–D. Count carefully and use the correct mathematical words.",
+        "items": [
+          [
+            "Which shape has exactly three vertices?",
+            1
+          ],
+          [
+            "Which two shapes have four right angles?",
+            1
+          ],
+          [
+            "Which shape has one pair of parallel sides but no right angles?",
+            2
+          ],
+          [
+            "Write one similarity and one difference between A and B.",
+            3
+          ],
+          [
+            "Draw a different quadrilateral and mark its vertices.",
+            4,
+            0,
+            "drawing"
+          ]
+        ],
+        "diagram": "shapes",
+        "pathway": "Blue"
+      },
+      {
+        "label": "2D shapes and properties · Red",
+        "intro": "Explain how you know. Use drawings to support your reasoning.",
+        "items": [
+          [
+            "A pupil says every rectangle is a square. Is this true? Explain.",
+            3
+          ],
+          [
+            "Draw two different quadrilaterals. Describe one similarity and one difference.",
+            5
+          ],
+          [
+            "A shape has 4 equal sides but no right angles. Could it be a square? Explain.",
+            3
+          ],
+          [
+            "Describe a shape using its sides, vertices and angles. Ask someone to identify it.",
+            3
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Add, subtract and check · Green",
+        "intro": "Example: 426 + 185 = 611. Check: 611 - 185 = 426. Show your working.",
+        "items": [
+          [
+            "368 + 247",
+            3,
+            0,
+            "grid"
+          ],
+          [
+            "1,458 + 2,376",
+            3,
+            0,
+            "grid"
+          ],
+          [
+            "904 - 376",
+            3,
+            0,
+            "grid"
+          ],
+          [
+            "5,002 - 1,486",
+            3,
+            0,
+            "grid"
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "Add, subtract and check · Blue",
+        "intro": "Set out each calculation carefully. Use the blank grids for working.",
+        "items": [
+          [
+            "2,765 + 1,468",
+            5,
+            0,
+            "grid"
+          ],
+          [
+            "6,103 − 2,849",
+            5,
+            0,
+            "grid"
+          ],
+          [
+            "A shop sold 675 tickets on Saturday and 489 on Sunday. How many altogether?",
+            3
+          ],
+          [
+            "Check your answer to question 3 with subtraction.",
+            2
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "Add, subtract and check · Red",
+        "intro": "Use an estimate or inverse calculation to check each answer.",
+        "items": [
+          [
+            "A library has 1,248 books and buys 386 more. It then lends 279. How many books remain?",
+            4
+          ],
+          [
+            "Find the missing number: 2,604 + ___ = 4,031.",
+            3
+          ],
+          [
+            "A pupil calculates 701 - 298 = 497. Explain the error using an estimate and find the correct answer.",
+            3
+          ],
+          [
+            "Find two different pairs of whole numbers with a difference of 325.",
+            2
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Multiples, factors and multiplication · Green",
+        "intro": "A factor divides a number exactly. Multiples of 6 include 6, 12 and 18.",
+        "items": [
+          [
+            "List the first five positive multiples of 7.",
+            2
+          ],
+          [
+            "List all positive factors of 24.",
+            2
+          ],
+          [
+            "36 × 4",
+            3
+          ],
+          [
+            "128 × 6",
+            3
+          ],
+          [
+            "Find the missing factor: 8 × ___ = 56.",
+            1
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "Multiples, factors and multiplication · Blue",
+        "intro": "An array shows equal rows. Use multiplication to describe it.",
+        "items": [
+          [
+            "Write two multiplication facts for the array.",
+            2
+          ],
+          [
+            "List the positive factors of 30.",
+            2
+          ],
+          [
+            "Which of 18, 25, 36 and 42 are multiples of 6?",
+            2
+          ],
+          [
+            "Calculate 207 × 4.",
+            4,
+            0,
+            "grid"
+          ]
+        ],
+        "diagram": "array",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Multiples, factors and multiplication · Red",
+        "intro": "Show calculations and explain patterns.",
+        "items": [
+          [
+            "Find all common positive factors of 18 and 24.",
+            3
+          ],
+          [
+            "Find the smallest positive common multiple of 4 and 6.",
+            2
+          ],
+          [
+            "There are 8 boxes with 136 pencils in each. How many pencils are there?",
+            3
+          ],
+          [
+            "A number is a multiple of 6 and a factor of 48. Find every possibility.",
+            3
+          ],
+          [
+            "Explain why every multiple of 8 is also a multiple of 4.",
+            2
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Odd and even patterns · Green",
+        "intro": "Even numbers can be arranged in pairs with none left over.",
+        "items": [
+          [
+            "Copy only the even numbers: 13, 28, 45, 62, 99, 104.",
+            2
+          ],
+          [
+            "Is 317 odd or even? Explain.",
+            2
+          ],
+          [
+            "Calculate 23 + 18. Is the answer odd or even?",
+            2
+          ],
+          [
+            "Calculate 45 + 17. Is the answer odd or even?",
+            2
+          ],
+          [
+            "Continue: 18, 24, 30, ___, ___.",
+            1
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "Odd and even patterns · Blue",
+        "intro": "Look at the two groups of counters. Pair them without leaving out a counter.",
+        "items": [
+          [
+            "Which group is odd? Explain.",
+            2
+          ],
+          [
+            "Predict the parity of 63 + 51. Check.",
+            2
+          ],
+          [
+            "Predict the parity of 42 + 75. Check.",
+            2
+          ],
+          [
+            "Find three different even numbers that add to 30.",
+            3
+          ]
+        ],
+        "diagram": "pairs",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Odd and even patterns · Red",
+        "intro": "Use examples and a general explanation.",
+        "items": [
+          [
+            "Predict whether the sum of two odd numbers is odd or even. Explain using pairs.",
+            3
+          ],
+          [
+            "Can the sum of an even and an odd number be even? Explain.",
+            3
+          ],
+          [
+            "Find three different pairs of odd numbers with a sum of 40.",
+            3
+          ],
+          [
+            "Explain why an odd number multiplied by an even number is always even.",
+            3
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Chance and fair games · Green",
+        "intro": "Use impossible, unlikely, equally likely, likely or certain.",
+        "items": [
+          [
+            "A bag contains 5 red counters and no blue counters. Describe the chance of choosing blue.",
+            2
+          ],
+          [
+            "A fair coin is tossed. Compare the chances of heads and tails.",
+            2
+          ],
+          [
+            "A bag has 8 green and 2 yellow counters. Which colour is more likely to be drawn?",
+            2
+          ],
+          [
+            "A normal six-sided die is rolled. Is rolling a number from 1 to 6 certain?",
+            2
+          ],
+          [
+            "Draw a spinner with four equal sections, two red and two blue.",
+            4
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "Chance and fair games · Blue",
+        "intro": "The diagram shows a fair spinner with four equally sized sectors.",
+        "items": [
+          [
+            "Which letter is most likely to appear?",
+            1
+          ],
+          [
+            "Compare the chances of B and C.",
+            2
+          ],
+          [
+            "Is landing on D impossible? Explain.",
+            2
+          ],
+          [
+            "Change one A sector to B. Which letter is now most likely?",
+            2
+          ],
+          [
+            "Explain why a spinner result cannot be guaranteed on one spin.",
+            3
+          ]
+        ],
+        "diagram": "spinner",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Chance and fair games · Red",
+        "intro": "Explain using the number of equally likely outcomes.",
+        "items": [
+          [
+            "A spinner has six equal sections, four marked A and two B. Is it fair if A and B are competing?",
+            3
+          ],
+          [
+            "A coin lands heads 7 times in 10 tosses. Does this prove the coin is unfair? Explain.",
+            3
+          ],
+          [
+            "Design a fair game for three players using a die.",
+            3
+          ],
+          [
+            "Toss a coin 20 times. Record heads and tails and compare your totals.",
+            4
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Sort shapes with Carroll and Venn diagrams · Green",
+        "intro": "Use the labelled shapes A–D. A shape may have more than one property.",
+        "items": [
+          [
+            "List the shapes with four sides.",
+            2
+          ],
+          [
+            "List the shapes with four right angles.",
+            2
+          ],
+          [
+            "Which shape has three sides?",
+            1
+          ],
+          [
+            "Which shape has four equal sides?",
+            1
+          ]
+        ],
+        "diagram": "shapes",
+        "pathway": "Green"
+      },
+      {
+        "label": "Sort shapes with Carroll and Venn diagrams · Blue",
+        "intro": "Sort the numbers 2, 3, 4, 5, 6, 8, 9, 12 using the Carroll diagram.",
+        "items": [
+          [
+            "Copy each number into exactly one cell of the diagram.",
+            5,
+            0,
+            "carroll"
+          ],
+          [
+            "Which cell contains the fewest numbers?",
+            2
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "Sort shapes with Carroll and Venn diagrams · Red",
+        "intro": "Sort 2, 3, 4, 6, 7, 8, 9 and 12 into the Venn diagram.",
+        "items": [
+          [
+            "Place each number into its correct region.",
+            6,
+            0,
+            "venn"
+          ],
+          [
+            "Explain why 12 belongs in the overlap.",
+            2
+          ],
+          [
+            "Give a new number that belongs outside both circles.",
+            2
+          ]
+        ],
+        "pathway": "Red"
+      }
+    ],
+    "answers": [
+      [
+        "1. 5 sides and 5 vertices.",
+        "2. Triangle.",
+        "3. 4 right angles.",
+        "4. A rectangle with arrows on two opposite sides.",
+        "5. A square with four right-angle marks.",
+        "6. Hexagon."
+      ],
+      [
+        "1. C.",
+        "2. A and B.",
+        "3. D.",
+        "4. Both have four right angles; B has all sides equal, while A does not.",
+        "5. Accept any four-sided polygon with four vertices correctly marked."
+      ],
+      [
+        "1. No. A rectangle can have two longer sides and two shorter sides; a square has four equal sides.",
+        "2. Example: a square and a non-square rectangle. Both have four sides and four right angles; the square has four equal sides, the non-square rectangle does not.",
+        "3. No. A square must have four right angles.",
+        "4. Answers vary. Check that the clues match the intended shape."
+      ],
+      [
+        "1. 615.",
+        "2. 3,834.",
+        "3. 528.",
+        "4. 3,516."
+      ],
+      [
+        "1. 4,233.",
+        "2. 3,254.",
+        "3. 1,164.",
+        "4. 1,164 − 489 = 675 (or equivalent)."
+      ],
+      [
+        "1. 1,248 + 386 - 279 = 1,355.",
+        "2. 1,427.",
+        "3. 700 - 300 is about 400; correct difference 403.",
+        "4. Examples: 500 - 175 and 700 - 375."
+      ],
+      [
+        "1. 7, 14, 21, 28, 35.",
+        "2. 1, 2, 3, 4, 6, 8, 12, 24.",
+        "3. 144.",
+        "4. 768.",
+        "5. 7."
+      ],
+      [
+        "1. 3 × 6 = 18; 6 × 3 = 18.",
+        "2. 1, 2, 3, 5, 6, 10, 15, 30.",
+        "3. 18, 36 and 42.",
+        "4. 828."
+      ],
+      [
+        "1. 1, 2, 3, 6.",
+        "2. 12.",
+        "3. 1,088.",
+        "4. 6, 12, 24, 48.",
+        "5. Every group of 8 can be split into two groups of 4, so any multiple of 8 is also a multiple of 4."
+      ],
+      [
+        "1. 28, 62, 104.",
+        "2. Odd; its ones digit is 7.",
+        "3. 41, odd.",
+        "4. 62, even.",
+        "5. 36, 42."
+      ],
+      [
+        "1. B; it has one counter left over after pairing.",
+        "2. Even; 114.",
+        "3. Odd; 117.",
+        "4. Example: 4, 10 and 16."
+      ],
+      [
+        "1. Even; each odd number has one unpaired item, and these form a pair.",
+        "2. No; one unpaired item remains.",
+        "3. Examples: 1+39, 3+37, 5+35.",
+        "4. An even number of equal groups can be paired, so the total is even."
+      ],
+      [
+        "1. Impossible.",
+        "2. Equally likely.",
+        "3. Green.",
+        "4. Yes, certain.",
+        "5. Four equal sectors; two red and two blue (labels acceptable)."
+      ],
+      [
+        "1. A.",
+        "2. Equally likely.",
+        "3. Yes; there is no D sector.",
+        "4. B.",
+        "5. Unless an event is certain, any of the possible sectors could be selected."
+      ],
+      [
+        "1. No; A has four of six equally likely outcomes, B two of six.",
+        "2. No. Small experiments can produce unequal totals by chance.",
+        "3. Example: 1–2 for player A, 3–4 for B, 5–6 for C.",
+        "4. Results vary; frequencies should total 20. Compare using the actual results."
+      ],
+      [
+        "1. A, B and D.",
+        "2. A and B.",
+        "3. C.",
+        "4. B."
+      ],
+      [
+        "1. Even and multiple of 3: 6, 12; even and not multiple of 3: 2, 4, 8; not even and multiple of 3: 3, 9; neither: 5.",
+        "2. Not even and not a multiple of 3 (5)."
+      ],
+      [
+        "1. Even only: 2, 4, 8; both: 6, 12; multiple of 3 only: 3, 9; outside: 7.",
+        "2. It is both even and a multiple of 3.",
+        "3. Example: 5, 11 or 13."
+      ]
+    ],
+    "sourcePacks": [
+      "maths-shapes",
+      "maths-add-subtract",
+      "maths-multiples",
+      "maths-parity",
+      "maths-probability",
+      "maths-sorting"
+    ]
+  },
+  {
+    "id": "workbook-english-t1b",
+    "subject": "English",
+    "term": "Term 1B",
+    "halfTerm": "Term 1B",
+    "topic": "Mixed revision",
+    "title": "Term 1B English revision workbook",
+    "description": "Combined printable workbook containing 5 topic packs in sequence. Includes 16 learning pages and a separate answer booklet.",
+    "objective": "Retrieve facts, infer from clues, use first-person past tense in a diary and give reasons in persuasive writing.",
+    "type": "Revision workbook",
+    "level": "Green / blue / red",
+    "minutes": 205,
+    "equipment": "Pencil and paper; ruler or protractor where needed.",
+    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "updated": "2026-12-16",
+    "featured": true,
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Read between the lines · Green",
+        "intro": "Read the story twice. Answer in full sentences.\nMaya stopped at the classroom door. Inside, the other children were chatting excitedly. She held her poster tightly and looked down at her shoes. When her friend waved, Maya smiled and stepped inside. By the end of the lesson, she was standing beside her poster, explaining her ideas to the class.",
+        "items": [
+          [
+            "Where did Maya stop at the beginning?",
+            2
+          ],
+          [
+            "What was Maya holding?",
+            2
+          ],
+          [
+            "What did her friend do?",
+            2
+          ],
+          [
+            "How might Maya have felt at first? Find a clue.",
+            3
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "Read between the lines · Blue",
+        "intro": "Read Maya's story on the Green page again. Answer using complete sentences and evidence.",
+        "items": [
+          [
+            "Find the phrase that tells you Maya was holding something firmly.",
+            2
+          ],
+          [
+            "How do we know Maya's friend noticed her?",
+            2
+          ],
+          [
+            "What might Maya have been worried about?",
+            3
+          ],
+          [
+            "Write a sentence explaining why her smile is important.",
+            3
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "Read between the lines · Red",
+        "intro": "Use a clue from the story in each answer. Example: I think Maya felt nervous because she looked down at her shoes.",
+        "items": [
+          [
+            "How did Maya's feelings change during the lesson? Use two clues.",
+            4
+          ],
+          [
+            "What does the friend's wave suggest about their relationship?",
+            3
+          ],
+          [
+            "Why might Maya have held her poster tightly?",
+            3
+          ],
+          [
+            "Write a suitable title and explain your choice.",
+            3
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Write an explorer's diary · Green",
+        "intro": "Imagine you are an explorer arriving at an unfamiliar island. This is a fictional experience.",
+        "items": [
+          [
+            "Describe where you arrived and what you noticed first.",
+            3
+          ],
+          [
+            "What happened next? Include a time phrase.",
+            3
+          ],
+          [
+            "Describe a worry or surprise you experienced.",
+            3
+          ],
+          [
+            "Write a reflective final thought.",
+            3
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "Write an explorer's diary · Blue",
+        "intro": "Write an opening and then practise showing a feeling rather than naming it.",
+        "items": [
+          [
+            "Write a dated diary opening using first person and past tense.",
+            4
+          ],
+          [
+            "Replace 'I was frightened' with a sentence that shows the feeling.",
+            3
+          ],
+          [
+            "Add a time phrase that links two events.",
+            2
+          ],
+          [
+            "Write a reflective ending.",
+            3
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "Write an explorer's diary · Red",
+        "intro": "Write a diary entry in four short paragraphs. Include a date, first person, past tense, chronological events and feelings.",
+        "items": [
+          [
+            "Paragraph 1: Arrival and first impressions.",
+            7
+          ],
+          [
+            "Paragraph 2: What happened next.",
+            7
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Write an explorer's diary · Red",
+        "intro": "Continue the diary from the previous page. Finish with a reflection.",
+        "items": [
+          [
+            "Paragraph 3: A challenge or discovery.",
+            7
+          ],
+          [
+            "Paragraph 4: Reflection and hopes.",
+            6
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Write a letter to improve your school · Green",
+        "intro": "Imagine you want the school to provide more shaded reading spaces.",
+        "items": [
+          [
+            "Write one clear opinion.",
+            3
+          ],
+          [
+            "Give two reasons for your opinion.",
+            3
+          ],
+          [
+            "Write a polite request.",
+            2
+          ],
+          [
+            "Write a possible response to someone who disagrees.",
+            3
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "Write a letter to improve your school · Blue",
+        "intro": "Make your reasons convincing. Explain how each idea could help the school.",
+        "items": [
+          [
+            "Improve: We need more shade because it is nice.",
+            3
+          ],
+          [
+            "Write a reason that begins with Furthermore,",
+            3
+          ],
+          [
+            "Suggest a realistic way the school could start the project.",
+            3
+          ],
+          [
+            "Write a polite closing sentence.",
+            2
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "Write a letter to improve your school · Red",
+        "intro": "Include a greeting, clear purpose, reasons with explanations, a request and a polite ending.",
+        "items": [
+          [
+            "Opening: Explain why you are writing.",
+            4
+          ],
+          [
+            "Main paragraph: Explain your reasons and examples.",
+            8
+          ],
+          [
+            "Closing: Make a polite request and sign off.",
+            5
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "A rover on Mars · Green",
+        "intro": "A rover is a robotic vehicle designed to explore a planet's surface. Mars rovers carry cameras and scientific instruments. They take photographs, study rocks and send information back to Earth. The journey is difficult because the surface can be dusty and rocky. Scientists plan routes carefully to avoid hazards. Commands take time to travel between Earth and Mars, so a rover cannot always be controlled instantly.",
+        "items": [
+          [
+            "What is a rover?",
+            2
+          ],
+          [
+            "Name two jobs carried out by Mars rovers.",
+            2
+          ],
+          [
+            "Why do scientists plan routes carefully?",
+            2
+          ],
+          [
+            "What does hazards mean in this text?",
+            2
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "A rover on Mars · Blue",
+        "intro": "Read the rover text on the Green page again. Use information from the passage.",
+        "items": [
+          [
+            "What equipment does the text say Mars rovers carry?",
+            2
+          ],
+          [
+            "Explain why the rover needs to send information back to Earth.",
+            3
+          ],
+          [
+            "Explain the meaning of instantly in this text.",
+            2
+          ],
+          [
+            "Write one fact and one inference from the text.",
+            4
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "A rover on Mars · Red",
+        "intro": "Refer back to the text on page 1. Give evidence for your answers.",
+        "items": [
+          [
+            "Why might scientists prefer a rover to explore a dangerous area?",
+            3
+          ],
+          [
+            "Why could delayed commands make exploring difficult?",
+            3
+          ],
+          [
+            "Explain how studying rocks may help scientists.",
+            3
+          ],
+          [
+            "Summarise the text in two sentences.",
+            3
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "A rainbow after the storm · Green",
+        "pathway": "Green",
+        "intro": "The rain had finally stopped. Sunlight shone through tiny drops of water in the air. A bright arc appeared above the trees. Leena stopped running and pointed towards the sky. Her little brother stared, forgetting the puddle beside his boots.",
+        "diagram": "rainbow",
+        "items": [
+          [
+            "What had stopped?",
+            1
+          ],
+          [
+            "What appeared above the trees?",
+            1
+          ],
+          [
+            "What did Leena do?",
+            2
+          ],
+          [
+            "Find one clue that her brother was fascinated.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "A rainbow after the storm · Blue",
+        "pathway": "Blue",
+        "intro": "A rainbow is seen when light is refracted, reflected inside water droplets and refracted again.",
+        "items": [
+          [
+            "What two things are needed for the rainbow described?",
+            2
+          ],
+          [
+            "What does arc mean here?",
+            1
+          ],
+          [
+            "Why might Leena have stopped running? Use the story on the Green page.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "A rainbow after the storm · Red",
+        "pathway": "Red",
+        "intro": "Look back at the scene: Leena stopped running and pointed. Her brother stared.",
+        "items": [
+          [
+            "Explain how the writer shows wonder without naming the feeling.",
+            3
+          ],
+          [
+            "Write three vivid sentences describing another natural wonder.",
+            5
+          ],
+          [
+            "Choose a new title and justify it.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. At the classroom door.",
+        "2. Her poster.",
+        "3. Her friend waved.",
+        "4. She may have felt nervous or shy: she held the poster tightly or looked down at her shoes."
+      ],
+      [
+        "1. 'held her poster tightly'.",
+        "2. Her friend waved.",
+        "3. Example: presenting her poster to the class; she held it tightly and looked down.",
+        "4. It suggests the friend's wave helped her feel more comfortable."
+      ],
+      [
+        "1. Nervous at first, shown by looking down; more confident later, shown by explaining her ideas to the class.",
+        "2. They may be friendly and supportive; the wave helped Maya smile and enter.",
+        "3. She may have been worried about presenting or wanted to protect her work.",
+        "4. Example: Finding My Confidence. It reflects Maya becoming more confident. Accept other supported answers."
+      ],
+      [
+        "1. Example: I stepped onto a sandy beach and saw tall trees.",
+        "2. Example: Later that morning, we followed a narrow path.",
+        "3. Example: I felt nervous when I heard a strange noise.",
+        "4. Example: I hoped tomorrow would bring another discovery."
+      ],
+      [
+        "1. Example: 10 October. I stepped onto the shore just after dawn.",
+        "2. Example: My hands shook as I heard a branch snap.",
+        "3. Example: Later that afternoon, we followed the path.",
+        "4. Example: I hoped we would find shelter before nightfall."
+      ],
+      [
+        "1. Look for setting, first-person pronouns and past tense.",
+        "2. Look for ordered events and time phrases."
+      ],
+      [
+        "1. Look for a clear event and personal reaction.",
+        "2. Look for reflection, feelings and a suitable ending."
+      ],
+      [
+        "1. Example: I believe our school should provide more shaded reading spaces.",
+        "2. Examples: a cooler space and a quiet place to read.",
+        "3. Example: Please consider adding a shaded reading corner.",
+        "4. Example: Although it may cost money, a small shaded area could be created gradually."
+      ],
+      [
+        "1. Example: More shade would provide a cooler place for children to read at lunchtime.",
+        "2. Example: Furthermore, a shaded reading space could encourage more children to enjoy books.",
+        "3. Example: Begin with a small covered seating area.",
+        "4. Example: Thank you for considering my suggestion."
+      ],
+      [
+        "1. Look for a clear purpose and appropriate tone.",
+        "2. Look for at least two relevant reasons with detail.",
+        "3. Look for a polite closing and sign-off."
+      ],
+      [
+        "1. A robotic vehicle designed to explore a planet's surface.",
+        "2. Any two: take photographs, study rocks, send information.",
+        "3. To avoid hazards on the dusty, rocky surface.",
+        "4. Dangers or obstacles that might cause harm."
+      ],
+      [
+        "1. Cameras and scientific instruments.",
+        "2. So scientists can study and use the findings.",
+        "3. Immediately / without delay.",
+        "4. Fact: rovers carry cameras. Inference: scientists must plan ahead because signals take time."
+      ],
+      [
+        "1. A robot can investigate without putting a person at risk.",
+        "2. Scientists cannot instantly respond to a hazard, so routes and actions must be planned carefully.",
+        "3. Rocks can provide evidence about the planet's surface and history.",
+        "4. Accept an accurate summary of rover exploration, instruments and challenges."
+      ],
+      [
+        "1. The rain.",
+        "2. A bright arc or rainbow.",
+        "3. She stopped running and pointed.",
+        "4. He stared or forgot the puddle beside his boots."
+      ],
+      [
+        "1. Sunlight and water droplets.",
+        "2. A curved shape.",
+        "3. She was amazed or wanted to look at the rainbow."
+      ],
+      [
+        "1. Leena stops and points; her brother stares and forgets the puddle.",
+        "2. Accept coherent sensory description with suitable vocabulary and punctuation.",
+        "3. Example: Colours in the Sky, because the story centres on a rainbow."
+      ]
+    ],
+    "sourcePacks": [
+      "english-inference",
+      "english-diary",
+      "english-persuasive",
+      "english-reading-space",
+      "english-t1b-natural-wonders"
+    ]
+  },
+  {
+    "id": "workbook-science-t1b",
+    "subject": "Science",
+    "term": "Term 1B",
+    "halfTerm": "Term 1B",
+    "topic": "Mixed revision",
+    "title": "Term 1B Science revision workbook",
+    "description": "Combined printable workbook containing 3 topic packs in sequence. Includes 9 learning pages and a separate answer booklet.",
+    "objective": "Energy is transferred, not created or destroyed. In a fair test, change one thing and measure the result.",
+    "type": "Revision workbook",
+    "level": "Green / blue / red",
+    "minutes": 115,
+    "equipment": "Pencil and paper; ruler or protractor where needed.",
+    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "updated": "2026-12-16",
+    "featured": true,
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Energy in everyday life · Green",
+        "intro": "Example: A battery-powered torch transfers energy from its battery to light and thermal energy.",
+        "items": [
+          [
+            "Name the main useful energy output of a lamp.",
+            2
+          ],
+          [
+            "Name the main useful energy output of a loudspeaker.",
+            2
+          ],
+          [
+            "What happens to a moving toy car when it slows down?",
+            3
+          ],
+          [
+            "Give an example of something that transfers energy by heating.",
+            2
+          ],
+          [
+            "Draw a simple energy transfer diagram for a battery-powered fan.",
+            4
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "Energy in everyday life · Blue",
+        "intro": "Look at the energy transfer model. The arrows show where energy is transferred.",
+        "items": [
+          [
+            "Name the energy store in the battery.",
+            2
+          ],
+          [
+            "Which output is useful when a torch is used to see?",
+            1
+          ],
+          [
+            "Which output warms the surroundings?",
+            2
+          ],
+          [
+            "Explain one difference between a torch and a battery-powered fan.",
+            3
+          ],
+          [
+            "Draw an energy transfer model for a loudspeaker.",
+            4,
+            0,
+            "drawing"
+          ]
+        ],
+        "diagram": "energy",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Energy in everyday life · Red",
+        "intro": "Use the words energy, transfer and surroundings in your explanations where helpful.",
+        "items": [
+          [
+            "A pupil says energy disappears when a ball stops rolling. Explain why this is not correct.",
+            4
+          ],
+          [
+            "Why does a lamp sometimes feel warm after it has been on?",
+            3
+          ],
+          [
+            "A pupil predicts that a car will travel farther down a steeper ramp. Suggest a fair way to test the prediction.",
+            4
+          ],
+          [
+            "Explain one way to reduce unwanted energy transfers at home.",
+            3
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Investigate a moving toy car · Green",
+        "intro": "Use a toy car, stable ramp, ruler or tape measure and an adult's help. Do not use a steep or unstable setup.",
+        "items": [
+          [
+            "Write a question you want to investigate.",
+            3
+          ],
+          [
+            "Predict what will happen when the ramp is higher.",
+            3
+          ],
+          [
+            "What will you change? What will you measure?",
+            3
+          ],
+          [
+            "Name two things you will keep the same.",
+            3
+          ]
+        ],
+        "pathway": "Green"
+      },
+      {
+        "label": "Investigate a moving toy car · Blue",
+        "intro": "Use the example ramp setup. Keep the floor clear; ask an adult to supervise.",
+        "items": [
+          [
+            "Which quantity is shown by the vertical arrow?",
+            2
+          ],
+          [
+            "Which quantity is shown by the horizontal arrow?",
+            2
+          ],
+          [
+            "Why should the car be released without pushing?",
+            3
+          ],
+          [
+            "Why should the same car be used each time?",
+            3
+          ]
+        ],
+        "diagram": "ramp",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Investigate a moving toy car · Red",
+        "intro": "Try three safe ramp heights. Repeat each test three times. Record distances in centimetres.",
+        "items": [
+          [
+            "Record three ramp heights and three trials in the table below. Include centimetres in your measurements.",
+            6,
+            0,
+            "investigation"
+          ],
+          [
+            "Describe a pattern in your results.",
+            3
+          ],
+          [
+            "Did your results support your prediction? Explain.",
+            3
+          ],
+          [
+            "Suggest one improvement to make the results more reliable.",
+            3
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Energy detectives · Green",
+        "pathway": "Green",
+        "intro": "Energy can be transferred. A device may produce more than one output.",
+        "diagram": "energy-devices",
+        "items": [
+          [
+            "Which pictured device gives out light?",
+            1
+          ],
+          [
+            "Which is designed to make sound?",
+            1
+          ],
+          [
+            "Which is designed to produce movement?",
+            1
+          ],
+          [
+            "Name another output a torch may produce.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Energy detectives · Blue",
+        "pathway": "Blue",
+        "intro": "Think about useful energy transfers.",
+        "items": [
+          [
+            "A battery powers a toy car. What useful output is produced?",
+            1
+          ],
+          [
+            "Why might a switched-on fan make a sound?",
+            3
+          ],
+          [
+            "Explain the useful energy output of a kettle.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Energy detectives · Red",
+        "pathway": "Red",
+        "intro": "Energy is not created or destroyed; it is transferred.",
+        "items": [
+          [
+            "A lamp gives out light and becomes warm. Describe both outputs.",
+            3
+          ],
+          [
+            "Why may a loudspeaker also warm up?",
+            3
+          ],
+          [
+            "Draw an energy transfer diagram for a battery-powered torch.",
+            4,
+            0,
+            "drawing"
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Light energy.",
+        "2. Sound energy.",
+        "3. It loses kinetic energy as energy is transferred to the surroundings, mainly by heating and sometimes sound.",
+        "4. Examples: kettle, radiator or toaster.",
+        "5. Energy stored chemically in the battery is transferred electrically to the fan, then to movement, sound and heating."
+      ],
+      [
+        "1. Chemical energy store.",
+        "2. Light.",
+        "3. Heating / thermal energy.",
+        "4. A torch's main useful output is light; a fan's is movement.",
+        "5. Electrical transfer to sound and heating."
+      ],
+      [
+        "1. Energy is not destroyed. Friction and air resistance transfer energy to the surroundings, mainly by heating.",
+        "2. Some electrical energy is transferred by heating rather than as useful light.",
+        "3. Change ramp height only; use the same car, surface and release method. Measure distance from the ramp and repeat.",
+        "4. Example: insulation reduces unwanted energy transfer by heating. Accept sensible explained examples."
+      ],
+      [
+        "1. Example: How does ramp height affect the distance a toy car travels?",
+        "2. The car may travel farther; accept a reasoned prediction.",
+        "3. Change ramp height; measure distance from ramp end to stopping point.",
+        "4. Examples: car, ramp surface, floor, release point/method."
+      ],
+      [
+        "1. Ramp height.",
+        "2. Distance travelled from the ramp end to the stopping point.",
+        "3. A push changes the starting conditions and could affect distance.",
+        "4. To keep the car's mass, wheels and other properties constant."
+      ],
+      [
+        "1. Record three actual heights and three measured distances for each. All values should be in centimetres.",
+        "2. Answers depend on measurements; identify a supported trend.",
+        "3. Compare actual results with the original prediction.",
+        "4. Example: repeat more times or release without pushing."
+      ],
+      [
+        "1. A, the torch.",
+        "2. B, the speaker.",
+        "3. C, the fan.",
+        "4. Heating."
+      ],
+      [
+        "1. Movement.",
+        "2. Its motor and moving blades cause vibrations.",
+        "3. Heating the water."
+      ],
+      [
+        "1. Light and heating of the surroundings.",
+        "2. Some energy is transferred by heating its components and surroundings.",
+        "3. Battery chemical energy store → torch → light and heating."
+      ]
+    ],
+    "sourcePacks": [
+      "science-energy",
+      "science-energy-investigation",
+      "science-t1b-energy-devices"
+    ]
+  },
+  {
+    "id": "workbook-maths-t2a",
+    "subject": "Maths",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "topic": "Mixed revision",
+    "title": "Term 2A Maths revision workbook",
+    "description": "Combined printable workbook containing 3 topic packs in sequence. Includes 9 learning pages and a separate answer booklet.",
+    "objective": "Refresh multiplication, division, shape properties and basic fraction models before the next units.",
+    "type": "Revision workbook",
+    "level": "Green / blue / red",
+    "minutes": 90,
+    "equipment": "Pencil and paper; ruler or protractor where needed.",
+    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "updated": "2026-12-16",
+    "featured": true,
+    "provisional": true,
+    "pages": [
+      {
+        "label": "Shape detectives · Green",
+        "pathway": "Green",
+        "intro": "Look at shapes A–D. A right angle is a square corner.",
+        "diagram": "shapes",
+        "items": [
+          [
+            "Which shapes have four right angles?",
+            1
+          ],
+          [
+            "Which shape has three vertices?",
+            1
+          ],
+          [
+            "Name a pair of parallel sides on A.",
+            2
+          ],
+          [
+            "Draw two perpendicular lines and mark the right angle.",
+            4,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Shape detectives · Blue",
+        "pathway": "Blue",
+        "intro": "Parallel lines never meet when extended. Perpendicular lines meet at 90°.",
+        "items": [
+          [
+            "Draw a non-square rectangle and mark two pairs of parallel sides.",
+            5,
+            0,
+            "drawing"
+          ],
+          [
+            "Draw a triangle with exactly one right angle.",
+            4,
+            0,
+            "drawing"
+          ],
+          [
+            "Can straight lines intersect without being perpendicular? Explain.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Shape detectives · Red",
+        "pathway": "Red",
+        "intro": "Think like a shape detective. Explain your reasoning.",
+        "items": [
+          [
+            "Why is a square also a rectangle?",
+            3
+          ],
+          [
+            "Draw a quadrilateral with four equal sides but no right angles.",
+            5,
+            0,
+            "drawing"
+          ],
+          [
+            "Explain why not all intersecting lines are perpendicular.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Fraction explorers · Green",
+        "pathway": "Green",
+        "intro": "The bars are equal in length. Shading shows the selected equal parts.",
+        "diagram": "fraction-bars",
+        "items": [
+          [
+            "What fraction of bar A is shaded?",
+            1
+          ],
+          [
+            "What fraction of B is shaded?",
+            1
+          ],
+          [
+            "What fraction of C is shaded?",
+            1
+          ],
+          [
+            "Draw a bar divided into four equal parts and shade three.",
+            4,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Fraction explorers · Blue",
+        "pathway": "Blue",
+        "intro": "Equivalent fractions cover the same amount of an equal whole.",
+        "diagram": "fraction-bars",
+        "items": [
+          [
+            "Which two bars show equivalent fractions?",
+            1
+          ],
+          [
+            "Which bar shows the greatest fraction?",
+            1
+          ],
+          [
+            "Complete: 1/2 = ___/8.",
+            1
+          ],
+          [
+            "Explain why 2/4 and 1/2 are equal.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Fraction explorers · Red",
+        "pathway": "Red",
+        "intro": "Use diagrams or numbers to explain.",
+        "items": [
+          [
+            "A pupil says 1/8 is greater than 1/4 because 8 is greater than 4. Explain.",
+            3
+          ],
+          [
+            "Draw equal bars showing 3/6 and 2/4. Are the fractions equal?",
+            5,
+            0,
+            "drawing"
+          ],
+          [
+            "Find a fraction with denominator 12 equivalent to 3/4.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Multiplication mission · Green",
+        "pathway": "Green",
+        "intro": "Equal groups can be represented as an array.",
+        "diagram": "array",
+        "items": [
+          [
+            "How many rows of dots are shown?",
+            1
+          ],
+          [
+            "How many dots are in each row?",
+            1
+          ],
+          [
+            "Write a multiplication for the total.",
+            2
+          ],
+          [
+            "Calculate 7 × 8.",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Multiplication mission · Blue",
+        "pathway": "Blue",
+        "intro": "Multiplication and division are inverse operations.",
+        "items": [
+          [
+            "Calculate 48 ÷ 6.",
+            1
+          ],
+          [
+            "Find the missing number: 9 × ___ = 63.",
+            1
+          ],
+          [
+            "There are 7 bags with 6 marbles in each. How many altogether?",
+            2
+          ],
+          [
+            "Share 54 counters equally among 9 children.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Multiplication mission · Red",
+        "pathway": "Red",
+        "intro": "Show your thinking.",
+        "items": [
+          [
+            "List all the positive factors of 36.",
+            3
+          ],
+          [
+            "A pupil claims 8 is a factor of 42. Explain.",
+            3
+          ],
+          [
+            "Make a multiplication and two related division facts using 72.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. A and B.",
+        "2. C.",
+        "3. Top and bottom, or left and right.",
+        "4. Two straight lines meeting at 90°, with the right angle marked."
+      ],
+      [
+        "1. Both pairs of opposite sides marked as parallel.",
+        "2. A triangle with one 90° angle.",
+        "3. Yes. For example, they can meet at 45°."
+      ],
+      [
+        "1. It has four right angles.",
+        "2. A non-square rhombus.",
+        "3. Only lines meeting at 90° are perpendicular."
+      ],
+      [
+        "1. 1/2.",
+        "2. 2/4.",
+        "3. 3/4.",
+        "4. Four equal parts, three shaded."
+      ],
+      [
+        "1. A and B.",
+        "2. C.",
+        "3. 4/8.",
+        "4. Both represent one half of the same-sized whole."
+      ],
+      [
+        "1. More equal parts of the same whole means smaller parts; 1/8 is less than 1/4.",
+        "2. Both show half shaded, so yes.",
+        "3. 9/12."
+      ],
+      [
+        "1. 3.",
+        "2. 6.",
+        "3. 3 × 6 = 18 or 6 × 3 = 18.",
+        "4. 56."
+      ],
+      [
+        "1. 8.",
+        "2. 7.",
+        "3. 42.",
+        "4. 6 each."
+      ],
+      [
+        "1. 1, 2, 3, 4, 6, 9, 12, 18, 36.",
+        "2. 42 ÷ 8 is not a whole number.",
+        "3. Example: 8 × 9 = 72; 72 ÷ 8 = 9; 72 ÷ 9 = 8."
+      ]
+    ],
+    "sourcePacks": [
+      "maths-t2a-lines",
+      "maths-t2a-fractions",
+      "maths-t2a-multiplication-refresh"
+    ]
+  },
+  {
+    "id": "workbook-english-t2a",
+    "subject": "English",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "topic": "Mixed revision",
+    "title": "Term 2A English revision workbook",
+    "description": "Combined printable workbook containing 2 topic packs in sequence. Includes 6 learning pages and a separate answer booklet.",
+    "objective": "Prepare for adventure reading by using clues, past tense, descriptive words and speech punctuation.",
+    "type": "Revision workbook",
+    "level": "Green / blue / red",
+    "minutes": 60,
+    "equipment": "Pencil and paper; ruler or protractor where needed.",
+    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "updated": "2026-12-16",
+    "featured": true,
+    "provisional": true,
+    "pages": [
+      {
+        "label": "Language launchpad · Green",
+        "pathway": "Green",
+        "intro": "Most adventure stories describe events that have already happened.",
+        "items": [
+          [
+            "Change walk to past tense.",
+            1
+          ],
+          [
+            "Change find to past tense.",
+            1
+          ],
+          [
+            "Rewrite in past tense: I open the door and see a light.",
+            2
+          ],
+          [
+            "Add two adjectives to: a path.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Language launchpad · Blue",
+        "pathway": "Blue",
+        "intro": "Direct speech records the exact words spoken.",
+        "items": [
+          [
+            "Add speech marks and punctuation: Stop called Dad",
+            2
+          ],
+          [
+            "Correct: we found a map",
+            2
+          ],
+          [
+            "Combine: I was nervous. I carried on.",
+            2
+          ],
+          [
+            "Add a time phrase: The door opened.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Language launchpad · Red",
+        "pathway": "Red",
+        "intro": "Check tense, spelling and punctuation.",
+        "items": [
+          [
+            "Write two lines of correctly punctuated dialogue between explorers.",
+            4
+          ],
+          [
+            "Rewrite: The boy was scared. Show this through actions.",
+            3
+          ],
+          [
+            "Write a three-sentence paragraph using past tense and a conjunction.",
+            5
+          ]
+        ]
+      },
+      {
+        "label": "The lantern mystery · Green",
+        "pathway": "Green",
+        "intro": "A lantern glowed beside the garden gate. Noor called her aunt and waited. Together, they looked along the path. A small note lay beneath the lantern. It read: 'Follow the stars to the surprise.'",
+        "diagram": "story-map",
+        "items": [
+          [
+            "What was beside the gate?",
+            1
+          ],
+          [
+            "Who did Noor call?",
+            1
+          ],
+          [
+            "Where was the note?",
+            1
+          ],
+          [
+            "What did the note say?",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "The lantern mystery · Blue",
+        "pathway": "Blue",
+        "intro": "Read the note and story on the Green page again.",
+        "items": [
+          [
+            "Why might Noor have waited for her aunt?",
+            3
+          ],
+          [
+            "How does the note make the reader curious?",
+            3
+          ],
+          [
+            "What might the stars be? Give a sensible prediction.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "The lantern mystery · Red",
+        "pathway": "Red",
+        "intro": "Plan a short adventure with a safe ending.",
+        "items": [
+          [
+            "Write an opening sentence establishing the setting.",
+            2
+          ],
+          [
+            "Write a problem and a solution in two sentences.",
+            4
+          ],
+          [
+            "Write an ending showing Noor's feelings through actions.",
+            5
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Walked.",
+        "2. Found.",
+        "3. I opened the door and saw a light.",
+        "4. Example: a narrow, muddy path."
+      ],
+      [
+        "1. “Stop!” called Dad.",
+        "2. We found a map.",
+        "3. I was nervous, but I carried on.",
+        "4. Example: A moment later, the door opened."
+      ],
+      [
+        "1. Accept two lines of direct speech with correct quotation and end punctuation.",
+        "2. Example: His hands shook as he reached for the handle.",
+        "3. Accept coherent past-tense writing with a suitable conjunction."
+      ],
+      [
+        "1. A lantern.",
+        "2. Her aunt.",
+        "3. Beneath the lantern.",
+        "4. Follow the stars to the surprise."
+      ],
+      [
+        "1. She wanted adult help or felt unsure about the lantern.",
+        "2. It hints at a surprise without revealing it.",
+        "3. Example: paper stars marking the path."
+      ],
+      [
+        "1. Example: Moonlight lit the quiet garden.",
+        "2. Accept a linked problem and plausible solution.",
+        "3. Accept an ending that shows emotion through action."
+      ]
+    ],
+    "sourcePacks": [
+      "english-t2a-language-bridge",
+      "english-t2a-reading-ready"
+    ]
+  },
+  {
+    "id": "workbook-science-t2a",
+    "subject": "Science",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "topic": "Mixed revision",
+    "title": "Term 2A Science revision workbook",
+    "description": "Combined printable workbook containing 2 topic packs in sequence. Includes 6 learning pages and a separate answer booklet.",
+    "objective": "Prepare for Materials by observing, comparing, measuring and planning fair tests.",
+    "type": "Revision workbook",
+    "level": "Green / blue / red",
+    "minutes": 60,
+    "equipment": "Pencil and paper; ruler or protractor where needed.",
+    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "updated": "2026-12-16",
+    "featured": true,
+    "provisional": true,
+    "pages": [
+      {
+        "label": "Science observation lab · Green",
+        "pathway": "Green",
+        "intro": "An observation describes what you notice. An inference explains what it might mean.",
+        "diagram": "materials-objects",
+        "items": [
+          [
+            "Name a material used to make a spoon.",
+            1
+          ],
+          [
+            "Describe one property of a clear plastic cup.",
+            2
+          ],
+          [
+            "Which is an observation: The stone is grey OR The stone is old?",
+            2
+          ],
+          [
+            "Name a tool for measuring temperature.",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Science observation lab · Blue",
+        "pathway": "Blue",
+        "intro": "Compare two safe objects you have at home.",
+        "items": [
+          [
+            "Record the names and materials of two objects.",
+            3
+          ],
+          [
+            "Describe one similarity and one difference.",
+            3
+          ],
+          [
+            "Suggest a question about their materials you could investigate.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Science observation lab · Red",
+        "pathway": "Red",
+        "intro": "Plan a fair comparison. Use safe materials only.",
+        "items": [
+          [
+            "How could you compare the absorbency of two paper towels fairly?",
+            4
+          ],
+          [
+            "What would you change?",
+            2
+          ],
+          [
+            "What would you measure?",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Fair test workshop · Green",
+        "pathway": "Green",
+        "intro": "A fair comparison changes one thing and keeps other relevant conditions the same.",
+        "items": [
+          [
+            "Two equal toy cars roll down the same ramp. One car starts higher. What is changed?",
+            2
+          ],
+          [
+            "Name one thing to keep the same.",
+            2
+          ],
+          [
+            "What could you measure?",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Fair test workshop · Blue",
+        "pathway": "Blue",
+        "intro": "Example results: ramp height 5 cm, distances 23 and 25 cm; height 10 cm, distances 40 and 42 cm; height 20 cm, distances 64 and 66 cm.",
+        "diagram": "trial-data",
+        "items": [
+          [
+            "Which height produced the greatest distance in both trials?",
+            1
+          ],
+          [
+            "How far did the car travel in trial 2 at 10 cm?",
+            1
+          ],
+          [
+            "Why do we repeat a measurement?",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Fair test workshop · Red",
+        "pathway": "Red",
+        "intro": "A scientist compares paper towels using equal pieces and equal amounts of water.",
+        "items": [
+          [
+            "Suggest one thing to change.",
+            2
+          ],
+          [
+            "Name two things to keep the same.",
+            3
+          ],
+          [
+            "Explain how to record results fairly.",
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Metal, wood or plastic, depending on the spoon.",
+        "2. For example, transparent or lightweight.",
+        "3. The stone is grey.",
+        "4. Thermometer."
+      ],
+      [
+        "1. Example: metal spoon; plastic cup.",
+        "2. Accept relevant observations, e.g. both smooth; one transparent.",
+        "3. Example: Which material bends more easily?"
+      ],
+      [
+        "1. Use equal-sized pieces, the same amount of water and same time.",
+        "2. The type of paper towel.",
+        "3. The amount of water absorbed, or amount left after a fixed time."
+      ],
+      [
+        "1. Starting height.",
+        "2. Ramp surface, car type or measuring method.",
+        "3. Distance travelled."
+      ],
+      [
+        "1. 20 cm.",
+        "2. 42 cm.",
+        "3. To check reliability or notice unusual results."
+      ],
+      [
+        "1. Type of paper towel.",
+        "2. Size, amount of water, time or testing method.",
+        "3. Use the same measurement and units for each sample, and record in a table."
+      ]
+    ],
+    "sourcePacks": [
+      "science-t2a-observations",
+      "science-t2a-fair-testing"
+    ]
+  },
+  {
+    "id": "workbook-maths-t2b",
+    "subject": "Maths",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Mixed revision",
+    "title": "Term 2B Maths revision workbook",
+    "description": "Combined printable workbook containing 8 topic packs in sequence. Includes 24 learning pages and a separate answer booklet.",
+    "objective": "Explore shape properties, tessellation, symmetry, fractions and angles. Use models and explain your reasoning.",
+    "type": "Revision workbook",
+    "level": "Green / blue / red",
+    "minutes": 240,
+    "equipment": "Pencil and paper; ruler or protractor where needed.",
+    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "updated": "2026-12-16",
+    "featured": true,
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Mirror magic · Green",
+        "pathway": "Green",
+        "intro": "A line of symmetry divides a shape into matching mirror halves.",
+        "diagram": "shapes",
+        "items": [
+          [
+            "Which shape has exactly four lines of symmetry?",
+            1
+          ],
+          [
+            "How many lines of symmetry does the non-square rectangle A have?",
+            1
+          ],
+          [
+            "Draw a square and mark two different lines of symmetry.",
+            4,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Mirror magic · Blue",
+        "pathway": "Blue",
+        "intro": "A reflection has the same size and shape as the original.",
+        "items": [
+          [
+            "Draw a vertical mirror line. Draw a triangle to its left and its reflection to its right.",
+            6,
+            0,
+            "grid"
+          ],
+          [
+            "Draw a non-square rectangle and mark every line of symmetry.",
+            4,
+            0,
+            "drawing"
+          ],
+          [
+            "Does every quadrilateral have a line of symmetry?",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Mirror magic · Red",
+        "pathway": "Red",
+        "intro": "Use drawings to explain your ideas.",
+        "items": [
+          [
+            "Explain why a diagonal of a non-square rectangle is not a line of symmetry.",
+            3
+          ],
+          [
+            "Draw a shape with exactly one line of symmetry. Mark it.",
+            5,
+            0,
+            "drawing"
+          ],
+          [
+            "Draw a shape with no lines of symmetry and explain.",
+            4,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Tiling the world · Green",
+        "pathway": "Green",
+        "intro": "A tessellation covers a flat surface without gaps or overlaps.",
+        "diagram": "tile-pattern",
+        "items": [
+          [
+            "Which shape is used in pattern A?",
+            1
+          ],
+          [
+            "Which pattern leaves gaps?",
+            1
+          ],
+          [
+            "How many square corners fit around one point?",
+            1
+          ],
+          [
+            "Draw a rectangle made from two equal squares.",
+            4,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Tiling the world · Blue",
+        "pathway": "Blue",
+        "intro": "Use the grid to make a repeating pattern.",
+        "items": [
+          [
+            "Draw a tessellation using rectangles.",
+            7,
+            0,
+            "grid"
+          ],
+          [
+            "Why do four squares fit around a point?",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Tiling the world · Red",
+        "pathway": "Red",
+        "intro": "Explain why patterns work.",
+        "items": [
+          [
+            "Can identical circles alone tessellate a flat surface without overlap? Explain.",
+            3
+          ],
+          [
+            "An equilateral triangle has angles of 60°. How many meet around a point?",
+            2
+          ],
+          [
+            "Design a repeating tile using squares and triangles.",
+            5,
+            0,
+            "grid"
+          ]
+        ]
+      },
+      {
+        "label": "Fraction number-line quest · Green",
+        "pathway": "Green",
+        "intro": "The number line is divided into four equal intervals.",
+        "diagram": "quarter-line",
+        "items": [
+          [
+            "What fraction is at A?",
+            1
+          ],
+          [
+            "What fraction is at B?",
+            1
+          ],
+          [
+            "What fraction is at C?",
+            1
+          ],
+          [
+            "Which is greater, 1/4 or 3/4?",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Fraction number-line quest · Blue",
+        "pathway": "Blue",
+        "intro": "Compare fractions of the same whole.",
+        "items": [
+          [
+            "Order 3/8, 7/8, 1/8 from smallest to largest.",
+            2
+          ],
+          [
+            "Write >, < or =: 2/3 ___ 1/3.",
+            1
+          ],
+          [
+            "Which is greater, 1/3 or 1/6? Explain.",
+            3
+          ],
+          [
+            "Complete: 3/6 = ___/2.",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Fraction number-line quest · Red",
+        "pathway": "Red",
+        "intro": "Draw or calculate to justify your reasoning.",
+        "items": [
+          [
+            "Draw a number line from 0 to 1 in eighths. Mark 1/2 and 3/4.",
+            5,
+            0,
+            "drawing"
+          ],
+          [
+            "Which is greater, 5/6 or 3/4? Explain.",
+            3
+          ],
+          [
+            "Give a fraction strictly between 1/4 and 3/4.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Fraction café · Green",
+        "pathway": "Green",
+        "intro": "To find 1/3 of 12, divide 12 into three equal groups.",
+        "diagram": "fraction-groups",
+        "items": [
+          [
+            "How many counters are in each group?",
+            1
+          ],
+          [
+            "Find 1/3 of 12.",
+            1
+          ],
+          [
+            "Find 2/3 of 12.",
+            1
+          ],
+          [
+            "Find 1/4 of 20.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Fraction café · Blue",
+        "pathway": "Blue",
+        "intro": "Divide by the denominator, then multiply by the numerator.",
+        "items": [
+          [
+            "Find 3/4 of 28.",
+            2
+          ],
+          [
+            "Find 2/5 of 30.",
+            2
+          ],
+          [
+            "A café makes 24 sandwiches. 3/8 are cheese. How many are cheese?",
+            3
+          ],
+          [
+            "Find 5/6 of 42.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Fraction café · Red",
+        "pathway": "Red",
+        "intro": "Use inverse operations to find the whole.",
+        "items": [
+          [
+            "1/5 of a number is 7. Find the number.",
+            2
+          ],
+          [
+            "3/4 of a number is 18. Find the number and explain.",
+            3
+          ],
+          [
+            "2/3 of the apples in a box are red, which is 16 apples. How many are in the box?",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Angle explorers · Green",
+        "pathway": "Green",
+        "intro": "Angles measure turns. A right angle is 90°.",
+        "diagram": "angle-trio",
+        "items": [
+          [
+            "Which angle is acute?",
+            1
+          ],
+          [
+            "Which is a right angle?",
+            1
+          ],
+          [
+            "Which is obtuse?",
+            1
+          ],
+          [
+            "Draw a right angle and mark its corner.",
+            4,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Angle explorers · Blue",
+        "pathway": "Blue",
+        "intro": "An acute angle is less than 90°. An obtuse angle is greater than 90° but less than 180°.",
+        "items": [
+          [
+            "Classify 35°, 90° and 140°.",
+            2
+          ],
+          [
+            "How many right angles make a half-turn?",
+            1
+          ],
+          [
+            "Draw an angle smaller than a right angle.",
+            4,
+            0,
+            "drawing"
+          ],
+          [
+            "Classify 180°.",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Angle explorers · Red",
+        "pathway": "Red",
+        "intro": "Use angle vocabulary and explain.",
+        "items": [
+          [
+            "A pupil says all angles with longer arms are larger. Explain why this is false.",
+            3
+          ],
+          [
+            "Draw one acute and one obtuse angle. Label them.",
+            5,
+            0,
+            "drawing"
+          ],
+          [
+            "What is the difference between 130° and 90°?",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Compass challenge · Green",
+        "pathway": "Green",
+        "intro": "A quarter-turn is 90°. Use the compass.",
+        "diagram": "compass-four",
+        "items": [
+          [
+            "Facing north, turn a quarter-turn clockwise. Which direction?",
+            1
+          ],
+          [
+            "Facing east, turn a quarter-turn clockwise.",
+            1
+          ],
+          [
+            "Facing north, turn a quarter-turn anticlockwise.",
+            1
+          ],
+          [
+            "How many degrees is a half-turn?",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Compass challenge · Blue",
+        "pathway": "Blue",
+        "intro": "Keep track of the direction after every turn.",
+        "diagram": "compass-four",
+        "items": [
+          [
+            "Start south. Turn 180° clockwise. Where do you face?",
+            1
+          ],
+          [
+            "Start west. Turn 90° clockwise, then 90° clockwise.",
+            2
+          ],
+          [
+            "Start east. Turn 270° anticlockwise. Where do you face?",
+            2
+          ],
+          [
+            "How many quarter-turns make a full turn?",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Compass challenge · Red",
+        "pathway": "Red",
+        "intro": "Draw arrows or a compass to show your route.",
+        "items": [
+          [
+            "A robot faces north, turns 90° clockwise, then 180° anticlockwise. Where does it face?",
+            3
+          ],
+          [
+            "Give two different sequences of turns from north to west.",
+            3
+          ],
+          [
+            "Draw a compass and write directions returning a robot to its starting direction.",
+            5,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Equivalent fraction workshop · Green",
+        "pathway": "Green",
+        "intro": "The three equal-length bars show selected parts.",
+        "diagram": "fraction-bars",
+        "items": [
+          [
+            "Write the fraction shown in A and B.",
+            2
+          ],
+          [
+            "Explain what is the same about A and B.",
+            2
+          ],
+          [
+            "Is C equivalent to A?",
+            1
+          ],
+          [
+            "Draw equal bars showing 1/3 and 2/6.",
+            5,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Equivalent fraction workshop · Blue",
+        "pathway": "Blue",
+        "intro": "Multiply the numerator and denominator by the same positive whole number.",
+        "items": [
+          [
+            "Complete: 2/3 = ___/9.",
+            1
+          ],
+          [
+            "Complete: 3/5 = 6/___.",
+            1
+          ],
+          [
+            "Is 4/8 equivalent to 3/6? Explain.",
+            3
+          ],
+          [
+            "Give two fractions equivalent to 2/5.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Equivalent fraction workshop · Red",
+        "pathway": "Red",
+        "intro": "Explain why the rule works.",
+        "items": [
+          [
+            "A pupil changes 2/5 into 3/6 by adding 1 to both numbers. Are they equivalent?",
+            3
+          ],
+          [
+            "Find the missing number: 5/6 = ___/24.",
+            2
+          ],
+          [
+            "Write three different fractions equal to 3/4.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Protractor practice · Green",
+        "pathway": "Green",
+        "intro": "Use a protractor: put its centre over the vertex, line up one ray with zero and read the scale starting from that zero.",
+        "diagram": "angle-trio",
+        "items": [
+          [
+            "Measure angle A to the nearest degree.",
+            2
+          ],
+          [
+            "Measure angle B.",
+            2
+          ],
+          [
+            "Measure angle C.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Protractor practice · Blue",
+        "pathway": "Blue",
+        "intro": "Estimate first. Then use a ruler and protractor.",
+        "items": [
+          [
+            "Draw an angle of 30°.",
+            6,
+            0,
+            "drawing"
+          ],
+          [
+            "Draw an angle of 120°.",
+            6,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Protractor practice · Red",
+        "pathway": "Red",
+        "intro": "Check your protractor's zero before reading.",
+        "items": [
+          [
+            "A pupil measures an acute angle as 150°. What might have gone wrong?",
+            3
+          ],
+          [
+            "Draw an angle of 70° and label its vertex.",
+            6,
+            0,
+            "drawing"
+          ],
+          [
+            "What is the difference between 70° and a right angle?",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. B.",
+        "2. Two.",
+        "3. Any two of the horizontal, vertical or two diagonal lines through the centre."
+      ],
+      [
+        "1. Matching triangles with corresponding points equally far from the mirror line.",
+        "2. Two lines through the midpoints of opposite sides.",
+        "3. No; a general slanted parallelogram with unequal adjacent sides need not have one."
+      ],
+      [
+        "1. Its reflection across a diagonal does not coincide with the original rectangle.",
+        "2. Example: a non-equilateral isosceles triangle, with an axis through the apex and midpoint of the base.",
+        "3. Example: a scalene triangle; no reflection maps it onto itself."
+      ],
+      [
+        "1. Squares.",
+        "2. B.",
+        "3. 4.",
+        "4. Two equal squares joined edge to edge."
+      ],
+      [
+        "1. Rectangles meeting edge-to-edge without gaps or overlaps.",
+        "2. Four 90° angles total 360°."
+      ],
+      [
+        "1. No; gaps remain between circles.",
+        "2. 6, because 6 × 60° = 360°.",
+        "3. Accept a no-gap/no-overlap pattern, e.g. squares divided into right triangles."
+      ],
+      [
+        "1. 1/4.",
+        "2. 2/4 or 1/2.",
+        "3. 3/4.",
+        "4. 3/4."
+      ],
+      [
+        "1. 1/8, 3/8, 7/8.",
+        "2.  >.",
+        "3. 1/3; thirds of the same whole are larger than sixths.",
+        "4. 1/2."
+      ],
+      [
+        "1. 1/2 at 4/8; 3/4 at 6/8.",
+        "2. 5/6 = 10/12; 3/4 = 9/12; 5/6 is greater.",
+        "3. Example: 1/2."
+      ],
+      [
+        "1. 4.",
+        "2. 4.",
+        "3. 8.",
+        "4. 5."
+      ],
+      [
+        "1. 21.",
+        "2. 12.",
+        "3. 9.",
+        "4. 35."
+      ],
+      [
+        "1. 35.",
+        "2. 18 ÷ 3 = 6; 6 × 4 = 24.",
+        "3. 24 apples: 16 ÷ 2 × 3."
+      ],
+      [
+        "1. A.",
+        "2. B.",
+        "3. C.",
+        "4. Two rays meeting at 90°."
+      ],
+      [
+        "1. Acute, right, obtuse.",
+        "2. 2.",
+        "3. Any angle strictly between 0° and 90°.",
+        "4. Straight angle."
+      ],
+      [
+        "1. Size depends on the opening, not arm length.",
+        "2. Correctly classified angles.",
+        "3. 40°."
+      ],
+      [
+        "1. East.",
+        "2. South.",
+        "3. West.",
+        "4. 180°."
+      ],
+      [
+        "1. North.",
+        "2. East.",
+        "3. South.",
+        "4. 4."
+      ],
+      [
+        "1. West.",
+        "2. 90° anticlockwise; 270° clockwise, for example.",
+        "3. Accept a sequence with a net turn of 0° or a multiple of 360°."
+      ],
+      [
+        "1. A: 1/2; B: 2/4.",
+        "2. They have the same amount shaded.",
+        "3. No, 3/4 is greater than 1/2.",
+        "4. Each bar has one third of its length shaded."
+      ],
+      [
+        "1. 6/9.",
+        "2. 6/10.",
+        "3. Yes; both simplify to 1/2.",
+        "4. Examples: 4/10 and 6/15."
+      ],
+      [
+        "1. No. 2/5 = 4/10, while 3/6 = 5/10.",
+        "2. 20/24.",
+        "3. Examples: 6/8, 9/12, 12/16."
+      ],
+      [
+        "1. 45°; allow a 2° measuring tolerance.",
+        "2. 90°; allow 2°.",
+        "3. 135°; allow 2°."
+      ],
+      [
+        "1. 30°, allow 2° tolerance.",
+        "2. 120°, allow 2° tolerance."
+      ],
+      [
+        "1. They may have read the wrong scale, which gives 150° instead of 30°.",
+        "2. 70°, allow 2°; vertex marked.",
+        "3. 20°."
+      ]
+    ],
+    "sourcePacks": [
+      "maths-t2b-symmetry",
+      "maths-t2b-tessellation",
+      "maths-t2b-fraction-line",
+      "maths-t2b-fraction-amounts",
+      "maths-t2b-angle-lab",
+      "maths-t2b-directions",
+      "maths-t2b-equivalent",
+      "maths-t2b-angle-measure"
+    ]
+  },
+  {
+    "id": "workbook-english-t2b",
+    "subject": "English",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Mixed revision",
+    "title": "Term 2B English revision workbook",
+    "description": "Combined printable workbook containing 4 topic packs in sequence. Includes 12 learning pages and a separate answer booklet.",
+    "objective": "Adventures have characters, settings, problems and resolutions. Travel writing uses precise details and directions.",
+    "type": "Revision workbook",
+    "level": "Green / blue / red",
+    "minutes": 120,
+    "equipment": "Pencil and paper; ruler or protractor where needed.",
+    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "updated": "2026-12-16",
+    "featured": true,
+    "provisional": false,
+    "pages": [
+      {
+        "label": "The island message · Green",
+        "pathway": "Green",
+        "intro": "Jai and his sister saw a bottle caught among the rocks. A folded note was inside. Their grandfather helped read the faded words: 'Look beside the old pier.' Jai tucked the note safely into his pocket. His sister grinned. Their ordinary morning had suddenly changed.",
+        "diagram": "island-scene",
+        "items": [
+          [
+            "Where was the bottle?",
+            1
+          ],
+          [
+            "Who helped read the note?",
+            1
+          ],
+          [
+            "What did the note tell them to do?",
+            2
+          ],
+          [
+            "Which word suggests the note was difficult to read?",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "The island message · Blue",
+        "pathway": "Blue",
+        "intro": "Read the final lines on the Green page again.",
+        "items": [
+          [
+            "What does safely suggest about Jai's attitude to the note?",
+            3
+          ],
+          [
+            "How does his sister probably feel? Give evidence.",
+            3
+          ],
+          [
+            "Why is this an effective beginning to an adventure?",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "The island message · Red",
+        "pathway": "Red",
+        "intro": "Imagine the family visits the pier together.",
+        "items": [
+          [
+            "Write two sentences that build suspense with sensory details.",
+            4
+          ],
+          [
+            "Write a plausible discovery that resolves the mystery.",
+            4
+          ],
+          [
+            "Explain why your ending fits the opening.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Adventure story builder · Green",
+        "pathway": "Green",
+        "intro": "An adventure needs a character, setting, problem and resolution.",
+        "diagram": "story-map",
+        "items": [
+          [
+            "Choose a hero and describe two qualities.",
+            2
+          ],
+          [
+            "Choose a setting and describe it using two senses.",
+            3
+          ],
+          [
+            "Write a problem your hero can solve safely.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Adventure story builder · Blue",
+        "pathway": "Blue",
+        "intro": "Use past tense. Show a character's feelings through actions.",
+        "items": [
+          [
+            "Write an opening paragraph introducing your character and setting.",
+            5
+          ],
+          [
+            "Write a problem paragraph with one line of dialogue.",
+            5
+          ]
+        ]
+      },
+      {
+        "label": "Adventure story builder · Red",
+        "pathway": "Red",
+        "intro": "Finish the story with a climax, resolution and final feeling.",
+        "items": [
+          [
+            "Write a climax paragraph where your hero takes action.",
+            6
+          ],
+          [
+            "Write a resolution paragraph showing how the hero feels afterwards.",
+            6
+          ]
+        ]
+      },
+      {
+        "label": "Explore a town · Green",
+        "pathway": "Green",
+        "intro": "Use the map. North is at the top. Lines are paths.",
+        "diagram": "town-map",
+        "items": [
+          [
+            "What is north of the library?",
+            1
+          ],
+          [
+            "What is east of the library?",
+            1
+          ],
+          [
+            "What is west of the library?",
+            1
+          ],
+          [
+            "Give directions from the station to the park through the library.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Explore a town · Blue",
+        "pathway": "Blue",
+        "intro": "Instructions should be ordered, clear and polite. Use the Green page map.",
+        "items": [
+          [
+            "Write directions from the school to the café via the library.",
+            3
+          ],
+          [
+            "Write two safe travel reminders for a visitor.",
+            3
+          ],
+          [
+            "Improve: go there and turn somewhere",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Explore a town · Red",
+        "pathway": "Red",
+        "intro": "Imagine you are writing a visitor guide for a family.",
+        "items": [
+          [
+            "Write a welcoming sentence for the guide.",
+            2
+          ],
+          [
+            "Explain how to travel from the park to the station via the library.",
+            3
+          ],
+          [
+            "Write a short guide recommending a place and explaining why.",
+            5
+          ]
+        ]
+      },
+      {
+        "label": "Postcard from the coast · Green",
+        "pathway": "Green",
+        "intro": "Dear Alex, We took a ferry across the bay this morning. The sea sparkled in the sunshine and the wind blew my hat sideways. We walked along a quiet path to a lighthouse. I climbed the steps with Mum and saw boats far below. Wish you were here! From Robin.",
+        "diagram": "island-scene",
+        "items": [
+          [
+            "How did Robin travel across the bay?",
+            1
+          ],
+          [
+            "What did Robin visit?",
+            1
+          ],
+          [
+            "Find a phrase describing the weather or scenery.",
+            2
+          ],
+          [
+            "Who climbed the steps with Robin?",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Postcard from the coast · Blue",
+        "pathway": "Blue",
+        "intro": "A postcard is short and personal, with a greeting and sign-off.",
+        "items": [
+          [
+            "Why does Robin mention the wind and sunshine?",
+            3
+          ],
+          [
+            "Rewrite: We went to a place. Use specific details.",
+            3
+          ],
+          [
+            "Write a sentence about how you felt during an imagined trip.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Postcard from the coast · Red",
+        "pathway": "Red",
+        "intro": "Write to a friend about a real or imagined journey.",
+        "items": [
+          [
+            "Plan three details: transport, place visited and favourite moment.",
+            3
+          ],
+          [
+            "Write a postcard with a greeting, past-tense details, personal comment and sign-off.",
+            10
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Caught among the rocks.",
+        "2. Their grandfather.",
+        "3. Look beside the old pier.",
+        "4. Faded."
+      ],
+      [
+        "1. He thinks it is important and wants to protect it.",
+        "2. Excited or curious; she grinned.",
+        "3. It introduces an unusual discovery and an unanswered question."
+      ],
+      [
+        "1. Example: The boards creaked beneath their feet. A rope tapped against the rail in the wind.",
+        "2. Accept a safe, coherent discovery linked to the note.",
+        "3. Accept a reason connecting the note, pier or bottle to the resolution."
+      ],
+      [
+        "1. Example: a curious, resourceful child.",
+        "2. Example: a windy beach with salty air and crashing waves.",
+        "3. Example: a map is missing before a treasure hunt."
+      ],
+      [
+        "1. Accept a coherent opening with character, setting and past tense.",
+        "2. Accept a clear problem and correctly punctuated direct speech."
+      ],
+      [
+        "1. Accept a logical, engaging response to the problem.",
+        "2. Accept a satisfying resolution and emotion shown through action or description."
+      ],
+      [
+        "1. The park.",
+        "2. The café.",
+        "3. The station.",
+        "4. Go east to the library, then north to the park."
+      ],
+      [
+        "1. Go north to the library, then east to the café.",
+        "2. Example: Follow local crossing rules and stay with a trusted adult.",
+        "3. Accept clear ordered instructions using a named place or direction."
+      ],
+      [
+        "1. Example: Welcome to our friendly town!",
+        "2. Go south to the library, then west to the station.",
+        "3. Accept a recommendation with a reason and practical advice."
+      ],
+      [
+        "1. By ferry.",
+        "2. A lighthouse.",
+        "3. The sea sparkled in the sunshine or the wind blew my hat sideways.",
+        "4. Mum."
+      ],
+      [
+        "1. To help the reader imagine the journey.",
+        "2. Example: We travelled by ferry to a quiet coastal village.",
+        "3. Accept a feeling with a relevant reason or detail."
+      ],
+      [
+        "1. Accept three relevant ideas.",
+        "2. Accept a coherent postcard with all four features."
+      ]
+    ],
+    "sourcePacks": [
+      "english-t2b-adventure-reading",
+      "english-t2b-adventure-writer",
+      "english-t2b-going-places",
+      "english-t2b-travel-postcard"
+    ]
+  },
+  {
+    "id": "workbook-science-t2b",
+    "subject": "Science",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Mixed revision",
+    "title": "Term 2B Science revision workbook",
+    "description": "Combined printable workbook containing 3 topic packs in sequence. Includes 9 learning pages and a separate answer booklet.",
+    "objective": "Solids, liquids and gases have different particle arrangements. Melting and solidifying are changes of state.",
+    "type": "Revision workbook",
+    "level": "Green / blue / red",
+    "minutes": 90,
+    "equipment": "Pencil and paper; ruler or protractor where needed.",
+    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "updated": "2026-12-16",
+    "featured": true,
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Particle detectives · Green",
+        "pathway": "Green",
+        "intro": "The circles represent particles. They are not drawn to scale.",
+        "diagram": "particle-states",
+        "items": [
+          [
+            "Which model shows a solid?",
+            1
+          ],
+          [
+            "Which shows a liquid?",
+            1
+          ],
+          [
+            "Which shows a gas?",
+            1
+          ],
+          [
+            "In which state are particles usually far apart?",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Particle detectives · Blue",
+        "pathway": "Blue",
+        "intro": "Solids keep their shape. Liquids flow and take the shape of their container. Gases spread to fill available space.",
+        "items": [
+          [
+            "Classify a stone, water and air.",
+            2
+          ],
+          [
+            "Why does water take the shape of its cup?",
+            3
+          ],
+          [
+            "Draw particles in a solid and a gas.",
+            5,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Particle detectives · Red",
+        "pathway": "Red",
+        "intro": "Use the particle model to explain properties.",
+        "items": [
+          [
+            "Why can a gas be compressed more easily than a liquid?",
+            3
+          ],
+          [
+            "Do particles in a solid stop moving completely? Explain.",
+            3
+          ],
+          [
+            "A pupil says liquid particles grow when heated. Correct this idea.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Material explorers · Green",
+        "pathway": "Green",
+        "intro": "Look at the wooden block, water in a cup and water in a dish.",
+        "diagram": "solid-liquid",
+        "items": [
+          [
+            "Which pictured object keeps its own shape?",
+            1
+          ],
+          [
+            "Which substance takes the shape of its container?",
+            1
+          ],
+          [
+            "Does pouring water into another container change its state?",
+            2
+          ],
+          [
+            "Give another example of a solid.",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Material explorers · Blue",
+        "pathway": "Blue",
+        "intro": "A powder can pour, but each grain remains a solid.",
+        "items": [
+          [
+            "Why can sand be poured even though its grains are solid?",
+            3
+          ],
+          [
+            "Name a liquid other than water.",
+            1
+          ],
+          [
+            "Describe an observation distinguishing a solid block from a liquid.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Material explorers · Red",
+        "pathway": "Red",
+        "intro": "Plan an investigation using safe objects at room temperature.",
+        "items": [
+          [
+            "How could you test whether a liquid changes shape when poured?",
+            3
+          ],
+          [
+            "What should stay the same?",
+            2
+          ],
+          [
+            "What result would you expect and why?",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Ice cube investigation · Green",
+        "pathway": "Green",
+        "intro": "Melting changes a solid to a liquid. Solidifying changes a liquid to a solid.",
+        "diagram": "melting-cycle",
+        "items": [
+          [
+            "What happens when ice melts?",
+            1
+          ],
+          [
+            "What happens when water freezes?",
+            1
+          ],
+          [
+            "Name the process from solid to liquid.",
+            1
+          ],
+          [
+            "Does melting make a new substance?",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Ice cube investigation · Blue",
+        "pathway": "Blue",
+        "intro": "Compare identical ice cubes in two safe places at room temperature. Do not use hot water or heaters.",
+        "items": [
+          [
+            "What could you change between the places?",
+            2
+          ],
+          [
+            "Name two things to keep the same.",
+            3
+          ],
+          [
+            "What would you measure?",
+            2
+          ],
+          [
+            "Predict a result and give a reason.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Ice cube investigation · Red",
+        "pathway": "Red",
+        "intro": "Example results for equal ice cubes: plate A melted in 12 minutes; plate B in 20 minutes.",
+        "items": [
+          [
+            "Which cube melted faster?",
+            1
+          ],
+          [
+            "How much less time did A take?",
+            2
+          ],
+          [
+            "Why repeat the test?",
+            3
+          ],
+          [
+            "Draw and label ice changing into water and back again.",
+            4,
+            0,
+            "drawing"
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. A.",
+        "2. B.",
+        "3. C.",
+        "4. Gas."
+      ],
+      [
+        "1. Stone: solid; water: liquid; air: gas.",
+        "2. Its particles can move past one another.",
+        "3. Solid: close together; gas: widely spaced."
+      ],
+      [
+        "1. There is more empty space between gas particles.",
+        "2. No; they vibrate about fixed positions.",
+        "3. Particles do not grow; heating increases their motion and may change spacing."
+      ],
+      [
+        "1. The wooden block.",
+        "2. Water.",
+        "3. No, it remains a liquid.",
+        "4. Example: stone or pencil."
+      ],
+      [
+        "1. Individual solid grains move past one another.",
+        "2. Example: cooking oil or milk.",
+        "3. The block holds its shape; the liquid changes shape to fit its container."
+      ],
+      [
+        "1. Pour the same liquid into differently shaped containers and observe.",
+        "2. Use the same liquid and amount.",
+        "3. The shape changes but the amount stays the same if none is spilled."
+      ],
+      [
+        "1. It becomes liquid water.",
+        "2. It becomes solid ice.",
+        "3. Melting.",
+        "4. No; ice and liquid water are the same substance."
+      ],
+      [
+        "1. Example: shade versus indirect sunlight, or different room-temperature surfaces.",
+        "2. Ice cube size, shape, start time or measuring method.",
+        "3. Time to melt or amount melted at a fixed time.",
+        "4. Accept a justified prediction based on heat transfer."
+      ],
+      [
+        "1. A.",
+        "2. 8 minutes.",
+        "3. To check reliability and reduce effects of unusual results.",
+        "4. Solid ice → melting → liquid water → solidifying → solid ice."
+      ]
+    ],
+    "sourcePacks": [
+      "science-t2b-particles",
+      "science-t2b-solids-liquids",
+      "science-t2b-melting"
+    ]
   }
 ];
