@@ -1,11 +1,11 @@
 "use strict";
-// Original starter resources. Add future packs here; no pupil information belongs in this catalogue.
+// Original printable resources. Keep pupil data out of this public catalogue.
 const RESOURCE_CATALOG=[
   {
     "id": "maths-shapes",
     "subject": "Maths",
     "topic": "Geometry",
-    "term": "Revision",
+    "term": "Term 1 revision",
     "level": "Green & red",
     "type": "Worksheet pack",
     "minutes": 25,
@@ -86,7 +86,7 @@ const RESOURCE_CATALOG=[
     "id": "english-inference",
     "subject": "English",
     "topic": "Reading comprehension",
-    "term": "Revision",
+    "term": "Term 1 revision",
     "level": "Green & red",
     "type": "Worksheet pack",
     "minutes": 30,
@@ -157,7 +157,7 @@ const RESOURCE_CATALOG=[
     "id": "science-energy",
     "subject": "Science",
     "topic": "Energy",
-    "term": "Revision",
+    "term": "Term 1 revision",
     "level": "Green & red",
     "type": "Worksheet pack",
     "minutes": 25,
@@ -376,6 +376,1339 @@ const RESOURCE_CATALOG=[
         "2. Example: I have a book.",
         "3. Example: Can I borrow a pencil?",
         "4. Examples: My desk is brown. The book is on the desk. Accept other meaningful sentences."
+      ]
+    ]
+  },
+  {
+    "id": "maths-place-value",
+    "subject": "Maths",
+    "topic": "Place value",
+    "title": "Place value to 10,000",
+    "description": "Read, compare, partition and round whole numbers.",
+    "type": "Worksheet pack",
+    "level": "Green & red",
+    "term": "Term 1 revision",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Green practice",
+        "intro": "Example: 3,406 = 3,000 + 400 + 6.",
+        "items": [
+          [
+            "Write 5,083 in words.",
+            2
+          ],
+          [
+            "What is the value of 7 in 7,216?",
+            1
+          ],
+          [
+            "Partition 4,902.",
+            2
+          ],
+          [
+            "Order from smallest to largest: 2,809; 2,890; 2,098; 2,980.",
+            2
+          ],
+          [
+            "Round 3,746 to the nearest 100.",
+            1
+          ],
+          [
+            "Write the number 1,000 greater than 6,307.",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Red reasoning",
+        "intro": "Explain using the value of each digit.",
+        "items": [
+          [
+            "Using 2, 0, 6 and 9 once each, make the largest and smallest four-digit numbers.",
+            3
+          ],
+          [
+            "A number rounds to 3,500 to the nearest hundred. Give the smallest and largest whole numbers it could be.",
+            3
+          ],
+          [
+            "Explain why 4,098 is smaller than 4,890.",
+            3
+          ],
+          [
+            "Find a four-digit number with 6 hundreds, 2 tens, 3 ones and twice as many thousands as ones.",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Five thousand and eighty-three.",
+        "2. 7,000.",
+        "3. 4,000 + 900 + 2.",
+        "4. 2,098; 2,809; 2,890; 2,980.",
+        "5. 3,700.",
+        "6. 7,307."
+      ],
+      [
+        "1. Largest 9,620; smallest 2,069.",
+        "2. 3,450 and 3,549.",
+        "3. Both have 4 thousands; 0 hundreds is less than 8 hundreds.",
+        "4. 6,623."
+      ]
+    ]
+  },
+  {
+    "id": "maths-add-subtract",
+    "subject": "Maths",
+    "topic": "Addition and subtraction",
+    "title": "Add, subtract and check",
+    "description": "Written calculations, regrouping, estimation and inverse operations.",
+    "type": "Worksheet pack",
+    "level": "Green & red",
+    "term": "Term 1 revision",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Green practice",
+        "intro": "Example: 426 + 185 = 611. Check: 611 - 185 = 426. Show your working.",
+        "items": [
+          [
+            "368 + 247",
+            3
+          ],
+          [
+            "1,458 + 2,376",
+            3
+          ],
+          [
+            "904 - 376",
+            3
+          ],
+          [
+            "5,002 - 1,486",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Red reasoning",
+        "intro": "Use an estimate or inverse calculation to check each answer.",
+        "items": [
+          [
+            "A library has 1,248 books and buys 386 more. It then lends 279. How many books remain?",
+            4
+          ],
+          [
+            "Find the missing number: 2,604 + ___ = 4,031.",
+            3
+          ],
+          [
+            "A pupil calculates 701 - 298 = 497. Explain the error using an estimate and find the correct answer.",
+            3
+          ],
+          [
+            "Find two different pairs of whole numbers with a difference of 325.",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 615.",
+        "2. 3,834.",
+        "3. 528.",
+        "4. 3,516."
+      ],
+      [
+        "1. 1,248 + 386 - 279 = 1,355.",
+        "2. 1,427.",
+        "3. 700 - 300 is about 400; correct difference 403.",
+        "4. Examples: 500 - 175 and 700 - 375."
+      ]
+    ]
+  },
+  {
+    "id": "maths-multiples",
+    "subject": "Maths",
+    "topic": "Multiplication and factors",
+    "title": "Multiples, factors and multiplication",
+    "description": "Recall multiplication facts and use them to solve problems.",
+    "type": "Worksheet pack",
+    "level": "Green & red",
+    "term": "Term 1 revision",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Green practice",
+        "intro": "A factor divides a number exactly. Multiples of 6 include 6, 12 and 18.",
+        "items": [
+          [
+            "List the first five positive multiples of 7.",
+            2
+          ],
+          [
+            "List all positive factors of 24.",
+            2
+          ],
+          [
+            "36 × 4",
+            3
+          ],
+          [
+            "128 × 6",
+            3
+          ],
+          [
+            "Find the missing factor: 8 × ___ = 56.",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Red reasoning",
+        "intro": "Show calculations and explain patterns.",
+        "items": [
+          [
+            "Find all common positive factors of 18 and 24.",
+            3
+          ],
+          [
+            "Find the smallest positive common multiple of 4 and 6.",
+            2
+          ],
+          [
+            "There are 8 boxes with 136 pencils in each. How many pencils are there?",
+            3
+          ],
+          [
+            "A number is a multiple of 6 and a factor of 48. Find every possibility.",
+            3
+          ],
+          [
+            "Explain why every multiple of 8 is also a multiple of 4.",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 7, 14, 21, 28, 35.",
+        "2. 1, 2, 3, 4, 6, 8, 12, 24.",
+        "3. 144.",
+        "4. 768.",
+        "5. 7."
+      ],
+      [
+        "1. 1, 2, 3, 6.",
+        "2. 12.",
+        "3. 1,088.",
+        "4. 6, 12, 24, 48.",
+        "5. 8 = 2 × 4, so 8n = 4 × 2n."
+      ]
+    ]
+  },
+  {
+    "id": "maths-parity",
+    "subject": "Maths",
+    "topic": "Odd and even numbers",
+    "title": "Odd and even patterns",
+    "description": "Predict, test and explain number patterns.",
+    "type": "Worksheet pack",
+    "level": "Green & red",
+    "term": "Term 1 revision",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Green practice",
+        "intro": "Even numbers can be arranged in pairs with none left over.",
+        "items": [
+          [
+            "Circle the even numbers: 13, 28, 45, 62, 99, 104.",
+            2
+          ],
+          [
+            "Is 317 odd or even? Explain.",
+            2
+          ],
+          [
+            "Calculate 23 + 18. Is the answer odd or even?",
+            2
+          ],
+          [
+            "Calculate 45 + 17. Is the answer odd or even?",
+            2
+          ],
+          [
+            "Continue: 18, 24, 30, ___, ___.",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Red reasoning",
+        "intro": "Use examples and a general explanation.",
+        "items": [
+          [
+            "Predict whether the sum of two odd numbers is odd or even. Explain using pairs.",
+            3
+          ],
+          [
+            "Can the sum of an even and an odd number be even? Explain.",
+            3
+          ],
+          [
+            "Find three different pairs of odd numbers with a sum of 40.",
+            3
+          ],
+          [
+            "Explain why an odd number multiplied by an even number is always even.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 28, 62, 104.",
+        "2. Odd; its ones digit is 7.",
+        "3. 41, odd.",
+        "4. 62, even.",
+        "5. 36, 42."
+      ],
+      [
+        "1. Even; each odd number has one unpaired item, and these form a pair.",
+        "2. No; one unpaired item remains.",
+        "3. Examples: 1+39, 3+37, 5+35.",
+        "4. An even number of equal groups can be paired, so the total is even."
+      ]
+    ]
+  },
+  {
+    "id": "maths-probability",
+    "subject": "Maths",
+    "topic": "Probability",
+    "title": "Chance and fair games",
+    "description": "Describe likelihood and compare outcomes of simple experiments.",
+    "type": "Worksheet pack",
+    "level": "Green & red",
+    "term": "Term 1 revision",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Green practice",
+        "intro": "Use impossible, unlikely, equally likely, likely or certain.",
+        "items": [
+          [
+            "A bag contains 5 red counters and no blue counters. Describe the chance of choosing blue.",
+            2
+          ],
+          [
+            "A fair coin is tossed. Compare the chances of heads and tails.",
+            2
+          ],
+          [
+            "A bag has 8 green and 2 yellow counters. Which colour is more likely to be drawn?",
+            2
+          ],
+          [
+            "A normal six-sided die is rolled. Is rolling a number from 1 to 6 certain?",
+            2
+          ],
+          [
+            "Draw a spinner with four equal sections, two red and two blue.",
+            4
+          ]
+        ]
+      },
+      {
+        "label": "Red reasoning",
+        "intro": "Explain using the number of equally likely outcomes.",
+        "items": [
+          [
+            "A spinner has six equal sections, four marked A and two B. Is it fair if A and B are competing?",
+            3
+          ],
+          [
+            "A coin lands heads 7 times in 10 tosses. Does this prove the coin is unfair? Explain.",
+            3
+          ],
+          [
+            "Design a fair game for three players using a die.",
+            3
+          ],
+          [
+            "Toss a coin 20 times. Record heads and tails and compare your totals.",
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Impossible.",
+        "2. Equally likely.",
+        "3. Green.",
+        "4. Yes, certain.",
+        "5. Four equal sectors; two red and two blue (labels acceptable)."
+      ],
+      [
+        "1. No; A has four of six equally likely outcomes, B two of six.",
+        "2. No. Small experiments can produce unequal totals by chance.",
+        "3. Example: 1–2 for player A, 3–4 for B, 5–6 for C.",
+        "4. Results vary; frequencies should total 20. Compare using the actual results."
+      ]
+    ]
+  },
+  {
+    "id": "maths-depth",
+    "subject": "Maths",
+    "topic": "Mixed reasoning",
+    "title": "Greater depth number investigations",
+    "description": "Explore constraints, explain strategies and justify solutions.",
+    "type": "Worksheet pack",
+    "level": "Greater depth",
+    "term": "Term 1 revision",
+    "minutes": 35,
+    "pages": [
+      {
+        "label": "Investigate",
+        "intro": "Work systematically. Show evidence that you found all possibilities.",
+        "items": [
+          [
+            "Find all pairs of positive whole numbers with a product of 36, ignoring order.",
+            4
+          ],
+          [
+            "Find all whole numbers between 20 and 50 that are multiples of both 3 and 4.",
+            3
+          ],
+          [
+            "Use the digits 1, 2, 3, 4 once to make two two-digit numbers with the greatest possible sum. Explain.",
+            4
+          ]
+        ]
+      },
+      {
+        "label": "Reason and prove",
+        "intro": "A correct answer needs a convincing explanation.",
+        "items": [
+          [
+            "Two numbers add to 100 and differ by 24. Find them.",
+            4
+          ],
+          [
+            "A rectangle has a perimeter of 24 cm and whole-number side lengths. Find every different possible pair of side lengths.",
+            5
+          ],
+          [
+            "Can a whole number have exactly three positive factors? Give an example and explain.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 1×36, 2×18, 3×12, 4×9, 6×6.",
+        "2. 24, 36, 48.",
+        "3. Any arrangement with 3 and 4 as tens digits and 1 and 2 as ones digits; sum 73."
+      ],
+      [
+        "1. 62 and 38. Half the sum is 50; half the difference is 12.",
+        "2. 1 & 11; 2 & 10; 3 & 9; 4 & 8; 5 & 7; 6 & 6 cm.",
+        "3. Yes; 4 has factors 1, 2, 4. Other examples: 9, 25."
+      ]
+    ]
+  },
+  {
+    "id": "english-spag",
+    "subject": "English",
+    "topic": "Spelling, punctuation and grammar",
+    "title": "Sentence skills and punctuation",
+    "description": "Practise capital letters, punctuation, conjunctions and tense.",
+    "type": "Worksheet pack",
+    "level": "Green & red",
+    "term": "Term 1 revision",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Green practice",
+        "intro": "Example: The children were playing when the rain began.",
+        "items": [
+          [
+            "Rewrite with capital letters and punctuation: on monday we went to school",
+            2
+          ],
+          [
+            "Add the missing punctuation: Where are my shoes",
+            2
+          ],
+          [
+            "Choose was or were: The birds ___ flying.",
+            1
+          ],
+          [
+            "Join these sentences using because: I wore a coat. It was cold.",
+            2
+          ],
+          [
+            "Rewrite in the past tense: She walks to the shop.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Red application",
+        "intro": "Read each sentence aloud and check it makes sense.",
+        "items": [
+          [
+            "Write a past continuous sentence about two children reading.",
+            2
+          ],
+          [
+            "Add speech punctuation: I am ready said Tom",
+            2
+          ],
+          [
+            "Improve: The dog ran. Include an adverb and an adjective.",
+            2
+          ],
+          [
+            "Write two linked sentences about a storm using a conjunction and a fronted time phrase.",
+            4
+          ],
+          [
+            "Explain how a full stop and a question mark help the reader.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. On Monday we went to school.",
+        "2. Where are my shoes?",
+        "3. were.",
+        "4. I wore a coat because it was cold.",
+        "5. She walked to the shop."
+      ],
+      [
+        "1. Example: The children were reading their books.",
+        "2. “I am ready,” said Tom.",
+        "3. Example: The small dog ran quickly.",
+        "4. Example: Early in the morning, the sky grew dark. We went inside because the rain was heavy.",
+        "5. A full stop ends a statement; a question mark identifies a direct question."
+      ]
+    ]
+  },
+  {
+    "id": "english-diary",
+    "subject": "English",
+    "topic": "Diary writing",
+    "title": "Write an explorer's diary",
+    "description": "Use first person, past tense, time order and personal feelings.",
+    "type": "Worksheet pack",
+    "level": "Green & red",
+    "term": "Term 1 revision",
+    "minutes": 40,
+    "pages": [
+      {
+        "label": "Plan your diary",
+        "intro": "Imagine you are an explorer arriving at an unfamiliar island. This is a fictional experience.",
+        "items": [
+          [
+            "Describe where you arrived and what you noticed first.",
+            3
+          ],
+          [
+            "What happened next? Include a time phrase.",
+            3
+          ],
+          [
+            "Describe a worry or surprise you experienced.",
+            3
+          ],
+          [
+            "Write a reflective final thought.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Independent writing",
+        "intro": "Write a diary entry in four short paragraphs. Include a date, first person, past tense, chronological events and feelings.",
+        "items": [
+          [
+            "Paragraph 1: Arrival and first impressions.",
+            5
+          ],
+          [
+            "Paragraph 2: What happened next.",
+            5
+          ],
+          [
+            "Paragraph 3: A challenge or discovery.",
+            5
+          ],
+          [
+            "Paragraph 4: Reflection and hopes.",
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Example: I stepped onto a sandy beach and saw tall trees.",
+        "2. Example: Later that morning, we followed a narrow path.",
+        "3. Example: I felt nervous when I heard a strange noise.",
+        "4. Example: I hoped tomorrow would bring another discovery."
+      ],
+      [
+        "1. Look for setting, first-person pronouns and past tense.",
+        "2. Look for ordered events and time phrases.",
+        "3. Look for a clear event and personal reaction.",
+        "4. Look for reflection, feelings and a suitable ending."
+      ]
+    ]
+  },
+  {
+    "id": "english-persuasive",
+    "subject": "English",
+    "topic": "Persuasive writing",
+    "title": "Write a letter to improve your school",
+    "description": "Give reasons, support a viewpoint and make a polite request.",
+    "type": "Worksheet pack",
+    "level": "Green & red",
+    "term": "Term 1 revision",
+    "minutes": 40,
+    "pages": [
+      {
+        "label": "Plan and persuade",
+        "intro": "Imagine you want the school to provide more shaded reading spaces.",
+        "items": [
+          [
+            "Write one clear opinion.",
+            3
+          ],
+          [
+            "Give two reasons for your opinion.",
+            3
+          ],
+          [
+            "Write a polite request.",
+            2
+          ],
+          [
+            "Write a possible response to someone who disagrees.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Write the letter",
+        "intro": "Include a greeting, clear purpose, reasons with explanations, a request and a polite ending.",
+        "items": [
+          [
+            "Opening: Explain why you are writing.",
+            4
+          ],
+          [
+            "Main paragraph: Explain your reasons and examples.",
+            6
+          ],
+          [
+            "Closing: Make a polite request and sign off.",
+            5
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Example: I believe our school should provide more shaded reading spaces.",
+        "2. Examples: a cooler space and a quiet place to read.",
+        "3. Example: Please consider adding a shaded reading corner.",
+        "4. Example: Although it may cost money, a small shaded area could be created gradually."
+      ],
+      [
+        "1. Look for a clear purpose and appropriate tone.",
+        "2. Look for at least two relevant reasons with detail.",
+        "3. Look for a polite closing and sign-off."
+      ]
+    ]
+  },
+  {
+    "id": "english-reading-space",
+    "subject": "English",
+    "topic": "Reading comprehension",
+    "title": "A rover on Mars",
+    "description": "Read an original non-fiction text and answer retrieval and inference questions.",
+    "type": "Worksheet pack",
+    "level": "Green & red",
+    "term": "Term 1 revision",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Read and retrieve",
+        "intro": "A rover is a robotic vehicle designed to explore a planet's surface. Mars rovers carry cameras and scientific instruments. They take photographs, study rocks and send information back to Earth. The journey is difficult because the surface can be dusty and rocky. Scientists plan routes carefully to avoid hazards. Commands take time to travel between Earth and Mars, so a rover cannot always be controlled instantly.",
+        "items": [
+          [
+            "What is a rover?",
+            2
+          ],
+          [
+            "Name two jobs carried out by Mars rovers.",
+            2
+          ],
+          [
+            "Why do scientists plan routes carefully?",
+            2
+          ],
+          [
+            "What does hazards mean in this text?",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Infer and explain",
+        "intro": "Refer back to the text on page 1. Give evidence for your answers.",
+        "items": [
+          [
+            "Why might scientists prefer a rover to explore a dangerous area?",
+            3
+          ],
+          [
+            "Why could delayed commands make exploring difficult?",
+            3
+          ],
+          [
+            "Explain how studying rocks may help scientists.",
+            3
+          ],
+          [
+            "Summarise the text in two sentences.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. A robotic vehicle designed to explore a planet's surface.",
+        "2. Any two: take photographs, study rocks, send information.",
+        "3. To avoid hazards on the dusty, rocky surface.",
+        "4. Dangers or obstacles that might cause harm."
+      ],
+      [
+        "1. A robot can investigate without putting a person at risk.",
+        "2. Scientists cannot instantly respond to a hazard, so routes and actions must be planned carefully.",
+        "3. Rocks can provide evidence about the planet's surface and history.",
+        "4. Accept an accurate summary of rover exploration, instruments and challenges."
+      ]
+    ]
+  },
+  {
+    "id": "english-spelling",
+    "subject": "English",
+    "topic": "Spelling",
+    "title": "Word patterns and endings",
+    "description": "Practise common prefixes, suffixes and homophones.",
+    "type": "Worksheet pack",
+    "level": "Green & red",
+    "term": "Term 1 revision",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Green practice",
+        "intro": "Read the word aloud, then check the spelling.",
+        "items": [
+          [
+            "Add un- to: happy, kind, fair.",
+            2
+          ],
+          [
+            "Add re- to: read, write, play.",
+            2
+          ],
+          [
+            "Add -ful to: help, care, hope.",
+            2
+          ],
+          [
+            "Choose the correct word: They put (their/there) books on the shelf.",
+            1
+          ],
+          [
+            "Choose the correct word: I can (hear/here) the music.",
+            1
+          ],
+          [
+            "Write the plural of baby, box and child.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Red application",
+        "intro": "Use the words in meaningful sentences.",
+        "items": [
+          [
+            "Explain the difference between there, their and they're.",
+            4
+          ],
+          [
+            "Write a sentence containing an un- word and a -ful word.",
+            3
+          ],
+          [
+            "Correct: The childrens were carefull with there books.",
+            3
+          ],
+          [
+            "Add -ing to make, run and jump. Explain one spelling change.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. unhappy, unkind, unfair.",
+        "2. reread, rewrite, replay.",
+        "3. helpful, careful, hopeful.",
+        "4. their.",
+        "5. hear.",
+        "6. babies, boxes, children."
+      ],
+      [
+        "1. There = place/existence; their = belonging to them; they're = they are.",
+        "2. Example: The helpful pupil made the unhappy child smile.",
+        "3. The children were careful with their books.",
+        "4. making, running, jumping. Drop the final e in make; double n in run."
+      ]
+    ]
+  },
+  {
+    "id": "science-skeletons",
+    "subject": "Science",
+    "topic": "Living things and skeletons",
+    "title": "Bones, muscles and movement",
+    "description": "Identify skeleton functions and compare vertebrates and invertebrates.",
+    "type": "Worksheet pack",
+    "level": "Green & red",
+    "term": "Term 1 revision",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Green practice",
+        "intro": "A skeleton supports the body, protects organs and helps movement.",
+        "items": [
+          [
+            "Name the organ protected by the skull.",
+            1
+          ],
+          [
+            "Name two organs protected by the rib cage.",
+            2
+          ],
+          [
+            "What is a joint?",
+            2
+          ],
+          [
+            "Which has a backbone: a frog or a butterfly?",
+            1
+          ],
+          [
+            "Sort: cat, snail, fish, earthworm into vertebrates and invertebrates.",
+            3
+          ],
+          [
+            "Draw an arm and label the elbow joint.",
+            4
+          ]
+        ]
+      },
+      {
+        "label": "Red reasoning",
+        "intro": "Use scientific vocabulary.",
+        "items": [
+          [
+            "Why would a skull made only of soft tissue be less protective?",
+            3
+          ],
+          [
+            "Explain how muscles help bones move.",
+            3
+          ],
+          [
+            "A snail has a hard shell. Does that make it a vertebrate? Explain.",
+            3
+          ],
+          [
+            "Describe one way a bird's skeleton helps its movement.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Brain.",
+        "2. Heart and lungs.",
+        "3. A place where bones meet.",
+        "4. Frog.",
+        "5. Vertebrates: cat, fish. Invertebrates: snail, earthworm.",
+        "6. Recognisable arm with the joint between upper arm and forearm labelled."
+      ],
+      [
+        "1. Hard bone helps shield the brain from impact.",
+        "2. Muscles contract and pull on bones at joints; pairs of muscles can move bones in opposite directions.",
+        "3. No; it does not have a backbone.",
+        "4. Examples: bones support wings; joints allow wing movement."
+      ]
+    ]
+  },
+  {
+    "id": "science-health",
+    "subject": "Science",
+    "topic": "Medicines and infectious disease",
+    "title": "Keeping healthy",
+    "description": "Understand germs, ways to reduce infection and safe medicine use.",
+    "type": "Worksheet pack",
+    "level": "Green & red",
+    "term": "Term 1 revision",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Green practice",
+        "intro": "Some microorganisms can cause infectious diseases. Good hygiene can reduce their spread.",
+        "items": [
+          [
+            "What does infectious mean?",
+            2
+          ],
+          [
+            "Name two ways to reduce the spread of infection.",
+            3
+          ],
+          [
+            "Why should we wash hands before eating?",
+            2
+          ],
+          [
+            "Who should help a child decide whether to take medicine?",
+            2
+          ],
+          [
+            "Should children share medicine with friends? Explain.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Red reasoning",
+        "intro": "Explain how everyday choices protect people.",
+        "items": [
+          [
+            "Explain why covering a cough helps others.",
+            3
+          ],
+          [
+            "A pupil thinks all microorganisms are harmful. Explain why this is incorrect.",
+            3
+          ],
+          [
+            "Design a poster with three sensible ways to reduce infection.",
+            5
+          ],
+          [
+            "Explain why antibiotics do not treat a common cold.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Able to spread from one organism to another, directly or indirectly.",
+        "2. Examples: washing hands, covering coughs, staying home when unwell as advised.",
+        "3. To reduce the chance of transferring harmful microorganisms to food or our mouths.",
+        "4. A trusted adult following a healthcare professional's or medicine label's instructions.",
+        "5. No; a medicine may be unsafe or unsuitable for someone else."
+      ],
+      [
+        "1. It reduces droplets spreading to nearby people and surfaces.",
+        "2. Many are harmless or useful; some help make foods or aid digestion.",
+        "3. Accept three accurate hygiene or prevention measures with clear wording.",
+        "4. A common cold is caused by viruses; antibiotics target bacteria."
+      ]
+    ]
+  },
+  {
+    "id": "science-energy-investigation",
+    "subject": "Science",
+    "topic": "Energy",
+    "title": "Investigate a moving toy car",
+    "description": "Plan and record a fair test of ramp height and distance.",
+    "type": "Worksheet pack",
+    "level": "Green & red",
+    "term": "Term 1 revision",
+    "minutes": 40,
+    "pages": [
+      {
+        "label": "Plan a fair test",
+        "intro": "Use a toy car, stable ramp, ruler or tape measure and an adult's help. Do not use a steep or unstable setup.",
+        "items": [
+          [
+            "Write a question you want to investigate.",
+            3
+          ],
+          [
+            "Predict what will happen when the ramp is higher.",
+            3
+          ],
+          [
+            "What will you change? What will you measure?",
+            3
+          ],
+          [
+            "Name two things you will keep the same.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Record and explain",
+        "intro": "Try three safe ramp heights. Repeat each test three times. Record distances in centimetres.",
+        "items": [
+          [
+            "Draw a table with columns for height, trial 1, trial 2 and trial 3.",
+            6
+          ],
+          [
+            "Describe a pattern in your results.",
+            3
+          ],
+          [
+            "Did your results support your prediction? Explain.",
+            3
+          ],
+          [
+            "Suggest one improvement to make the results more reliable.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Example: How does ramp height affect the distance a toy car travels?",
+        "2. The car may travel farther; accept a reasoned prediction.",
+        "3. Change ramp height; measure distance from ramp end to stopping point.",
+        "4. Examples: car, ramp surface, floor, release point/method."
+      ],
+      [
+        "1. Table has headings and units; three rows for heights and three trials.",
+        "2. Answers depend on measurements; identify a supported trend.",
+        "3. Compare actual results with the original prediction.",
+        "4. Example: repeat more times or release without pushing."
+      ]
+    ]
+  },
+  {
+    "id": "phonics-vowels",
+    "subject": "Phonics",
+    "topic": "Vowel sounds",
+    "title": "Read and spell ay, ee, igh, ow",
+    "description": "Blend and apply common vowel graphemes (ow as in snow).",
+    "type": "Worksheet pack",
+    "level": "Support",
+    "term": "Any term",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Read and sort",
+        "intro": "Say and blend: play, green, night, snow. In this pack, ow represents the sound in snow.",
+        "items": [
+          [
+            "Write the ay words: day, feet, play, light.",
+            2
+          ],
+          [
+            "Write the ee words: seed, moon, sleep, high.",
+            2
+          ],
+          [
+            "Write the igh words: night, rain, bright, slow.",
+            2
+          ],
+          [
+            "Write the ow words: show, day, snow, sheep.",
+            2
+          ],
+          [
+            "Complete: pl__ (play), gr__n (green), n__t (night), sn__ (snow).",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Read and write",
+        "intro": "Read the words before writing. Ask an adult to listen.",
+        "items": [
+          [
+            "Write a sentence using play.",
+            3
+          ],
+          [
+            "Write a sentence using green.",
+            3
+          ],
+          [
+            "Write a sentence using night.",
+            3
+          ],
+          [
+            "Ask an adult to dictate the four words from the answer booklet.",
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. day, play.",
+        "2. seed, sleep.",
+        "3. night, bright.",
+        "4. show, snow.",
+        "5. ay, ee, igh, ow."
+      ],
+      [
+        "1. Accept a meaningful sentence.",
+        "2. Accept a meaningful sentence.",
+        "3. Accept a meaningful sentence.",
+        "4. stay, feet, light, slow."
+      ]
+    ]
+  },
+  {
+    "id": "phonics-blending",
+    "subject": "Phonics",
+    "topic": "Blending and spelling",
+    "title": "Blend, read and write",
+    "description": "Practise consonant clusters and short-vowel words.",
+    "type": "Worksheet pack",
+    "level": "Support",
+    "term": "Any term",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Word reading",
+        "intro": "Say each sound and blend: s-t-o-p, f-r-o-g, s-l-i-p.",
+        "items": [
+          [
+            "Read and copy: stop, step, stamp.",
+            2
+          ],
+          [
+            "Read and copy: frog, flag, flat.",
+            2
+          ],
+          [
+            "Complete with st, fl or fr: __og, __ag, __op.",
+            2
+          ],
+          [
+            "Read: The frog can jump. Write the animal from the sentence.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Sentence writing",
+        "intro": "Remember a capital letter and a full stop.",
+        "items": [
+          [
+            "Write a sentence using stop.",
+            3
+          ],
+          [
+            "Write a sentence using flag.",
+            3
+          ],
+          [
+            "Write a sentence using frog.",
+            3
+          ],
+          [
+            "Ask an adult to dictate the four words in the answer booklet.",
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. stop, step, stamp.",
+        "2. frog, flag, flat.",
+        "3. frog, flag, stop.",
+        "4. frog."
+      ],
+      [
+        "1. Accept a meaningful sentence.",
+        "2. Accept a meaningful sentence.",
+        "3. Accept a meaningful sentence.",
+        "4. step, flag, frog, slip."
+      ]
+    ]
+  },
+  {
+    "id": "eal-space",
+    "subject": "EAL",
+    "topic": "Earth and beyond",
+    "title": "Space words and sentences",
+    "description": "Beginner vocabulary for Earth, the Sun, Moon and stars.",
+    "type": "Worksheet pack",
+    "level": "Beginner",
+    "term": "Term 1 revision",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Beginner vocabulary",
+        "intro": "Word bank: Earth, Sun, Moon, star, planet, sky. Say each word aloud.",
+        "items": [
+          [
+            "Complete: We live on ___.",
+            2
+          ],
+          [
+            "Complete: The ___ gives Earth light.",
+            2
+          ],
+          [
+            "Complete: The ___ orbits Earth.",
+            2
+          ],
+          [
+            "Draw and label the Earth, Sun and Moon.",
+            5
+          ]
+        ]
+      },
+      {
+        "label": "Simple sentences",
+        "intro": "Example: The Sun is a star.",
+        "items": [
+          [
+            "Write a sentence beginning: I can see ...",
+            3
+          ],
+          [
+            "Write a sentence beginning: Earth is ...",
+            3
+          ],
+          [
+            "Write a sentence beginning: The Moon ...",
+            3
+          ],
+          [
+            "Write two sentences about space using the word bank.",
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Earth.",
+        "2. Sun.",
+        "3. Moon.",
+        "4. Recognisable drawings with the correct labels (not to scale)."
+      ],
+      [
+        "1. Example: I can see the Moon.",
+        "2. Example: Earth is a planet.",
+        "3. Example: The Moon orbits Earth.",
+        "4. Accept two meaningful sentences using appropriate words."
+      ]
+    ]
+  },
+  {
+    "id": "eal-nature",
+    "subject": "EAL",
+    "topic": "Natural world",
+    "title": "Describe the natural world",
+    "description": "Intermediate vocabulary and connected descriptive sentences.",
+    "type": "Worksheet pack",
+    "level": "Intermediate",
+    "term": "Any term",
+    "minutes": 25,
+    "pages": [
+      {
+        "label": "Vocabulary and reading",
+        "intro": "A waterfall flows over rocks. The water falls into a pool below. Trees grow nearby, and the air feels cool.",
+        "items": [
+          [
+            "What flows over rocks?",
+            2
+          ],
+          [
+            "Where does the water fall?",
+            2
+          ],
+          [
+            "Find a word that describes the air.",
+            1
+          ],
+          [
+            "Write a sentence using waterfall and because.",
+            3
+          ],
+          [
+            "Describe a place near your home without giving an address.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Connected writing",
+        "intro": "Use adjectives, conjunctions and full sentences.",
+        "items": [
+          [
+            "Describe a mountain using two adjectives.",
+            3
+          ],
+          [
+            "Explain why people might visit a waterfall.",
+            3
+          ],
+          [
+            "Write three connected sentences about a natural place.",
+            6
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Water / a waterfall.",
+        "2. Into a pool below.",
+        "3. cool.",
+        "4. Example: I like the waterfall because it is beautiful.",
+        "5. Accept a description using appropriate vocabulary."
+      ],
+      [
+        "1. Example: The tall, rocky mountain rises above the trees.",
+        "2. Example: People might visit because the scenery is beautiful.",
+        "3. Accept three relevant connected sentences."
       ]
     ]
   }
