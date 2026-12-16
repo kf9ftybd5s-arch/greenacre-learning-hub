@@ -13,6 +13,7 @@ function diagram(d){
  return '<div class="worked">'+d.steps.map((s,i)=>'<div class="step" style="animation-delay:'+(i*.09)+'s"><b>'+(i+1)+'</b><span>'+esc(s)+'</span></div>').join("")+'</div>';
 }
 function deckSlides(d){
+ if(d.early)return earlySlides(d);
  if(d.subject==="English"){const english=englishDeck(d);if(english)return englishSlides(d,english)}
  const e=d.subject==="Maths"?extraMaths(d):null;
  if(e)return [
@@ -46,6 +47,7 @@ function deckSlides(d){
 }
 function slideMarkup(d,s,answers,revealed,idx){
  let heading='<span class="stage">'+esc(s.tag)+'</span><h2>'+esc(s.title)+'</h2>';
+ if(d.early){const custom=earlyMarkup(d,s,heading);if(custom!==null)return custom;if(s.type==='quiz'&&d.subject==='English')heading+='<details class="engHint" open><summary>Refer to the lesson model</summary><p>'+esc(d.source.example)+'</p></details>';}
  if(s.type==="intro")return (d.subject==="Maths"?'<div class="introArt">'+mcontext(d)+'</div>':d.subject==="English"&&s.extra?'<div class="introArt englishIntro">'+englishScene(s.extra)+'</div>':'<div class="heroIcon" aria-hidden="true">'+subjectIcon(d.subject)+'</div>')+'<p class="eyebrow">Unit · '+esc(d.unit)+' · Lesson '+d.number+'</p><h1>'+esc(d.title)+'</h1><p class="goal"><strong>Learning objective</strong><br>'+esc(d.goal)+'</p><p>Use the Next button to learn, practise and check your understanding at your own pace.</p>';
  if(s.type.startsWith("eng"))return englishMarkup(d,s,heading);
  if(s.type==="concept")return heading+(d.subject==="Maths"?'<div class="mathConcept"><p class="conceptText">'+esc(d.concept)+'</p>'+motionWidget(d,0,true)+'</div>':'<div class="conceptGrid"><div class="conceptText"><p>'+esc(d.concept)+'</p></div><div class="visualPanel">'+diagram(d)+'</div></div>');
@@ -60,7 +62,7 @@ function slideMarkup(d,s,answers,revealed,idx){
 function launchDeck(d){
  const slides=deckSlides(d),answers={},revealed={};let index=0;
  document.title=d.title+" · Elephant Learning Hub";
- $("deckMeta").textContent=d.subject+" · "+d.unit+" · Lesson "+d.number;
+ $("deckMeta").textContent=(d.term?d.term+" · ":"")+d.subject+" · "+d.unit+" · Lesson "+d.number;
  $("practiceLink").href="index.html#lesson/"+d.id;
  $("jumpSlide").innerHTML=slides.map((s,i)=>'<option value="'+i+'">'+(i+1)+". "+esc(s.type==="intro"?"Learning objective":s.title)+'</option>').join("");
  function stopSpeaking(){try{if(typeof speechSynthesis!=="undefined")speechSynthesis.cancel()}catch(e){}}
@@ -70,7 +72,8 @@ function launchDeck(d){
   $("progressFill").style.width=((index+1)/slides.length*100)+"%";$("progressTrack").setAttribute("aria-valuenow",String(index+1));$("progressTrack").setAttribute("aria-valuemax",String(slides.length));
   $("prevSlide").disabled=index===0;$("nextSlide").disabled=index===slides.length-1;$("nextSlide").textContent=index===slides.length-1?"Finished ✓":"Next →";$("jumpSlide").value=String(index);$("deckStatus").textContent="";
   el.querySelectorAll("[data-option]").forEach(b=>{b.onclick=()=>{answers[index]=Number(b.dataset.option);render(false);const choice=el.querySelector('[data-option="'+answers[index]+'"]');if(choice)choice.focus()}});
-  if(d.subject==="Maths"){wireMathMotion(el);if(s.type==="workedExtra"){const replay=$("replayExtraMotion");if(replay)replay.onclick=()=>{$("extraMotionCanvas").innerHTML=extraMathsVisual(s.extra,s.step)}}}
+  if(d.early)wireEarly(el,d,s);
+  if(d.subject==="Maths"&&!d.early){wireMathMotion(el);if(s.type==="workedExtra"){const replay=$("replayExtraMotion");if(replay)replay.onclick=()=>{$("extraMotionCanvas").innerHTML=extraMathsVisual(s.extra,s.step)}}}
   if(d.subject==="English"&&(s.type==="engWrite"||s.type==="engEdit"))wireEnglishWriting(el,d,s);
   const show=$("showTransfer");if(show)show.onclick=()=>{revealed[index]=!revealed[index];render(false);$("showTransfer").focus()};
   if(focus){stopSpeaking();el.focus({preventScroll:true});window.scrollTo({top:0,behavior:"instant"})}
@@ -85,7 +88,7 @@ function launchDeck(d){
 }
 function deckLibrary(){
  $("deckMeta").textContent="Choose a presentation";$("slideCounter").textContent="";$("progressTrack").hidden=true;$("slideControls").hidden=true;$("readSlide").hidden=true;$("fullScreen").hidden=true;
- $("slide").innerHTML='<h1>Teaching presentation library</h1><p>Choose any of the current-term teaching lessons.</p>'+["Maths","English","Science"].map(s=>'<h2>'+subjectIcon(s)+' '+s+'</h2><div class="deckGrid">'+TEACH_DECKS.filter(d=>d.subject===s).map(d=>'<article><p class="eyebrow">'+esc(d.unit)+' · Lesson '+d.number+'</p><h3>'+esc(d.title)+'</h3><p class="eyebrow">'+deckSlides(d).length+' slides</p><a class="btn primary" href="?lesson='+esc(d.id)+'">Open presentation →</a></article>').join("")+'</div>').join("");
+ $("slide").innerHTML='<h1>Teaching presentation library</h1><p>Choose a teaching presentation from Term 1A, Term 1B or Term 2A.</p>'+["Maths","English","Science"].map(s=>'<h2>'+subjectIcon(s)+' '+s+'</h2><div class="deckGrid">'+TEACH_DECKS.filter(d=>d.subject===s).map(d=>'<article><p class="eyebrow">'+esc((d.term||"Term 2A")+' · '+d.unit)+' · Lesson '+d.number+'</p><h3>'+esc(d.title)+'</h3><p class="eyebrow">'+deckSlides(d).length+' slides</p><a class="btn primary" href="?lesson='+esc(d.id)+'">Open presentation →</a></article>').join("")+'</div>').join("");
 }
 const chosen=TEACH_DECKS.find(d=>d.id===new URLSearchParams(location.search).get("lesson"));
 if(chosen)launchDeck(chosen);else deckLibrary();
