@@ -9,9 +9,9 @@ Baseline: 0cbce5e223a50ff12fdadd97d535381ec299adbd. Date: 16 December 2026.
 - guides: 33
 - existingGuidesExpanded: 24
 - newGuides: 9
-- diagramTypes: 10
+- diagramTypes: 9
 - explicitDrawingAreas: 8
-- writingSpaceImprovements: 0
+- writingSpaceImprovements: 14
 - workbookPagesSynced: 87
 - pages: 1156
 - questions: 2007
@@ -32,3 +32,22 @@ Inspect printed pages in actual browsers, confirm device downloads, perform deta
 ## Additional example page placements
 
 All worked examples fit existing practice pages.
+
+## Extended writing follow-up
+
+Increased response space for 14 extended-writing prompts without reducing simulated density below 95%. Synchronized 18 matching workbook prompts where space permitted.
+
+- english-diary, page 3, question 1: 7 → 8 lines.
+- english-diary, page 3, question 2: 7 → 8 lines.
+- english-diary, page 4, question 1: 7 → 8 lines.
+- english-diary, page 4, question 2: 6 → 8 lines.
+- english-t1a-story-clues, page 3, question 3: 5 → 7 lines.
+- english-t1a-sentence-builder, page 3, question 3: 5 → 7 lines.
+- english-t1b-natural-wonders, page 3, question 2: 5 → 7 lines.
+- english-t2a-language-bridge, page 3, question 3: 5 → 7 lines.
+- english-t2b-adventure-writer, page 3, question 1: 5 → 8 lines.
+- english-t2b-adventure-writer, page 3, question 2: 5 → 8 lines.
+- english-t2b-adventure-writer, page 4, question 1: 6 → 8 lines.
+- english-t2b-adventure-writer, page 4, question 2: 6 → 8 lines.
+- english-t2b-going-places, page 4, question 3: 5 → 7 lines.
+- english-t2b-travel-postcard, page 3, question 2: 10 → 12 lines.

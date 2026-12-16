@@ -1441,11 +1441,11 @@ const RESOURCE_CATALOG=[
         "items": [
           [
             "Paragraph 1: Arrival and first impressions.",
-            7
+            8
           ],
           [
             "Paragraph 2: What happened next.",
-            7
+            8
           ]
         ],
         "pathway": "Red"
@@ -1456,11 +1456,11 @@ const RESOURCE_CATALOG=[
         "items": [
           [
             "Paragraph 3: A challenge or discovery.",
-            7
+            8
           ],
           [
             "Paragraph 4: Reflection and hopes.",
-            6
+            8
           ]
         ],
         "pathway": "Red",
@@ -4706,11 +4706,11 @@ const RESOURCE_CATALOG=[
         "items": [
           [
             "Paragraph 1: Arrival and first impressions.",
-            7
+            8
           ],
           [
             "Paragraph 2: What happened next.",
-            7
+            8
           ]
         ],
         "pathway": "Red"
@@ -4721,11 +4721,11 @@ const RESOURCE_CATALOG=[
         "items": [
           [
             "Paragraph 3: A challenge or discovery.",
-            7
+            8
           ],
           [
             "Paragraph 4: Reflection and hopes.",
-            6
+            8
           ]
         ],
         "pathway": "Red",
@@ -6706,7 +6706,7 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Write a short ending explaining how the owner is found.",
-            5
+            7
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -6810,7 +6810,7 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Write three linked sentences about a busy playground.",
-            5
+            7
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -7014,7 +7014,7 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Write three vivid sentences describing another natural wonder.",
-            5
+            7
           ],
           [
             "Choose a new title and justify it.",
@@ -7341,7 +7341,7 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Write a three-sentence paragraph using past tense and a conjunction.",
-            5
+            7
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -8288,11 +8288,11 @@ const RESOURCE_CATALOG=[
         "items": [
           [
             "Write an opening paragraph introducing your character and setting.",
-            5
+            8
           ],
           [
             "Write a problem paragraph with one line of dialogue.",
-            5
+            8
           ]
         ]
       },
@@ -8303,11 +8303,11 @@ const RESOURCE_CATALOG=[
         "items": [
           [
             "Write a climax paragraph where your hero takes action.",
-            6
+            8
           ],
           [
             "Write a resolution paragraph showing how the hero feels afterwards.",
-            6
+            8
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -8447,7 +8447,7 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Write a short guide recommending a place and explaining why.",
-            5
+            7
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -8551,7 +8551,7 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Write a postcard with a greeting, past-tense details, personal comment and sign-off.",
-            10
+            12
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -11527,7 +11527,7 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Write a short ending explaining how the owner is found.",
-            5
+            7
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -11597,7 +11597,7 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Write three linked sentences about a busy playground.",
-            5
+            7
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -13396,7 +13396,7 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Write three vivid sentences describing another natural wonder.",
-            5
+            7
           ],
           [
             "Choose a new title and justify it.",
@@ -13500,11 +13500,11 @@ const RESOURCE_CATALOG=[
         "items": [
           [
             "Paragraph 1: Arrival and first impressions.",
-            7
+            8
           ],
           [
             "Paragraph 2: What happened next.",
-            7
+            8
           ]
         ],
         "pathway": "Red",
@@ -13517,11 +13517,11 @@ const RESOURCE_CATALOG=[
         "items": [
           [
             "Paragraph 3: A challenge or discovery.",
-            7
+            8
           ],
           [
             "Paragraph 4: Reflection and hopes.",
-            6
+            8
           ]
         ],
         "pathway": "Red",
@@ -14770,7 +14770,7 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Write a three-sentence paragraph using past tense and a conjunction.",
-            5
+            7
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -16360,11 +16360,11 @@ const RESOURCE_CATALOG=[
         "items": [
           [
             "Write an opening paragraph introducing your character and setting.",
-            5
+            8
           ],
           [
             "Write a problem paragraph with one line of dialogue.",
-            5
+            8
           ]
         ],
         "sourceTitle": "Adventure story builder",
@@ -16377,11 +16377,11 @@ const RESOURCE_CATALOG=[
         "items": [
           [
             "Write a climax paragraph where your hero takes action.",
-            6
+            8
           ],
           [
             "Write a resolution paragraph showing how the hero feels afterwards.",
-            6
+            8
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -16486,7 +16486,7 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Write a short guide recommending a place and explaining why.",
-            5
+            7
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -16552,7 +16552,7 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Write a postcard with a greeting, past-tense details, personal comment and sign-off.",
-            10
+            12
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
