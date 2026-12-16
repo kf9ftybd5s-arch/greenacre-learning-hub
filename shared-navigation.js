@@ -1,11 +1,12 @@
 "use strict";
-// The five destinations are identical on both sites. Local game controls remain separate.
+// The six destinations are identical on both sites. Local game controls remain separate.
 const SHARED_NAV_ITEMS=[
  ["home","Home","home","index.html#home"],
  ["lessons","Lessons","book","index.html#lessons"],
  ["arcade","Arcade","arcade","arcade/"],
  ["progress","My progress","progress","index.html#progress"],
- ["rewards","My rewards","trophy","index.html#rewards"]
+ ["rewards","My rewards","trophy","index.html#rewards"],
+ ["daily-report","Submit learning","mail","index.html#daily-report"]
 ];
 function sharedNavLinks(area,active){
  const arcade=area==="arcade",prefix=arcade?"../":"";
@@ -22,6 +23,7 @@ function sharedNavCurrent(root,active,exact=false){
 function sharedHubGroup(r){
  if(!r||r==="home")return "home";
  if(r==="rewards")return "rewards";
+ if(r==="daily-report")return "daily-report";
  if(r==="progress"||r==="report")return "progress";
  return "lessons";
 }
@@ -54,7 +56,7 @@ function hubQuizState(u,choices){
  return {passed,first,seen,tries};
 }
 
-/* Compact phone menu: preserve the same five destinations on every screen. */
+/* Compact phone menu: preserve the same six destinations on every screen. */
 function sharedMobileMenu(root){
  if(!root||root.dataset.mobileMenuReady==="true")return;
  const toggle=root.querySelector("[data-shared-menu]");
