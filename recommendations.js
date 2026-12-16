@@ -1,6 +1,15 @@
 "use strict";
 // Recommendations are transparent local practice suggestions, not grades or ability labels.
-function recLessons(subject){return GROUPS.filter(g=>!subject||g.s===subject).flatMap(g=>g.lessons).map(id=>DATA.find(u=>u.id===id)).filter(u=>u&&u.qs.length>=6)}
+function recLessons(subject){
+ const available=DATA.filter(u=>Array.isArray(u.qs)&&u.qs.length>=6);
+ const subjects=subject?[subject]:["Maths","English","Science"];
+ return subjects.flatMap(s=>{
+  const ids=new Set(GROUPS.filter(g=>g.s===s).flatMap(g=>g.lessons));
+  const current=available.filter(u=>u.s===s&&ids.has(u.id));
+  // If no current units are published, use existing core revision, never hidden units.
+  return current.length?current:available.filter(u=>u.s===s&&!u.unit);
+ });
+}
 function recAttempt(a){return a&&Number.isInteger(a.first)&&Number.isInteger(a.total)&&a.total>0&&a.first>=0&&a.first<=a.total?a:null}
 function recTime(at){const n=Date.parse(at||"");return Number.isFinite(n)?n:0}
 function recEvidence(u,records,attempts,mistakes,day){
@@ -33,7 +42,7 @@ function recRank(subject,day,records,done,attempts,mistakes){
    if(develop)reasons.push(e.latestIsMission?"Recent focus practice could use another try":"Recent first-attempt answers suggest more practice");
    if(e.lowConfidence)reasons.push("You said you would like more practice");
    reason=reasons.join(". ")+".";
-  }else if(!done[u.id]&&!known){type="learn";priority=30;reason="A current-term skill you have not practised yet."}
+  }else if(!done[u.id]&&!known){type="learn";priority=30;reason=u.unit?"A current-term skill you have not practised yet.":"An available revision skill you have not practised yet."}
   else if(!done[u.id]){type="learn";priority=22;reason="You have tried this skill in a mission. Explore the full lesson next."}
   else{type="extend";priority=8;reason=known?"Recent practice looks strong. Try explaining your reasoning or revisit the skill.":"Revisit this completed lesson to refresh your understanding."}
   // Reduce repetition after a completed mission, without suppressing substantial difficulties.
