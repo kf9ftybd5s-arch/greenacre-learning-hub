@@ -1,10 +1,15 @@
 "use strict";
-// The four destinations are identical on both sites. Local game controls remain separate.
+// The nine destinations are identical on both sites. Local game controls remain separate.
 const SHARED_NAV_ITEMS=[
  ["home","Home","home","index.html#home"],
- ["learn","Learn","book","index.html#lessons"],
- ["arcade","Play","arcade","arcade/"],
- ["my-learning","My learning","progress","index.html#my-learning"]
+ ["lessons","Lessons","book","index.html#lessons"],
+ ["terms","Terms","calendar","index.html#terms"],
+ ["academies","Academies","cap","index.html#academies"],
+ ["resources","Resources","subjects","index.html#resources"],
+ ["arcade","Arcade","arcade","arcade/"],
+ ["progress","My progress","progress","index.html#progress"],
+ ["rewards","Rewards","trophy","index.html#rewards"],
+ ["daily-report","Submit learning","mail","index.html#daily-report"]
 ];
 function sharedNavLinks(area,active){
  const arcade=area==="arcade",prefix=arcade?"../":"";
@@ -20,8 +25,13 @@ function sharedNavCurrent(root,active,exact=false){
 }
 function sharedHubGroup(r){
  if(!r||r==="home")return "home";
- if(["my-learning","progress","report","rewards","daily-report","parents"].includes(r))return "my-learning";
- return "learn";
+ if(r==="daily-report")return "daily-report";
+ if(r==="rewards")return "rewards";
+ if(r==="terms"||r==="term")return "terms";
+ if(r==="resources"||r.startsWith("resources/"))return "resources";
+ if(["academies","phonics-academy","eal-academy","eal"].includes(r)||r.startsWith("eal/"))return "academies";
+ if(["progress","report","my-learning","parents"].includes(r))return "progress";
+ return "lessons";
 }
 // Exact lesson return links only accept existing lesson/game mappings.
 function sharedLessonOrigin(params,find){
