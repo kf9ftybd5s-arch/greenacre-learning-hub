@@ -23,7 +23,7 @@ function resourceNumericAudit(records){
  else if((m=q.match(/^(?:Find |What is )?([\d,]+) (more|less) than ([\d,]+)/i))){expected=num(m[3])+(m[2].toLowerCase()==="more"?1:-1)*num(m[1]);mode="place-value change"}
  if(!mode||!Number.isInteger(expected))continue;
  // A numeric answer may be presented as a calculation; accept the final equality or a leading number.
- const lead=a.match(/^(-?[\d,]+)(?!\/)/),eq=[...a.matchAll(/=\s*(-?[\d,]+)(?!\/)/g)].map(x=>num(x[1]));
+ const normalized=a.replaceAll("−","-");const lead=normalized.match(/^(-?[\d,]+)(?!\/)/),eq=[...normalized.matchAll(/=\s*(-?[\d,]+)(?!\/)/g)].map(x=>num(x[1]));
  const pass=(lead&&num(lead[1])===expected)||eq.includes(expected);
  const result={id:r.id,page:i+1,question:j+1,mode,expected,pass:!!pass};checks.push(result);if(!pass)errors.push({...result,q,a});
  }
