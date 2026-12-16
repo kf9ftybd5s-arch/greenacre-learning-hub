@@ -7,7 +7,7 @@ for(const p of files)new vm.Script(read(p),{filename:p});
 const pages=["index.html","teach.html","arcade/index.html","portal/index.html"];
 for(const p of pages){const html=read(p);for(const s of html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi))if(s[1].trim())new vm.Script(s[1],{filename:p});for(const match of html.matchAll(/<(?:script|link)\b[^>]*(?:src|href)="([^"]+)"/gi)){const src=match[1].split(/[?#]/)[0];if(src&&!/^(?:https?:|data:|\/\/)/.test(src))assert(fs.existsSync(path.resolve(path.dirname(p),src)),p+" missing "+src)}}
 const index=read("index.html"),arc=read("arcade/index.html"),block=index.slice(index.indexOf("const DATA="),index.indexOf("const S="));
-const {DATA,GROUPS}=new Function(read("maths-skills.js")+"\n"+block+"\nreturn {DATA,GROUPS}")();
+const {DATA,GROUPS}=new Function(read("maths-skills.js")+"\n"+read("extension-data.js")+"\n"+block+"\nreturn {DATA,GROUPS}")();
 assert.equal(new Set(DATA.map(x=>x.id)).size,DATA.length);
 for(const g of GROUPS){for(const id of [...g.lessons,g.id+"r"])assert(DATA.some(u=>u.id===id),id)}
 const banks=new Function(arc.slice(arc.indexOf("const BANKS="),arc.indexOf("const G="))+"\nreturn BANKS")();
