@@ -71,7 +71,7 @@ function resourceDrawModel(ctx,key,x,y,w){
  else if(key==="route-guide"){h=82;let bw=(w-40)/3;["Start","Landmark","Destination"].forEach((s,i)=>{box(s,5+i*(bw+15),8,bw,36);if(i<2)A(5+i*(bw+15)+bw,26,20+i*(bw+15)+bw,26)});T("First ... then ... finally ...",w/2,74,12,true)}
  else if(key==="postcard-layout"){h=99;let c=w/2;R(c-142,4,284,78);L(c+10,4,c+10,82);T("Dear ...",c-72,20,11,true);for(let i=0;i<3;i++)L(c-130,31+i*10,c-8,31+i*10);T("From ...",c-72,72,10,true);R(c+102,11,25,22);T("Address",c+74,57,10);T("Greeting · details · feeling · sign-off",c,96,10,true)}
  else if(key==="particle-zoom"){h=97;for(let k=0;k<2;k++){let c=(k+.5)*w/2,ww=k?72:138;R(c-ww/2,4,ww,67);for(let j=0;j<6;j++)C(c-ww*.29+j%3*ww*.29,22+Math.floor(j/3)*28,4);T(k?"Smaller container":"Larger container",c,89,11,true)}}
- else if(key==="liquid-containers"){h=94;let a=w/4,b=3*w/4;R(a-25,4,50,65);R(b-55,30,110,39);ctx.fillStyle="#c5d5df";ctx.fillRect(a-24,25,48,43);ctx.fillRect(b-54,49,108,19);T("Same volume",w/2,85,12,true);A(a+32,39,b-62,39)}
+ else if(key==="liquid-containers"){h=94;let a=w/4,b=3*w/4;R(a-25,4,50,65);R(b-55,30,110,39);ctx.fillStyle="#c5d5df";ctx.fillRect(a-24,23,48,45);ctx.fillRect(b-54,48,108,20);T("Same volume",w/2,85,12,true);A(a+32,39,b-62,39)}
  else if(key==="change-cycle"){h=84;box("Solid",w*.12,9,w*.25,38);box("Liquid",w*.63,9,w*.25,38);A(w*.37,17,w*.63,17);A(w*.63,39,w*.37,39);T("Melting",w/2,12,10);T("Freezing",w/2,59,10);T("Same substance",w/2,80,11,true)}
  else throw Error("Unknown resource diagram: "+key);
  ctx.restore();return h;

@@ -49,7 +49,9 @@ function resourceRecommended(f){
  const pick=(arr)=>arr.slice().sort((a,b)=>Number(!!a.provisional)-Number(!!b.provisional)||Number(!!b.featured)-Number(!!a.featured)||a.pages.length-b.pages.length||a.title.localeCompare(b.title))[0];
  const steps=[];
  const guide=pick(j.records.filter(r=>r.type==="Knowledge organiser"));
- const practice=pick(j.records.filter(r=>r.type==="Worksheet pack"&&r.pages.some(p=>p.pathway==="Green")))||pick(j.records.filter(r=>r.type==="Worksheet pack"));
+ const firstPractice={"2D shapes":"maths-t2b-tessellation","Fractions":"maths-t2b-fraction-line","Angles":"maths-t2b-angle-lab","Adventures":"english-t2b-adventure-reading","Going places":"english-t2b-going-places","Materials":"science-t2b-particles"};
+ const preferred=f.term==="Term 2B"&&j.records.find(r=>r.id===firstPractice[f.topic]);
+ const practice=preferred||pick(j.records.filter(r=>r.type==="Worksheet pack"&&r.pages.some(p=>p.pathway==="Green")))||pick(j.records.filter(r=>r.type==="Worksheet pack"));
  const activity=pick(j.records.filter(r=>RESOURCE_ACTIVITY_TYPES.includes(r.type)));
  const check=pick(j.records.filter(r=>r.type==="Assessment"&&r.marks<=10))||pick(j.records.filter(r=>r.type==="Assessment"));
  for(const [label,r,tip] of [["Read together",guide,"Discuss the example, then cover it and recall the key idea."],["Practise independently",practice,"Start with Green or the first activity. Move on when confident."],["Apply through an activity",activity,"Optional: play, investigate or create something using the skill."],["Check understanding",check,"Keep the marking scheme separate. Revisit any missed skill."]])if(r)steps.push({label,id:r.id,title:r.title,tip});

@@ -234,7 +234,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "A pupil says Maya felt confident from the beginning. Use two clues to show why this interpretation may be wrong.",
             4
           ]
         ],
@@ -260,7 +260,7 @@ const RESOURCE_CATALOG=[
         "2. They may be friendly and supportive; the wave helped Maya smile and enter.",
         "3. She may have been worried about presenting or wanted to protect her work.",
         "4. Example: Finding My Confidence. It reflects Maya becoming more confident. Accept other supported answers.",
-        "5. Accept a relevant revision and explanation linked to meaning or audience."
+        "5. Accept two relevant early clues suggesting nervousness, e.g. holding the poster tightly; explain why each challenges the claim."
       ]
     ],
     "objective": "Retrieve information and support inferences with evidence.",
@@ -495,7 +495,7 @@ const RESOURCE_CATALOG=[
         "intro": "Try this challenge independently. Show your thinking, then check the answer guidance.",
         "items": [
           [
-            "Choose two unfamiliar words using the sounds in this pack. Read, spell and explain the graphemes to an adult.",
+            "Read and spell shark, chest, thick and song. Sort by sh, ch, th and ng. Underline the target grapheme.",
             5
           ],
           [
@@ -520,7 +520,7 @@ const RESOURCE_CATALOG=[
         "4. ship, chin, bath, song. Check the digraphs and remaining sounds."
       ],
       [
-        "1. Accept two correctly decoded and spelled words with the target graphemes.",
+        "1. sh: shark; ch: chest; th: thick; ng: song. Accept accurate decoding and spelling.",
         "2. Accept a specific relevant check or improvement."
       ]
     ],
@@ -615,7 +615,7 @@ const RESOURCE_CATALOG=[
         "intro": "Try this challenge independently. Show your thinking, then check the answer guidance.",
         "items": [
           [
-            "Ask and answer a new question using two words from this topic. Write both sentences.",
+            "Imagine you have forgotten your ruler. Write a polite question to borrow one and a full-sentence reply.",
             5
           ],
           [
@@ -640,7 +640,7 @@ const RESOURCE_CATALOG=[
         "4. Examples: My desk is brown. The book is on the desk. Accept other meaningful sentences."
       ],
       [
-        "1. Accept a meaningful question and answer using two relevant words.",
+        "1. Example: Can I borrow a ruler, please? Yes, you can use my ruler.",
         "2. Accept a specific relevant check or improvement."
       ]
     ],
@@ -899,7 +899,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "A shop has 2,000 pencils. After selling 768 and receiving a delivery, it has 1,450. How many arrived? Check using the inverse.",
             4
           ]
         ],
@@ -925,7 +925,7 @@ const RESOURCE_CATALOG=[
         "2. 1,427.",
         "3. 700 - 300 is about 400; correct difference 403.",
         "4. Examples: 500 - 175 and 700 - 375.",
-        "5. Accept a valid new problem, correct solution and meaningful check."
+        "5. 218 pencils; 2,000 − 768 = 1,232; 1,450 − 1,232 = 218. Check: 1,232 + 218 = 1,450."
       ]
     ],
     "objective": "Use regrouping, inverse operations and estimation.",
@@ -1410,7 +1410,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "Find all positive whole-number pairs with sum 30 and both numbers multiples of 3. Ignore reversed pairs. Explain how you know the list is complete.",
             4
           ]
         ],
@@ -1428,7 +1428,7 @@ const RESOURCE_CATALOG=[
         "1. 62 and 38. Half the sum is 50; half the difference is 12.",
         "2. 1 & 11; 2 & 10; 3 & 9; 4 & 8; 5 & 7; 6 & 6 cm.",
         "3. Yes; 4 has factors 1, 2, 4. Other examples: 9, 25.",
-        "4. Accept a valid new problem, correct solution and meaningful check."
+        "4. 3 and 27; 6 and 24; 9 and 21; 12 and 18; 15 and 15. Increase the smaller number by 3 until the numbers meet."
       ]
     ],
     "objective": "Reason systematically and justify solutions.",
@@ -1542,7 +1542,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Write two different punctuated versions of these words: you are coming. Explain how the punctuation changes meaning.",
             4
           ]
         ],
@@ -1571,7 +1571,7 @@ const RESOURCE_CATALOG=[
         "3. Example: The small dog ran quickly.",
         "4. Example: Early in the morning, the sky grew dark. We went inside because the rain was heavy.",
         "5. A full stop ends a statement; a question mark identifies a direct question.",
-        "6. Accept a relevant revision and explanation linked to meaning or audience."
+        "6. Examples: You are coming. (statement) You are coming? (question seeking confirmation) You are coming! (strong feeling). Accept two meaningful versions."
       ]
     ],
     "objective": "Apply sentence structure, punctuation and tense.",
@@ -1680,7 +1680,7 @@ const RESOURCE_CATALOG=[
             8
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Rewrite one event from your diary to show a feeling through an action, without naming the feeling. Explain your choice.",
             4
           ]
         ],
@@ -1708,7 +1708,7 @@ const RESOURCE_CATALOG=[
       [
         "1. Look for a clear event and personal reaction.",
         "2. Look for reflection, feelings and a suitable ending.",
-        "3. Accept a relevant revision and explanation linked to meaning or audience."
+        "3. Accept an original action implying an appropriate feeling, with a clear explanation, in first person and past tense."
       ]
     ],
     "objective": "Plan, write and reflect in first person and past tense.",
@@ -1806,7 +1806,7 @@ const RESOURCE_CATALOG=[
             5
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "A reader says your idea costs too much. Add a respectful reply explaining one realistic benefit or less expensive alternative.",
             4
           ]
         ],
@@ -1831,7 +1831,7 @@ const RESOURCE_CATALOG=[
         "1. Look for a clear purpose and appropriate tone.",
         "2. Look for at least two relevant reasons with detail.",
         "3. Look for a polite closing and sign-off.",
-        "4. Accept a relevant revision and explanation linked to meaning or audience."
+        "4. Accept a relevant, polite response with a reason or practical alternative."
       ]
     ],
     "objective": "Develop an opinion with reasons and a polite request.",
@@ -1933,7 +1933,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Choose two reasons why a rover can be useful. Explain how the reasons are different, using details from the passage.",
             4
           ]
         ],
@@ -1959,7 +1959,7 @@ const RESOURCE_CATALOG=[
         "2. Scientists cannot instantly respond to a hazard, so routes and actions must be planned carefully.",
         "3. Rocks can provide evidence about the planet's surface and history.",
         "4. Accept an accurate summary of rover exploration, instruments and challenges.",
-        "5. Accept a relevant revision and explanation linked to meaning or audience."
+        "5. Accept two distinct supported benefits, such as exploring dangerous places and sending observations to scientists, explained using the text."
       ]
     ],
     "objective": "Retrieve facts and infer from a non-fiction passage.",
@@ -2073,7 +2073,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Correct this sentence and explain two corrections: Their going too the park becaus its sunny.",
             4
           ]
         ],
@@ -2102,7 +2102,7 @@ const RESOURCE_CATALOG=[
         "2. Example: The helpful pupil made the unhappy child smile.",
         "3. The children were careful with their books.",
         "4. making, running, jumping. Drop the final e in make; double n in run.",
-        "5. Accept a relevant revision and explanation linked to meaning or audience."
+        "5. They're going to the park because it's sunny. Accept explanations for any two correct changes."
       ]
     ],
     "objective": "Apply prefixes, suffixes and homophones.",
@@ -2607,7 +2607,7 @@ const RESOURCE_CATALOG=[
         "intro": "Try this challenge independently. Show your thinking, then check the answer guidance.",
         "items": [
           [
-            "Choose two unfamiliar words using the sounds in this pack. Read, spell and explain the graphemes to an adult.",
+            "Read and spell tray, sheep, bright and grow. Explain how the spellings ay, ee, igh and ow help you decode the words.",
             5
           ],
           [
@@ -2632,7 +2632,7 @@ const RESOURCE_CATALOG=[
         "4. stay, feet, light, slow."
       ],
       [
-        "1. Accept two correctly decoded and spelled words with the target graphemes.",
+        "1. tray: ay; sheep: ee; bright: igh; grow: ow as in snow. Accept accurate decoding and spelling.",
         "2. Accept a specific relevant check or improvement."
       ]
     ],
@@ -2721,7 +2721,7 @@ const RESOURCE_CATALOG=[
         "intro": "Try this challenge independently. Show your thinking, then check the answer guidance.",
         "items": [
           [
-            "Choose two unfamiliar words using the sounds in this pack. Read, spell and explain the graphemes to an adult.",
+            "Read and spell stamp, flat and frog. Say each sound separately. Explain why st and fl are not digraphs.",
             5
           ],
           [
@@ -2745,7 +2745,7 @@ const RESOURCE_CATALOG=[
         "4. step, flag, frog, slip."
       ],
       [
-        "1. Accept two correctly decoded and spelled words with the target graphemes.",
+        "1. st and fl represent two separate sounds. Accept accurate segmentation and spelling.",
         "2. Accept a specific relevant check or improvement."
       ]
     ],
@@ -2836,7 +2836,7 @@ const RESOURCE_CATALOG=[
         "intro": "Try this challenge independently. Show your thinking, then check the answer guidance.",
         "items": [
           [
-            "Ask and answer a new question using two words from this topic. Write both sentences.",
+            "Ask a question about the Moon. Answer it with a complete sentence using Earth or orbit.",
             5
           ],
           [
@@ -2860,7 +2860,7 @@ const RESOURCE_CATALOG=[
         "4. Accept two meaningful sentences using appropriate words."
       ],
       [
-        "1. Accept a meaningful question and answer using two relevant words.",
+        "1. Example: What does the Moon orbit? The Moon orbits Earth.",
         "2. Accept a specific relevant check or improvement."
       ]
     ],
@@ -2949,7 +2949,7 @@ const RESOURCE_CATALOG=[
         "intro": "Try this challenge independently. Show your thinking, then check the answer guidance.",
         "items": [
           [
-            "Ask and answer a new question using two words from this topic. Write both sentences.",
+            "Compare a river and a waterfall using two sentences and because.",
             5
           ],
           [
@@ -2973,7 +2973,7 @@ const RESOURCE_CATALOG=[
         "3. Accept three relevant connected sentences."
       ],
       [
-        "1. Accept a meaningful question and answer using two relevant words.",
+        "1. Example: A river flows along the ground. A waterfall is loud because water falls over rocks.",
         "2. Accept a specific relevant check or improvement."
       ]
     ],
@@ -7498,7 +7498,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "Choose a number for each of the four regions for the rules 'even' and 'multiple of 3'. Use numbers greater than 12. Explain the overlap.",
             4
           ]
         ],
@@ -7521,7 +7521,7 @@ const RESOURCE_CATALOG=[
         "1. Even only: 2, 4, 8; both: 6, 12; multiple of 3 only: 3, 9; outside: 7.",
         "2. It is both even and a multiple of 3.",
         "3. Example: 5, 11 or 13.",
-        "4. Accept a valid new problem, correct solution and meaningful check."
+        "4. Examples: even only 14; multiple of 3 only 15; both 18; neither 13. Overlap requires both rules."
       ]
     ],
     "objective": "Classify numbers and shapes using Carroll and Venn diagrams.",
@@ -7719,7 +7719,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "Can a quadrilateral have exactly two right angles and exactly one pair of parallel sides? Describe or sketch one.",
             4
           ]
         ],
@@ -7742,7 +7742,7 @@ const RESOURCE_CATALOG=[
         "1. It has four right angles.",
         "2. A non-square rhombus.",
         "3. Only lines meeting at 90° are perpendicular.",
-        "4. Accept a valid new problem, correct solution and meaningful check."
+        "4. Yes: a right trapezium with two right angles and exactly one parallel pair."
       ]
     ],
     "collection": "Maths readiness",
@@ -7847,7 +7847,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "A pupil says 2/3 and 4/6 are different because the numbers are different. Explain using two equal-sized rectangles.",
             4
           ]
         ],
@@ -7871,7 +7871,7 @@ const RESOURCE_CATALOG=[
         "1. More equal parts of the same whole means smaller parts; 1/8 is less than 1/4.",
         "2. Both show half shaded, so yes.",
         "3. 9/12.",
-        "4. Accept a valid new problem, correct solution and meaningful check."
+        "4. Shade two of three equal parts and four of six equal parts of equal-sized rectangles; both represent the same amount."
       ]
     ],
     "collection": "Maths readiness",
@@ -7967,7 +7967,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "Two buses leave together at 09:35. One takes 48 minutes and the other 1 hour 12 minutes. Give both arrival times and the difference.",
             4
           ]
         ],
@@ -7990,7 +7990,7 @@ const RESOURCE_CATALOG=[
         "1. 1 hour 19 minutes.",
         "2. 14:45.",
         "3. 100 minutes, or 1 hour 40 minutes.",
-        "4. Accept a valid new problem, correct solution and meaningful check."
+        "4. 10:23 and 10:47; 24 minutes."
       ]
     ],
     "collection": "Time",
@@ -8221,7 +8221,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "Use digits 1, 3, 6 and 8 once each. Make the smallest number greater than 5,000 and explain your method.",
             4
           ]
         ],
@@ -8245,7 +8245,7 @@ const RESOURCE_CATALOG=[
         "1. Compare the hundreds: 0 hundreds is less than 7 hundreds; 6,071 < 6,701.",
         "2. For example, 5,318 and 5,398.",
         "3. 5,050; the hundreds regroup into a thousand.",
-        "4. Accept a valid new problem, correct solution and meaningful check."
+        "4. 6,138: choose 6 as the smallest available thousands digit greater than 5, then arrange remaining digits in ascending order."
       ]
     ],
     "collection": "Place value",
@@ -8341,7 +8341,7 @@ const RESOURCE_CATALOG=[
             7
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Give two plausible feelings Pip might have when he sees the dog. Explain which action would help you decide.",
             4
           ]
         ],
@@ -8364,7 +8364,7 @@ const RESOURCE_CATALOG=[
         "1. Example: The dog curled up beside Pip's feet. It followed him whenever he moved.",
         "2. An adult can help keep Pip and the unfamiliar dog safe.",
         "3. Accept a coherent ending, e.g. Dad checks the collar and contacts the owner.",
-        "4. Accept a relevant revision and explanation linked to meaning or audience."
+        "4. Accept two plausible feelings supported by a relevant action or clue from the text, or an explicitly imagined distinguishing action."
       ]
     ],
     "collection": "Reading & sentence skills",
@@ -8460,7 +8460,7 @@ const RESOURCE_CATALOG=[
             7
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Combine these ideas in two different ways: The bell rang. We stayed inside. Explain the change in meaning.",
             4
           ]
         ],
@@ -8483,7 +8483,7 @@ const RESOURCE_CATALOG=[
         "1. My friend and I walked to the library. It was closed.",
         "2. Example: I wore a coat because it was cold.",
         "3. Accept three coherent sentences with correct capitals and end punctuation.",
-        "4. Accept a relevant revision and explanation linked to meaning or audience."
+        "4. Examples: The bell rang, but we stayed inside. We stayed inside because the bell rang. Accept meaningful conjunctions and explanations."
       ]
     ],
     "collection": "Reading & sentence skills",
@@ -8579,7 +8579,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            "A mystery animal has no backbone but has a hard outer skeleton. Which animal group might it belong to? Explain why a hard skeleton does not prove it is a vertebrate.",
             4
           ]
         ],
@@ -8602,7 +8602,7 @@ const RESOURCE_CATALOG=[
         "1. Humans have an internal skeleton; crabs have an external skeleton.",
         "2. Muscles work with fluid pressure in its body to change shape and move.",
         "3. Some, such as crabs and beetles, have hard exoskeletons.",
-        "4. Accept a relevant claim, evidence and reason for revising it."
+        "4. It may be an invertebrate with an exoskeleton, e.g. insect or crab. Vertebrates have a backbone; hardness alone is not enough."
       ]
     ],
     "collection": "Skeletons & movement",
@@ -8698,7 +8698,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Choose one image or phrase from the text. Replace it with a new description and explain how the reader's impression changes.",
             4
           ]
         ],
@@ -8721,7 +8721,7 @@ const RESOURCE_CATALOG=[
         "1. Leena stops and points; her brother stares and forgets the puddle.",
         "2. Accept coherent sensory description with suitable vocabulary and punctuation.",
         "3. Example: Colours in the Sky, because the story centres on a rainbow.",
-        "4. Accept a relevant revision and explanation linked to meaning or audience."
+        "4. Accept a specific original phrase, a meaningful alternative and an explanation of the effect."
       ]
     ],
     "collection": "Reading & inference",
@@ -8819,7 +8819,7 @@ const RESOURCE_CATALOG=[
             "drawing"
           ],
           [
-            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            "A fan produces movement, sound and heating. Which transfer is usually useful, and why might the other two be unwanted?",
             4
           ]
         ],
@@ -8842,7 +8842,7 @@ const RESOURCE_CATALOG=[
         "1. Light and heating of the surroundings.",
         "2. Some energy is transferred by heating its components and surroundings.",
         "3. Battery chemical energy store → torch → light and heating.",
-        "4. Accept a relevant claim, evidence and reason for revising it."
+        "4. Movement moves air; sound may be unwanted noise and heating may warm the motor or surroundings unnecessarily."
       ]
     ],
     "collection": "Energy",
@@ -8942,7 +8942,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "A class of 24 pupils is arranged in equal groups. Give every possible group size greater than 1 and less than 24. Explain how you checked.",
             4
           ]
         ],
@@ -8966,7 +8966,7 @@ const RESOURCE_CATALOG=[
         "1. 1, 2, 3, 4, 6, 9, 12, 18, 36.",
         "2. 42 ÷ 8 is not a whole number.",
         "3. Example: 8 × 9 = 72; 72 ÷ 8 = 9; 72 ÷ 9 = 8.",
-        "4. Accept a valid new problem, correct solution and meaningful check."
+        "4. 2, 3, 4, 6, 8, 12. These are the positive factors of 24 excluding 1 and 24."
       ]
     ],
     "collection": "Maths readiness",
@@ -9066,7 +9066,7 @@ const RESOURCE_CATALOG=[
             7
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Change this sentence to past tense and add a line of speech that builds suspense: We walk towards the gate.",
             4
           ]
         ],
@@ -9090,7 +9090,7 @@ const RESOURCE_CATALOG=[
         "1. Accept two lines of direct speech with correct quotation and end punctuation.",
         "2. Example: His hands shook as he reached for the handle.",
         "3. Accept coherent past-tense writing with a suitable conjunction.",
-        "4. Accept a relevant revision and explanation linked to meaning or audience."
+        "4. Example: We walked towards the gate. 'Did you hear that?' whispered Ana. Accept consistent past tense and correctly punctuated relevant speech."
       ]
     ],
     "collection": "Reading & writing readiness",
@@ -9186,7 +9186,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            "Sort these statements as observation or prediction and explain: The metal spoon is shiny. The ice may melt in ten minutes.",
             4
           ]
         ],
@@ -9209,7 +9209,7 @@ const RESOURCE_CATALOG=[
         "1. Use equal-sized pieces, the same amount of water and same time.",
         "2. The type of paper towel.",
         "3. The amount of water absorbed, or amount left after a fixed time.",
-        "4. Accept a relevant claim, evidence and reason for revising it."
+        "4. Shiny spoon: observation of a visible property. Ice may melt: prediction about what may happen."
       ]
     ],
     "collection": "Working scientifically",
@@ -11129,7 +11129,7 @@ const RESOURCE_CATALOG=[
             5
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Write two possible endings for your adventure opening. Choose the stronger ending and explain how it resolves the original problem.",
             4
           ]
         ],
@@ -11152,7 +11152,7 @@ const RESOURCE_CATALOG=[
         "1. Example: Moonlight lit the quiet garden.",
         "2. Accept a linked problem and plausible solution.",
         "3. Accept an ending that shows emotion through action.",
-        "4. Accept a relevant revision and explanation linked to meaning or audience."
+        "4. Accept two plausible endings and a reason linked to resolution or a clue from the opening."
       ]
     ],
     "collection": "Reading & writing readiness",
@@ -11244,7 +11244,7 @@ const RESOURCE_CATALOG=[
             4
           ],
           [
-            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            "A pupil tests two paper towels but gives one twice as much water. Explain why the result is unreliable and how to improve the test.",
             4
           ]
         ],
@@ -11266,7 +11266,7 @@ const RESOURCE_CATALOG=[
         "1. Type of paper towel.",
         "2. Size, amount of water, time or testing method.",
         "3. Use the same measurement and units for each sample, and record in a table.",
-        "4. Accept a relevant claim, evidence and reason for revising it."
+        "4. Water amount as well as towel type changed. Use equal amounts of water, equal towel sizes and the same time and method; repeat."
       ]
     ],
     "collection": "Working scientifically",
@@ -11671,7 +11671,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Choose two unfamiliar words using the sounds in this pack. Read, spell and explain the graphemes to an adult.",
+            "Read and spell clay, screen, flight and snow. Group them by ay, ee, igh and ow. Explain one spelling pattern.",
             4
           ]
         ],
@@ -11694,7 +11694,7 @@ const RESOURCE_CATALOG=[
         "1. Accept two meaningful sentences using at least three listed words.",
         "2. Both rhyme and contain igh.",
         "3. Example: bright, fight, right, sight.",
-        "4. Accept two correctly decoded and spelled words with the target graphemes."
+        "4. clay: ay; screen: ee; flight: igh; snow: ow as in snow. Accept accurate reading and spelling."
       ]
     ],
     "collection": "Vowel sounds",
@@ -14094,7 +14094,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "Use digits 1, 3, 6 and 8 once each. Make the smallest number greater than 5,000 and explain your method.",
             4
           ]
         ],
@@ -14231,7 +14231,7 @@ const RESOURCE_CATALOG=[
         "1. Compare the hundreds: 0 hundreds is less than 7 hundreds; 6,071 < 6,701.",
         "2. For example, 5,318 and 5,398.",
         "3. 5,050; the hundreds regroup into a thousand.",
-        "4. Accept a valid new problem, correct solution and meaningful check."
+        "4. 6,138: choose 6 as the smallest available thousands digit greater than 5, then arrange remaining digits in ascending order."
       ],
       [
         "1. 900.",
@@ -14451,7 +14451,7 @@ const RESOURCE_CATALOG=[
             7
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Give two plausible feelings Pip might have when he sees the dog. Explain which action would help you decide.",
             4
           ]
         ],
@@ -14527,7 +14527,7 @@ const RESOURCE_CATALOG=[
             7
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Combine these ideas in two different ways: The bell rang. We stayed inside. Explain the change in meaning.",
             4
           ]
         ],
@@ -14633,7 +14633,7 @@ const RESOURCE_CATALOG=[
         "1. Example: The dog curled up beside Pip's feet. It followed him whenever he moved.",
         "2. An adult can help keep Pip and the unfamiliar dog safe.",
         "3. Accept a coherent ending, e.g. Dad checks the collar and contacts the owner.",
-        "4. Accept a relevant revision and explanation linked to meaning or audience."
+        "4. Accept two plausible feelings supported by a relevant action or clue from the text, or an explicitly imagined distinguishing action."
       ],
       [
         "1. The birds flew over the river.",
@@ -14650,7 +14650,7 @@ const RESOURCE_CATALOG=[
         "1. My friend and I walked to the library. It was closed.",
         "2. Example: I wore a coat because it was cold.",
         "3. Accept three coherent sentences with correct capitals and end punctuation.",
-        "4. Accept a relevant revision and explanation linked to meaning or audience."
+        "4. Examples: The bell rang, but we stayed inside. We stayed inside because the bell rang. Accept meaningful conjunctions and explanations."
       ],
       [
         "1. She is thoughtful or responsible because she checked the label and returned the parcel.",
@@ -14971,7 +14971,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            "A mystery animal has no backbone but has a hard outer skeleton. Which animal group might it belong to? Explain why a hard skeleton does not prove it is a vertebrate.",
             4
           ]
         ],
@@ -15268,7 +15268,7 @@ const RESOURCE_CATALOG=[
         "1. Humans have an internal skeleton; crabs have an external skeleton.",
         "2. Muscles work with fluid pressure in its body to change shape and move.",
         "3. Some, such as crabs and beetles, have hard exoskeletons.",
-        "4. Accept a relevant claim, evidence and reason for revising it."
+        "4. It may be an invertebrate with an exoskeleton, e.g. insect or crab. Vertebrates have a backbone; hardness alone is not enough."
       ],
       [
         "1. For example, wash hands with soap and water.",
@@ -15552,7 +15552,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "A shop has 2,000 pencils. After selling 768 and receiving a delivery, it has 1,450. How many arrived? Check using the inverse.",
             4
           ]
         ],
@@ -16276,7 +16276,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "Choose a number for each of the four regions for the rules 'even' and 'multiple of 3'. Use numbers greater than 12. Explain the overlap.",
             4
           ]
         ],
@@ -16399,7 +16399,7 @@ const RESOURCE_CATALOG=[
         "2. 1,427.",
         "3. 700 - 300 is about 400; correct difference 403.",
         "4. Examples: 500 - 175 and 700 - 375.",
-        "5. Accept a valid new problem, correct solution and meaningful check."
+        "5. 218 pencils; 2,000 − 768 = 1,232; 1,450 − 1,232 = 218. Check: 1,232 + 218 = 1,450."
       ],
       [
         "1. 1, 2, 3, 4, 6, 12.",
@@ -16531,7 +16531,7 @@ const RESOURCE_CATALOG=[
         "1. Even only: 2, 4, 8; both: 6, 12; multiple of 3 only: 3, 9; outside: 7.",
         "2. It is both even and a multiple of 3.",
         "3. Example: 5, 11 or 13.",
-        "4. Accept a valid new problem, correct solution and meaningful check."
+        "4. Examples: even only 14; multiple of 3 only 15; both 18; neither 13. Overlap requires both rules."
       ],
       [
         "1. 927.",
@@ -16770,7 +16770,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "A pupil says Maya felt confident from the beginning. Use two clues to show why this interpretation may be wrong.",
             4
           ]
         ],
@@ -16927,7 +16927,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Choose one image or phrase from the text. Replace it with a new description and explain how the reader's impression changes.",
             4
           ]
         ],
@@ -17085,7 +17085,7 @@ const RESOURCE_CATALOG=[
             8
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Rewrite one event from your diary to show a feeling through an action, without naming the feeling. Explain your choice.",
             4
           ]
         ],
@@ -17231,7 +17231,7 @@ const RESOURCE_CATALOG=[
             5
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "A reader says your idea costs too much. Add a respectful reply explaining one realistic benefit or less expensive alternative.",
             4
           ]
         ],
@@ -17340,7 +17340,7 @@ const RESOURCE_CATALOG=[
         "2. They may be friendly and supportive; the wave helped Maya smile and enter.",
         "3. She may have been worried about presenting or wanted to protect her work.",
         "4. Example: Finding My Confidence. It reflects Maya becoming more confident. Accept other supported answers.",
-        "5. Accept a relevant revision and explanation linked to meaning or audience."
+        "5. Accept two relevant early clues suggesting nervousness, e.g. holding the poster tightly; explain why each challenges the claim."
       ],
       [
         "1. A robotic vehicle designed to explore a planet's surface.",
@@ -17375,7 +17375,7 @@ const RESOURCE_CATALOG=[
         "1. Leena stops and points; her brother stares and forgets the puddle.",
         "2. Accept coherent sensory description with suitable vocabulary and punctuation.",
         "3. Example: Colours in the Sky, because the story centres on a rainbow.",
-        "4. Accept a relevant revision and explanation linked to meaning or audience."
+        "4. Accept a specific original phrase, a meaningful alternative and an explanation of the effect."
       ],
       [
         "1. I saw land.",
@@ -17404,7 +17404,7 @@ const RESOURCE_CATALOG=[
       [
         "1. Look for a clear event and personal reaction.",
         "2. Look for reflection, feelings and a suitable ending.",
-        "3. Accept a relevant revision and explanation linked to meaning or audience."
+        "3. Accept an original action implying an appropriate feeling, with a clear explanation, in first person and past tense."
       ],
       [
         "1. Example: Please consider providing more books.",
@@ -17430,7 +17430,7 @@ const RESOURCE_CATALOG=[
         "1. Look for a clear purpose and appropriate tone.",
         "2. Look for at least two relevant reasons with detail.",
         "3. Look for a polite closing and sign-off.",
-        "4. Accept a relevant revision and explanation linked to meaning or audience."
+        "4. Accept a relevant, polite response with a reason or practical alternative."
       ],
       [
         "1. Excited or pleased; she grinned and called to the crew.",
@@ -17837,7 +17837,7 @@ const RESOURCE_CATALOG=[
             "drawing"
           ],
           [
-            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            "A fan produces movement, sound and heating. Which transfer is usually useful, and why might the other two be unwanted?",
             4
           ]
         ],
@@ -17995,7 +17995,7 @@ const RESOURCE_CATALOG=[
         "1. Light and heating of the surroundings.",
         "2. Some energy is transferred by heating its components and surroundings.",
         "3. Battery chemical energy store → torch → light and heating.",
-        "4. Accept a relevant claim, evidence and reason for revising it."
+        "4. Movement moves air; sound may be unwanted noise and heating may warm the motor or surroundings unnecessarily."
       ],
       [
         "1. Sound.",
@@ -18224,7 +18224,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "Can a quadrilateral have exactly two right angles and exactly one pair of parallel sides? Describe or sketch one.",
             4
           ]
         ],
@@ -18309,7 +18309,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "A pupil says 2/3 and 4/6 are different because the numbers are different. Explain using two equal-sized rectangles.",
             4
           ]
         ],
@@ -18389,7 +18389,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Create a different problem using the same skill, solve it and explain how to check it.",
+            "A class of 24 pupils is arranged in equal groups. Give every possible group size greater than 1 and less than 24. Explain how you checked.",
             4
           ]
         ],
@@ -18507,7 +18507,7 @@ const RESOURCE_CATALOG=[
         "1. It has four right angles.",
         "2. A non-square rhombus.",
         "3. Only lines meeting at 90° are perpendicular.",
-        "4. Accept a valid new problem, correct solution and meaningful check."
+        "4. Yes: a right trapezium with two right angles and exactly one parallel pair."
       ],
       [
         "1. 1/2.",
@@ -18525,7 +18525,7 @@ const RESOURCE_CATALOG=[
         "1. More equal parts of the same whole means smaller parts; 1/8 is less than 1/4.",
         "2. Both show half shaded, so yes.",
         "3. 9/12.",
-        "4. Accept a valid new problem, correct solution and meaningful check."
+        "4. Shade two of three equal parts and four of six equal parts of equal-sized rectangles; both represent the same amount."
       ],
       [
         "1. 3.",
@@ -18543,7 +18543,7 @@ const RESOURCE_CATALOG=[
         "1. 1, 2, 3, 4, 6, 9, 12, 18, 36.",
         "2. 42 ÷ 8 is not a whole number.",
         "3. Example: 8 × 9 = 72; 72 ÷ 8 = 9; 72 ÷ 9 = 8.",
-        "4. Accept a valid new problem, correct solution and meaningful check."
+        "4. 2, 3, 4, 6, 8, 12. These are the positive factors of 24 excluding 1 and 24."
       ],
       [
         "1. 56; 56 ÷ 7 = 8 or 56 ÷ 8 = 7.",
@@ -18768,7 +18768,7 @@ const RESOURCE_CATALOG=[
             7
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Change this sentence to past tense and add a line of speech that builds suspense: We walk towards the gate.",
             4
           ]
         ],
@@ -18844,7 +18844,7 @@ const RESOURCE_CATALOG=[
             5
           ],
           [
-            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            "Write two possible endings for your adventure opening. Choose the stronger ending and explain how it resolves the original problem.",
             4
           ]
         ],
@@ -18951,7 +18951,7 @@ const RESOURCE_CATALOG=[
         "1. Accept two lines of direct speech with correct quotation and end punctuation.",
         "2. Example: His hands shook as he reached for the handle.",
         "3. Accept coherent past-tense writing with a suitable conjunction.",
-        "4. Accept a relevant revision and explanation linked to meaning or audience."
+        "4. Example: We walked towards the gate. 'Did you hear that?' whispered Ana. Accept consistent past tense and correctly punctuated relevant speech."
       ],
       [
         "1. A lantern.",
@@ -18968,7 +18968,7 @@ const RESOURCE_CATALOG=[
         "1. Example: Moonlight lit the quiet garden.",
         "2. Accept a linked problem and plausible solution.",
         "3. Accept an ending that shows emotion through action.",
-        "4. Accept a relevant revision and explanation linked to meaning or audience."
+        "4. Accept two plausible endings and a reason linked to resolution or a clue from the opening."
       ],
       [
         "1. Nervous or anxious; his fingers trembled or he stared at the unopened box.",
@@ -19186,7 +19186,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            "Sort these statements as observation or prediction and explain: The metal spoon is shiny. The ice may melt in ten minutes.",
             4
           ]
         ],
@@ -19258,7 +19258,7 @@ const RESOURCE_CATALOG=[
             4
           ],
           [
-            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            "A pupil tests two paper towels but gives one twice as much water. Explain why the result is unreliable and how to improve the test.",
             4
           ]
         ],
@@ -19372,7 +19372,7 @@ const RESOURCE_CATALOG=[
         "1. Use equal-sized pieces, the same amount of water and same time.",
         "2. The type of paper towel.",
         "3. The amount of water absorbed, or amount left after a fixed time.",
-        "4. Accept a relevant claim, evidence and reason for revising it."
+        "4. Shiny spoon: observation of a visible property. Ice may melt: prediction about what may happen."
       ],
       [
         "1. Starting height.",
@@ -19388,7 +19388,7 @@ const RESOURCE_CATALOG=[
         "1. Type of paper towel.",
         "2. Size, amount of water, time or testing method.",
         "3. Use the same measurement and units for each sample, and record in a table.",
-        "4. Accept a relevant claim, evidence and reason for revising it."
+        "4. Water amount as well as towel type changed. Use equal amounts of water, equal towel sizes and the same time and method; repeat."
       ],
       [
         "1. Ruler or tape measure; thermometer.",
