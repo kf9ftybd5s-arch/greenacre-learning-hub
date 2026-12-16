@@ -1552,7 +1552,7 @@ const RESOURCE_CATALOG=[
     ],
     "answers": [
       [
-        "1. On Monday we went to school.",
+        "1. On Monday, we went to school.",
         "2. Where are my shoes?",
         "3. were.",
         "4. I wore a coat because it was cold.",
@@ -6170,7 +6170,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Write two sentences for a diary about an unexpected event. Use first person and past tense.",
+            "Write two sentences for a diary about an unexpected event. Use the first person and the past tense.",
             4
           ]
         ],
@@ -6346,7 +6346,7 @@ const RESOURCE_CATALOG=[
         "5. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
-        "1. On Monday we went to school.",
+        "1. On Monday, we went to school.",
         "2. Where are my shoes?",
         "3. were.",
         "4. I wore a coat because it was cold.",
@@ -12008,7 +12008,7 @@ const RESOURCE_CATALOG=[
     "pages": [
       {
         "label": "Section A · Reading",
-        "intro": "Milo looked out of the window at the dark clouds. He packed his raincoat before walking to school. By lunchtime the sky was bright again, and he hung the unused coat beside his bag.",
+        "intro": "Milo looked out of the window at the dark clouds. He packed his raincoat before walking to school. By lunchtime, the sky was bright again, and he hung the unused coat beside his bag.",
         "items": [
           [
             "What did Milo see outside?",
@@ -28096,7 +28096,7 @@ const RESOURCE_CATALOG=[
       {
         "kind": "activity",
         "label": "Read the story",
-        "intro": "Rain tapped against the library windows. Leila noticed books beneath a small leak. She fetched a dry tray and called the librarian. Together they moved the books to a safe shelf. One book had a damp cover, so the librarian laid it open to dry. Leila sighed when she saw the other books were safe. The librarian smiled and thanked her.",
+        "intro": "Rain tapped against the library windows. Leila noticed books beneath a small leak. She fetched a dry tray and called the librarian. Together, they moved the books to a safe shelf. One book had a damp cover, so the librarian laid it open to dry. Leila sighed when she saw the other books were safe. The librarian smiled and thanked her.",
         "diagram": "classroom",
         "items": [
           [
