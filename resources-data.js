@@ -2677,7 +2677,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Complete with st, fl or fr: __og, __ag, __op.",
+            "Complete with st, fl or fr: __og (an amphibian), __ag (a symbol on a pole), __op (the opposite of go).",
             2
           ],
           [
