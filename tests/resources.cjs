@@ -29,6 +29,11 @@ function resourceNumericAudit(records){
  }
  return {checks,errors};
 }
+const languagePacks=RESOURCE_CATALOG.filter(r=>r.id.startsWith("language-"));
+assert.equal(languagePacks.filter(r=>r.subject==="Phonics"&&r.type==="Worksheet pack").length,64);
+assert.equal(languagePacks.filter(r=>r.subject==="EAL"&&r.type==="Worksheet pack").length,10);
+assert(languagePacks.filter(r=>r.subject==="EAL").every(r=>r.pages.every(p=>p.diagram?.startsWith("lang-pics|"))));
+assert(languagePacks.filter(r=>r.type==="Worksheet pack").every(r=>r.pages.length===3&&r.pages[0].coach&&r.guideId));
 const numeric=resourceNumericAudit(RESOURCE_CATALOG);assert.deepEqual(numeric.errors,[]);assert(numeric.checks.length>50);
 const ids=new Set(),termNames=new Set(RESOURCE_TERMS.map(x=>x[0]));let pages=0,questions=0,compact=0,marks=0,assessmentQuestions=0,collections=0;
 const html=resourceLibraryPage();for(const id of ["resourceCollectionGrid","resourceResults","resourceMore","resourceSearch","resourceFilter-topic","resourceAllTopics","resourceAllTerms","resourceReset","resourceBreadcrumb","resourceJourney","resourceSearchAll","resourceActiveFilters"])assert(html.includes('id="'+id+'"'),id);
