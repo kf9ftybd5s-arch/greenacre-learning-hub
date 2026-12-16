@@ -49,9 +49,11 @@ function upgradeAssessments(assessments,groups,earlier,catalog){
  const all=[...groups,...earlier];
  for(const a of assessments){
   const g=all.find(x=>x.id===a.unit),extra=assessmentExtra[a.unit];
-  if(!g||!extra||extra.length!==10||a.qs.length!==10)throw Error("Assessment question coverage: "+a.unit);
+  if(!g)throw Error("Assessment unit missing: "+a.unit);
+  const spag=typeof SPAG_TESTS!=="undefined"?SPAG_TESTS[a.unit]:null;
+  if(!spag&&(!extra||extra.length!==10||a.qs.length!==10))throw Error("Assessment question coverage: "+a.unit);
   const originals=a.qs.map(q=>({...q,a:q.a.map(String)}));
-  a.qs=[...originals,...extra.map((str,i)=>{const [q,answer,b,c]=str.split("|"),choices=[b,c],correct=i%3;choices.splice(correct,0,answer);return {q,a:choices,correct,why:"Correct answer: "+answer+"."}})];
+  a.qs=spag?spag.map(q=>({...q,a:q.a.slice()})):[...originals,...extra.map((str,i)=>{const [q,answer,b,c]=str.split("|"),choices=[b,c],correct=i%3;choices.splice(correct,0,answer);return {q,a:choices,correct,why:"Correct answer: "+answer+"."}})];
   if(a.qs.length!==20||new Set(a.qs.map(q=>q.q)).size!==20||a.qs.some(q=>!q.q||q.a.length!==3||new Set(q.a).size!==3||!Number.isInteger(q.correct)||q.correct<0||q.correct>=q.a.length))throw Error("Invalid assessment: "+a.unit);
   a.passMark=15;a.version="20q-v1";
   const term=g.term||"Term 1A",id="online-assessment-"+a.unit;
