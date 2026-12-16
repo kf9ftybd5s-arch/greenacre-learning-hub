@@ -1,6 +1,7 @@
 "use strict";
 // Original, monochrome teaching diagrams for A4 resource PDFs.
 function resourceDrawModel(ctx,key,x,y,w){
+ if(key.startsWith("lang-"))return languageDraw(ctx,key,x,y,w);
  ctx.save();ctx.translate(x,y);ctx.strokeStyle="#333";ctx.fillStyle="#222";ctx.lineWidth=1.25;
  const L=(x1,y1,x2,y2)=>{ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke()};
  const P=pts=>{ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.closePath();ctx.stroke()};
@@ -89,3 +90,115 @@ function resourceDrawAnswerArea(ctx,format,x,y,w,h){
  else if(format==="drawing")ctx.strokeRect(0,0,w,h);else throw Error("Unknown response format: "+format);
  ctx.restore();
 }
+
+// Original supplementary phonics and EAL expansion. Oxford Owl parent guide: https://home.oxfordowl.co.uk/reading/reading-schemes-oxford-levels/read-write-inc-phonics-guide/
+function languageDraw(ctx,key,x,y,w){
+const [kind,mode,raw]=key.split("|");ctx.save();ctx.translate(x,y);ctx.strokeStyle="#34434a";ctx.fillStyle="#22343c";ctx.lineWidth=1.7;
+function text(t,a,b,size=13){ctx.font="bold "+size+"px Arial";ctx.textAlign="center";ctx.fillText(t,a,b)}
+function line(a,b,c,d){ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(c,d);ctx.stroke()}
+function poly(...pts){ctx.beginPath();pts.forEach(([a,b],i)=>i?ctx.lineTo(a,b):ctx.moveTo(a,b));ctx.closePath();ctx.stroke()}
+function circ(a,b,r){ctx.beginPath();ctx.arc(a,b,r,0,Math.PI*2);ctx.stroke()}
+function oval(a,b,rx,ry){ctx.beginPath();ctx.ellipse(a,b,rx,ry,0,0,Math.PI*2);ctx.stroke()}
+function rect(a,b,c,d){ctx.strokeRect(a,b,c,d)}
+if(kind==="lang-sound"){rect(4,5,112,76);text(mode,60,53,34);text(raw,w*.6,35,27);text("Say • spot • blend",w*.6,63,12);ctx.restore();return 88}
+function art(word){
+switch(word){
+case "pencil":poly([-33,17],[19,-35],[29,-25],[-23,27],[-37,31]);line(13,-29,24,-18);break;
+case "book":poly([-36,-23],[0,-16],[36,-23],[36,24],[0,31],[-36,24]);line(0,-16,0,31);line(-28,-12,-8,-8);line(8,-8,28,-12);break;
+case "ruler":rect(-41,-12,82,24);for(let i=0;i<10;i++)line(-36+i*8,-12,-36+i*8,i%2?-5:0);break;
+case "bag":rect(-29,-22,58,53);oval(0,-27,13,9);rect(-20,5,40,17);break;
+case "apple":oval(-12,5,20,25);oval(12,5,20,25);line(0,-18,4,-33);oval(13,-30,10,5);break;
+case "banana":ctx.beginPath();ctx.arc(-3,-16,37,.1,2.8);ctx.arc(-3,-27,42,2.65,.2,true);ctx.closePath();ctx.stroke();break;
+case "bread":poly([-33,30],[-33,-6],[-40,-15],[-34,-27],[-20,-33],[20,-33],[34,-27],[40,-15],[33,-6],[33,30]);break;
+case "milk":poly([-22,-20],[-7,-33],[20,-33],[28,-20],[28,30],[-22,30]);line(-22,-20,28,-20);text("MILK",3,10,11);break;
+case "shirt":poly([-15,-29],[-36,-20],[-43,-3],[-27,7],[-18,-2],[-18,31],[18,31],[18,-2],[27,7],[43,-3],[36,-20],[15,-29],[0,-18]);break;
+case "trousers":poly([-26,-32],[26,-32],[29,32],[7,32],[0,-2],[-7,32],[-29,32]);line(-26,-22,26,-22);break;
+case "hat":oval(0,12,39,11);poly([-23,7],[-20,-27],[20,-27],[23,7]);line(-22,0,22,0);break;
+case "shoes":for(const a of [-20,20]){poly([a-14,-17],[a+4,-17],[a+6,3],[a+17,11],[a+17,24],[a-15,24]);line(a-9,-9,a+5,-9)}break;
+case "bus":rect(-43,-25,86,42);for(let j=0;j<4;j++)rect(-36+j*18,-19,14,17);circ(-27,20,10);circ(27,20,10);break;
+case "car":poly([-43,2],[-27,-5],[-15,-23],[18,-23],[30,-5],[43,2],[43,18],[-43,18]);line(-27,-5,30,-5);circ(-24,20,10);circ(24,20,10);break;
+case "boat":poly([-43,12],[43,12],[26,29],[-26,29]);line(0,10,0,-34);poly([3,-31],[3,7],[34,7]);break;
+case "bike":circ(-28,13,19);circ(28,13,19);poly([-28,13],[-7,-15],[9,13]);line(-7,-15,20,-15);line(20,-15,28,13);line(-16,-18,0,-18);break;
+case "sun":circ(0,0,20);for(let i=0;i<8;i++){const a=i*Math.PI/4;line(Math.cos(a)*25,Math.sin(a)*25,Math.cos(a)*36,Math.sin(a)*36)}break;
+case "cloud":case "rain":case "snow":oval(-21,-5,17,13);oval(0,-15,22,17);oval(22,-4,18,13);line(-35,9,37,9);if(word!=="cloud")for(let i=-24;i<=24;i+=24){if(word==="rain")line(i,16,i-5,30);else{line(i-5,23,i+5,23);line(i,18,i,28);line(i-4,19,i+4,27)}}break;
+case "fish":oval(-8,0,29,17);poly([20,0],[42,-18],[42,18]);circ(-24,-4,2);break;
+case "bird":oval(-7,10,26,18);circ(13,-13,15);poly([28,-13],[43,-7],[28,-3]);oval(-8,8,13,7);line(-4,28,-5,36);break;
+case "cat":case "dog":circ(0,-2,28);if(word==="cat"){poly([-25,-15],[-30,-35],[-9,-27]);poly([9,-27],[30,-35],[25,-15]);for(let a of [-1,1]){line(a*16,9,a*40,5);line(a*16,13,a*40,17)}}else{oval(-28,-9,9,21);oval(28,-9,9,21)}circ(-9,-7,2);circ(9,-7,2);circ(0,7,3);break;
+case "bed":rect(-40,-5,80,26);rect(-40,-25,19,20);line(-40,21,-40,33);line(40,21,40,33);break;
+case "chair":rect(-17,-32,34,32);rect(-17,0,38,11);line(-17,11,-17,34);line(21,11,21,34);break;
+case "table":rect(-39,-13,78,9);line(-32,-4,-32,32);line(32,-4,32,32);break;
+case "door":rect(-24,-34,48,68);circ(15,3,3);break;
+case "happy":case "sad":case "angry":case "worried":circ(0,0,32);circ(-11,-8,2);circ(11,-8,2);ctx.beginPath();if(word==="happy")ctx.arc(0,4,14,0,Math.PI);else if(word==="sad")ctx.arc(0,23,12,Math.PI,Math.PI*2);else if(word==="worried")ctx.ellipse(0,16,6,9,0,0,Math.PI*2);else{ctx.moveTo(-12,17);ctx.lineTo(12,17)}ctx.stroke();if(word==="angry"){line(-20,-20,-5,-14);line(20,-20,5,-14)}if(word==="sad")oval(-18,6,3,6);if(word==="worried"){line(-20,-18,-5,-22);line(5,-22,20,-18)}break;
+case "moon":circ(0,0,30);circ(-9,-8,5);circ(12,12,7);circ(7,-15,4);break;
+case "star":{const pts=[];for(let i=0;i<10;i++){const a=i*Math.PI/5-Math.PI/2,r=i%2?14:34;pts.push([Math.cos(a)*r,Math.sin(a)*r])}poly(...pts);break}
+case "rocket":poly([0,-38],[-17,-10],[-17,20],[17,20],[17,-10]);circ(0,-5,7);poly([-17,5],[-28,25],[-17,20]);poly([17,5],[28,25],[17,20]);poly([-8,22],[0,39],[8,22]);break;
+case "tree":rect(-5,10,10,25);circ(0,-10,27);circ(-18,-7,15);circ(18,-7,15);break;
+case "flower":line(0,0,0,36);oval(-10,19,12,5);oval(10,25,12,5);for(let i=0;i<6;i++){const a=i*Math.PI/3;circ(Math.cos(a)*18,Math.sin(a)*18-8,10)}circ(0,-8,8);break;
+case "mountain":poly([-43,30],[-8,-34],[15,8],[30,-12],[44,30]);line(-22,-7,-8,2);line(-8,2,5,-7);break;
+case "river":for(let i of [-12,12]){ctx.beginPath();ctx.moveTo(i-5,-35);ctx.lineTo(i+15,-12);ctx.lineTo(i-15,12);ctx.lineTo(i+9,36);ctx.stroke()}break;
+default:throw Error("Unknown language picture "+word);
+}}
+if(kind!=="lang-pics")throw Error("Unknown language diagram "+key);
+const words=raw.split(","),cw=w/words.length;
+words.forEach((word,i)=>{ctx.save();ctx.translate(i*cw+cw/2,47);rect(-cw/2+4,-44,cw-8,89);art(word);ctx.restore();text(String.fromCharCode(65+i)+(mode==="label"?" · "+word:""),(i+.5)*cw,110,12)});
+ctx.restore();return 118;
+}
+function languageExpansion(catalog){
+const set1=[
+["m","mop mat mud","sun"],["a","mat sat dad","sit"],["s","sat sip sun","mat"],["d","dad dig dip","mat"],["t","tap tin top","sad"],["i","sit pin dig","sat"],["n","nap net nod","mat"],["p","pat pin pot","sit"],["g","gap got dig","mat"],["o","pot top dog","pat"],["c","cat cot cup","dog"],["k","kit kid keg","cat"],["u","sun cup mud","sit"],["b","bat bin bun","cat"],["f","fan fin fun","van"],["e","pen net bed","pin"],["l","leg lid lap","red"],["h","hat hen hop","cat"],["sh","shop ship shed","chip"],["r","rat rip run","hat"],["j","jam jet jug","ham"],["v","van vet vat","fan"],["y","yes yet yum","jet"],["w","wet wig win","vet"],["th","thin thick moth","shop"],["z","zip zap zig","sip"],["ch","chat chin chop","shop"],["qu","quit quiz quip","chip"],["x","box fox six","dog"],["ng","ring song bang","shop"],["nk","pink sink bank","ring"],["ck","back neck sock","cat"]];
+const set2=[
+["ay","day play stay","rain","We can play."],["ee","see feet green","bed","I see green trees."],["igh","night light bright","sit","The light is bright."],["ow","snow grow slow","cow","Snow is on the hill.","snow"],["oo","moon food pool","book","The moon is up.","moon"],["oo","book look foot","moon","Look at my book.","book"],["ar","car park farm","cat","A car is at the farm."],["or","fork sort storm","shop","A storm is coming."],["air","hair fair chair","car","Sit on the chair."],["ir","bird shirt first","fish","A bird sat on the branch."],["ou","out loud round","soup","The dog ran out."],["oy","boy toy enjoy","day","The boy has a toy."]];
+const set3=[
+["ea","leaf team seat","feet","The leaf fell."],["oi","coin join point","toy","I found a coin."],["a-e","cake name game","day","We made a cake."],["i-e","bike time slide","light","I ride my bike."],["o-e","home bone rope","snow","The dog has a bone."],["u-e","cube tune mule","moon","I made a cube."],["aw","saw claw draw","fork","Draw a bird."],["are","care share scare","hair","We share the cake."],["ur","turn burn curl","bird","Turn to the left."],["er","her fern term","shirt","The fern is green."],["ow","cow town down","snow","The cow sat down.","cow"],["ai","rain train paint","play","The train is late."],["oa","boat coat road","snow","The boat is on the lake."],["ew","grew blew flew","moon","The wind blew."],["ire","fire wire hire","fear","Keep away from the fire."],["ear","hear near dear","hair","Can you hear the bell?"],["ure","pure cure secure","chair","The water is pure."]];
+const ext=[["tion","action station motion","motionless","The train stopped at the station."],["tious","cautious ambitious nutritious","station","Be cautious near the road."],["cious","precious delicious spacious","cautious","The soup is delicious."]];
+const date="2026-12-16",added=[];
+function record(id,subject,collection,title,type,objective,pages,answers,guideId,halfTerm="Anytime & holidays"){
+const r={id,subject,topic:collection,collection,term:halfTerm,halfTerm,level:subject==="Phonics"?"Green / blue / red":"Green / blue / red",type,minutes:type==="Knowledge organiser"?10:25,title,description:objective,objective,equipment:"Pencil; adult support when needed.",parentTip:subject==="Phonics"?"Choose a sound already taught. Say pure sounds, then blend. Do not ask children to guess words from pictures.":"Say each word together, point to the picture, then let the learner say and write a sentence.",updated:date,premium:true,designVersion:3,curriculum:{status:"flexible",unit:collection,aim:objective,lessons:[],note:"Flexible intervention practice; select by assessed readiness, not age or term."},pages,answers};
+if(guideId)r.guideId=guideId;added.push(r);return r;}
+function page(label,pathway,intro,items,coach,diagram){const p={label,pathway,intro,items:items.map(x=>[x[0],x[1]] )};if(coach)p.coach=coach;if(diagram)p.diagram=diagram;return p}
+function ans(items){return items.map((x,i)=>`${i+1}. ${x[2]}`)}
+function guide(id,subject,col,title,intro,coach,diagram,term){
+const q=[["Explain or demonstrate one step from the example.",2,"Accept a correct demonstration or explanation."]];
+record(id,subject,col,title,"Knowledge organiser","Use the guide before independent practice.",[{kind:"guide",label:"Learn together",intro,coach,diagram,items:q.map(x=>[x[0],x[1]])}],[ans(q)],null,term)}
+const groups=[["set-1","RWI Set 1 · Foundations",set1],["set-2","RWI Set 2 · Vowels",set2],["set-3","RWI Set 3 · Alternatives",set3],["extended","RWI extended spelling",ext]];
+for(const [group,col,rows] of groups){
+const gid="language-guide-"+group;
+guide(gid,"Phonics",col,"Start here · "+col,"Original supplementary practice aligned to the published RWI sound list, not official RWI worksheets. Choose a pattern already introduced in lessons. Set 1 may need adult-led oral work before independent reading.","Say the sound without adding an uh. Look at the spelling, say the sounds, blend them, then write the word from memory. For split digraphs, keep the two vowel letters together in your thinking.","lang-sound|"+rows[0][0]+"|"+rows[0][1].split(" ")[0]);
+rows.forEach(([g,bank,other,sentence,tag],index)=>{
+const words=bank.split(" "),[a,b,c]=words;const early=group==="set-1";const split=g.includes("-");const gap=w=>{if(split){const [v,e]=g.split("-");const i=w.indexOf(v),j=w.lastIndexOf(e);return w.slice(0,i)+"__"+w.slice(i+1,j)+"__"+w.slice(j+1)}return w.replace(g,"___")};
+const title=`${String(index+1).padStart(2,"0")} · ${g}${tag?" as in "+tag:""} — read, spell and apply`;
+const intro=early?"Say the target sound. An adult reads any words with sounds you have not yet learnt. Blend independently only when all the spellings are familiar.":"Say the sound, then read the words. Ask an adult to help with any unfamiliar spellings.";
+const model=split?`In ${a}, the vowel letters ${g} work together with a consonant between them. Say the sounds and blend the whole word.`:`In ${a}, find ${g}. Say the target sound, then blend the word when you know its other sounds.`;
+const gq=[[`Copy the target spelling three times: ${g}. Say its sound as you write.`,2,`Three recognisable copies of ${g}; for split digraphs accept ${g} with a gap.`],[`Find and underline the target spelling in these words: ${words.join(", ")}.`,2,`Underline ${g} in each word${split?" (both vowel letters)":""}.`],[`Complete the spelling: ${gap(b)}. Then read it or say it with an adult.`,2,b],[`Listen to an adult say ${a}, ${other}, ${c}. Which two have the target sound as taught?${early&&["c","k","ck"].includes(g)?" Focus on the spelling in the next task.":""}`,2,["c","k","ck"].includes(g)?`All may contain /k/. The two target spellings are ${a} and ${c}; discuss alternatives.`:`${a} and ${c}.`]];
+// For ambiguous alternative spellings or identical graphemes with two sounds, use explicit visual recognition instead of a misleading sound sort.
+gq[3]=[`Look at ${a}, ${other}, ${c}. Copy the two words from today's word bank (${a}, ${c}), then say their target sound.`,2,`${a}, ${c}. Adult checks the target pronunciation.`];
+const bq=[[`Fill the gaps: ${gap(a)}; ${gap(c)}.`,2,`${a}; ${c}.`],[`Copy ${b}. Cover it, write it from memory, and check each letter.`,2,b],[`Read ${words.join(", ")} three times. Ask an adult to dictate ${b} and ${c} without showing the words.`,2,`${b}; ${c}. Adult checks accurate reading and spelling.`],[`Choose one of the words and explain its meaning or use it orally.`,2,"Accept a correct meaning or meaningful oral use."]];
+const rq=sentence?[[`Read: ${sentence} Underline a word containing ${g}.`,2,`Accept the target word in the sentence, e.g. ${sentence.toLowerCase().split(/\W+/).find(w=>split?(w.includes(g[0])&&w.endsWith("e")):w.includes(g))||a}; check the intended sound.`],[`Write a new sentence using ${b}.`,3,`Accept a meaningful sentence containing ${b}.`],[`Ask an adult to dictate ${a}, then write it and check the target spelling.`,2,a]]:[[`Say ${a} and ${b}. With an adult, tap the sounds in each word; write them if you know the spellings.`,3,`Adult checks oral segmentation and, if attempted, ${a}, ${b}.`],[`Draw something that represents ${c}, or act it out if it is an action. Write the word with help if needed.`,3,`Accept a sensible representation or action for ${c}.`],[`Say a new word with the target sound. Ask an adult to help you find the spelling.`,2,`Accept a word containing the target sound; discuss alternative spellings.`]];
+record(`language-${group}-${index+1}`,"Phonics",col,title,"Worksheet pack",`Recognise and apply ${g}${tag?" as in "+tag:""} through reading, spelling and oral or written application.`,[page("Green · Learn and recognise","Green",intro,gq,model,`lang-sound|${g}|${a}`),page("Blue · Blend and spell","Blue","Read, cover, write and check. An adult can read instructions and dictate words.",bq),page("Red · Apply and explain","Red",early?"Practise oral language and use only known spellings independently.":"Use the sound in a meaningful sentence. Ask an adult to help if needed.",rq)],[ans(gq),ans(bq),ans(rq)],gid);
+});
+}
+const topics=[
+["school","School vocabulary","pencil book ruler bag","I use a pencil to write.","write with","pencil","read","book","Term 1A"],
+["food","Food and drink","apple banana bread milk","I eat an apple.","drink","milk","eat","banana","Anytime & holidays"],
+["clothes","Clothes and weather","shirt trousers hat shoes","I wear a hat.","wear on my head","hat","wear on my feet","shoes","Anytime & holidays"],
+["travel","Travel vocabulary","bus car boat bike","I travel by bus.","travel on water","boat","travel on two wheels","bike","Term 2B"],
+["weather","Weather and seasons","sun cloud rain snow","It is sunny today.","see in a clear sky","sun","falls as drops","rain","Anytime & holidays"],
+["animals","Animals and habitats","fish bird cat dog","A fish lives in water.","has fins","fish","has wings","bird","Anytime & holidays"],
+["home","Home vocabulary","bed chair table door","I sleep in a bed.","sleep in","bed","sit on","chair","Anytime & holidays"],
+["feelings","Feelings and wellbeing","happy sad angry worried","I feel happy when I play.","feeling with a smile","happy","feeling with tears","sad","Term 1A"],
+["space","Earth and beyond","sun moon star rocket","The rocket travels into space.","travels into space","rocket","orbits Earth","moon","Term 1B"],
+["nature","Natural world","tree flower mountain river","The river flows past the tree.","has a trunk","tree","flows","river","Anytime & holidays"]];
+for(const [id,col,bank,model,clue1,answer1,clue2,answer2,term] of topics){
+const words=bank.split(" "),gid="language-eal-guide-"+id;
+const diagram=(order,labels)=>"lang-pics|"+(labels?"label":"blank")+"|"+order.join(",");
+guide(gid,"EAL",col,"Picture dictionary · "+col,"Point to the pictures and say the words. Ask an adult to model the pronunciation. Then try a short sentence.",model,diagram(words,true),term);
+const rotated=[words[2],words[0],words[3],words[1]],letters=["A","B","C","D"];
+const gq=[["Point to each picture. Say its word. Copy all four words.",3,words.join(", ")],[`Which picture shows the word "${words[1]}"? Write its letter and word.`,2,`B — ${words[1]}.`],[`Find the picture for "${words[3]}". Draw it and label it.`,3,`D — ${words[3]}; accept a recognisable labelled drawing.`]];
+const bq=[["Match A–D to these words: "+words.join(", ")+". Write one letter and word for each.",3,rotated.map((w,i)=>letters[i]+" — "+w).join("; ")],[`Which word fits the clue: ${clue1}?`,2,answer1],[`Which word fits the clue: ${clue2}?`,2,answer2]];
+const rq=[[`Say and write a new sentence using "${words[0]}".`,2,`Accept a meaningful sentence using ${words[0]}.`],[`Choose another picture. Describe it using a complete sentence.`,3,"Accept an understandable description matching the chosen picture."],[`Ask a partner a question about picture C. Write the question and their answer.`,3,`Accept a relevant question and response about ${rotated[2]}.`]];
+record("language-eal-"+id,"EAL",col,"Picture learning · "+col,"Worksheet pack",`Learn ${bank.replaceAll(" ",", ")} through pictures, speaking, reading and sentence writing.`,[page("Green · See, say and copy","Green","Look at each picture. Point to it as you say the word.",gq,model,diagram(words,true)),page("Blue · Match and understand","Blue","The pictures are in a different order. Use the word bank, then work independently.",bq,null,diagram(rotated,false)),page("Red · Speak and write","Red","Use the pictures to help you speak in full sentences before writing.",rq,model,diagram(rotated,false))],[ans(gq),ans(bq),ans(rq)],gid,term);
+}
+const ids=new Set(catalog.map(x=>x.id));for(const r of added){if(ids.has(r.id))throw Error("duplicate "+r.id);ids.add(r.id);if(r.pages.length!==r.answers.length||r.pages.some((p,i)=>p.items.length!==r.answers[i].length))throw Error("answer mismatch "+r.id)}
+catalog.push(...added);return added;
+}
+languageExpansion(RESOURCE_CATALOG);
