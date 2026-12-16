@@ -19217,5 +19217,1423 @@ const RESOURCE_CATALOG=[
         "6. [4 marks] Surface material (1); any two valid controls, such as size or start time (2); time to melt (1)."
       ]
     ]
+  },
+  {
+    "id": "game-fraction-trail",
+    "subject": "Maths",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Fractions",
+    "collection": "Fractions",
+    "title": "Fraction trail board game",
+    "description": "Roll, move and solve fraction challenges on a printable trail.",
+    "objective": "Roll, move and solve fraction challenges on a printable trail.",
+    "type": "Board game",
+    "level": "All learners",
+    "minutes": 20,
+    "equipment": "One die, 2–4 counters, scrap paper.",
+    "parentTip": "Keep the answer sheet with the person checking answers. Encourage children to explain their method.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t2b-fractions",
+    "pages": [
+      {
+        "label": "Play together",
+        "intro": "For 2–4 players. Use one die and a counter each. Start at START. Take turns rolling and move along the numbered trail. Solve the square you land on; another player checks the answer guide. If incorrect, move back one space (do not answer again). If you reach or pass FINISH, win. Use scrap paper for working.",
+        "kind": "board",
+        "items": [
+          [
+            "1/2 of 18",
+            1
+          ],
+          [
+            "1/4 of 28",
+            1
+          ],
+          [
+            "2/3 of 15",
+            1
+          ],
+          [
+            "1/2 = ?/6",
+            1
+          ],
+          [
+            "Greater: 1/4 or 3/4?",
+            1
+          ],
+          [
+            "3/5 of 20",
+            1
+          ],
+          [
+            "2/4 = ?/2",
+            1
+          ],
+          [
+            "1/3 of a number is 6. Whole?",
+            1
+          ],
+          [
+            "3/4 = ?/8",
+            1
+          ],
+          [
+            "Greater: 1/3 or 1/6?",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 9.",
+        "2. 7.",
+        "3. 10.",
+        "4. 3/6.",
+        "5. 3/4.",
+        "6. 12.",
+        "7. 1/2.",
+        "8. 18.",
+        "9. 6/8.",
+        "10. 1/3."
+      ]
+    ]
+  },
+  {
+    "id": "game-angle-trail",
+    "subject": "Maths",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Angles",
+    "collection": "Angles",
+    "title": "Compass explorers board game",
+    "description": "Practise angle facts and compass turns on a numbered game trail.",
+    "objective": "Practise angle facts and compass turns on a numbered game trail.",
+    "type": "Board game",
+    "level": "All learners",
+    "minutes": 20,
+    "equipment": "Die, counters, scrap paper.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t2b-angles",
+    "pages": [
+      {
+        "label": "Play together",
+        "intro": "For 2–4 players. Roll a die, move along the numbered squares and answer the question. Another player checks the answer key. If incorrect, move back one square without answering again. First to reach or pass FINISH wins. Use a compass sketch if needed.",
+        "kind": "board",
+        "items": [
+          [
+            "A quarter-turn in degrees?",
+            1
+          ],
+          [
+            "North, 90° clockwise: where?",
+            1
+          ],
+          [
+            "Angle of 45°: type?",
+            1
+          ],
+          [
+            "Half-turn in degrees?",
+            1
+          ],
+          [
+            "West, 90° clockwise: where?",
+            1
+          ],
+          [
+            "Angle of 130°: type?",
+            1
+          ],
+          [
+            "East, 180°: where?",
+            1
+          ],
+          [
+            "South, 90° anticlockwise: where?",
+            1
+          ],
+          [
+            "Three quarter-turns in degrees?",
+            1
+          ],
+          [
+            "Longer rays mean bigger angle?",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 90°.",
+        "2. East.",
+        "3. Acute.",
+        "4. 180°.",
+        "5. North.",
+        "6. Obtuse.",
+        "7. West.",
+        "8. East.",
+        "9. 270°.",
+        "10. No; angle size depends on the opening."
+      ]
+    ]
+  },
+  {
+    "id": "cards-shape-properties",
+    "subject": "Maths",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "2D shapes",
+    "collection": "2D shapes",
+    "title": "Shape detective flashcards",
+    "description": "Cut out nine question cards to practise polygon properties and symmetry.",
+    "objective": "Cut out nine question cards to practise polygon properties and symmetry.",
+    "type": "Flashcards",
+    "level": "All learners",
+    "minutes": 15,
+    "equipment": "Scissors with adult help, pencil.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t2b-shapes",
+    "pages": [
+      {
+        "label": "Cut out and quiz",
+        "intro": "Cut along the card outlines with adult help if needed. Shuffle the cards and ask a partner to read one. Check each response with the numbered answer guide. Keep tricky cards in a separate practice pile.",
+        "kind": "cards",
+        "items": [
+          [
+            "Name a five-sided polygon.",
+            1
+          ],
+          [
+            "How many vertices has a hexagon?",
+            1
+          ],
+          [
+            "How many lines of symmetry has a square?",
+            1
+          ],
+          [
+            "What is a quadrilateral?",
+            1
+          ],
+          [
+            "What are perpendicular lines?",
+            1
+          ],
+          [
+            "What are parallel lines?",
+            1
+          ],
+          [
+            "Can circles alone tessellate without gaps?",
+            1
+          ],
+          [
+            "How many right angles has a rectangle?",
+            1
+          ],
+          [
+            "Is every square a rectangle?",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Pentagon.",
+        "2. 6.",
+        "3. 4.",
+        "4. A polygon with four sides.",
+        "5. Lines that meet at 90°.",
+        "6. Straight lines in a plane that never meet, even when extended.",
+        "7. No.",
+        "8. 4.",
+        "9. Yes, it has four right angles."
+      ]
+    ]
+  },
+  {
+    "id": "cards-materials-vocabulary",
+    "subject": "Science",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Materials",
+    "collection": "Materials",
+    "title": "Materials vocabulary cards",
+    "description": "Practise explaining the key scientific vocabulary in the Materials unit.",
+    "objective": "Practise explaining the key scientific vocabulary in the Materials unit.",
+    "type": "Flashcards",
+    "level": "All learners",
+    "minutes": 15,
+    "equipment": "Scissors with adult help.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t2b-materials",
+    "pages": [
+      {
+        "label": "Cut out and quiz",
+        "intro": "Read a card aloud. Explain the word in your own words and give an example if you can. Check the answer guide; repeat the cards that were difficult.",
+        "kind": "cards",
+        "items": [
+          [
+            "Solid",
+            1
+          ],
+          [
+            "Liquid",
+            1
+          ],
+          [
+            "Gas",
+            1
+          ],
+          [
+            "Particle",
+            1
+          ],
+          [
+            "Melting",
+            1
+          ],
+          [
+            "Solidifying",
+            1
+          ],
+          [
+            "Observation",
+            1
+          ],
+          [
+            "Prediction",
+            1
+          ],
+          [
+            "Fair test",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. State with a fixed shape and volume under usual conditions.",
+        "2. State that flows and takes the shape of its container, with a fixed volume under usual conditions.",
+        "3. State that spreads to fill its available space.",
+        "4. A tiny part of matter, represented by circles in our model.",
+        "5. Change from solid to liquid.",
+        "6. Change from liquid to solid.",
+        "7. What is noticed or measured.",
+        "8. What you think may happen based on what you know.",
+        "9. Change one variable and keep relevant conditions the same."
+      ]
+    ]
+  },
+  {
+    "id": "cards-phonics-vowels",
+    "subject": "Phonics",
+    "term": "Anytime & holidays",
+    "halfTerm": "Anytime & holidays",
+    "topic": "Phonics sounds",
+    "collection": "Phonics sounds",
+    "title": "Sound and blend cards",
+    "description": "Nine cut-out reading and spelling cards using familiar vowel sounds.",
+    "objective": "Nine cut-out reading and spelling cards using familiar vowel sounds.",
+    "type": "Activity cards",
+    "level": "All learners",
+    "minutes": 15,
+    "equipment": "Scissors with adult help, pencil.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-phonics-vowels",
+    "pages": [
+      {
+        "label": "Sound studio",
+        "intro": "Say each sound, blend the word and then read the whole word. On the next turn, ask someone to say the word while you write it from memory. Check the guide.",
+        "kind": "cards",
+        "items": [
+          [
+            "Read and spell: play",
+            1
+          ],
+          [
+            "Read and spell: green",
+            1
+          ],
+          [
+            "Read and spell: night",
+            1
+          ],
+          [
+            "Read and spell: snow",
+            1
+          ],
+          [
+            "Read and spell: stay",
+            1
+          ],
+          [
+            "Read and spell: tree",
+            1
+          ],
+          [
+            "Read and spell: bright",
+            1
+          ],
+          [
+            "Read and spell: show",
+            1
+          ],
+          [
+            "Read and spell: light",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. p-l-ay; play.",
+        "2. g-r-ee-n; green.",
+        "3. n-igh-t; night.",
+        "4. s-n-ow; snow.",
+        "5. s-t-ay; stay.",
+        "6. t-r-ee; tree.",
+        "7. b-r-igh-t; bright.",
+        "8. sh-ow; show.",
+        "9. l-igh-t; light."
+      ]
+    ]
+  },
+  {
+    "id": "cards-eal-travel",
+    "subject": "EAL",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Travel vocabulary",
+    "collection": "Travel vocabulary",
+    "title": "Travel talk cards",
+    "description": "Practise speaking in complete sentences about places and directions.",
+    "objective": "Practise speaking in complete sentences about places and directions.",
+    "type": "Activity cards",
+    "level": "All learners",
+    "minutes": 15,
+    "equipment": "Scissors with adult help.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-eal-travel",
+    "pages": [
+      {
+        "label": "Talk to a partner",
+        "intro": "Cut out the cards, choose one and say a complete sentence. A partner can use the example answers to help. Draw or act out the word if useful.",
+        "kind": "cards",
+        "items": [
+          [
+            "Station: Where are you going?",
+            1
+          ],
+          [
+            "Bus: How do you travel?",
+            1
+          ],
+          [
+            "Library: What can you do there?",
+            1
+          ],
+          [
+            "Park: What can you see there?",
+            1
+          ],
+          [
+            "Café: What can you buy?",
+            1
+          ],
+          [
+            "School: How do you get there?",
+            1
+          ],
+          [
+            "North: Complete “Go ...”",
+            1
+          ],
+          [
+            "Museum: Ask a question.",
+            1
+          ],
+          [
+            "Journey: Say two sentences.",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. I am going to the station.",
+        "2. I travel by bus.",
+        "3. I can borrow a book at the library.",
+        "4. I can see trees in the park.",
+        "5. I can buy a drink at the café.",
+        "6. Example: I walk to school.",
+        "7. Go north.",
+        "8. Example: Where is the museum?",
+        "9. Example: I went to town. I travelled by bus."
+      ]
+    ]
+  },
+  {
+    "id": "puzzle-maths-number-code",
+    "subject": "Maths",
+    "term": "Term 1A",
+    "halfTerm": "Term 1A",
+    "topic": "Place value",
+    "collection": "Place value",
+    "title": "Number detective code breaker",
+    "description": "Solve place-value clues to crack a six-digit code.",
+    "objective": "Solve place-value clues to crack a six-digit code.",
+    "type": "Puzzle",
+    "level": "All learners",
+    "minutes": 20,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t1a-place",
+    "pages": [
+      {
+        "label": "Code challenge",
+        "intro": "Solve each clue and write the single digit it gives. Read the six digits in order to unlock the fictional treasure chest. Explain your working where needed.",
+        "kind": "review",
+        "items": [
+          [
+            "The thousands digit in 6,204.",
+            1
+          ],
+          [
+            "The hundreds digit in 3,815.",
+            1
+          ],
+          [
+            "The ones digit in 7,092.",
+            1
+          ],
+          [
+            "The tens digit in 4,570.",
+            1
+          ],
+          [
+            "The hundreds digit in 9,035.",
+            1
+          ],
+          [
+            "The ones digit in the smallest four-digit number made with 1, 2, 4 and 5 once each.",
+            2
+          ],
+          [
+            "Write the whole six-digit code in order.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Create your own code",
+        "intro": "Write a new set of clues for a partner. Use a different example for each place value.",
+        "kind": "activity",
+        "items": [
+          [
+            "Write two clues involving the thousands and hundreds digits.",
+            4
+          ],
+          [
+            "Write two clues involving the tens and ones digits.",
+            4
+          ],
+          [
+            "Write the four-digit answer code for your partner.",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 6.",
+        "2. 8.",
+        "3. 2.",
+        "4. 7.",
+        "5. 0.",
+        "6. 5 (number 1,245).",
+        "7. 682705."
+      ],
+      [
+        "1. Accept clues with a single correct digit.",
+        "2. Accept clues with a single correct digit.",
+        "3. Check that the digits match the four clues."
+      ]
+    ]
+  },
+  {
+    "id": "puzzle-fraction-code",
+    "subject": "Maths",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Fractions",
+    "collection": "Fractions",
+    "title": "Fraction code breaker",
+    "description": "Solve six fraction clues to reveal a number code, then design your own.",
+    "objective": "Solve six fraction clues to reveal a number code, then design your own.",
+    "type": "Puzzle",
+    "level": "All learners",
+    "minutes": 25,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t2b-fractions",
+    "pages": [
+      {
+        "label": "Secret code",
+        "intro": "Each answer is one digit. Write the answers in question order. Use fraction models or show your calculations.",
+        "kind": "review",
+        "items": [
+          [
+            "Find 1/3 of 18.",
+            2
+          ],
+          [
+            "Find 3/4 of 12.",
+            2
+          ],
+          [
+            "Complete: 1/2 = ___/8. Write the numerator.",
+            1
+          ],
+          [
+            "Find 2/5 of 20.",
+            2
+          ],
+          [
+            "Find 1/7 of 21.",
+            2
+          ],
+          [
+            "Complete: 3/9 = ___/3. Write the numerator.",
+            1
+          ],
+          [
+            "Write the six-digit code.",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Design a challenge",
+        "intro": "Think of a new four-digit code, then write fraction clues that reveal each digit.",
+        "kind": "activity",
+        "items": [
+          [
+            "Write two fraction-of-an-amount clues.",
+            4
+          ],
+          [
+            "Write two equivalent fraction clues.",
+            4
+          ],
+          [
+            "Write the code and an answer guide for your partner.",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 6.",
+        "2. 9.",
+        "3. 4.",
+        "4. 8.",
+        "5. 3.",
+        "6. 1.",
+        "7. 694831."
+      ],
+      [
+        "1. Accept two valid calculations with single-digit answers.",
+        "2. Accept two valid equivalent-fraction questions with single-digit missing values.",
+        "3. Check that the four digits match the four clues."
+      ]
+    ]
+  },
+  {
+    "id": "project-shape-mosaic",
+    "subject": "Maths",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "2D shapes",
+    "collection": "2D shapes",
+    "title": "Design a mosaic",
+    "description": "Plan, create and explain a tessellating mosaic on a printable grid.",
+    "objective": "Plan, create and explain a tessellating mosaic on a printable grid.",
+    "type": "Independent project",
+    "level": "All learners",
+    "minutes": 45,
+    "equipment": "Pencil, ruler, optional coloured pencils.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t2b-shapes",
+    "pages": [
+      {
+        "label": "Plan your design",
+        "intro": "Choose squares, rectangles or right triangles made by dividing squares. Your mosaic must cover a rectangular area without gaps or overlaps.",
+        "kind": "activity",
+        "diagram": "tile-pattern",
+        "items": [
+          [
+            "Which shapes will you use and why?",
+            3
+          ],
+          [
+            "Draw a small sample of the repeating pattern.",
+            6,
+            0,
+            "grid"
+          ],
+          [
+            "Explain how you know the shapes fit.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Make and explain",
+        "intro": "Use the large grid to draw your final design. Outline the shapes clearly. Colouring is optional.",
+        "kind": "activity",
+        "items": [
+          [
+            "Draw a repeating mosaic using at least two different colours or patterns.",
+            14,
+            0,
+            "grid"
+          ],
+          [
+            "Circle one point where tiles meet. Explain why there is no gap.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Accept a feasible set of tiles and a reason.",
+        "2. Accept a repeat without gaps or overlaps.",
+        "3. Accept a clear explanation, e.g. four 90° corners fit at one point."
+      ],
+      [
+        "1. Accept a repeating tiling that covers the area without gaps or overlaps.",
+        "2. Accept a valid description, e.g. angles total 360° at the point."
+      ]
+    ]
+  },
+  {
+    "id": "reading-lighthouse-story",
+    "subject": "English",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Adventures",
+    "collection": "Adventures",
+    "title": "The secret of the lighthouse",
+    "description": "Read a longer original adventure story, explore vocabulary and write evidence-based answers.",
+    "objective": "Read a longer original adventure story, explore vocabulary and write evidence-based answers.",
+    "type": "Illustrated reading",
+    "level": "All learners",
+    "minutes": 40,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t2b-adventure",
+    "pages": [
+      {
+        "label": "Read the story",
+        "intro": "When Anya arrived at the harbour, the last ferry was pulling away. Her uncle pointed towards the lighthouse on the hill. 'We have time to visit before lunch,' he said. As they climbed the winding path, Anya spotted a small wooden box beneath a bench. A faded picture of the lighthouse was painted on the lid. She carried it to her uncle, who looked for a name or label. Inside was a folded note: 'For the lighthouse keeper.' At the top of the hill, a woman in a blue coat was checking the gate. Anya held up the box. The woman's face lit up. She explained that it was a keepsake left by a visitor and that she had been searching for it all morning. Anya smiled as the keeper thanked her. The ordinary walk had become a small adventure.",
+        "kind": "activity",
+        "diagram": "island-scene",
+        "items": [
+          [
+            "Where was the wooden box?",
+            1
+          ],
+          [
+            "What was painted on the lid?",
+            1
+          ],
+          [
+            "What did the note say?",
+            1
+          ],
+          [
+            "Why had the woman been searching?",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Read between the lines",
+        "intro": "Return to the story on page 1. Answer in full sentences and use evidence from the text.",
+        "kind": "activity",
+        "items": [
+          [
+            "What does winding tell you about the path?",
+            2
+          ],
+          [
+            "Why does Anya take the box to her uncle instead of opening it alone?",
+            3
+          ],
+          [
+            "How does the writer show that the woman is happy to see the box?",
+            3
+          ],
+          [
+            "Why is the final sentence a good ending?",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Become the writer",
+        "intro": "Imagine the lighthouse keeper explains why the keepsake matters. Write a continuation that fits the original story.",
+        "kind": "activity",
+        "items": [
+          [
+            "Plan who owned the keepsake and why it mattered.",
+            3
+          ],
+          [
+            "Write a short continuation with descriptive details and one line of speech.",
+            10
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Beneath a bench.",
+        "2. A faded picture of the lighthouse.",
+        "3. For the lighthouse keeper.",
+        "4. The box was a keepsake left by a visitor."
+      ],
+      [
+        "1. It curved or turned rather than going straight.",
+        "2. She may be careful or wants an adult's help; use the detail that she carried it to him.",
+        "3. Her face lit up, and she thanked Anya.",
+        "4. It links the ordinary walk to the unexpected discovery and resolves the mystery."
+      ],
+      [
+        "1. Accept a plausible idea linked to the story.",
+        "2. Accept a coherent continuation with sensory detail and correctly punctuated direct speech."
+      ]
+    ]
+  },
+  {
+    "id": "reading-travel-guide",
+    "subject": "English",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Going places",
+    "collection": "Going places",
+    "title": "A day in Harbour Town",
+    "description": "Read a fictional visitor guide, interpret a simple itinerary and write recommendations.",
+    "objective": "Read a fictional visitor guide, interpret a simple itinerary and write recommendations.",
+    "type": "Illustrated reading",
+    "level": "All learners",
+    "minutes": 40,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t2b-travel",
+    "pages": [
+      {
+        "label": "Read the visitor guide",
+        "intro": "Welcome to Harbour Town! Begin at the station at 9:00. Walk east to the library, where a small exhibition opens at 9:30. At 10:30, head north to the park for a picnic. If it rains, return to the library instead. At 12:00, walk south to the library and then east to the café for lunch. The park has shaded benches, and the library has quiet reading spaces. Follow local crossing rules and stay with your group. This is an imaginary town.",
+        "kind": "activity",
+        "diagram": "town-map",
+        "items": [
+          [
+            "Where does the journey begin?",
+            1
+          ],
+          [
+            "What opens at 9:30?",
+            1
+          ],
+          [
+            "Where should visitors go if it rains during the picnic?",
+            2
+          ],
+          [
+            "What time is lunch planned?",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Understand the information",
+        "intro": "Use the guide and map from page 1. Explain each answer.",
+        "kind": "activity",
+        "items": [
+          [
+            "Why might the shaded benches be useful?",
+            3
+          ],
+          [
+            "Give directions from the café to the park via the library.",
+            3
+          ],
+          [
+            "Which place would you recommend for a child who enjoys reading? Give a reason from the guide.",
+            3
+          ],
+          [
+            "Write another useful instruction for a visitor.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Write a visitor tip",
+        "intro": "Imagine your own fictional town with a favourite place to visit.",
+        "kind": "activity",
+        "items": [
+          [
+            "Write the name of the place and three details visitors should know.",
+            4
+          ],
+          [
+            "Write a short visitor guide with an inviting opening, directions and one safe travel reminder.",
+            10
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. At the station.",
+        "2. The exhibition at the library.",
+        "3. Return to the library.",
+        "4. 12:00."
+      ],
+      [
+        "1. They provide shade or a comfortable place to sit during sunny weather.",
+        "2. Go west to the library, then north to the park.",
+        "3. The library; it has quiet reading spaces.",
+        "4. Accept a clear, sensible instruction."
+      ],
+      [
+        "1. Accept specific, relevant details.",
+        "2. Accept clear, ordered information with all three features."
+      ]
+    ]
+  },
+  {
+    "id": "project-travel-brochure",
+    "subject": "English",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Going places",
+    "collection": "Going places",
+    "title": "Create a travel brochure",
+    "description": "Design a one-page visitor brochure with information, a map and clear directions.",
+    "objective": "Design a one-page visitor brochure with information, a map and clear directions.",
+    "type": "Independent project",
+    "level": "All learners",
+    "minutes": 45,
+    "equipment": "Pencil, ruler, optional coloured pencils.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t2b-travel",
+    "pages": [
+      {
+        "label": "Plan the brochure",
+        "intro": "Choose a real or imaginary destination. If using a real destination, check facts with an adult or label uncertain details as imaginary.",
+        "kind": "activity",
+        "items": [
+          [
+            "Who is your brochure for? What might they enjoy?",
+            3
+          ],
+          [
+            "Choose three places to visit and explain why each is interesting.",
+            4
+          ],
+          [
+            "Sketch a simple map with a starting point and two landmarks.",
+            6,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Create the brochure",
+        "intro": "Use the space below to design your brochure. Include a title, inviting introduction, at least two recommendations, directions and a safety reminder. Add a small illustration if you wish.",
+        "kind": "activity",
+        "items": [
+          [
+            "Draw and write your final brochure.",
+            16,
+            0,
+            "drawing"
+          ],
+          [
+            "Check your brochure: which feature are you most pleased with?",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Accept a clear audience and relevant interest.",
+        "2. Accept three relevant places and reasons.",
+        "3. Accept a labelled, understandable map."
+      ],
+      [
+        "1. Accept a complete brochure with a clear audience, factual or labelled imaginary details, recommendations, directions and safety advice.",
+        "2. Accept a relevant self-assessment."
+      ]
+    ]
+  },
+  {
+    "id": "project-adventure-comic",
+    "subject": "English",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Adventures",
+    "collection": "Adventures",
+    "title": "Four-frame adventure comic",
+    "description": "Plan and create an illustrated comic with a clear story sequence.",
+    "objective": "Plan and create an illustrated comic with a clear story sequence.",
+    "type": "Independent project",
+    "level": "All learners",
+    "minutes": 45,
+    "equipment": "Pencil, ruler, optional coloured pencils.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t2b-adventure",
+    "pages": [
+      {
+        "label": "Plan the comic",
+        "intro": "A comic tells a story through pictures, captions and speech. Your four frames should show an opening, a problem, a climax and a resolution.",
+        "kind": "activity",
+        "diagram": "story-map",
+        "items": [
+          [
+            "Choose a character, setting and problem.",
+            3
+          ],
+          [
+            "Plan what happens at the climax and how the problem is solved.",
+            4
+          ],
+          [
+            "Write one line of speech your character could say.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Draw your story",
+        "intro": "Create four pictures, using captions or speech bubbles. Keep the story easy to follow.",
+        "kind": "activity",
+        "items": [
+          [
+            "Draw your four-frame comic and add captions or speech bubbles.",
+            16,
+            0,
+            "comic"
+          ],
+          [
+            "What did you do to make the story interesting?",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Accept a linked set of ideas.",
+        "2. Accept a coherent climax and resolution.",
+        "3. Accept relevant dialogue with appropriate punctuation."
+      ],
+      [
+        "1. Accept four logically sequenced panels, a problem and resolution, and readable text.",
+        "2. Accept a relevant reflection."
+      ]
+    ]
+  },
+  {
+    "id": "investigation-melting-surfaces",
+    "subject": "Science",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Materials",
+    "collection": "Materials",
+    "title": "Ice cube science lab",
+    "description": "Carry out a safe room-temperature fair test and record melting times.",
+    "objective": "Carry out a safe room-temperature fair test and record melting times.",
+    "type": "Investigation",
+    "level": "All learners",
+    "minutes": 45,
+    "equipment": "Equal ice cubes, safe trays, timer, towel; adult supervision.",
+    "parentTip": "Use only room-temperature surfaces. Supervise the test and clean spills promptly. Do not consume experimental ice.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t2b-materials",
+    "pages": [
+      {
+        "label": "Plan and predict",
+        "intro": "With adult help, compare melting times on two different room-temperature surfaces, for example two plates made of different materials. Do not use hot water, heaters, glass that may break, or electrical equipment.",
+        "kind": "investigation",
+        "diagram": "melting-cycle",
+        "blocks": [
+          {
+            "label": "EQUIPMENT",
+            "text": "Two equal ice cubes, two safe plates or trays, timer and towel. Adult help for spills.",
+            "tone": "tint"
+          }
+        ],
+        "items": [
+          [
+            "What are you changing?",
+            2
+          ],
+          [
+            "What will you measure?",
+            2
+          ],
+          [
+            "Name two things to keep the same.",
+            3
+          ],
+          [
+            "Make a prediction and explain it.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Record your results",
+        "intro": "Place equal ice cubes on the two surfaces at the same time. Start the timer. Record the time until each has melted. Repeat with fresh equal ice cubes if possible.",
+        "kind": "investigation",
+        "items": [
+          [
+            "Record your results in the table. Use minutes (or minutes and seconds) consistently.",
+            7,
+            0,
+            "melting-results"
+          ],
+          [
+            "Which surface gave the shorter melting time? Use your data.",
+            3
+          ],
+          [
+            "What would you improve if you repeated the test?",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. The surface material.",
+        "2. Time until each ice cube has completely melted.",
+        "3. Ice cube size/shape, start time, room conditions, measuring method (any two).",
+        "4. Accept a justified prediction based on heat transfer."
+      ],
+      [
+        "1. Accept recorded measured values with clear units; results vary.",
+        "2. Accept the surface with the shorter measured time, or explain if equal.",
+        "3. Accept a sensible improvement, e.g. repeat or control room conditions."
+      ]
+    ]
+  },
+  {
+    "id": "investigation-materials-detective",
+    "subject": "Science",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Materials",
+    "collection": "Materials",
+    "title": "Materials detective survey",
+    "description": "Observe safe household objects and compare material properties.",
+    "objective": "Observe safe household objects and compare material properties.",
+    "type": "Investigation",
+    "level": "All learners",
+    "minutes": 30,
+    "equipment": "Three safe everyday objects; adult supervision.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t2b-materials",
+    "pages": [
+      {
+        "label": "Observe and compare",
+        "intro": "With an adult, choose three safe objects, such as a wooden spoon, a plastic cup and a metal spoon. Do not use breakable, sharp, hot or electrical objects. Look closely and gently handle each object.",
+        "kind": "investigation",
+        "diagram": "materials-objects",
+        "items": [
+          [
+            "Complete the table for three objects. Record the object, material and two observed properties.",
+            8,
+            0,
+            "material-table"
+          ],
+          [
+            "Which two objects have a property in common?",
+            3
+          ],
+          [
+            "Why might different materials be chosen for the same type of object?",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Explain your evidence",
+        "intro": "Choose one object from your survey. Think about its function and the properties that help it work.",
+        "kind": "activity",
+        "items": [
+          [
+            "Name your object and its material.",
+            2
+          ],
+          [
+            "Describe two properties that make the material suitable.",
+            4
+          ],
+          [
+            "Suggest a different material and one advantage or disadvantage.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Accept observations consistent with the chosen objects, e.g. wood, opaque, rigid.",
+        "2. Accept a relevant pair and shared property.",
+        "3. Different properties suit different uses, e.g. weight, strength or flexibility."
+      ],
+      [
+        "1. Accept a relevant object and correct material.",
+        "2. Accept two relevant observed or well-established properties with reasons.",
+        "3. Accept a plausible material and reason."
+      ]
+    ]
+  },
+  {
+    "id": "holiday-maths-puzzles",
+    "subject": "Maths",
+    "term": "Anytime & holidays",
+    "halfTerm": "Anytime & holidays",
+    "topic": "Mixed revision",
+    "collection": "Mixed revision",
+    "title": "Holiday maths puzzle booklet",
+    "description": "Three optional puzzle pages for relaxed number, shape and fraction revision.",
+    "objective": "Three optional puzzle pages for relaxed number, shape and fraction revision.",
+    "type": "Holiday pack",
+    "level": "All learners",
+    "minutes": 35,
+    "equipment": "Pencil, ruler.",
+    "parentTip": "Optional holiday practice. Complete one page at a time and stop when the child needs a break.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "pages": [
+      {
+        "label": "Number warm-up",
+        "intro": "Take your time. Explain your answers to someone at home.",
+        "kind": "review",
+        "items": [
+          [
+            "Write 6,305 in expanded form.",
+            2
+          ],
+          [
+            "Calculate 385 + 247.",
+            2
+          ],
+          [
+            "Find all positive factors of 18.",
+            2
+          ],
+          [
+            "Give two odd numbers with a sum of 30.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Shape hunt",
+        "intro": "Look for shapes around your home. Use safe objects and draw them.",
+        "kind": "activity",
+        "items": [
+          [
+            "Draw an object with a rectangular face and mark a right angle.",
+            5,
+            0,
+            "drawing"
+          ],
+          [
+            "Draw a repeating pattern of squares or rectangles.",
+            6,
+            0,
+            "grid"
+          ],
+          [
+            "Explain one similarity between a square and a rectangle.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Fraction café",
+        "intro": "Imagine you are sharing snacks fairly. All portions are equal.",
+        "kind": "review",
+        "items": [
+          [
+            "Find 1/4 of 16 crackers.",
+            2
+          ],
+          [
+            "Find 2/3 of 12 pieces of fruit.",
+            2
+          ],
+          [
+            "Draw two equal bars showing 1/2 and 2/4.",
+            5,
+            0,
+            "drawing"
+          ],
+          [
+            "Write your own fraction snack problem and its answer.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 6,000 + 300 + 5.",
+        "2. 632.",
+        "3. 1,2,3,6,9,18.",
+        "4. Examples: 11 and 19, or 13 and 17."
+      ],
+      [
+        "1. Accept a suitable object and correctly marked right angle.",
+        "2. Accept a repeating pattern.",
+        "3. Both have four sides and four right angles, for example."
+      ],
+      [
+        "1. 4.",
+        "2. 8.",
+        "3. Both bars have half shaded.",
+        "4. Accept a valid question and correct solution."
+      ]
+    ]
+  },
+  {
+    "id": "puzzle-energy-detective",
+    "subject": "Science",
+    "term": "Term 1B",
+    "halfTerm": "Term 1B",
+    "topic": "Energy",
+    "collection": "Energy",
+    "title": "Energy detective riddles",
+    "description": "Use clues to identify energy transfers and explain everyday devices.",
+    "objective": "Use clues to identify energy transfers and explain everyday devices.",
+    "type": "Puzzle",
+    "level": "All learners",
+    "minutes": 25,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Choose a manageable activity and discuss the answers after the child has tried independently.",
+    "updated": "2026-12-16",
+    "featured": false,
+    "guideId": "guide-t1b-energy",
+    "pages": [
+      {
+        "label": "Solve the riddles",
+        "intro": "Read each clue. Name the device or energy output and explain how you know.",
+        "kind": "activity",
+        "diagram": "energy-devices",
+        "items": [
+          [
+            "I help you see in the dark. A battery powers me. What am I?",
+            1
+          ],
+          [
+            "I make air move on a hot day. What am I?",
+            1
+          ],
+          [
+            "Music comes from me. What is my useful output?",
+            1
+          ],
+          [
+            "A lamp becomes warm. What energy transfer is taking place?",
+            2
+          ],
+          [
+            "I roll down a ramp and eventually stop. Where does my movement energy go?",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Invent your own riddles",
+        "intro": "Write clues that help someone work out the device or energy output.",
+        "kind": "activity",
+        "items": [
+          [
+            "Write a riddle about a kettle or another safe everyday device.",
+            4
+          ],
+          [
+            "Write a riddle about a moving object.",
+            4
+          ],
+          [
+            "Write the two answers for your partner.",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Torch.",
+        "2. Fan.",
+        "3. Sound.",
+        "4. Energy is transferred by heating.",
+        "5. Transferred to the surroundings, mostly by heating and possibly sound."
+      ],
+      [
+        "1. Accept a correct clue about its function and energy transfer.",
+        "2. Accept a correct clue involving movement.",
+        "3. Check that the answers match the clues."
+      ]
+    ]
   }
 ];

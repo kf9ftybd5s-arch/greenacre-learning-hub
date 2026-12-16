@@ -52,7 +52,7 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
    y+=4*density;paragraph(sub,13.5,true,8,9,accent);
   }
   function footer(){rule(M,W-M,H-43);line(answer?(r.marks?"Marking scheme":"Answer guidance"):r.type==="Knowledge organiser"?"Knowledge organiser":r.type==="Revision workbook"?"Revision workbook":r.marks?"Practice assessment":theme.prompt,M,H-25,10,false,accent);const foot="Page "+(index+1)+" of "+total;font(10,false);line(foot,W-M-ctx.measureText(foot).width,H-25,10)}
-  const isCover=p.kind==="cover",isContents=p.kind==="contents",guide=p.kind==="guide",review=p.kind==="review";
+  const isCover=p.kind==="cover",isContents=p.kind==="contents",guide=p.kind==="guide",review=p.kind==="review",investigation=p.kind==="investigation",cards=p.kind==="cards",board=p.kind==="board";
   if(isCover){
    ctx.fillStyle=accent;ctx.fillRect(M,40,W-2*M,8);y=78;
    paragraph("GREENACRE  /  LEARNING RESOURCES",12,true,18,0,accent);
@@ -69,7 +69,7 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
     const start=y;for(const row of rows){line(row,M+6,y+13.5*density,13.5,true);y+=19*density}font(13.5,true);line(num,W-M-8-ctx.measureText(num).width,start+13.5*density,13.5,true,accent);rule(M,W-M,y+4*density);y+=12*density}
   }else{
    head(p.sourceTitle||r.title,r.subject+" • "+(answer?(r.marks?"Marking scheme":"Answer guidance"):(p.sourceLabel||p.label)));
-   if(!answer&&!guide){line("Name: __________________________",M,y+12*density,12);line("Date: ______________",W-M-165,y+12*density,12);y+=23*density;}
+   if(!answer&&!guide&&!cards&&!board){line("Name: __________________________",M,y+12*density,12);line("Date: ______________",W-M-165,y+12*density,12);y+=23*density;}
    if(r.marks)paragraph("Total "+r.marks+" marks  •  "+r.minutes+" minutes  •  "+(answer?"Parent marking copy":"Work independently"),11.5,true,7,0,accent);
    if(answer){
     paragraph(p.sourceLabel||p.label,15,true,6,0,accent);
@@ -83,14 +83,24 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
      else{const rows=wrap(p.intro,13.5,false,W-2*M-15);ctx.fillStyle=accent;ctx.fillRect(M,y,3,rows.length*13.5*1.37*density+2);paragraph(p.intro,13.5,false,9,10)}
     }
     if(p.diagram){y+=resourceDrawModel(ctx,p.diagram,M,y,W-2*M)+8*density}
-    if(guide){for(const b of p.blocks||[])panel(b.label,b.text,b.tone||"plain");if(p.items.length)paragraph("QUICK CHECK  /  Try before looking at the answers",11,true,6,0,accent)}
+    if(guide||investigation){for(const b of p.blocks||[])panel(b.label,b.text,b.tone||"plain");if(guide&&p.items.length)paragraph("QUICK CHECK  /  Try before looking at the answers",11,true,6,0,accent)}
     if(review)paragraph("MIXED PRACTICE  /  Explain how you know",11,true,5,0,accent);
-    for(let i=0;i<p.items.length;i++){
+    if(cards||board){
+     const cols=board?4:3,cellCount=board?p.items.length+2:p.items.length,rows=Math.ceil(cellCount/cols),gap=board?6:9,cw=(W-2*M-(cols-1)*gap)/cols,ch=(board?120:119)*density;
+     for(let j=0;j<cellCount;j++){
+      const row=Math.floor(j/cols),pos=j%cols,col=board&&row%2?cols-1-pos:pos,x=M+col*(cw+gap),yy=y+row*(ch+gap),special=board&&(j===0||j===cellCount-1),q=special?(j===0?"START":"FINISH"):p.items[board?j-1:j][0];
+      if(special){ctx.fillStyle=pale;ctx.fillRect(x,yy,cw,ch)}borderBox(x,yy,cw,ch,accent);line(special?"TRAIL":String(board?j:j+1),x+9,yy+16*density,10,true,accent);
+      const rr=wrap(q,board?13:14,true,cw-18),lineH=(board?16:17)*density;
+      if(rr.length*lineH>ch-32*density)return false;
+      let ty=yy+30*density;for(const rowText of rr){line(rowText,x+9,ty,board?13:14,true);ty+=lineH}
+     }y+=rows*(ch+gap)+10*density;
+     paragraph(board?"Follow the numbers in order. Use the answer guide to check each challenge.":"Cut along the borders to make your cards. The answer guide uses the same numbers.",11,false,8,0,accent);
+    }else for(let i=0;i<p.items.length;i++){
      const [question,lines,marks,format]=p.items[i],n=Math.max(1,Math.min(16,Number(lines)||1));
      ctx.fillStyle=tint;ctx.fillRect(M,y+1,21*density,19*density);line(String(i+1),M+4*density,y+14*density,12,true,accent);
      paragraph(question+(marks?" ["+marks+"]":""),14,true,4,28);
      if(format||/^Draw\b/i.test(question)){
-      const mode=format||"drawing",height=mode==="venn"?Math.max(142,n*19*density):mode==="carroll"?Math.max(112,n*19*density):mode==="investigation"?Math.max(100,n*19*density):n*19*density;
+      const mode=format||"drawing",height=mode==="venn"?Math.max(142,n*19*density):mode==="carroll"?Math.max(112,n*19*density):["investigation","melting-results","material-table"].includes(mode)?Math.max(112,n*19*density):mode==="comic"?Math.max(210,n*19*density):n*19*density;
       resourceDrawAnswerArea(ctx,mode,M+28,y,W-2*M-28,height);y+=height+8*density;
      }else{for(let j=0;j<n;j++){y+=19*density;rule(M+28,W-M-3,y)}y+=7*density}
     }
