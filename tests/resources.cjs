@@ -3,7 +3,7 @@
 const fs=require("node:fs"),assert=require("node:assert/strict"),vm=require("node:vm");
 const read=p=>fs.readFileSync(p,"utf8"),ctx=vm.createContext({console,hubIcon:()=>"<svg></svg>"});
 for(const path of ["resources-data.js","resources-diagrams.js","resources.js"])vm.runInContext(read(path),ctx,{filename:path});
-const {RESOURCE_CATALOG,RESOURCE_TERMS,RESOURCE_SUBJECTS,resourceTopic,resourceMatches,resourceCollections,resourceJourney,resourceJourneyHtml,resourceRecommended,resourceParentPath,resourceCard,resourceLibraryPage,resourceRenderPage,resourceRenderImages,resourceFilename,RESOURCE_PRINT_TEMPLATES,resourceTemplateFor,resourceTemplateResponse}=vm.runInContext("({RESOURCE_CATALOG,RESOURCE_TERMS,RESOURCE_SUBJECTS,resourceTopic,resourceMatches,resourceCollections,resourceJourney,resourceJourneyHtml,resourceRecommended,resourceParentPath,resourceCard,resourceLibraryPage,resourceRenderPage,resourceRenderImages,resourceFilename,RESOURCE_PRINT_TEMPLATES,resourceTemplateFor,resourceTemplateResponse})",ctx);
+const {RESOURCE_CATALOG,RESOURCE_TERMS,RESOURCE_SUBJECTS,resourceTopic,resourceMatches,resourceCollections,resourceJourney,resourceJourneyHtml,resourceRecommended,resourceParentPath,resourceCard,resourceLibraryPage,resourceRenderPage,resourceRenderImages,resourceFilename,RESOURCE_PRINT_TEMPLATES,resourceTemplateFor,resourceTemplateResponse,PHONICS_ACADEMY,academyMarkup,academyReadProgress,academySaveProgress}=vm.runInContext("({RESOURCE_CATALOG,RESOURCE_TERMS,RESOURCE_SUBJECTS,resourceTopic,resourceMatches,resourceCollections,resourceJourney,resourceJourneyHtml,resourceRecommended,resourceParentPath,resourceCard,resourceLibraryPage,resourceRenderPage,resourceRenderImages,resourceFilename,RESOURCE_PRINT_TEMPLATES,resourceTemplateFor,resourceTemplateResponse,PHONICS_ACADEMY,academyMarkup,academyReadProgress,academySaveProgress})",ctx);
 function mockDoc(mult=1.13){const ctx={font:"14px Arial",setTransform(){},fillRect(){},fillText(){},beginPath(){},moveTo(){},lineTo(){},stroke(){},save(){},restore(){},translate(){},arc(){},ellipse(){},closePath(){},strokeRect(){},measureText(s){const size=Number(this.font.match(/([0-9.]+)px/)[1]);let width=0;for(const ch of String(s))width+=/[ilI1.,'!:;| ]/.test(ch)?.29:/[MW@%]/.test(ch)?.85:/[A-Z0-9]/.test(ch)?.64:.53;return{width:width*size*mult*(this.font.startsWith("bold")?1.06:1)}}};return{createElement(){return{getContext(){return ctx},toDataURL(){return "data:image/jpeg;base64,FAKE"}}}}}
 assert.equal(Object.keys(RESOURCE_PRINT_TEMPLATES).length,5);
 for(const [subject] of RESOURCE_SUBJECTS){const p=resourceTemplateFor(subject);assert(p.name&&p.modelLabel&&p.marker);assert(p.questionSize>=14&&p.answerStep>=19)}
@@ -48,8 +48,21 @@ const languageShelfHtml=resourceLibraryPage();
 assert(languageShelfHtml.includes('data-language-centre="Phonics"'));
 assert(languageShelfHtml.includes('data-language-topic="RWI Set 1 · Foundations"'));
 assert(languageShelfHtml.includes('data-language-centre="EAL"'));
-assert.equal(RESOURCE_CATALOG.filter(r=>resourceMatches(r,{subject:"Phonics"})).length,96);
+assert.equal(RESOURCE_CATALOG.filter(r=>resourceMatches(r,{subject:"Phonics"})).length,100);
 assert.equal(RESOURCE_CATALOG.filter(r=>resourceMatches(r,{subject:"EAL"})).length,52);
+const academySets=PHONICS_ACADEMY;assert.deepEqual(Array.from(academySets,g=>g.sounds.length),[32,12,18,3]);
+assert.equal(new Set(academySets.flatMap(g=>g.sounds.map(s=>s.id))).size,65);
+assert(resourceLibraryPage(true).includes("academyOnly"));
+assert(resourceLibraryPage().includes('href="#phonics-academy"'));
+for(const g of academySets){
+ const book=RESOURCE_CATALOG.find(r=>r.id===g.workbookId);
+ assert.equal(book.sourcePacks.length,g.sounds.length);
+ assert.equal(book.pages.length,book.answers.length);
+ assert.equal(book.pages.at(-1).sourceTitle,"My revision plan");
+ for(const sound of g.sounds){const r=RESOURCE_CATALOG.find(r=>r.id===sound.id);assert.equal(r.pages.length,3);assert.equal(r.phonics.example,sound.example);assert(academyMarkup(g.key,sound.id,{},"sounds").includes('data-academy-resource="'+sound.id+'"'));assert(!sound.words.includes(sound.distractor),sound.id)}
+ for(const tab of ["workbooks","reading","games","checks"])assert(!academyMarkup(g.key,"",{},tab).includes("undefined"));
+}
+let saved="";const store={getItem:()=>saved,setItem:(k,v)=>saved=v};assert(academySaveProgress(store,{"language-set-2-1":true,unknown:true}));assert.deepEqual(academyReadProgress(store),{"language-set-2-1":true});assert.deepEqual(academyReadProgress(null),{});
 const numeric=resourceNumericAudit(RESOURCE_CATALOG);assert.deepEqual(numeric.errors,[]);assert(numeric.checks.length>50);
 const ids=new Set(),termNames=new Set(RESOURCE_TERMS.map(x=>x[0]));let pages=0,questions=0,compact=0,marks=0,assessmentQuestions=0,collections=0;
 const html=resourceLibraryPage();for(const id of ["resourceCollectionGrid","resourceResults","resourceMore","resourceSearch","resourceFilter-topic","resourceAllTopics","resourceAllTerms","resourceReset","resourceBreadcrumb","resourceJourney","resourceSearchAll","resourceActiveFilters"])assert(html.includes('id="'+id+'"'),id);
