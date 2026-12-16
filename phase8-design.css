@@ -62,7 +62,7 @@
  .directTermGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
  .directTermCard{display:grid;gap:5px;padding:15px;border:1px solid #c9dcd2;border-radius:14px;background:#fff;color:#24513c;text-decoration:none;min-height:100px;align-content:start}
  .directTermCard strong{font-size:1.12rem}.directTermCard span{font-size:.85rem}.directTermCard small{font-size:.76rem;color:#536b5f}
- .directTermCard.directTermCurrent{background:#e6f3e9;border:2px solid #397c54}
+ .directTermCard.directTermSelected{background:#e6f3e9;border:2px solid #397c54}.directTermCard.directTermSelected small{color:#24513c;font-weight:700}
  .directTermCard:hover{border-color:#397c54;box-shadow:0 4px 12px #163b3020}.directTermCard:focus-visible{outline:3px solid #a36719;outline-offset:2px}
  .phase7Home .p7QuickGrid{grid-template-columns:repeat(4,minmax(0,1fr))}
  .resourceLibrary>.resourceTermShelf h2{margin:0 0 4px}.resourceLibrary>.resourceTermShelf p{margin:0 0 12px}
