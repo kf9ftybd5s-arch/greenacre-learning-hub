@@ -1906,9 +1906,9 @@ const T1A_LESSONS=[
     "topic": "Term 1A · Our community",
     "title": "Why are all families special?",
     "goal": "Use respectful language, listen and give reasons.",
-    "lesson": "Families differ in size, structure and traditions. Use because to give reasons and listen thoughtfully.",
+    "lesson": "Families differ in size, structure and traditions. Use ‘because’ to give reasons, and listen thoughtfully.",
     "example": "Model: My family is special because we help one another. We enjoy cooking together.",
-    "challenge": "Write four sentences about an imaginary family and how they care for one another.",
+    "challenge": "Write four sentences about the members of an imaginary family and how they care for one another.",
     "model": "The River family shares jobs. They listen to one another. They enjoy stories. They help because they care.",
     "extension": "Write two respectful follow-up questions about your imaginary family.",
     "extensionModel": "What do they enjoy doing together? How do they help one another?",
@@ -2038,7 +2038,7 @@ const T1A_LESSONS=[
     "topic": "Term 1A · Our community",
     "title": "An inspirational sports player",
     "goal": "Read a profile and use verb patterns to express likes.",
-    "lesson": "Use enjoy + verb-ing, like + verb-ing or to-infinitive, want + to-infinitive.",
+    "lesson": "Use ‘enjoy’ followed by an -ing form, ‘like’ followed by an -ing form or a to-infinitive, and ‘want’ followed by a to-infinitive.",
     "example": "Original profile: Ari enjoys running. At first, Ari found races difficult. Ari practised regularly, encouraged teammates and improved. Ari wants to coach younger athletes.",
     "challenge": "Write four sentences about a fictional inspirational athlete.",
     "model": "Nia enjoys swimming. She practises daily. She encourages beginners. She wants to teach younger swimmers.",
@@ -2170,7 +2170,7 @@ const T1A_LESSONS=[
     "topic": "Term 1A · Our community",
     "title": "Our school community: interviews",
     "goal": "Plan questions and record accurate answers.",
-    "lesson": "Open questions beginning how, why or what invite detail. Listen, ask follow-ups and make concise notes.",
+    "lesson": "Open questions beginning with ‘how’, ‘why’ or ‘what’ invite detailed answers. Listen, ask follow-ups and make concise notes.",
     "example": "Question: What do you do to help the school? Imaginary caretaker: I check classrooms are safe. Notes: checks rooms; keeps school safe.",
     "challenge": "Write five open questions for an imaginary school helper.",
     "model": "What is your role? How do you help? What do you enjoy? Why is safety important? How can pupils help?",
@@ -2412,7 +2412,7 @@ const T1A_LESSONS=[
     ],
     "halfTerm": "Term 1A",
     "termUnit": "t1ae1",
-    "readingText": "COMMUNITY SEED SWAP. Sunday, 10 am–12 noon, village hall. Bring labelled seeds in small envelopes if you have them; beginners may attend without seeds. Learn simple planting tips at 10:30. Children must attend with an adult. Entry is free. Please bring a reusable bag. Together we can share seeds and help our gardens grow.",
+    "readingText": "COMMUNITY SEED SWAP. Sunday, 10 am–12 noon, village hall. Bring labelled seeds in small envelopes if you have them; beginners may attend without seeds. Learn simple planting tips at 10:30. Children must attend with an adult. Entry is free. Please bring a reusable bag. Together, we can share seeds and help our gardens grow.",
     "readingQuestions": [
       [
         "List the event's time, place and two instructions for visitors.",
@@ -2435,7 +2435,7 @@ const T1A_LESSONS=[
     "title": "Stories about special people",
     "goal": "Read an original companion story and infer feelings using evidence.",
     "lesson": "The supplied unit names The Treasure; this is a different, original story exploring kindness. Use actions and words as clues.",
-    "example": "Lina found an old tin beside the school garden. Inside was a note: For someone who needs a friend. She put a paper flower inside and left it on a bench. Later, a lonely pupil smiled when he opened the tin. Lina realised kindness can be a treasure.",
+    "example": "Lina found an old tin beside the school garden. Inside was a note: ‘For someone who needs a friend.’ She put a paper flower inside and left it on a bench. Later, a lonely pupil smiled when he opened the tin. Lina realised kindness can be a treasure.",
     "challenge": "Explain what the tin symbolises using a detail.",
     "model": "Kindness or friendship; the note is for someone needing a friend, and the pupil smiles.",
     "extension": "Write a new ending passing kindness to someone else.",
@@ -2544,7 +2544,7 @@ const T1A_LESSONS=[
     ],
     "halfTerm": "Term 1A",
     "termUnit": "t1ae1",
-    "readingText": "In the playground, Amara noticed a folded paper boat lying beside a bench. Inside, someone had written, ‘You can try again tomorrow.’ She remembered a pupil who had been disappointed after a game. She placed the boat beside his water bottle, with a drawing of a sun. At the next break he showed it to a friend and smiled. Amara felt glad that such a small message could make a difference.",
+    "readingText": "In the playground, Amara noticed a folded paper boat lying beside a bench. Inside, someone had written, ‘You can try again tomorrow.’ She remembered a pupil who had been disappointed after a game. She placed the boat beside his water bottle, with a drawing of a sun. At the next break, he showed it to a friend and smiled. Amara felt glad that such a small message could make a difference.",
     "readingQuestions": [
       [
         "Why might the pupil need encouragement? Use a clue.",
@@ -2699,11 +2699,11 @@ const T1A_LESSONS=[
     "title": "Persuasion: audience, purpose and viewpoint",
     "goal": "Identify persuasive purpose and support a viewpoint with reasons.",
     "lesson": "Persuasive writing tries to convince a particular audience. State your viewpoint and support it with relevant reasons and examples.",
-    "example": "Dear Headteacher, I believe our school should create a reading corner because it would give pupils a quiet place to read.",
+    "example": "Dear Headteacher,\n\nI believe our school should create a reading corner because it would give pupils a quiet place to read.",
     "challenge": "Choose a fictional school improvement and give three reasons.",
     "model": "A games area could encourage exercise, offer inclusive activities and help teamwork.",
-    "extension": "Write an opening paragraph asking for an improvement. Identify audience and purpose.",
-    "extensionModel": "Dear Headteacher, I would like a reading club so pupils can discover books and enjoy a calm break.",
+    "extension": "Write an opening paragraph asking for an improvement. Identify the audience and purpose.",
+    "extensionModel": "Dear Headteacher,\n\nI would like a reading club so pupils can discover books and enjoy a calm break.",
     "qs": [
       {
         "q": "Purpose of persuasion?",
@@ -2808,7 +2808,7 @@ const T1A_LESSONS=[
     ],
     "halfTerm": "Term 1A",
     "termUnit": "t1aep",
-    "readingText": "Dear School Leader, I would like to suggest a lunchtime drawing table. Some pupils enjoy quiet activities, and a small table with paper and pencils could give them another choice at break. Pupils could share ideas and display their work if they wish. Please consider a short trial before deciding whether to continue. Thank you for reading this suggestion.",
+    "readingText": "Dear School Leader,\n\nI would like to suggest a lunchtime drawing table. Some pupils enjoy quiet activities, and a small table with paper and pencils could give them another choice at break. Pupils could share ideas and display their work if they wish. Please consider a short trial before deciding whether to continue. Thank you for reading this suggestion.",
     "readingQuestions": [
       [
         "Identify the audience, purpose and requested action.",
@@ -3072,7 +3072,7 @@ const T1A_LESSONS=[
     ],
     "halfTerm": "Term 1A",
     "termUnit": "t1aep",
-    "readingText": "Dear School Leader, I would like to suggest a small lunchtime puzzle club. First, puzzles could help pupils practise careful thinking in an enjoyable way. For example, pairs could solve a logic problem together. Second, a club could offer a quiet choice for pupils who prefer not to play active games. We could begin with a few donated puzzles. Thank you for considering my proposal. Yours faithfully, A Year 4 pupil.",
+    "readingText": "Dear School Leader,\n\nI would like to suggest a small lunchtime puzzle club. First, puzzles could help pupils practise careful thinking in an enjoyable way. For example, pairs could solve a logic problem together. Second, a club could offer a quiet choice for pupils who prefer not to play active games. We could begin with a few donated puzzles. Thank you for considering my proposal.\n\nYours faithfully,\nA Year 4 pupil",
     "readingQuestions": [
       [
         "Identify the greeting, request, two reasons and closing.",
@@ -5590,7 +5590,7 @@ const T1A_LESSONS=[
     "title": "Reading an inspirational profile",
     "goal": "Retrieve information, infer qualities and support answers with evidence.",
     "lesson": "A profile describes a person's actions and achievements. Separate a stated fact from an inference; support the inference with a quotation or a specific detail.",
-    "example": "Mali joined the school swimming team last year. During her first race she finished last. Instead of giving up, she asked her coach for advice and practised twice a week. At the next competition she improved her time. She noticed a new swimmer looking worried, so she showed him how to breathe steadily. Mali did not win a medal, but her teammates voted for her as their most supportive swimmer.",
+    "example": "Mali joined the school swimming team last year. During her first race, she finished last. Instead of giving up, she asked her coach for advice and practised twice a week. At the next competition, she improved her time. She noticed a new swimmer looking worried, so she showed him how to breathe steadily. Mali did not win a medal, but her teammates voted for her as their most supportive swimmer.",
     "qs": [
       {
         "q": "When did Mali join?",
@@ -5699,7 +5699,7 @@ const T1A_LESSONS=[
     "model": "She finished last. She asked for advice and practised twice weekly. She helped a worried new swimmer breathe steadily, showing consideration.",
     "extension": "Write a 90–120-word profile of an imaginary person who improves a skill and helps others. Include a setback, action and outcome.",
     "extensionModel": "A clear chronological profile gives specific evidence of improvement, an inspiring quality and a thoughtful closing sentence.",
-    "readingText": "Leena wanted to finish a long cycling route. On her first attempt she became tired halfway and stopped. She planned shorter rides, gradually increased their distance and kept a record of her progress. Weeks later, she completed the route. At the finish, she helped another cyclist fix a loose chain. The organiser praised her patience and generosity rather than her speed.",
+    "readingText": "Leena wanted to finish a long cycling route. On her first attempt, she became tired halfway and stopped. She planned shorter rides, gradually increased their distance and kept a record of her progress. Weeks later, she completed the route. At the finish, she helped another cyclist fix a loose chain. The organiser praised her patience and generosity rather than her speed.",
     "readingQuestions": [
       [
         "Describe the setback and two actions Leena took.",
@@ -5827,11 +5827,11 @@ const T1A_LESSONS=[
     ],
     "halfTerm": "Term 1A",
     "termUnit": "t1ae1",
-    "challenge": "Make a four-row notes table with headings Before school, Busy time, Pupil help and Enjoyment. Turn two notes into full third-person sentences.",
+    "challenge": "Make a four-row notes table with the headings ‘Before school’, ‘Busy time’, ‘Pupil help’ and ‘Enjoyment’. Turn two notes into full third-person sentences.",
     "model": "Unlocks library/checks shelves; lunchtime/borrowing; return books correctly; helps readers choose books. Example: The helper unlocks the library before school.",
     "extension": "Write an 80–100-word report about the library helper. Use two paragraphs and a concluding sentence about why the role matters.",
     "extensionModel": "Include accurate routine, busy period, ways pupils help and enjoyment. Keep third person and present tense.",
-    "readingText": "Notes from a fictional canteen helper: arrives 7:00; checks clean tables; prepares fruit; busiest at lunch; pupils can place trays in the correct area; enjoys seeing pupils try new foods. The helper says, ‘A little preparation makes lunchtime easier for everyone.’ The interviewer has permission to use this quotation in a class report.",
+    "readingText": "Notes from a fictional canteen helper: arrives at 7:00; checks that tables are clean; prepares fruit; busiest at lunch; pupils can place trays in the correct area; enjoys seeing pupils try new foods. The helper says, ‘A little preparation makes lunchtime easier for everyone.’ The interviewer has permission to use this quotation in a class report.",
     "readingQuestions": [
       [
         "Turn three notes into accurate complete third-person sentences.",
@@ -5853,8 +5853,8 @@ const T1A_LESSONS=[
     "topic": "Term 1A · Our community",
     "title": "Story structure and viewpoint",
     "goal": "Identify a story's turning point and write a scene from another viewpoint.",
-    "lesson": "A narrative has a situation, a problem or change, and a resolution. A turning point changes what happens next. First-person writing uses I and we.",
-    "example": "When Ben arrived at the community hall, he could not find his painting for the exhibition. His stomach tightened. He checked the tables twice, then sat quietly near the door. Zara noticed him and asked what was wrong. She remembered moving a painting away from a wet window. Together they found it behind the noticeboard. Ben laughed with relief and offered to help Zara hang the other pictures.",
+    "lesson": "A narrative has a situation, a problem or change, and a resolution. A turning point changes what happens next. First-person writing uses pronouns such as ‘I’ and ‘we’.",
+    "example": "When Ben arrived at the community hall, he could not find his painting for the exhibition. His stomach tightened. He checked the tables twice, then sat quietly near the door. Zara noticed him and asked what was wrong. She remembered moving a painting away from a wet window. Together, they found it behind the noticeboard. Ben laughed with relief and offered to help Zara hang the other pictures.",
     "qs": [
       {
         "q": "What was Ben looking for?",
@@ -5963,7 +5963,7 @@ const T1A_LESSONS=[
     "model": "Ben's painting is missing; Zara remembers moving it; they find it behind the board; Ben helps Zara in return. His tightened stomach and relieved laugh show changing feelings.",
     "extension": "Retell the scene in 100–130 words from Zara's viewpoint. Include what she noticed, remembered and did; use first person and past tense.",
     "extensionModel": "Start with Zara noticing Ben; include her memory of the wet window, the search and the resolution. Maintain I/my and past tense.",
-    "readingText": "Sam was carrying a tray of seedlings towards the classroom when one pot slipped and soil scattered across the floor. He froze, worried that everyone would laugh. Noor fetched a dustpan while another pupil held the tray. Together they replanted the seedling. The teacher thanked the group for working calmly. Sam finally took a deep breath and offered to help clean the remaining tables.",
+    "readingText": "Sam was carrying a tray of seedlings towards the classroom when one pot slipped and soil scattered across the floor. He froze, worried that everyone would laugh. Noor fetched a dustpan while another pupil held the tray. Together, they replanted the seedling. The teacher thanked the group for working calmly. Sam finally took a deep breath and offered to help clean the remaining tables.",
     "readingQuestions": [
       [
         "Identify the problem, turning point and resolution.",
@@ -5986,7 +5986,7 @@ const T1A_LESSONS=[
     "title": "Facts, opinions and reliable evidence",
     "goal": "Distinguish facts, opinions, reasons and trustworthy evidence.",
     "lesson": "A fact can be checked. An opinion expresses a belief. Evidence supports a reason only if it is relevant and accurate. Do not invent statistics.",
-    "example": "A fictional school survey asked 40 pupils which lunchtime activity they would prefer. Twenty-four chose a reading club, ten chose a craft club and six chose neither. A pupil wrote: I believe a reading club would make lunchtime calmer. The survey suggests interest, but it does not prove that a club will make every pupil happy.",
+    "example": "A fictional school survey asked 40 pupils which lunchtime activity they would prefer. Twenty-four chose a reading club, ten chose a craft club and six chose neither. A pupil wrote, ‘I believe a reading club would make lunchtime calmer.’ The survey suggests interest, but it does not prove that a club will make every pupil happy.",
     "qs": [
       {
         "q": "How many pupils chose reading?",
@@ -6249,7 +6249,7 @@ const T1A_LESSONS=[
     "topic": "Term 1A · Persuasive writing",
     "title": "Word choice, modal verbs and persuasive tone",
     "goal": "Choose convincing but respectful language for a specific audience.",
-    "lesson": "Modal verbs such as could, might and should express different strengths. Precise verbs and adjectives help readers imagine benefits. Avoid threats and exaggerated promises.",
+    "lesson": "Modal verbs such as ‘could’, ‘might’ and ‘should’ express different degrees of possibility or obligation. Precise verbs and adjectives help readers imagine benefits. Avoid threats and exaggerated promises.",
     "example": "Too forceful: You must build a garden now or nobody will be happy. Revised: We believe a small garden could make our school more welcoming. Pupils could care for seedlings and learn how plants grow. We hope you will consider the idea.",
     "qs": [
       {
@@ -6381,7 +6381,7 @@ const T1A_LESSONS=[
     "topic": "Term 1A · Persuasive writing",
     "title": "Considering objections and responding fairly",
     "goal": "Acknowledge a reasonable concern and respond with a practical solution.",
-    "lesson": "Persuasion is stronger when a writer considers another viewpoint. Use although, however or some people may worry to introduce the concern, then explain a realistic response.",
+    "lesson": "Persuasion is stronger when a writer considers another viewpoint. Introduce the concern using ‘although’ or a phrase such as ‘some people may worry’. Use ‘however’ to introduce a contrasting response.",
     "example": "Some people may worry that a lunchtime club would cost too much. However, we could begin with donated books and a small group of volunteers. Although space is limited, a spare corner of the library might be enough for a trial. We could review the plan after four weeks.",
     "qs": [
       {
@@ -6489,7 +6489,7 @@ const T1A_LESSONS=[
     "termUnit": "t1aep",
     "challenge": "Write responses to two concerns about a school garden: cost and maintenance. Use although or however.",
     "model": "Although tools cost money, families could donate suitable items. Some may worry about maintenance; however, a rota could share responsibility.",
-    "extension": "Write a 100-word balanced paragraph proposing a sports equipment station. Acknowledge a safety concern and give a realistic solution.",
+    "extension": "Write a balanced paragraph of about 100 words proposing a sports equipment station. Acknowledge a safety concern and give a realistic solution.",
     "extensionModel": "Recognise supervision or safe use; suggest age-appropriate equipment, agreed rules and a supervised trial. Do not dismiss concerns.",
     "readingText": "A pupil committee suggests an outdoor art area. Some teachers worry that materials could be left outside in the rain. The committee proposes a labelled waterproof storage box and a five-minute tidy-up routine. Another concern is space. The pupils suggest using one small corner rather than the whole playground. They invite staff to review the arrangement after two weeks.",
     "readingQuestions": [
@@ -6778,7 +6778,7 @@ const T1A_LESSONS=[
     "title": "Editing a persuasive draft for impact",
     "goal": "Edit for meaning, sentence accuracy, tone and evidence.",
     "lesson": "Read the draft in three passes: argument and organisation; word choice and tone; spelling and punctuation. Improve specific weaknesses rather than only changing length.",
-    "example": "Draft: dear headteacher we should have a art club. it is good. Everyone will definitely become famous artists. also we can paint and learn new skills. please think about it. Revised opening: Dear Headteacher, I would like to propose an art club because pupils could develop creative skills.",
+    "example": "Draft: dear headteacher we should have a art club. it is good. Everyone will definitely become famous artists. also we can paint and learn new skills. please think about it. Revised opening:\nDear Headteacher,\n\nI would like to propose an art club because pupils could develop creative skills.",
     "qs": [
       {
         "q": "Which correction fixes the article?",
@@ -6884,7 +6884,7 @@ const T1A_LESSONS=[
     "halfTerm": "Term 1A",
     "termUnit": "t1aep",
     "challenge": "Rewrite the whole draft with a polite opening, two distinct reasons and accurate punctuation. Remove the exaggerated claim.",
-    "model": "Example: Dear Headteacher, I would like to propose an art club. Pupils could develop creative skills through painting. They could also learn teamwork by making shared displays. Thank you for considering my idea.",
+    "model": "Example:\nDear Headteacher,\n\nI would like to propose an art club. Pupils could develop creative skills through painting. They could also learn teamwork by making shared displays. Thank you for considering my idea.",
     "extension": "Write your own 120–160-word persuasive letter on a new school improvement. Edit it using the three-pass method and explain two changes you made.",
     "extensionModel": "Check purpose, developed reasons, evidence or examples, respectful tone, paragraphing and accurate sentences. Explain two genuine revisions.",
     "readingText": "Draft: dear school leader we need more shade it is good and it is good. every pupil will be happy forever. we can sit outside and read. also it will help us at break. please do it now. The writer wants to improve the argument before checking capitals and full stops.",
