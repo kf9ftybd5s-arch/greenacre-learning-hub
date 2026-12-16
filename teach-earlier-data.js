@@ -2182,8 +2182,8 @@ function earlySlides(d){
  }
  const p=u.writtenPractice||[[u.challenge,u.model],[u.extension,u.extensionModel],[u.challenge,u.model],[u.extension,u.extensionModel],[u.extension,u.extensionModel]];
  const slides=[{type:"intro",tag:"Welcome",title:d.title},quiz(0,"Retrieval starter","Warm up"),{type:"earlyConcept",tag:"Learn",title:"The key idea"},step("Watch the model appear",0),step("Follow the next part",1),step("Explain the complete model",2),quiz(3,"We do · Check","Your turn"),transfer("Try a new example","We do · Work it out",p[0]),quiz(5,"We do · Check","Apply the method"),{type:"earlyThink",tag:"Reasoning",title:"Explain why it works"},transfer("Apply your learning","You do · Written practice",p[1]),transfer("Solve a problem","You do · Independent work",p[2]),quiz(7,"Check understanding","Think carefully"),transfer("Reason and explain","You do · Explain",p[3]),{type:"earlyChecklist",tag:"Self-check",title:"Check your method"},transfer("Independent challenge","You do · Extend",p[4]),quiz(9,"Exit check","One final question"),{type:"finish",tag:"Ready",title:"Return to independent practice"}];
- if(d.subject==="Science")return slides.filter((_,i)=>![7,10,11,13,15].includes(i));
+ if(d.subject==="Science")return slides.filter((_,i)=>![11,13,15].includes(i));
  // Legacy Maths revision has only two genuinely distinct written challenges; omit repeated task slides.
- if(!u.writtenPractice)return slides.filter((_,i)=>![10,11,13,15].includes(i));
+ if(!u.writtenPractice)return slides.filter((_,i)=>![11,13,15].includes(i));
  return slides;
 }
