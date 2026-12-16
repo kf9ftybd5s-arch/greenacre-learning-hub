@@ -17,7 +17,7 @@ for(const r of RESOURCE_CATALOG){
  assert(resourceFilename(r,"pupil").endsWith(".pdf"));
  if(r.marks){assert.equal(r.pages.reduce((n,p)=>n+p.items.reduce((s,q)=>s+q[2],0),0),r.marks);marks+=r.marks}
  for(let i=0;i<r.pages.length;i++){
-  assert.equal(r.pages[i].items.length,r.answers[i].length,r.id);questions+=r.pages[i].items.length;
+  assert.equal(r.pages[i].items.length,r.answers[i].length,r.id);assert(!r.pages[i].objectives||r.pages[i].objectives.length===r.pages[i].items.length,r.id);questions+=r.pages[i].items.length;
   for(const kind of ["pupil","answers"]){resourceRenderPage(r,kind,i,mockDoc(1.13),{audit:a=>{assert(a.bottom<=a.limit);if(a.density<1)compact++}});pages++}
  }
 }

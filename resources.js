@@ -22,77 +22,86 @@ function resourceCard(r){
 }
 /* A4 page layout. The same rendered pages are used for preview and PDF export. */
 function resourceRenderPage(r,kind,index,doc=document,opts={}){
- const W=620,H=877,M=39,limit=H-53,scale=opts.scale||2;
+ const W=620,H=877,M=39,limit=H-51,scale=opts.scale||2;
  const canvas=doc.createElement("canvas");canvas.width=Math.round(W*scale);canvas.height=Math.round(H*scale);
  const ctx=canvas.getContext("2d");if(!ctx)throw Error("Printable page rendering unavailable");
- const fontStack='"Comic Sans MS","Comic Sans","Chalkboard SE","Chalkboard","Comic Neue","Arial Rounded MT Bold",Arial,sans-serif';
- const answer=kind==="answers",p=r.pages?.[index],total=answer?r.answers.length:r.pages.length;
- if(!p)throw Error("Worksheet page is missing");
- const accent=({Maths:"#315d85",English:"#72528d",Science:"#357359",Phonics:"#a05b34",EAL:"#37777b"})[r.subject]||"#357359";
- const tint=answer?"#f1f2f2":({Green:"#e7f1e8",Blue:"#e6eef6",Red:"#f8e9e8"})[p.pathway]||"#eef2f1";
+ const answer=kind==="answers",p=r.pages?.[index],total=answer?r.answers.length:r.pages.length;if(!p)throw Error("Missing printable page");
+ const themes={Maths:{accent:"#245980",pale:"#edf4f9",name:"MATHS LAB",font:'"Comic Sans MS","Comic Neue","Arial Rounded MT Bold",Arial,sans-serif',prompt:"Think • calculate • explain"},English:{accent:"#744991",pale:"#f5eff9",name:"READ & WRITE",font:'"Trebuchet MS","Comic Sans MS",Arial,sans-serif',prompt:"Read • think • write"},Science:{accent:"#28745d",pale:"#edf6f0",name:"SCIENCE EXPLORERS",font:'"Trebuchet MS","Comic Sans MS",Arial,sans-serif',prompt:"Observe • predict • explain"},Phonics:{accent:"#9a572a",pale:"#fbf4e9",name:"SOUND STUDIO",font:'"Comic Sans MS","Chalkboard SE","Comic Neue",Arial,sans-serif',prompt:"Say • blend • read • write"},EAL:{accent:"#28747a",pale:"#edf6f6",name:"WORD STUDIO",font:'"Comic Sans MS","Comic Neue",Arial,sans-serif',prompt:"Look • say • practise"}};
+ const theme=themes[r.subject]||themes.Science,accent=theme.accent,pale=theme.pale;
+ const tint=answer?"#f2f3f3":({Green:"#e7f1e8",Blue:"#e6eef6",Red:"#f8e9e8"})[p.pathway]||pale;
  function attempt(density){
-  ctx.setTransform(scale,0,0,scale,0,0);ctx.fillStyle="#fff";ctx.fillRect(0,0,W,H);ctx.textAlign="left";
-  let y=M;
-  function font(size,bold){ctx.font=(bold?"bold ":"")+(size*density)+"px "+fontStack}
-  function line(text,x,baseline,size,bold=false,color="#202020"){font(size,bold);ctx.fillStyle=color;ctx.fillText(text,x,baseline)}
-  function wrap(text,size,bold=false,width=W-2*M){
-   font(size,bold);const rows=[];
-   for(const para of String(text??"").split("\n")){let row="";for(const word of para.trim().split(/\s+/)){if(!word)continue;const next=row?row+" "+word:word;if(row&&ctx.measureText(next).width>width){rows.push(row);row=word}else row=next}rows.push(row)}
-   return rows;
+  ctx.setTransform(scale,0,0,scale,0,0);ctx.fillStyle="#fff";ctx.fillRect(0,0,W,H);ctx.textAlign="left";let y=M;
+  function font(size,bold){ctx.font=(bold?"bold ":"")+(size*density)+"px "+theme.font}
+  function line(text,x,baseline,size,bold=false,color="#20272b"){font(size,bold);ctx.fillStyle=color;ctx.fillText(String(text),x,baseline)}
+  function wrap(text,size,bold=false,width=W-2*M){font(size,bold);const rows=[];for(const para of String(text??"").split("\n")){let row="";for(const word of para.trim().split(/\s+/)){if(!word)continue;const next=row?row+" "+word:word;if(row&&ctx.measureText(next).width>width){rows.push(row);row=word}else row=next}rows.push(row)}return rows}
+  function paragraph(text,size=14,bold=false,gap=8,indent=0,color="#20272b"){const rows=wrap(text,size,bold,W-2*M-indent);for(const row of rows){line(row,M+indent,y+size*density,size,bold,color);y+=size*1.37*density}y+=gap*density}
+  function rule(x1,x2,yy,color="#a8b4b3"){ctx.strokeStyle=color;ctx.lineWidth=.7;ctx.beginPath();ctx.moveTo(x1,yy);ctx.lineTo(x2,yy);ctx.stroke()}
+  function borderBox(x,yy,w,h,color="#d4dfdf"){ctx.strokeStyle=color;ctx.lineWidth=.9;ctx.strokeRect(x,yy,w,h)}
+  function panel(label,text,style="plain"){
+   const rows=wrap(text,13.5,false,W-2*M-26),h=(rows.length*13.5*1.37+30)*density;
+   if(style==="tint"){ctx.fillStyle=pale;ctx.fillRect(M,y,W-2*M,h)}else borderBox(M,y,W-2*M,h);
+   ctx.fillStyle=accent;ctx.fillRect(M,y,3,h);line(label,M+11,y+15*density,10.5,true,accent);let yy=y+22*density;
+   for(const row of rows){line(row,M+11,yy+13.5*density,13.5);yy+=13.5*1.37*density}y+=h+9*density;
   }
-  function paragraph(text,size=14,bold=false,gap=9,indent=0,color="#202020"){
-   const rows=wrap(text,size,bold,W-2*M-indent);
-   for(const row of rows){line(row,M+indent,y+size*density,size,bold,color);y+=size*1.38*density}y+=gap*density;
+  function head(title,sub){
+   ctx.fillStyle=accent;ctx.fillRect(M,20,W-2*M,4);
+   line("GREENACRE LEARNING HUB",M,y+9*density,10,true,accent);font(10,true);const right=theme.name;line(right,W-M-ctx.measureText(right).width,y+9*density,10,true,accent);y+=19*density;
+   paragraph((r.halfTerm||r.term||"").toUpperCase()+"  •  YEAR 4",10,true,5,0,"#536269");
+   paragraph(title,24,true,4);
+   const rows=wrap(sub,13.5,true,W-2*M-18),h=rows.length*13.5*1.37*density+9*density;ctx.fillStyle=tint;ctx.fillRect(M,y,W-2*M,h);
+   y+=4*density;paragraph(sub,13.5,true,8,9,accent);
   }
-  function rule(x1,x2,yy){ctx.strokeStyle="#a0a0a0";ctx.lineWidth=.7;ctx.beginPath();ctx.moveTo(x1,yy);ctx.lineTo(x2,yy);ctx.stroke()}
-  ctx.fillStyle=accent;ctx.fillRect(M,22,W-2*M,4);
-  paragraph("GREENACRE LEARNING HUB  |  YEAR 4  |  "+(r.halfTerm||r.term||"").toUpperCase(),10,true,7,0,accent);
-  paragraph(p.sourceTitle||r.title,23,true,5);
-  const sub=r.subject+" · "+(answer?(r.marks?"Marking scheme":"Answer guidance"):(p.sourceLabel||p.label));
-  const subRows=wrap(sub,14,true,W-2*M-10);
-  ctx.fillStyle=tint;ctx.fillRect(M-4,y-2,W-2*M+8,subRows.length*14*1.38*density+7*density);
-  paragraph(sub,14,true,9,7);
-  if(!answer){line("Name: __________________________",M,y+13*density,13);line("Date: ______________",W-M-165,y+13*density,13);y+=25*density;}
-  rule(M,W-M,y);y+=12*density;
-  if(r.marks)paragraph("Total: "+r.marks+" marks · "+r.minutes+" minutes · "+(answer?"Parent marking copy":"Independent practice"),12,true,7,0,accent);
-  if(answer){
-   paragraph(r.marks?"Award marks as shown. Accept equivalent correct answers. Keep this copy separate from the pupil paper.":"Check your learning after attempting the pupil pack. Accept equivalent correct explanations and drawings.",12,false,10);
-   paragraph(p.sourceLabel||p.label,16,true,8,0,accent);
-   for(const text of r.answers[index]){const row=String(text);paragraph(row,14,false,11)}
-   if(r.marks){
-    paragraph("Section total: _____ / "+p.items.reduce((s,q)=>s+q[2],0),13,true,7);
-    if(index===total-1){paragraph("Overall score: _____ / "+r.marks,13,true,6);paragraph("Topic review: "+r.pages.map(p=>p.label.replace(/^Section [A-Z] · /,"")+" _____ / "+p.items.reduce((n,q)=>n+q[2],0)).join("  |  "),11,false,5);paragraph("Next step: revisit the topics where marks were missed.",11,false,5)}
-   }
+  function footer(){rule(M,W-M,H-43);line(answer?(r.marks?"Marking scheme":"Answer guidance"):r.type==="Knowledge organiser"?"Knowledge organiser":r.type==="Revision workbook"?"Revision workbook":r.marks?"Practice assessment":theme.prompt,M,H-25,10,false,accent);const foot="Page "+(index+1)+" of "+total;font(10,false);line(foot,W-M-ctx.measureText(foot).width,H-25,10)}
+  const isCover=p.kind==="cover",isContents=p.kind==="contents",guide=p.kind==="guide",review=p.kind==="review";
+  if(isCover){
+   ctx.fillStyle=accent;ctx.fillRect(M,40,W-2*M,8);y=78;
+   paragraph("GREENACRE  /  LEARNING RESOURCES",12,true,18,0,accent);
+   paragraph("YEAR 4  •  "+(r.halfTerm||r.term).toUpperCase(),13,true,18,0,accent);
+   paragraph(r.title,36,true,12);paragraph(answer?"Teacher and parent answer guide":p.subtitle||r.subject+" learning and revision",19,false,22,0,accent);
+   if(p.diagram){y+=resourceDrawModel(ctx,p.diagram,M,y,W-2*M)+25}
+   panel(answer?"HOW TO USE THIS BOOK":"YOUR LEARNING JOURNEY",answer?"Accept equivalent correct answers. Discuss misconceptions and revisit the relevant topic when needed.":p.intro||"Discover the key ideas, practise the skills and finish with a challenge.","tint");
+   if(!answer){y+=14*density;paragraph("Name: ___________________________________",15,false,12);paragraph("My learning goal: ______________________________",14,false,12)}
+   paragraph("Original Greenacre home-learning materials • Not an official Cambridge publication",10,false,8,0,"#536269");
+  }else if(isContents){
+   head("Your learning journey",answer?"Answer guide • contents":"Contents • choose one topic at a time");
+   paragraph(answer?"Page references match the pupil workbook.":"Use the page numbers to find a topic. Complete the review before the practice assessment.",13,false,12);
+   for(const entry of p.entries||[]){const title=String(entry.title),num=String(entry.page);const rows=wrap(title,13.5,true,W-2*M-62);
+    const start=y;for(const row of rows){line(row,M+6,y+13.5*density,13.5,true);y+=19*density}font(13.5,true);line(num,W-M-8-ctx.measureText(num).width,start+13.5*density,13.5,true,accent);rule(M,W-M,y+4*density);y+=12*density}
   }else{
-   if(p.intro){
-    const rows=wrap(p.intro,14,false,W-2*M-14);
-    const ih=rows.length*14*1.38*density+5*density;
-    ctx.fillStyle=accent;ctx.fillRect(M,y,3,ih);
-    paragraph(p.intro,14,false,11,12);
-   }
-   if(p.diagram){y+=resourceDrawModel(ctx,p.diagram,M,y,W-2*M)+9*density;}
-   for(let i=0;i<p.items.length;i++){
-    const [question,lines,marks,format]=p.items[i],n=Math.max(1,Math.min(16,Number(lines)||1));
-    ctx.fillStyle=tint;ctx.fillRect(M,y+1,20*density,19*density);
-    line(String(i+1),M+4*density,y+14*density,12,true,accent);
-    paragraph(question+(marks?" ["+marks+"]":""),14.5,true,5,27);
-    if(format||/^Draw\b/i.test(question)){
-     const mode=format||"drawing",height=mode==="venn"?Math.max(142,n*20*density):mode==="carroll"?Math.max(112,n*20*density):mode==="investigation"?Math.max(100,n*19*density):n*20*density;
-     resourceDrawAnswerArea(ctx,mode,M+27,y,W-2*M-27,height);y+=height+9*density;
-    }else{
-     for(let j=0;j<n;j++){y+=20*density;rule(M+27,W-M-3,y)}y+=9*density;
+   head(p.sourceTitle||r.title,r.subject+" • "+(answer?(r.marks?"Marking scheme":"Answer guidance"):(p.sourceLabel||p.label)));
+   if(!answer&&!guide){line("Name: __________________________",M,y+12*density,12);line("Date: ______________",W-M-165,y+12*density,12);y+=23*density;}
+   if(r.marks)paragraph("Total "+r.marks+" marks  •  "+r.minutes+" minutes  •  "+(answer?"Parent marking copy":"Work independently"),11.5,true,7,0,accent);
+   if(answer){
+    paragraph(p.sourceLabel||p.label,15,true,6,0,accent);
+    paragraph(r.marks?"Award marks as shown. Accept equivalent correct answers.":guide?"Quick-check answers. Revisit the key ideas on the pupil page.":"Try the tasks before checking. Accept equivalent correct explanations and drawings.",12,false,9);
+    for(const [i,t] of r.answers[index].entries()){paragraph(t,13.5,false,10);if(p.objectives?.[i])paragraph("Skill: "+p.objectives[i],10.5,true,6,10,accent)}
+    if(r.marks){paragraph("Section score: _____ / "+p.items.reduce((s,q)=>s+q[2],0),13,true,6);if(index===total-1)paragraph("Overall score: _____ / "+r.marks+"   •   Revisit the skills beside missed marks.",12,true,6)}
+   }else{
+    if(p.intro){
+     const read= r.subject==="English"&&p.intro.length>155;
+     if(guide||read)panel(guide?"DISCOVER": "READ / THINK",p.intro,"tint");
+     else{const rows=wrap(p.intro,13.5,false,W-2*M-15);ctx.fillStyle=accent;ctx.fillRect(M,y,3,rows.length*13.5*1.37*density+2);paragraph(p.intro,13.5,false,9,10)}
     }
+    if(p.diagram){y+=resourceDrawModel(ctx,p.diagram,M,y,W-2*M)+8*density}
+    if(guide){for(const b of p.blocks||[])panel(b.label,b.text,b.tone||"plain");if(p.items.length)paragraph("QUICK CHECK  /  Try before looking at the answers",11,true,6,0,accent)}
+    if(review)paragraph("MIXED PRACTICE  /  Explain how you know",11,true,5,0,accent);
+    for(let i=0;i<p.items.length;i++){
+     const [question,lines,marks,format]=p.items[i],n=Math.max(1,Math.min(16,Number(lines)||1));
+     ctx.fillStyle=tint;ctx.fillRect(M,y+1,21*density,19*density);line(String(i+1),M+4*density,y+14*density,12,true,accent);
+     paragraph(question+(marks?" ["+marks+"]":""),14,true,4,28);
+     if(format||/^Draw\b/i.test(question)){
+      const mode=format||"drawing",height=mode==="venn"?Math.max(142,n*19*density):mode==="carroll"?Math.max(112,n*19*density):mode==="investigation"?Math.max(100,n*19*density):n*19*density;
+      resourceDrawAnswerArea(ctx,mode,M+28,y,W-2*M-28,height);y+=height+8*density;
+     }else{for(let j=0;j<n;j++){y+=19*density;rule(M+28,W-M-3,y)}y+=7*density}
+    }
+    if(p.reflect&&y+38*density<=limit)paragraph("CHECK YOUR LEARNING  •  "+p.reflect,11.5,true,7,0,accent);
+    if(r.marks){paragraph("Section score: _____ / "+p.items.reduce((s,q)=>s+q[2],0),12,true,4);if(index===total-1)paragraph("Overall score: _____ / "+r.marks,12,true,4)}
    }
   }
-  if(!answer&&r.marks){paragraph("Section total: _____ / "+p.items.reduce((s,q)=>s+q[2],0),12,true,4);if(index===total-1)paragraph("Overall score: _____ / "+r.marks,12,true,4)}
   if(y>limit)return false;
-  rule(M,W-M,H-43);
-  line(answer?(r.marks?"Marking scheme":"Answer booklet"):(r.type==="Revision workbook"?"Revision workbook":r.marks?"Practice assessment":"Independent practice"),M,H-25,10,false,accent);
-  const foot="Page "+(index+1)+" of "+total;font(10,false);line(foot,W-M-ctx.measureText(foot).width,H-25,10);
-  if(opts.audit)opts.audit({density,bottom:y,limit});
-  return true;
+  footer();if(opts.audit)opts.audit({density,bottom:y,limit});return true;
  }
- for(const d of [1,.95,.90,.86])if(attempt(d))return canvas;
+ for(const d of [1,.95,.90,.86,.82])if(attempt(d))return canvas;
  throw Error("Worksheet page exceeds its printable area: "+r.id+" "+kind+" "+(index+1));
 }
 function resourceRenderImages(r,kind,maxPages=Infinity){
@@ -108,7 +117,7 @@ function resourceDownload(r,kind,open=false){
  catch(e){if(url)URL.revokeObjectURL(url);a.remove();throw e}
 }
 function resourcePreviewText(r,kind){
- return kind==="answers"?r.answers.map((p,i)=>'<section><h4>Page '+(i+1)+'</h4><ul>'+p.map(x=>'<li>'+resourceEsc(x)+'</li>').join("")+'</ul></section>').join(""):r.pages.map((p,i)=>'<section><h4>Page '+(i+1)+' · '+resourceEsc((p.sourceTitle?p.sourceTitle+' · ':'')+p.label)+'</h4><p style="white-space:pre-line">'+resourceEsc(p.intro)+'</p><ol>'+p.items.map(x=>'<li>'+resourceEsc(x[0])+(x[2]?" ["+x[2]+"]":"")+'</li>').join("")+'</ol></section>').join("");
+ return kind==="answers"?r.answers.map((p,i)=>'<section><h4>Page '+(i+1)+'</h4><ul>'+p.map(x=>'<li>'+resourceEsc(x)+'</li>').join("")+'</ul></section>').join(""):r.pages.map((p,i)=>'<section><h4>Page '+(i+1)+' · '+resourceEsc((p.sourceTitle?p.sourceTitle+' · ':'')+p.label)+'</h4><p style="white-space:pre-line">'+resourceEsc(p.intro)+'</p>'+((p.entries||[]).map(e=>'<p>'+resourceEsc(e.title)+' — page '+resourceEsc(e.page)+'</p>').join(''))+((p.blocks||[]).map(b=>'<h5>'+resourceEsc(b.label)+'</h5><p>'+resourceEsc(b.text)+'</p>').join(''))+'<ol>'+p.items.map(x=>'<li>'+resourceEsc(x[0])+(x[2]?" ["+x[2]+"]":"")+'</li>').join("")+'</ol></section>').join("");
 }
 function wireResourceLibrary(){
  const root=document.querySelector(".resourceLibrary");if(!root)return;
