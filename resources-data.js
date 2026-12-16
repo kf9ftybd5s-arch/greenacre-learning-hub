@@ -283,7 +283,7 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "Ask an adult to dictate: ship, chin, bath, song.",
+            "Ask an adult to dictate the four words from the answer booklet. Cover the earlier word lists.",
             4
           ]
         ]
