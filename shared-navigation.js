@@ -1,9 +1,8 @@
 "use strict";
-// The nine destinations are identical on both sites. Local game controls remain separate.
+// The eight destinations are identical on both sites. Local game controls remain separate.
 const SHARED_NAV_ITEMS=[
  ["home","Home","home","index.html#home"],
  ["lessons","Lessons","book","index.html#lessons"],
- ["terms","Terms","calendar","index.html#terms"],
  ["academies","Academies","cap","index.html#academies"],
  ["resources","Resources","subjects","index.html#resources"],
  ["arcade","Arcade","arcade","arcade/"],
@@ -27,7 +26,7 @@ function sharedHubGroup(r){
  if(!r||r==="home")return "home";
  if(r==="daily-report")return "daily-report";
  if(r==="rewards")return "rewards";
- if(r==="terms"||r==="term")return "terms";
+ if(r==="terms"||r==="term")return "lessons";
  if(r==="resources"||r.startsWith("resources/"))return "resources";
  if(["academies","phonics-academy","eal-academy","eal"].includes(r)||r.startsWith("eal/"))return "academies";
  if(["progress","report","my-learning","parents"].includes(r))return "progress";
