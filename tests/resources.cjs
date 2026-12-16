@@ -62,7 +62,7 @@ for(const g of academySets){
  for(const sound of g.sounds){const r=RESOURCE_CATALOG.find(r=>r.id===sound.id);assert.equal(r.pages.length,3);assert.equal(r.phonics.example,sound.example);assert(academyMarkup(g.key,sound.id,{},"sounds").includes('data-academy-resource="'+sound.id+'"'));assert(!sound.words.includes(sound.distractor),sound.id)}
  for(const tab of ["workbooks","reading","games","checks"])assert(!academyMarkup(g.key,"",{},tab).includes("undefined"));
 }
-let saved="";const store={getItem:()=>saved,setItem:(k,v)=>saved=v};assert(academySaveProgress(store,{"language-set-2-1":true,unknown:true}));assert.deepEqual(academyReadProgress(store),{"language-set-2-1":true});assert.deepEqual(academyReadProgress(null),{});
+let saved="";const store={getItem:()=>saved,setItem:(k,v)=>saved=v};assert(academySaveProgress(store,{"language-set-2-1":true,unknown:true}));assert.deepEqual({...academyReadProgress(store)},{"language-set-2-1":true});assert.deepEqual({...academyReadProgress(null)},{});
 assert.equal(RESOURCE_CATALOG.filter(r=>r.id.startsWith("quality-reader-")).length,16);
 assert.equal(RESOURCE_CATALOG.filter(r=>r.id.startsWith("quality-teacher-")).length,3);
 assert.equal(RESOURCE_CATALOG.filter(r=>r.id.startsWith("quality-eal-")&&r.type==="Worksheet pack").length,8);
