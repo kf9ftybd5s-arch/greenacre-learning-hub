@@ -22,6 +22,7 @@ try{
  click('[data-resource-collection="Mixed revision"]');
  click('[data-resource-type-shortcut="Revision workbook"]');
  assert($("#resourceResults [data-resource-id='workbook-maths-t2b']"),"Current-term workbook available");
+ click("#p9BackTopics");
  const search=$("#resourceSearch");search.value="library rescue";$("#resourceSearchAll").checked=true;search.dispatchEvent(new Event("input",{bubbles:true}));
  assert($("#resourceResults [data-resource-id='reading-library-rescue']"),"Cross-term search");
  click("#p9BackTopics");
