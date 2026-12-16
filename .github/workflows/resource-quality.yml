@@ -1,0 +1,33 @@
+name: Resource quality checks
+on:
+  push:
+    paths:
+      - 'resources*.js'
+      - 'resources.css'
+      - 'report-pdf.js'
+      - 'tests/resource*'
+      - '.github/workflows/resource-quality.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  resource-quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run resource regression suite
+        run: node tests/resources.cjs
+      - name: Run actual Chromium canvas and navigation checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          browser="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          for size in 1280,900 390,844; do
+            "$browser" --headless --no-sandbox --disable-dev-shm-usage --allow-file-access-from-files --window-size="$size" --virtual-time-budget=120000 --dump-dom "file://$GITHUB_WORKSPACE/tests/resource-browser.html" > "/tmp/resource-${size}.html"
+            grep -o '<pre id="qa-result"[^>]*>[^<]*</pre>' "/tmp/resource-${size}.html"
+            grep -q 'id="qa-result" data-status="pass"' "/tmp/resource-${size}.html"
+          done
