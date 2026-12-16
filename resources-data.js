@@ -1736,7 +1736,7 @@ const RESOURCE_CATALOG=[
     "description": "Give reasons, support a viewpoint and make a polite request.",
     "type": "Worksheet pack",
     "level": "Green / blue / red",
-    "term": "Term 1 revision",
+    "term": "Term 1A",
     "minutes": 50,
     "pages": [
       {
@@ -1838,7 +1838,7 @@ const RESOURCE_CATALOG=[
     "equipment": "Pencil, spare lined paper.",
     "parentTip": "Ask why a reason might persuade the reader.",
     "updated": "2026-12-16",
-    "halfTerm": "Term 1B",
+    "halfTerm": "Term 1A",
     "collection": "Persuasive writing",
     "guideId": "guide-t1b-persuasive",
     "premium": true,
@@ -12505,8 +12505,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "topic": "Mixed practice",
     "title": "Term 1B English practice",
-    "description": "Assess reading inference, persuasive language and diary writing. Includes a diagnostic feedback sheet.",
-    "objective": "Assess reading inference, persuasive language and diary writing.",
+    "description": "Assess reading inference, diary writing and accurate sentence construction. Includes a diagnostic feedback sheet.",
+    "objective": "Assess reading inference, diary writing and accurate sentence construction.",
     "type": "Assessment",
     "level": "Independent",
     "minutes": 30,
@@ -12566,7 +12566,7 @@ const RESOURCE_CATALOG=[
         "intro": "Write clearly and check punctuation.",
         "items": [
           [
-            "Write a persuasive sentence encouraging children to save water, with a reason.",
+            "Write a first-person past-tense diary sentence showing that you felt excited.",
             3,
             2
           ],
@@ -12582,7 +12582,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "objectives": [
-          "Persuasive request and reason",
+          "First-person past-tense diary writing",
           "Past tense",
           "Diary writing"
         ]
@@ -12609,9 +12609,9 @@ const RESOURCE_CATALOG=[
             ]
           },
           {
-            "guideId": "guide-t1b-persuasive",
-            "title": "Persuasive letter guide",
-            "action": "State a clear opinion, explain a reason and make a polite request.",
+            "guideId": "guide-t1b-diary",
+            "title": "Explorer's diary guide",
+            "action": "Use first person and past tense to describe an event or feeling.",
             "marks": 2,
             "refs": [
               "B1"
@@ -12648,7 +12648,7 @@ const RESOURCE_CATALOG=[
         "6. [2 marks] Relevant title (1), reason linked to passage (1)."
       ],
       [
-        "1. [2 marks] Clear request (1), convincing reason (1).",
+        "1. [2 marks] First-person viewpoint (1), accurate past-tense verb (1). Example: I grinned as I opened the surprise.",
         "2. [2 marks] I walked to the beach and saw a boat. 1 each verb.",
         "3. [6 marks] First person (1), past tense (1), time or setting detail (1), feelings (1), coherent detail (1), accurate capitals and end punctuation (1)."
       ],
@@ -12660,7 +12660,7 @@ const RESOURCE_CATALOG=[
     "curriculum": {
       "status": "topic-aligned",
       "unit": "Mixed revision",
-      "aim": "Assess reading inference, persuasive language and diary writing.",
+      "aim": "Assess reading inference, diary writing and accurate sentence construction.",
       "lessons": [],
       "note": "Topic-level match; exact lesson sequence not verified."
     }
@@ -16578,8 +16578,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "topic": "Mixed revision",
     "title": "Term 1B English revision workbook",
-    "description": "Complete English revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 27 pupil pages and a separate answer guide.",
-    "objective": "Retrieve facts, infer from clues, use first-person past tense in a diary and give reasons in persuasive writing.",
+    "description": "Complete English revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 22 pupil pages and a separate answer guide.",
+    "objective": "Retrieve facts, infer from clues, use first-person past tense in a diary and describe events using precise sensory details.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
     "minutes": 240,
@@ -16611,20 +16611,16 @@ const RESOURCE_CATALOG=[
             "page": 14
           },
           {
-            "title": "Persuasive writing",
+            "title": "Fresh mixed revision",
             "page": 20
           },
           {
-            "title": "Fresh mixed revision",
-            "page": 25
-          },
-          {
             "title": "Independent check · new questions",
-            "page": 26
+            "page": 21
           },
           {
             "title": "My revision plan",
-            "page": 27
+            "page": 22
           }
         ],
         "items": []
@@ -17095,152 +17091,6 @@ const RESOURCE_CATALOG=[
         "sourceLabel": "Red · Independent writing (2 of 2)"
       },
       {
-        "kind": "guide",
-        "label": "Discover · key ideas",
-        "intro": "A persuasive letter explains a view and tries to convince a specific reader to act.",
-        "blocks": [
-          {
-            "label": "WRITING STRUCTURE",
-            "text": "Greeting → request → reasons with evidence → polite conclusion and sign-off.",
-            "tone": "tint"
-          },
-          {
-            "label": "MODEL",
-            "text": "Please consider adding shaded reading areas because children need a comfortable place to read during sunny breaks.",
-            "tone": "plain"
-          },
-          {
-            "label": "CHECKLIST",
-            "text": "Use polite language, clear reasons and connectives such as because, therefore and also.",
-            "tone": "plain"
-          }
-        ],
-        "items": [
-          [
-            "Write one polite request.",
-            1
-          ],
-          [
-            "Which word introduces a reason in the model?",
-            1
-          ]
-        ],
-        "diagram": "argument-chain",
-        "sourceTitle": "Persuasive letter guide",
-        "sourceLabel": "Discover · key ideas"
-      },
-      {
-        "kind": "guide",
-        "label": "Remember · cover, recall and apply",
-        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
-        "diagram": "argument-chain",
-        "blocks": [
-          {
-            "label": "REMEMBER",
-            "text": "A convincing reason explains a benefit to the intended reader. End with a polite request.",
-            "tone": "tint"
-          },
-          {
-            "label": "WORKED EXAMPLE",
-            "text": "Please consider adding a book corner so pupils can read comfortably at breaktime.",
-            "tone": "plain"
-          }
-        ],
-        "items": [
-          [
-            "Write a reason for planting more trees.",
-            2
-          ],
-          [
-            "Write a polite closing.",
-            2
-          ]
-        ],
-        "reflect": "Which idea can I explain without looking?",
-        "sourceTitle": "Persuasive letter guide",
-        "sourceLabel": "Remember · cover, recall and apply"
-      },
-      {
-        "label": "Green · Plan and persuade",
-        "intro": "Imagine you want the school to provide more shaded reading spaces.",
-        "items": [
-          [
-            "Write one clear opinion.",
-            3
-          ],
-          [
-            "Give two reasons for your opinion.",
-            3
-          ],
-          [
-            "Write a polite request.",
-            2
-          ],
-          [
-            "Write a possible response to someone who disagrees.",
-            3
-          ]
-        ],
-        "pathway": "Green",
-        "diagram": "argument-chain",
-        "coach": "Opinion: Our library needs more seating. Reason: More children could read comfortably. Request: Please consider adding two benches.",
-        "strategy": "START HERE • Read or plan first; choose precise language.",
-        "sourceTitle": "Write a letter to improve your school",
-        "sourceLabel": "Green · Plan and persuade"
-      },
-      {
-        "label": "Blue · Apply independently",
-        "intro": "Make your reasons convincing. Explain how each idea could help the school.",
-        "items": [
-          [
-            "Improve: We need more shade because it is nice.",
-            3
-          ],
-          [
-            "Write a reason that begins with Furthermore,",
-            3
-          ],
-          [
-            "Suggest a realistic way the school could start the project.",
-            3
-          ],
-          [
-            "Write a polite closing sentence.",
-            2
-          ]
-        ],
-        "pathway": "Blue",
-        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
-        "sourceTitle": "Write a letter to improve your school",
-        "sourceLabel": "Blue · Apply independently"
-      },
-      {
-        "label": "Red · Write the letter",
-        "intro": "Include a greeting, clear purpose, reasons with explanations, a request and a polite ending.",
-        "items": [
-          [
-            "Opening: Explain why you are writing.",
-            4
-          ],
-          [
-            "Main paragraph: Explain your reasons and examples.",
-            8
-          ],
-          [
-            "Closing: Make a polite request and sign off.",
-            5
-          ],
-          [
-            "A reader says your idea costs too much. Add a respectful reply explaining one realistic benefit or less expensive alternative.",
-            4
-          ]
-        ],
-        "pathway": "Red",
-        "reflect": "Can I check my evidence, spelling and punctuation?",
-        "sourceTitle": "Write a letter to improve your school",
-        "sourceLabel": "Red · Write the letter"
-      },
-      {
         "kind": "review",
         "label": "Mixed review · independent challenge",
         "sourceTitle": "Mixed revision challenge",
@@ -17255,7 +17105,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Write a polite persuasive request to protect a beach, including a reason.",
+            "Write two diary sentences showing how the explorer felt, using actions rather than naming the emotion.",
             3
           ],
           [
@@ -17280,7 +17130,7 @@ const RESOURCE_CATALOG=[
             4
           ],
           [
-            "Write a persuasive reason for reducing litter in school.",
+            "Write a first-person past-tense diary sentence explaining why the discovery mattered to you.",
             2
           ],
           [
@@ -17407,41 +17257,15 @@ const RESOURCE_CATALOG=[
         "3. Accept an original action implying an appropriate feeling, with a clear explanation, in first person and past tense."
       ],
       [
-        "1. Example: Please consider providing more books.",
-        "2. Because."
-      ],
-      [
-        "1. Example: Trees provide shade for pupils.",
-        "2. Example: Thank you for considering my idea."
-      ],
-      [
-        "1. Example: I believe our school should provide more shaded reading spaces.",
-        "2. Examples: a cooler space and a quiet place to read.",
-        "3. Example: Please consider adding a shaded reading corner.",
-        "4. Example: Although it may cost money, a small shaded area could be created gradually."
-      ],
-      [
-        "1. Example: More shade would provide a cooler place for children to read at lunchtime.",
-        "2. Example: Furthermore, a shaded reading space could encourage more children to enjoy books.",
-        "3. Example: Begin with a small covered seating area.",
-        "4. Example: Thank you for considering my suggestion."
-      ],
-      [
-        "1. Look for a clear purpose and appropriate tone.",
-        "2. Look for at least two relevant reasons with detail.",
-        "3. Look for a polite closing and sign-off.",
-        "4. Accept a relevant, polite response with a reason or practical alternative."
-      ],
-      [
         "1. Excited or pleased; she grinned and called to the crew.",
         "2. Example: I grinned when I spotted the island.",
-        "3. Accept a clear polite request and relevant reason.",
+        "3. Example: My hands trembled as I watched the waves. I gripped the rail and took a deep breath.",
         "4. Accept a meaningful sentence with two sensory details."
       ],
       [
         "1. Nervous or worried; she gripped the rail or whispered. Accept other supported inferences.",
         "2. Accept a dated opening, first person, past tense and a discovery.",
-        "3. Example: Less litter makes the playground cleaner and safer.",
+        "3. Example: I treasured the discovery because I had searched for the island for weeks.",
         "4. Accept a coherent sentence with both features, e.g. A brilliant rainbow arched above the field."
       ],
       [
@@ -17453,7 +17277,6 @@ const RESOURCE_CATALOG=[
     "sourcePacks": [
       "english-inference",
       "english-diary",
-      "english-persuasive",
       "english-reading-space",
       "english-t1b-natural-wonders"
     ],
@@ -17462,7 +17285,7 @@ const RESOURCE_CATALOG=[
     "curriculum": {
       "status": "topic-aligned",
       "unit": "Mixed revision",
-      "aim": "Retrieve facts, infer from clues, use first-person past tense in a diary and give reasons in persuasive writing.",
+      "aim": "Retrieve facts, infer from clues, use first-person past tense in a diary and describe events using precise sensory details.",
       "lessons": [],
       "note": "Topic-level match; exact lesson sequence not verified."
     }
@@ -22946,8 +22769,8 @@ const RESOURCE_CATALOG=[
   {
     "id": "guide-t1b-persuasive",
     "subject": "English",
-    "term": "Term 1B",
-    "halfTerm": "Term 1B",
+    "term": "Term 1A",
+    "halfTerm": "Term 1A",
     "topic": "Persuasive writing",
     "collection": "Persuasive writing",
     "title": "Persuasive letter guide",
@@ -28424,8 +28247,8 @@ const RESOURCE_CATALOG=[
     "subject": "English",
     "topic": "Persuasive writing",
     "collection": "Persuasive writing",
-    "term": "Term 1B",
-    "halfTerm": "Term 1B",
+    "term": "Term 1A",
+    "halfTerm": "Term 1A",
     "title": "A greener playground campaign",
     "description": "Create a persuasive poster with reasons and a practical request.",
     "objective": "Create a persuasive poster with reasons and a practical request.",
