@@ -1,0 +1,104 @@
+"use strict";
+/* Resource library: printable packs are generated locally, or supplied as approved static PDFs. */
+const RESOURCE_SUBJECTS=[["Maths","calculator","maths"],["English","book","english"],["Science","science","science"],["Phonics","pencil","practice"],["EAL","globe","progress"]];
+function resourceEsc(x){return String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function resourceFile(r,kind){const f=r[kind==="answers"?"answerPdf":"pupilPdf"];return typeof f==="string"&&/^resources\/pdfs\/[a-zA-Z0-9_-]+\.pdf$/.test(f)?f:""}
+function resourceAvailable(r,kind){return !!resourceFile(r,kind)||(kind==="answers"?Array.isArray(r.answers)&&r.answers.length>0:Array.isArray(r.pages)&&r.pages.length>0)}
+function resourceFilename(r,kind){return "greenacre-"+r.id+(kind==="answers"?"-answers":"-pupil-pack")+".pdf"}
+function resourceMatches(r,f){
+ return (!f.subject||r.subject===f.subject)&&(!f.topic||r.topic===f.topic)&&(!f.term||r.term===f.term)&&(!f.level||r.level===f.level)&&(!f.type||r.type===f.type)&&(!f.search||[r.title,r.description,r.subject,r.topic,r.term,r.level,r.type].join(" ").toLowerCase().includes(f.search.trim().toLowerCase()));
+}
+function resourceOptions(values,label){return '<option value="">'+resourceEsc(label)+'</option>'+[...new Set(values.filter(Boolean))].sort().map(v=>'<option value="'+resourceEsc(v)+'">'+resourceEsc(v)+'</option>').join("")}
+function resourceLibraryPage(){
+ return '<div class="resourceLibrary"><a href="#home">← Home</a><section class="hero resourceHero"><div><p class="eyebrow">Year 4 · Independent learning</p><h1>Learning Resources</h1><p>Choose a printable worksheet or workbook, try the activities on paper and check your learning afterwards.</p></div>'+hubIcon("book","hero")+'</section><section aria-labelledby="resourceSubjectsHeading" class="section"><h2 id="resourceSubjectsHeading">Choose a subject</h2><div class="resourceSubjects">'+RESOURCE_SUBJECTS.map(([s,icon,tone])=>'<button type="button" class="resourceSubject homeTone-'+tone+'" data-resource-subject="'+resourceEsc(s)+'" aria-pressed="false">'+hubIcon(icon,"large")+'<span><strong>'+s+'</strong><small>'+RESOURCE_CATALOG.filter(r=>r.subject===s).length+' resource'+(RESOURCE_CATALOG.filter(r=>r.subject===s).length===1?"":"s")+'</small></span></button>').join("")+'</div></section><section class="card resourceFilters" aria-label="Filter resources"><div class="resourceFilterTitle"><h2>Find a resource</h2><button type="button" class="alt" id="resourceReset">Clear filters</button></div><label for="resourceSearch">Search topics or titles</label><input type="search" id="resourceSearch" placeholder="e.g. geometry or reading" autocomplete="off"><div class="resourceFilterGrid">'+[["Subject","subject",RESOURCE_SUBJECTS.map(x=>x[0])],["Topic","topic",RESOURCE_CATALOG.map(r=>r.topic)],["Term","term",RESOURCE_CATALOG.map(r=>r.term)],["Difficulty","level",RESOURCE_CATALOG.map(r=>r.level)],["Resource type","type",RESOURCE_CATALOG.map(r=>r.type)]].map(([label,key,values])=>'<label>'+label+'<select id="resourceFilter-'+key+'">'+resourceOptions(values,"All "+label.toLowerCase()+(label==="Difficulty"?" levels":label==="Resource type"?"s":"s"))+'</select></label>').join("")+'</div></section><p class="muted resourceHelp">All starter packs are original independent practice resources. Maths, English and Science revisit Stage 4 skills; Phonics and EAL provide additional language support. Print in black and white. Try the pupil pack before opening the answers.</p><p id="resourceCount" role="status" aria-live="polite"></p><div class="resourceGrid" id="resourceResults"></div><section class="card resourceFuture"><h2>More resources will be added</h2><p>Look here for new topic workbooks, weekly practice sheets, greater depth challenges and holiday learning packs as they become available.</p><a class="btn alt" href="#lessons">Back to my lessons</a></section></div>';
+}
+function resourceCard(r){
+ const s=RESOURCE_SUBJECTS.find(x=>x[0]===r.subject)||RESOURCE_SUBJECTS[0],pupilCount=r.pupilPages||r.pages?.length,answerCount=r.answerPages||r.answers?.length;
+ const controls=(kind,label,count)=>!resourceAvailable(r,kind)?"":'<div class="resourceFileRow"><div><strong>'+label+'</strong><small>'+(count?count+' page'+(count===1?"":"s")+" · ":"")+'PDF</small></div><div class="resourceFileActions"><button type="button" class="alt" data-resource-action="preview" data-resource-kind="'+kind+'">Preview</button><button type="button" data-resource-action="download" data-resource-kind="'+kind+'">'+hubIcon("download","small")+' Download</button></div></div>';
+ return '<article class="card resourceCard" data-resource-id="'+resourceEsc(r.id)+'"><div class="resourceCardTop homeTone-'+s[2]+'">'+hubIcon(s[1],"large")+'<div><p class="eyebrow">'+resourceEsc(r.subject)+' · '+resourceEsc(r.topic)+'</p><h2>'+resourceEsc(r.title)+'</h2></div></div><div class="resourceCardBody"><p>'+resourceEsc(r.description)+'</p><div class="resourceTags"><span>'+resourceEsc(r.term)+'</span><span>'+resourceEsc(r.level)+'</span><span>'+resourceEsc(r.type)+'</span><span>'+resourceEsc(r.minutes)+' min</span></div>'+controls("pupil","Pupil pack",pupilCount)+controls("answers","Answer booklet",answerCount)+'<p class="muted resourceAnswerNote">Check the answers after you have tried the activities.</p><p class="resourceStatus" role="status" aria-live="polite"></p><div class="resourcePreview" hidden></div></div></article>';
+}
+/* A4 page layout. The same rendered pages are used for preview and PDF export. */
+function resourceRenderPage(r,kind,index,doc=document){
+ const W=620,H=877,M=39,limit=H-53,scale=2;
+ const canvas=doc.createElement("canvas");canvas.width=W*scale;canvas.height=H*scale;
+ const ctx=canvas.getContext("2d");if(!ctx)throw Error("Printable page rendering unavailable");
+ ctx.scale(scale,scale);ctx.fillStyle="#fff";ctx.fillRect(0,0,W,H);
+ const fontStack='"Comic Sans MS","Comic Sans","Chalkboard SE","Chalkboard","Comic Neue","Arial Rounded MT Bold",Arial,sans-serif';
+ let y=M;
+ function font(size,bold){ctx.font=(bold?"bold ":"")+size+"px "+fontStack}
+ function line(text,x,baseline,size,bold=false){font(size,bold);ctx.fillStyle="#202020";ctx.fillText(text,x,baseline)}
+ function wrap(text,size,bold=false,width=W-M*2){
+  font(size,bold);const result=[];
+  for(const para of String(text).split("\n")){let row="";for(const word of para.trim().split(/\s+/)){if(!word)continue;const next=row?row+" "+word:word;if(row&&ctx.measureText(next).width>width){result.push(row);row=word}else row=next}result.push(row)}return result;
+ }
+ function paragraph(text,size=14,bold=false,gap=9,indent=0){const rows=wrap(text,size,bold,W-2*M-indent);for(const row of rows){line(row,M+indent,y+size,size,bold);y+=size*1.4}y+=gap}
+ function rule(x1,x2,yy){ctx.strokeStyle="#a0a0a0";ctx.lineWidth=.7;ctx.beginPath();ctx.moveTo(x1,yy);ctx.lineTo(x2,yy);ctx.stroke()}
+ const answer=kind==="answers",p=r.pages?.[index],total=answer?r.answers.length:r.pages.length;
+ paragraph("GREENACRE LEARNING HUB  |  YEAR 4",10,true,6);
+ paragraph(r.title,24,true,5);
+ paragraph(r.subject+" · "+r.topic+" · "+(answer?"Answer guidance":p.label),15,true,12);
+ if(!answer){line("Name: __________________________",M,y+13,13);line("Date: ______________",W-M-165,y+13,13);y+=29;}
+ rule(M,W-M,y);y+=12;
+ if(answer){
+  paragraph("Check your learning after attempting the pupil pack. Accept equivalent correct explanations and drawings.",12,false,12);
+  paragraph(p?.label||"Answer guidance",16,true,8);
+  for(const text of r.answers[index])paragraph(text,14,false,12);
+ }else{
+  paragraph(p.intro,14,false,14);
+  for(let i=0;i<p.items.length;i++){
+   const [question,lines]=p.items[i];paragraph((i+1)+". "+question,15,true,5);
+   const n=Math.max(1,Math.min(6,Number(lines)||1));
+   if(/^Draw\b/i.test(question)){ctx.strokeStyle="#aaa";ctx.lineWidth=.8;ctx.strokeRect(M,y,W-2*M,n*18);y+=n*18+12;}
+   else{for(let j=0;j<n;j++){y+=18;rule(M+3,W-M-3,y)}y+=11;}
+  }
+ }
+ if(y>limit)throw Error("Worksheet page exceeds its printable area: "+r.id+" "+kind+" "+(index+1));
+ rule(M,W-M,H-43);
+ line("Independent practice · "+(answer?"Answer booklet":"Pupil pack"),M,H-25,10);
+ const foot="Page "+(index+1)+" of "+total;font(10,false);line(foot,W-M-ctx.measureText(foot).width,H-25,10);
+ return canvas;
+}
+function resourceRenderImages(r,kind){
+ const length=kind==="answers"?r.answers?.length:r.pages?.length;
+ if(!length)throw Error("No printable pages");
+ const pages=[];let width=0,height=0;
+ for(let i=0;i<length;i++){const canvas=resourceRenderPage(r,kind,i);width=canvas.width;height=canvas.height;pages.push(canvas.toDataURL("image/jpeg",.90));canvas.width=0;canvas.height=0}
+ return {pages,width,height};
+}
+function resourceDownload(r,kind){
+ const file=resourceFile(r,kind),a=document.createElement("a");let url="";
+ try{if(file)a.href=file;else{const rendered=resourceRenderImages(r,kind);url=URL.createObjectURL(assembleReportPdf(rendered.pages,rendered.width,rendered.height));a.href=url}a.download=resourceFilename(r,kind);document.body.appendChild(a);a.click();a.remove();if(url)setTimeout(()=>URL.revokeObjectURL(url),30000);}
+ catch(e){if(url)URL.revokeObjectURL(url);a.remove();throw e}
+}
+function resourcePreviewText(r,kind){
+ return kind==="answers"?r.answers.map((p,i)=>'<section><h4>Page '+(i+1)+'</h4><ul>'+p.map(x=>'<li>'+resourceEsc(x)+'</li>').join("")+'</ul></section>').join(""):r.pages.map((p,i)=>'<section><h4>Page '+(i+1)+' · '+resourceEsc(p.label)+'</h4><p style="white-space:pre-line">'+resourceEsc(p.intro)+'</p><ol>'+p.items.map(x=>'<li>'+resourceEsc(x[0])+'</li>').join("")+'</ol></section>').join("");
+}
+function wireResourceLibrary(){
+ const root=document.querySelector(".resourceLibrary");if(!root)return;
+ const result=root.querySelector("#resourceResults"),count=root.querySelector("#resourceCount"),search=root.querySelector("#resourceSearch"),keys=["subject","topic","term","level","type"],selects=Object.fromEntries(keys.map(k=>[k,root.querySelector("#resourceFilter-"+k)]));
+ const draw=()=>{const f=Object.fromEntries(keys.map(k=>[k,selects[k].value]));f.search=search.value;const matches=RESOURCE_CATALOG.filter(r=>resourceMatches(r,f));count.textContent=matches.length+" resource"+(matches.length===1?"":"s")+" found";result.innerHTML=matches.length?matches.map(resourceCard).join(""):'<section class="card resourceEmpty"><h2>No matching resources yet</h2><p>Try another subject, topic or difficulty, or clear the filters.</p></section>';root.querySelectorAll("[data-resource-subject]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.resourceSubject===f.subject)))};
+ const topics=()=>{const current=selects.topic.value;const list=RESOURCE_CATALOG.filter(r=>!selects.subject.value||r.subject===selects.subject.value).map(r=>r.topic);selects.topic.innerHTML=resourceOptions(list,"All topics");if(list.includes(current))selects.topic.value=current};
+ root.querySelectorAll("[data-resource-subject]").forEach(b=>b.addEventListener("click",()=>{selects.subject.value=selects.subject.value===b.dataset.resourceSubject?"":b.dataset.resourceSubject;topics();draw()}));
+ selects.subject.addEventListener("change",()=>{topics();draw()});for(const k of keys.filter(k=>k!=="subject"))selects[k].addEventListener("change",draw);
+ search.addEventListener("input",draw);
+ root.querySelector("#resourceReset").addEventListener("click",()=>{for(const k of keys)selects[k].value="";search.value="";topics();draw()});
+ result.addEventListener("click",e=>{
+  const b=e.target.closest("[data-resource-action]");if(!b)return;
+  const card=b.closest("[data-resource-id]"),r=RESOURCE_CATALOG.find(x=>x.id===card?.dataset.resourceId);if(!r)return;
+  const kind=b.dataset.resourceKind,action=b.dataset.resourceAction;if(!["pupil","answers"].includes(kind)||!resourceAvailable(r,kind))return;
+  const status=card.querySelector(".resourceStatus"),preview=card.querySelector(".resourcePreview");
+  if(action==="close"){preview.hidden=true;preview.innerHTML="";card.querySelector('[data-resource-action="preview"][data-resource-kind="'+kind+'"]')?.focus();return}
+  try{
+   if(action==="download"){resourceDownload(r,kind);status.textContent="PDF download requested. Check your downloads folder.";return}
+   if(action!=="preview")return;
+   result.querySelectorAll(".resourcePreview").forEach(p=>{p.hidden=true;p.innerHTML=""});
+   const file=resourceFile(r,kind),label=kind==="answers"?"Answer booklet":"Pupil pack";
+   let body;
+   if(file){body='<p><a class="btn" href="'+resourceEsc(file)+'" target="_blank" rel="noopener">Open PDF preview in a new tab ↗</a></p><p class="muted">If your device cannot display the PDF, download it instead.</p>';}
+   else{const rendered=resourceRenderImages(r,kind);body='<div class="resourcePreviewPages">'+rendered.pages.map((url,i)=>'<img src="'+url+'" alt="'+resourceEsc(r.title+" · "+label+" · page "+(i+1))+'" width="1240" height="1754">').join("")+'</div><details><summary>Read the worksheet as text</summary>'+resourcePreviewText(r,kind)+'</details>';}
+   preview.innerHTML='<div class="resourcePreviewHeader"><h3 tabindex="-1">'+label+' preview</h3><button type="button" class="alt" data-resource-action="close" data-resource-kind="'+kind+'">Close</button></div>'+body+'<button type="button" data-resource-action="download" data-resource-kind="'+kind+'">'+hubIcon("download","small")+' Download '+label.toLowerCase()+'</button>';
+   preview.hidden=false;preview.querySelector("h3").focus();status.textContent="";
+  }catch(err){status.textContent="The PDF could not be prepared on this device. Please try again in another browser.";console.error(err)}
+ });
+ draw();
+}
