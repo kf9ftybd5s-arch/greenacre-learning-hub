@@ -1899,7 +1899,7 @@ const RESOURCE_CATALOG=[
         "items": [
           [
             "Write your diary entry. Aim for 6–8 sentences. You may plan on spare paper and continue on lined paper if needed.",
-            6,
+            14,
             7
           ]
         ]
@@ -2442,7 +2442,7 @@ const RESOURCE_CATALOG=[
     "term": "Term 1 revision",
     "level": "Green & red",
     "type": "Revision workbook",
-    "minutes": 150,
+    "minutes": 175,
     "pages": [
       {
         "label": "Reading comprehension · Green practice",
@@ -2808,7 +2808,7 @@ const RESOURCE_CATALOG=[
     "term": "Term 1 revision",
     "level": "Green & red",
     "type": "Revision workbook",
-    "minutes": 100,
+    "minutes": 115,
     "pages": [
       {
         "label": "Living things and skeletons · Green practice",
