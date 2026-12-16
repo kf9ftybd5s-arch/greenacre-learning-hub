@@ -49,3 +49,29 @@
  @media(max-width:380px){.p8SoundGroups{grid-template-columns:minmax(0,1fr)}.phase7Home .p7QuickGrid{grid-template-columns:minmax(0,1fr)}}
  @media(prefers-reduced-motion:reduce){.p8SoundGroup,.p8Thumbnail{transition:none!important}}
 }
+
+/* User feedback: return to direct access without removing the useful Phase 8 features. */
+@media screen{
+ #hubNav .sharedNav,#bar .sharedNav{grid-template-columns:repeat(9,minmax(0,1fr));gap:5px}
+ #hubNav .sharedNav .sharedNavTab,#bar .sharedNav .sharedNavTab{font-size:clamp(.75rem,1vw,.9rem);gap:5px;padding:6px 4px;min-height:48px}
+ #hubNav .sharedNav [data-nav-group="daily-report"],#bar .sharedNav [data-nav-group="daily-report"]{background:#f6d688;color:#234338;border-color:#c49a45;font-weight:850}
+ #hubNav .sharedNav [data-nav-group="daily-report"]:hover,#bar .sharedNav [data-nav-group="daily-report"]:hover{background:#ffe8a9;color:#173d2e}
+ .phase7Home>.dailyFinishCard{margin:16px 0 20px;border:2px solid #c49a45;background:#fffae9;color:#254738}
+ .phase7Home>.dailyFinishCard h2{margin-top:0}
+ .directTermShelf{margin:24px 0}.directTermShelf .p7SectionHead a{font-size:.9rem;font-weight:700}
+ .directTermGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+ .directTermCard{display:grid;gap:5px;padding:15px;border:1px solid #c9dcd2;border-radius:14px;background:#fff;color:#24513c;text-decoration:none;min-height:100px;align-content:start}
+ .directTermCard strong{font-size:1.12rem}.directTermCard span{font-size:.85rem}.directTermCard small{font-size:.76rem;color:#536b5f}
+ .directTermCard:nth-child(4){background:#e6f3e9;border:2px solid #397c54}
+ .directTermCard:hover{border-color:#397c54;box-shadow:0 4px 12px #163b3020}.directTermCard:focus-visible{outline:3px solid #a36719;outline-offset:2px}
+ .phase7Home .p7QuickGrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .resourceLibrary>.resourceTermShelf h2{margin:0 0 4px}.resourceLibrary>.resourceTermShelf p{margin:0 0 12px}
+ @media(max-width:1000px){#hubNav .sharedNav,#bar .sharedNav{grid-template-columns:repeat(5,minmax(0,1fr))}.phase7Home .p7QuickGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+ @media(max-width:700px){
+  #hubNav[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedNav,#bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedNav,#hubNav.siteMenuOpen .sharedNav,#bar.siteMenuOpen .sharedNav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+  #hubNav .sharedNav .sharedNavTab,#bar .sharedNav .sharedNavTab,#hubNav.siteMenuOpen .sharedNav .sharedNavTab,#bar.siteMenuOpen .sharedNav .sharedNavTab{min-height:44px;flex-direction:row;justify-content:center;font-size:.78rem;gap:4px}
+  .sharedNavTab .hub3d{width:21px;height:21px}.directTermGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .directTermCard{padding:11px;min-height:90px}.directTermCard strong{font-size:1rem}
+ }
+ @media(max-width:380px){#hubNav .sharedNav .sharedNavTab,#bar .sharedNav .sharedNavTab{flex-direction:column;min-height:50px}.directTermCard{padding:9px}.phase7Home .p7QuickGrid{grid-template-columns:minmax(0,1fr)}}
+}
