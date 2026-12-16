@@ -1,6 +1,7 @@
 "use strict";
 // Original, monochrome teaching diagrams for A4 resource PDFs.
 function resourceDrawModel(ctx,key,x,y,w){
+ if(key.startsWith("phonics-"))return phonicsModel(ctx,key,x,y,w);
  if(key.startsWith("lang-"))return languageDraw(ctx,key,x,y,w);
  ctx.save();ctx.translate(x,y);ctx.strokeStyle="#333";ctx.fillStyle="#222";ctx.lineWidth=1.25;
  const L=(x1,y1,x2,y2)=>{ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke()};
@@ -335,20 +336,8 @@ function buildPhonicsAcademy(catalog){
  for(const [key,label,title,collection] of sets){
   const records=catalog.filter(r=>new RegExp("^language-"+key+"-\\d+$").test(r.id)).sort((a,b)=>Number(a.id.split("-").at(-1))-Number(b.id.split("-").at(-1)));
   const sounds=records.map(r=>{
-   const match=r.title.match(/^\d+ · (.+) — read, spell and apply$/);if(!match)throw Error("Unrecognised sound title "+r.id);
-   const sound=match[1],grapheme=sound.split(" as in ")[0],example=r.pages[0].diagram.split("|")[2],words=r.pages[0].items[1][0].replace("Find and underline the target spelling in these words: ","").replace(/\.$/,"").split(", ");
-   const distractor=r.pages[0].items[3][0].match(/^Look at (.+?)\. Find/)[1].split(", ")[1];
-   const soundInfo={id:r.id,sound,grapheme,example,words,distractor,coach:r.pages[0].coach};
-   r.phonics=soundInfo;
-   // Make the individual page labels and headings consistently identify the skill.
-   r.pages[0].label="Green · Recognise and write";
-   r.pages[1].label="Blue · Blend, read and spell";
-   r.pages[2].label="Red · Apply and explain";
-   r.pages[0].strategy="SAY → SPOT → BLEND → WRITE";
-   r.pages[1].strategy="READ → COVER → WRITE → CHECK";
-   r.pages[2].strategy="SAY IT ALOUD BEFORE WRITING";
-   // Make the fourth recognition task a genuine word-bank comparison.
-   r.pages[0].items[3][0]="Read or listen with an adult: "+[words[0],distractor,words[2]].join(", ")+". Which two belong to the target word bank? Copy them.";
+   const soundInfo=r.phonics;
+   if(!soundInfo)throw Error("Missing audited phonics metadata "+r.id);
    return soundInfo;
   });
   const guideId="language-guide-"+key;
@@ -367,18 +356,18 @@ function buildPhonicsAcademy(catalog){
    if((i+1)%6===0||i===sounds.length-1){
     const recent=sounds.slice(Math.floor(i/6)*6,i+1),q=[
      ["Say the sound or spelling pattern for each: "+recent.map(x=>x.sound).join(", ")+".",2],
-     ["Read these words aloud: "+recent.map(x=>x.example).join(", ")+". Ask an adult to help with any other untaught sound.",2],
+     ["Read these words aloud: "+recent.filter(x=>!x.letterOnly).map(x=>x.example).join(", ")+". Ask an adult to help with any other untaught sound.",2],
      ["Cover the word list. Ask an adult to dictate two words from answer 3.",3],
      ["Choose one sound to practise again. Explain what you find difficult.",2]
     ];
     pages.push({label:"Revision checkpoint · sounds "+(Math.floor(i/6)*6+1)+"–"+(i+1),sourceTitle:label+" · Review",intro:"Try independently if the sounds have been taught. An adult can read the instructions.",items:q});
-    answers.push(["1. Adult checks the taught sounds, including the example-specific pronunciation.","2. Adult checks accurate blending and reading.","3. Dictate "+recent[0].example+" and "+recent.at(-1).example+".","4. Accept a specific difficulty and revisit the matching sound page."]);
+    answers.push(["1. Adult checks the taught sounds, including the example-specific pronunciation.","2. Adult checks accurate blending and reading.","3. Dictate "+recent.filter(x=>!x.letterOnly)[0]?.example+" and "+recent.at(-1).example+".","4. Accept a specific difficulty and revisit the matching sound page."]);
    }
   }
   entries.push({title:"Independent check · new questions",page:pages.length+1});
-  const fresh=sounds.filter((x,i)=>i%Math.max(1,Math.floor(sounds.length/5))===0).slice(0,5);
+  const fresh=sounds.filter(x=>!x.letterOnly).filter((x,i)=>i%Math.max(1,Math.floor(sounds.length/5))===0).slice(0,5);
   pages.push({label:"Independent check · new questions",sourceTitle:label+" · Final check",intro:"Ask an adult to record reading and spelling accurately. This is a practice check, not an official placement assessment.",items:[["Read these words aloud: "+fresh.map(x=>x.words[1]).join(", ")+".",2],["Ask an adult to dictate the words in answer 2 without showing you.",4],["Write or say one meaningful sentence using a word you read.",3]]});
-  answers.push(["1. Adult checks each word read accurately.","2. Dictate "+fresh.map(x=>x.words[2]).join(", ")+".","3. Accept a meaningful sentence."]);
+  answers.push(["1. Adult checks each word read accurately.","2. Dictate "+fresh.map(x=>x.words.at(-1)).join(", ")+".","3. Accept a meaningful sentence."]);
   entries.push({title:"My revision plan",page:pages.length+1});
   pages.push({label:"Reflect and plan",sourceTitle:"My revision plan",intro:"Choose what to practise next with your adult.",items:[["Which three spellings can you recognise quickly?",3],["Which two spellings do you need to revisit?",3],["Choose a sound pack or reading booklet for your next session.",2]]});
   answers.push(["1. Accept three relevant spellings.","2. Identify specific gaps.","3. Choose a suitable resource with an adult."]);
@@ -388,4 +377,64 @@ function buildPhonicsAcademy(catalog){
  }
  return metadata;
 }
+function phonicsModel(ctx,key,x,y,w){
+ const [kind,raw,word]=key.split("|");ctx.save();ctx.translate(x,y);ctx.strokeStyle="#42534c";ctx.fillStyle="#25362f";ctx.lineWidth=1.5;ctx.textAlign="center";
+ const chunks=raw.split(",");const cw=Math.min(95,(w-24)/chunks.length),start=(w-cw*chunks.length)/2;
+ if(kind==="phonics-segment"){for(const [i,g] of chunks.entries()){const cx=start+(i+.5)*cw;ctx.strokeRect(cx-cw/2+3,4,cw-6,48);ctx.font="bold 24px Arial";ctx.fillText(g,cx,35);ctx.beginPath();if(g.length===1){ctx.arc(cx,63,3,0,Math.PI*2);ctx.stroke()}else{ctx.moveTo(cx-14,63);ctx.lineTo(cx+14,63);ctx.stroke()}}ctx.font="bold 15px Arial";ctx.fillText("Blend: "+word,w/2,91);ctx.restore();return 101}
+ if(kind==="phonics-bank"){for(const [i,g] of chunks.entries()){const cx=(i+.5)*w/chunks.length;ctx.font="bold 22px Arial";ctx.fillText(g,cx,33);ctx.beginPath();ctx.moveTo(cx-w/chunks.length*.36,48);ctx.lineTo(cx+w/chunks.length*.36,48);ctx.stroke()}ctx.restore();return 60}
+ ctx.restore();throw Error("Unknown phonics model");
+}
+function strengthenPhonics(catalog){
+ // Each word is explicitly segmented into graphemes. A slash separates letter groups, not syllables.
+ const foundation=[
+ ["m",[],["m","a","s"]],["a",[],["a","m","s"]],["s",["a/m","s/a/m"],["s","m","a"]],["d",["d/a/d","s/a/d","a/d"],[]],["t",["m/a/t","s/a/t","t/a/m"],[]],
+ ["i",["s/i/t","d/i/m","m/i/d"],[]],["n",["n/a/p".replace("/p",""),"n/i/t","t/i/n"],[]],["p",["p/i/n","p/a/t","n/a/p"],[]],["g",["g/a/p","p/i/g","d/i/g"],[]],["o",["d/o/g","p/o/t","t/o/p"],[]],["c",["c/a/t","c/o/t","c/a/p"],[]],["k",["k/i/t","k/i/d","s/k/i/p"],[]],["u",["c/u/p","p/u/p","m/u/d"],[]],["b",["b/a/t","b/i/n","b/u/d"],[]],["f",["f/a/n","f/i/t","f/u/n"],[]],["e",["p/e/n","n/e/t","b/e/d"],[]],["l",["l/i/d","l/a/p","l/e/g"],[]],["h",["h/a/t","h/e/n","h/o/p"],[]],["sh",["sh/o/p","sh/i/p","sh/e/d"],[]],["r",["r/a/t","r/i/p","r/u/n"],[]],["j",["j/a/m","j/e/t","j/u/g"],[]],["v",["v/a/n","v/e/t","v/a/t"],[]],["y",["y/e/s","y/e/t","y/u/m"],[]],["w",["w/e/t","w/i/g","w/i/n"],[]],["th",["th/i/n","th/i/k".replace("/k","/k"),"m/o/th"],[]],["z",["z/i/p","z/a/p","z/i/g"],[]],["ch",["ch/a/t","ch/i/n","ch/o/p"],[]],["qu",["qu/i/t","qu/i/z","qu/i/p"],[]],["x",["b/o/x","f/o/x","s/i/x"],[]],["ng",["r/i/ng","s/o/ng","b/a/ng"],[]],["nk",["p/i/nk","s/i/nk","b/a/nk"],[]],["ck",["b/a/ck","n/e/ck","s/o/ck"],[]]
+ ];
+ // Remove questionable or nonstandard early words; retain only actual taught spellings.
+ foundation[2][1]=["a/m","s/a/m"];foundation[3][1]=["d/a/d","s/a/d"];foundation[4][1]=["m/a/t","s/a/t","a/t"];foundation[6][1]=["n/i/t","t/i/n","a/n"];foundation[24][1]=["th/i/n","m/o/th","th/a/t"];
+ const second=[
+ ["d/ay","p/l/ay","s/t/ay"],["s/ee","f/ee/t","g/r/ee/n"],["n/igh/t","l/igh/t","b/r/igh/t"],["s/n/ow","g/r/ow","s/l/ow"],["m/oo/n","f/oo/d","p/oo/l"],["b/oo/k","l/oo/k","f/oo/t"],["c/ar","p/ar/k","f/ar/m"],["f/or/k","s/or/t","s/t/or/m"],["h/air","f/air","ch/air"],["b/ir/d","sh/ir/t","f/ir/s/t"],["ou/t","l/ou/d","r/ou/n/d"],["b/oy","t/oy","e/n/j/oy"]
+ ];
+ const third=[
+ ["l/ea/f","t/ea/m","s/ea/t"],["c/oi/n","j/oi/n","p/oi/n/t"],["c/a-e/k","n/a-e/m","g/a-e/m"],["b/i-e/k","t/i-e/m","s/l/i-e/d"],["h/o-e/m","b/o-e/n","r/o-e/p"],["c/u-e/b","t/u-e/n","m/u-e/l"],["s/aw","c/l/aw","d/r/aw"],["c/are","sh/are","s/c/are"],["t/ur/n","b/ur/n","c/ur/l"],["f/er/n","t/er/m","h/er"],["c/ow","t/ow/n","d/ow/n"],["r/ai/n","t/r/ai/n","p/ai/n/t"],["b/oa/t","c/oa/t","r/oa/d"],["g/r/ew","b/l/ew","f/l/ew"],["f/ire","w/ire","h/ire"],["h/ear","n/ear","d/ear"],["p/ure","c/ure","s/e/c/ure"],["m/e","h/e","w/e"]
+ ];
+ const extension=[["a/c/tion","s/t/a/tion","m/o/tion"],["c/au/tious","a/m/b/i/tious","n/u/t/r/i/tious"],["p/r/e/cious","d/e/l/i/cious","s/p/a/cious"]];
+ // Suffix word stress and syllables are modelled orally, not misrepresented as phoneme segmentation.
+ const sets=[["set-1",foundation.map(r=>r[1])],["set-2",second],["set-3",third],["extended",extension]];
+ const flatten=chunks=>{const p=chunks.split("/"),i=p.findIndex(x=>x.includes("-"));if(i>=0){const [a,b]=p[i].split("-");return p.slice(0,i).join("")+a+p.slice(i+1).join("")+b}return p.join("")};
+ const seen=[];
+ const contrasts={"ay":["day","rain","play","train"],"ee":["see","leaf","feet","team"],"igh":["night","bike","light","time"],"ow as in snow":["snow","boat","grow","coat"],"oo as in moon":["moon","book","food","foot"],"oo as in book":["book","moon","look","pool"],"ar":["car","cat","park","pat"],"or":["fork","fog","sort","sit"],"air":["hair","car","chair","chat"],"ir":["bird","burn","shirt","turn"],"ou":["out","cow","loud","down"],"oy":["boy","coin","toy","join"],"ea":["leaf","see","team","feet"],"oi":["coin","boy","join","toy"],"a-e":["cake","rain","name","train"],"i-e":["bike","night","time","light"],"o-e":["home","boat","bone","coat"],"u-e":["cube","cup","mule","mud"],"aw":["saw","fork","draw","storm"],"are":["care","hair","share","chair"],"ur":["turn","bird","burn","shirt"],"er":["fern","bird","term","shirt"],"ow as in cow":["cow","snow","down","grow"],"ai":["rain","day","train","play"],"oa":["boat","snow","coat","grow"],"ew":["grew","moon","blew","food"],"ire":["fire","far","wire","war"],"ear":["hear","hair","near","chair"],"ure":["pure","cure"],"e as in me":["me","see","he","feet"]};
+ const p=(label,pathway,intro,items,extra={})=>({label,pathway,intro,items:items.map(q=>[q[0],q[1],...(q[3]?[0,q[3]]:[])]),...extra});
+ const a=items=>items.map((q,i)=>`${i+1}. ${q[2]}`);
+ for(const [group,banks] of sets)for(const [i,bank] of banks.entries()){
+  const r=catalog.find(x=>x.id===`language-${group}-${i+1}`),sound=r.title.match(/^\d+ · (.+) —/)[1],g=sound.split(" as in ")[0],early=group==="set-1",suffix=group==="extended",split=g.includes("-");
+  const chunks=bank.map(x=>x.split("/")),words=bank.map(flatten),hasWords=words.length>0;
+  if(early){seen.push(g);for(const seg of chunks)if(seg.some(x=>!seen.includes(x)))throw Error("Untaught grapheme "+r.id+" "+seg.join("/"))}
+  const sample=hasWords?words[0]:g,model=hasWords?(suffix?`Say ${sample} naturally. Notice the ending ${g}; say the word again and discuss its meaning.`:split?`In ${sample}, ${g} is a split spelling. The vowel letters work together across the consonant. Blend the word from left to right.`:`Say the sound for each spelling: ${chunks[0].join(" · ")}. Blend to read ${sample}.`):`An adult says ${g} as a pure sound. Watch the letter being formed. Copy it, then say it without adding an extra vowel sound.`;
+  const alt=contrasts[sound]||[],odd=alt.find(w=>!words.includes(w))|| (early?(seen.find(x=>x!==g)||g):"");
+  const gq=[["Say the target sound or spelling pattern. Copy "+g+" three times.",2,"Adult checks recognition and recognisable letter formation."],["Find the target spelling in: "+(hasWords?words.join(", "):[g,g==="m"?"a":"m",g,g==="m"?"s":"m",g].join("  "))+". Underline each target.",2,"Underline the target spelling only."],hasWords?["Read the model word, then write it from memory.",2,sample]:["An adult says the target sound or another familiar sound. Point to the matching letter.",1,"Adult checks oral recognition; do not expect independent reading yet."]];
+  const bq=hasWords?[
+   ["Read each word aloud. Mark one sound button per grapheme, using a line for a multi-letter spelling.",2,"Adult checks the taught grapheme groups: "+chunks.map(x=>x.join(" · ")).join("; ")+"."],
+   ["Ask an adult to say the words from answer 2. Write them without looking.",3,"Dictate "+words.slice(0,3).join(", ")+"."],
+   ["Choose one word and change one known sound to make another real word, with adult help.",2,"Accept a valid one-phoneme substitution using taught spellings; oral response is acceptable."]
+  ]:[["Copy the target letter. Cover it and try writing it from memory.",3,"Accept recognisable copies."],["An adult models the target sound, then says it mixed with other sounds. Tap when you hear it.",1,"Adult records accurate listening."],["Look at the letter and say the sound without adult prompting.",1,"Adult records accuracy."]];
+  if(suffix)bq[0]=["Read each word aloud. Underline the ending "+g+".",2,"Underline the ending in each word: "+words.join(", ")+"."];
+  if(split)bq[0]=["Read each word aloud. Draw a curved line linking the two letters of the split spelling.",2,"Link the two vowel letters in each word."];
+  if(["qu","x","nk"].includes(g)&&early)bq[0]=["Read each word aloud. Mark the taught spelling groups. Ask an adult about the two sounds represented by "+g+".",2,"Accept the grouping shown; "+g+" represents two phonemes in these examples."];
+  const rq=hasWords?[
+   alt.length>=4?["Sort these words by their target and contrasting spelling: "+alt.join(", ")+". Say them aloud first.",4,"Target: "+alt.filter((_,j)=>j%2===0).join(", ")+"; contrast: "+alt.filter((_,j)=>j%2===1).join(", ")+"."]:["Read two words from the word bank without help, then tell an adult what they mean.",2,"Adult checks reading and meaning."],
+   ["Choose a word from the bank. "+(early?"Say a sentence using it. An adult may scribe the sentence.":"Write a meaningful sentence using it; check the target spelling."),3,"Accept a meaningful sentence using a target word."],
+   ["Ask an adult to dictate the word in answer 3. Write it or build it using letter cards.",2,words.at(-1)]
+  ]:[["Find the target letter among letter cards. Ask an adult to mix them and try again.",1,"Adult checks independent recognition."],["Form the letter from memory, then compare it with the model.",3,"Accept accurate formation appropriate to the learner."],["Say the sound to an adult. Ask them what to practise next.",1,"Record recognition or formation gaps."]];
+  const diagram=hasWords&&!suffix&&!split?"phonics-segment|"+chunks[0].join(",")+"|"+sample:"lang-sound|"+g+"|"+sample;
+  const intro=early?(hasWords?"Only previously introduced spellings appear in the word bank. An adult reads instructions.":"This is letter and sound practice, not independent word reading. An adult models oral language."):"Review earlier sets first. An adult models any unfamiliar word or accent-dependent pronunciation.";
+  r.pages=[p("Green · Recognise and form","Green",intro,gq,{coach:model,diagram}),p("Blue · Read and spell","Blue",hasWords?"Read accurately before increasing speed. Cover the words before dictation.":"Practise recognition, formation and recall.",bq,hasWords&&!suffix&&!split?{diagram:"phonics-bank|"+words.join(",")}:hasWords?{diagram:"lang-sound|"+g+"|"+sample}:{}),p("Red · Apply and check","Red",early?"Use oral language when independent writing is not yet secure.":"Compare spellings or apply the pattern in a sentence.",rq,{})];
+  r.answers=[a(gq),a(bq),a(rq)];
+  r.phonics={id:r.id,sound,grapheme:g,example:sample,words,segments:chunks,distractor:odd,coach:model,letterOnly:!hasWords,prerequisites:early?[...seen]:null};
+  // A model for an adult, not an invented letter formation mnemonic.
+  r.description=early?"Cumulative recognition, formation, reading and spelling practice using taught graphemes.":"Worked models, reading, dictation and application of "+sound+".";
+  r.parentTip=early?"Do not require independent reading of untaught sounds. Model the pure sound; separate oral language from decoding.":"Model the target pronunciation, then practise accurate reading and spelling. Accept consistent accent differences.";
+ }
+}
+strengthenPhonics(RESOURCE_CATALOG);
 const PHONICS_ACADEMY=buildPhonicsAcademy(RESOURCE_CATALOG);
