@@ -2510,6 +2510,13 @@ const RESOURCE_CATALOG=[
             2,
             2
           ]
+        ],
+        "objectives": [
+          "Place value",
+          "Rounding",
+          "Addition",
+          "Subtraction",
+          "Factors"
         ]
       },
       {
@@ -2536,6 +2543,12 @@ const RESOURCE_CATALOG=[
             3,
             2
           ]
+        ],
+        "objectives": [
+          "Multiplication",
+          "Multiplication problems",
+          "Odd and even reasoning",
+          "Probability"
         ]
       },
       {
@@ -2558,6 +2571,11 @@ const RESOURCE_CATALOG=[
             3,
             1
           ]
+        ],
+        "objectives": [
+          "Shape classification",
+          "Parallel lines",
+          "Multiples and parity"
         ]
       },
       {
@@ -2591,6 +2609,13 @@ const RESOURCE_CATALOG=[
             3,
             3
           ]
+        ],
+        "objectives": [
+          "Partitioning",
+          "Addition",
+          "Common multiples",
+          "Parallel lines",
+          "Ordering likelihood"
         ]
       }
     ],
@@ -2624,10 +2649,11 @@ const RESOURCE_CATALOG=[
     "featured": true,
     "objective": "Check independent understanding of selected Term 1 topics.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
-    "parentTip": "Keep the marking scheme separate. Allow the stated time, then mark using the guidance and record topic totals.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "End-of-term revision"
   },
   {
     "id": "assessment-english-t1",
@@ -2665,6 +2691,12 @@ const RESOURCE_CATALOG=[
             3,
             2
           ]
+        ],
+        "objectives": [
+          "Retrieve detail",
+          "Retrieve detail",
+          "Infer with evidence",
+          "Infer with evidence"
         ]
       },
       {
@@ -2696,6 +2728,13 @@ const RESOURCE_CATALOG=[
             2,
             1
           ]
+        ],
+        "objectives": [
+          "Capitals and punctuation",
+          "Verb agreement",
+          "Conjunctions",
+          "Past tense",
+          "Question punctuation"
         ]
       },
       {
@@ -2707,6 +2746,9 @@ const RESOURCE_CATALOG=[
             13,
             7
           ]
+        ],
+        "objectives": [
+          "Diary structure and language"
         ]
       },
       {
@@ -2743,6 +2785,14 @@ const RESOURCE_CATALOG=[
             1,
             1
           ]
+        ],
+        "objectives": [
+          "Retrieve detail",
+          "Infer with evidence",
+          "Character inference",
+          "Past tense",
+          "Speech punctuation",
+          "Adverbs"
         ]
       }
     ],
@@ -2775,10 +2825,11 @@ const RESOURCE_CATALOG=[
     "featured": true,
     "objective": "Check independent understanding of selected Term 1 topics.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
-    "parentTip": "Keep the marking scheme separate. Allow the stated time, then mark using the guidance and record topic totals.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "End-of-term revision"
   },
   {
     "id": "assessment-science-t1",
@@ -2816,6 +2867,12 @@ const RESOURCE_CATALOG=[
             3,
             2
           ]
+        ],
+        "objectives": [
+          "Skeleton protection",
+          "Skeleton functions",
+          "Vertebrates",
+          "Preventing infection"
         ]
       },
       {
@@ -2842,6 +2899,12 @@ const RESOURCE_CATALOG=[
             2,
             2
           ]
+        ],
+        "objectives": [
+          "Useful light output",
+          "Useful sound output",
+          "Energy transfer during motion",
+          "Multiple energy outputs"
         ]
       },
       {
@@ -2873,6 +2936,13 @@ const RESOURCE_CATALOG=[
             3,
             2
           ]
+        ],
+        "objectives": [
+          "Independent variable",
+          "Dependent variable",
+          "Control variables",
+          "Repeating tests",
+          "Prediction"
         ]
       },
       {
@@ -2900,7 +2970,13 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "diagram": "trial-data"
+        "diagram": "trial-data",
+        "objectives": [
+          "Reading data",
+          "Reading data",
+          "Describing patterns",
+          "Fair testing"
+        ]
       },
       {
         "label": "Section E · Apply scientific ideas",
@@ -2916,6 +2992,10 @@ const RESOURCE_CATALOG=[
             3,
             2
           ]
+        ],
+        "objectives": [
+          "Useful and unwanted outputs",
+          "Vertebrate classification"
         ]
       }
     ],
@@ -2953,10 +3033,11 @@ const RESOURCE_CATALOG=[
     "featured": true,
     "objective": "Check independent understanding of selected Term 1 topics.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
-    "parentTip": "Keep the marking scheme separate. Allow the stated time, then mark using the guidance and record topic totals.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "End-of-term revision"
   },
   {
     "id": "workbook-maths-t1",
@@ -9349,7 +9430,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -9382,6 +9463,13 @@ const RESOURCE_CATALOG=[
             3,
             4
           ]
+        ],
+        "objectives": [
+          "Digit value",
+          "Expanded form",
+          "Place value representation",
+          "Ordering numbers",
+          "Constructing extreme values"
         ]
       },
       {
@@ -9413,6 +9501,13 @@ const RESOURCE_CATALOG=[
             4,
             4
           ]
+        ],
+        "objectives": [
+          "Comparing numbers",
+          "Regrouping across place values",
+          "Subtracting hundreds",
+          "Number constraints",
+          "Place value reasoning"
         ]
       }
     ],
@@ -9432,7 +9527,8 @@ const RESOURCE_CATALOG=[
         "5. [4 marks] Both have 4 thousands (1); 6 hundreds compared with 0 hundreds (2); conclusion correct (1)."
       ]
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "Half-term practice"
   },
   {
     "id": "assessment-english-t1a",
@@ -9449,7 +9545,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "provisional": true,
     "pages": [
@@ -9487,6 +9583,14 @@ const RESOURCE_CATALOG=[
             2,
             2
           ]
+        ],
+        "objectives": [
+          "Retrieve detail",
+          "Retrieve detail",
+          "Infer a reason",
+          "Retrieve and connect details",
+          "Infer with evidence",
+          "Summarise main idea"
         ]
       },
       {
@@ -9513,6 +9617,12 @@ const RESOURCE_CATALOG=[
             6,
             4
           ]
+        ],
+        "objectives": [
+          "Capitals and full stops",
+          "Joining clauses",
+          "Question punctuation",
+          "Connected sentences"
         ]
       }
     ],
@@ -9532,7 +9642,8 @@ const RESOURCE_CATALOG=[
         "4. [4 marks] Coherent linked ideas (2), capitals and end punctuation (1), suitable descriptive detail (1)."
       ]
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "Half-term practice"
   },
   {
     "id": "assessment-science-t1a",
@@ -9549,7 +9660,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -9588,6 +9699,14 @@ const RESOURCE_CATALOG=[
             2,
             2
           ]
+        ],
+        "objectives": [
+          "Vertebrates",
+          "External skeletons",
+          "Skeleton functions",
+          "Skeleton protection",
+          "Muscles and movement",
+          "Comparing skeletons"
         ]
       },
       {
@@ -9619,6 +9738,13 @@ const RESOURCE_CATALOG=[
             4,
             4
           ]
+        ],
+        "objectives": [
+          "Preventing infection",
+          "Hygiene reasoning",
+          "Medicine safety",
+          "Healthy habits",
+          "Microorganisms"
         ]
       }
     ],
@@ -9639,7 +9765,8 @@ const RESOURCE_CATALOG=[
         "5. [4 marks] Not all microorganisms cause illness (2); some are harmless or helpful (2)."
       ]
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "Half-term practice"
   },
   {
     "id": "assessment-maths-t1b",
@@ -9656,7 +9783,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -9689,6 +9816,13 @@ const RESOURCE_CATALOG=[
             3,
             2
           ]
+        ],
+        "objectives": [
+          "Addition",
+          "Subtraction",
+          "Factors",
+          "Multiples",
+          "Odd and even reasoning"
         ]
       },
       {
@@ -9726,6 +9860,14 @@ const RESOURCE_CATALOG=[
             2,
             2
           ]
+        ],
+        "objectives": [
+          "Counting vertices",
+          "Parallel lines",
+          "Shape properties",
+          "Comparing likelihood",
+          "Equal likelihood",
+          "Multiples and parity"
         ]
       }
     ],
@@ -9746,7 +9888,8 @@ const RESOURCE_CATALOG=[
         "6. [2 marks] Any valid example e.g. 24; 1 for even and >20, 1 for multiple of 3."
       ]
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "Half-term practice"
   },
   {
     "id": "assessment-english-t1b",
@@ -9763,7 +9906,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -9801,6 +9944,14 @@ const RESOURCE_CATALOG=[
             2,
             2
           ]
+        ],
+        "objectives": [
+          "Retrieve detail",
+          "Retrieve detail",
+          "Infer with evidence",
+          "Infer with evidence",
+          "Character motivation",
+          "Summarise main idea"
         ]
       },
       {
@@ -9822,6 +9973,11 @@ const RESOURCE_CATALOG=[
             9,
             6
           ]
+        ],
+        "objectives": [
+          "Persuasive request and reason",
+          "Past tense",
+          "Diary writing"
         ]
       }
     ],
@@ -9840,7 +9996,8 @@ const RESOURCE_CATALOG=[
         "3. [6 marks] First person (1), past tense (1), time or setting detail (1), feelings (1), coherent detail (1), accurate capitals and end punctuation (1)."
       ]
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "Half-term practice"
   },
   {
     "id": "assessment-science-t1b",
@@ -9857,7 +10014,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -9896,6 +10053,14 @@ const RESOURCE_CATALOG=[
             3,
             4
           ]
+        ],
+        "objectives": [
+          "Useful light output",
+          "Useful sound output",
+          "Useful movement output",
+          "Heating",
+          "Multiple energy outputs",
+          "Conservation and transfer"
         ]
       },
       {
@@ -9932,6 +10097,14 @@ const RESOURCE_CATALOG=[
             2,
             2
           ]
+        ],
+        "objectives": [
+          "Reading results",
+          "Comparing measurements",
+          "Independent variable",
+          "Control variables",
+          "Repeating tests",
+          "Describing patterns"
         ]
       }
     ],
@@ -9953,7 +10126,8 @@ const RESOURCE_CATALOG=[
         "6. [2 marks] As height increases (1), distance increases (1)."
       ]
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "Half-term practice"
   },
   {
     "id": "assessment-maths-t2a",
@@ -9970,7 +10144,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "provisional": true,
     "pages": [
@@ -10008,6 +10182,14 @@ const RESOURCE_CATALOG=[
             3,
             2
           ]
+        ],
+        "objectives": [
+          "Multiplication facts",
+          "Division facts",
+          "Factors",
+          "Unit fractions of quantities",
+          "Equivalent fractions",
+          "Equivalent fraction reasoning"
         ]
       },
       {
@@ -10041,6 +10223,13 @@ const RESOURCE_CATALOG=[
             4,
             4
           ]
+        ],
+        "objectives": [
+          "Counting vertices",
+          "Right angles",
+          "Shape classification",
+          "Perpendicular lines",
+          "Quadrilateral reasoning"
         ]
       }
     ],
@@ -10061,7 +10250,8 @@ const RESOURCE_CATALOG=[
         "5. [4 marks] Rectangles have four right angles (1), opposite sides equal (1), adjacent sides need not be equal (1), example or drawing (1)."
       ]
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "Readiness diagnostic"
   },
   {
     "id": "assessment-english-t2a",
@@ -10078,7 +10268,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "provisional": true,
     "pages": [
@@ -10116,6 +10306,14 @@ const RESOURCE_CATALOG=[
             3,
             3
           ]
+        ],
+        "objectives": [
+          "Retrieve detail",
+          "Retrieve detail",
+          "Retrieve detail",
+          "Infer with evidence",
+          "Story structure",
+          "Prediction with evidence"
         ]
       },
       {
@@ -10142,6 +10340,12 @@ const RESOURCE_CATALOG=[
             6,
             4
           ]
+        ],
+        "objectives": [
+          "Past tense",
+          "Speech punctuation",
+          "Descriptive language",
+          "Narrative opening"
         ]
       }
     ],
@@ -10161,7 +10365,8 @@ const RESOURCE_CATALOG=[
         "4. [4 marks] Character (1), setting (1), past tense (1), accurate sentence punctuation (1)."
       ]
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "Readiness diagnostic"
   },
   {
     "id": "assessment-science-t2a",
@@ -10178,7 +10383,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "provisional": true,
     "pages": [
@@ -10217,6 +10422,14 @@ const RESOURCE_CATALOG=[
             3,
             4
           ]
+        ],
+        "objectives": [
+          "Naming materials",
+          "Material properties",
+          "Observations",
+          "Measuring tools",
+          "Comparing materials",
+          "Observations and predictions"
         ]
       },
       {
@@ -10248,6 +10461,13 @@ const RESOURCE_CATALOG=[
             4,
             4
           ]
+        ],
+        "objectives": [
+          "Independent variable",
+          "Dependent variable",
+          "Control variables",
+          "Comparing results",
+          "Reliable measurements"
         ]
       }
     ],
@@ -10268,7 +10488,8 @@ const RESOURCE_CATALOG=[
         "5. [4 marks] Repeat to check reliability (2); record in a consistent way to compare results (2)."
       ]
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "Readiness diagnostic"
   },
   {
     "id": "assessment-maths-t2b",
@@ -10285,7 +10506,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -10323,6 +10544,14 @@ const RESOURCE_CATALOG=[
             3,
             2
           ]
+        ],
+        "objectives": [
+          "Naming polygons",
+          "Lines of symmetry",
+          "Equivalent fractions",
+          "Fractions of amounts",
+          "Ordering fractions",
+          "Finding the whole"
         ]
       },
       {
@@ -10361,6 +10590,14 @@ const RESOURCE_CATALOG=[
             3,
             4
           ]
+        ],
+        "objectives": [
+          "Obtuse angles",
+          "Acute angles",
+          "Half-turns",
+          "Compass directions",
+          "Drawing and classifying angles",
+          "Tessellation reasoning"
         ]
       }
     ],
@@ -10382,7 +10619,8 @@ const RESOURCE_CATALOG=[
         "6. [4 marks] Each corner is 90° (1); four corners meet (1); total 360° (1); no gap or overlap (1)."
       ]
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "Half-term practice"
   },
   {
     "id": "assessment-english-t2b",
@@ -10399,7 +10637,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -10437,6 +10675,14 @@ const RESOURCE_CATALOG=[
             3,
             3
           ]
+        ],
+        "objectives": [
+          "Retrieve detail",
+          "Retrieve detail",
+          "Retrieve detail",
+          "Character inference",
+          "Infer with evidence",
+          "Prediction with evidence"
         ]
       },
       {
@@ -10458,6 +10704,11 @@ const RESOURCE_CATALOG=[
             9,
             6
           ]
+        ],
+        "objectives": [
+          "Past tense",
+          "Travel instructions",
+          "Postcard writing"
         ]
       }
     ],
@@ -10476,7 +10727,8 @@ const RESOURCE_CATALOG=[
         "3. [6 marks] Greeting (1), transport detail (1), place detail (1), personal feeling (1), past tense and punctuation mostly accurate (1), sign-off (1)."
       ]
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "Half-term practice"
   },
   {
     "id": "assessment-science-t2b",
@@ -10493,7 +10745,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Allow 30 minutes, no help during the paper; mark using the separate scheme. Review missed skills together.",
+    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -10532,6 +10784,14 @@ const RESOURCE_CATALOG=[
             3,
             3
           ]
+        ],
+        "objectives": [
+          "Gas particle model",
+          "Solid particle model",
+          "Liquid properties",
+          "Examples of states",
+          "Gas compressibility",
+          "Solid particle motion"
         ]
       },
       {
@@ -10568,6 +10828,14 @@ const RESOURCE_CATALOG=[
             2,
             2
           ]
+        ],
+        "objectives": [
+          "Melting",
+          "Solidifying",
+          "Comparing durations",
+          "Control variables",
+          "Changes of state",
+          "Repeating tests"
         ]
       }
     ],
@@ -10589,7 +10857,8 @@ const RESOURCE_CATALOG=[
         "6. [2 marks] Check reliability (1) and identify unusual results (1)."
       ]
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "assessmentKind": "Half-term practice"
   },
   {
     "id": "workbook-maths-t1a",
@@ -17974,6 +18243,978 @@ const RESOURCE_CATALOG=[
       [
         "1. Library.",
         "2. Accept a transport word, e.g. bus."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-maths-t2b-30",
+    "subject": "Maths",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Mixed revision",
+    "collection": "Mixed revision",
+    "title": "Term 2B Maths · 30-mark assessment",
+    "description": "Comprehensive end-of-half-term practice. 30 marks, original questions and a skill-linked marking scheme.",
+    "objective": "Check independent understanding of Mixed revision.",
+    "type": "Assessment",
+    "assessmentKind": "End-of-term assessment",
+    "level": "Independent",
+    "minutes": 45,
+    "marks": 30,
+    "featured": true,
+    "provisional": false,
+    "equipment": "Pencil, ruler and protractor if required.",
+    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "updated": "2026-12-16",
+    "pages": [
+      {
+        "label": "Section A · 2D shapes",
+        "intro": "Work independently. Use a ruler when drawing.",
+        "diagram": "shapes",
+        "items": [
+          [
+            "Which labelled shape has exactly three vertices?",
+            1,
+            1
+          ],
+          [
+            "Which labelled shape has exactly one pair of parallel sides?",
+            1,
+            1
+          ],
+          [
+            "Draw a non-square rectangle and mark its two lines of symmetry.",
+            4,
+            2,
+            "drawing"
+          ],
+          [
+            "Name a polygon with six sides.",
+            1,
+            1
+          ],
+          [
+            "Explain why a regular square can tile a flat surface without gaps.",
+            3,
+            3
+          ],
+          [
+            "Explain why a square is both a rectangle and a rhombus.",
+            2,
+            2
+          ]
+        ],
+        "objectives": [
+          "Naming polygons",
+          "Parallel sides",
+          "Symmetry",
+          "Naming polygons",
+          "Tessellation",
+          "Classifying quadrilaterals"
+        ]
+      },
+      {
+        "label": "Section B · Fractions",
+        "intro": "Show working or use a model.",
+        "items": [
+          [
+            "Complete: 2/3 = ___/12. Show your method.",
+            2,
+            2
+          ],
+          [
+            "Find 3/7 of 28.",
+            2,
+            2
+          ],
+          [
+            "Order 5/8, 1/8 and 3/8 from smallest to largest.",
+            1,
+            1
+          ],
+          [
+            "Which is greater, 2/5 or 1/2? Explain.",
+            3,
+            2
+          ],
+          [
+            "3/5 of a whole number is 21. Find the whole.",
+            2,
+            2
+          ],
+          [
+            "Write a fraction equal to 1/4 with denominator 20.",
+            1,
+            1
+          ]
+        ],
+        "objectives": [
+          "Equivalent fractions",
+          "Non-unit fractions",
+          "Ordering fractions",
+          "Comparing fractions",
+          "Finding the whole",
+          "Equivalent fractions"
+        ]
+      },
+      {
+        "label": "Section C · Angles and turns",
+        "intro": "Use a protractor where needed.",
+        "items": [
+          [
+            "Classify 42°.",
+            1,
+            1
+          ],
+          [
+            "Classify 156°.",
+            1,
+            1
+          ],
+          [
+            "How many degrees are in a full turn?",
+            1,
+            1
+          ],
+          [
+            "Draw a 65° angle and mark its vertex.",
+            4,
+            2,
+            "drawing"
+          ],
+          [
+            "A robot faces east, turns 90° anticlockwise, then 180° clockwise. Where does it face? Show the intermediate direction.",
+            2,
+            2
+          ],
+          [
+            "Find the difference between 90° and 37°.",
+            1,
+            1
+          ],
+          [
+            "Why does making the rays longer not change an angle?",
+            2,
+            2
+          ]
+        ],
+        "objectives": [
+          "Classifying angles",
+          "Classifying angles",
+          "Angle turns",
+          "Drawing angles",
+          "Compass turns",
+          "Angle calculation",
+          "Angle reasoning"
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] C.",
+        "2. [1 mark] D.",
+        "3. [2 marks] Rectangle (1); both correct axes (1).",
+        "4. [1 mark] Hexagon.",
+        "5. [3 marks] Each angle is 90° (1); four meet at a point (1); 4 × 90° = 360° so no gap (1).",
+        "6. [2 marks] Four right angles (1); four equal sides (1)."
+      ],
+      [
+        "1. [2 marks] 8/12. Multiply top and bottom by 4 (1); numerator 8 (1).",
+        "2. [2 marks] 28 ÷ 7 = 4 (1); 4 × 3 = 12 (1).",
+        "3. [1 mark] 1/8, 3/8, 5/8.",
+        "4. [2 marks] 1/2 (1); valid explanation such as 4/10 < 5/10 (1).",
+        "5. [2 marks] 21 ÷ 3 = 7 (1); 7 × 5 = 35 (1).",
+        "6. [1 mark] 5/20."
+      ],
+      [
+        "1. [1 mark] Acute.",
+        "2. [1 mark] Obtuse.",
+        "3. [1 mark] 360°.",
+        "4. [2 marks] 65° within 2° (1); vertex marked (1).",
+        "5. [2 marks] First north (1); final south (1).",
+        "6. [1 mark] 53°.",
+        "7. [2 marks] Angle measures amount of turn/opening (1), not ray length (1)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-english-t2b-30",
+    "subject": "English",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Mixed revision",
+    "collection": "Mixed revision",
+    "title": "Term 2B English · 30-mark assessment",
+    "description": "Comprehensive end-of-half-term practice. 30 marks, original questions and a skill-linked marking scheme.",
+    "objective": "Check independent understanding of Mixed revision.",
+    "type": "Assessment",
+    "assessmentKind": "End-of-term assessment",
+    "level": "Independent",
+    "minutes": 45,
+    "marks": 30,
+    "featured": true,
+    "provisional": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "updated": "2026-12-16",
+    "pages": [
+      {
+        "label": "Section A · Reading",
+        "intro": "A narrow path led to an old wooden lookout. Imani noticed a small brass compass lying beside a bench. She showed it to her uncle. He pointed to a name scratched on its lid. At the next bend, a walker was searching through his backpack. Imani waved and hurried towards him, keeping the compass safe.",
+        "items": [
+          [
+            "Where was the compass?",
+            1,
+            1
+          ],
+          [
+            "What was scratched on the lid?",
+            1,
+            1
+          ],
+          [
+            "Who did Imani show the compass to?",
+            1,
+            1
+          ],
+          [
+            "What does Imani's behaviour suggest about her character? Give evidence.",
+            2,
+            2
+          ],
+          [
+            "Why might the walker be searching his backpack?",
+            2,
+            2
+          ],
+          [
+            "Predict a likely ending and explain how the clues support it.",
+            3,
+            3
+          ]
+        ],
+        "objectives": [
+          "Retrieval",
+          "Retrieval",
+          "Retrieval",
+          "Character inference",
+          "Inference with evidence",
+          "Prediction with evidence"
+        ]
+      },
+      {
+        "label": "Section B · Grammar and travel language",
+        "intro": "Write clearly.",
+        "items": [
+          [
+            "Change to past tense: I take the ferry and meet my friend.",
+            2,
+            2
+          ],
+          [
+            "Punctuate: where are we going asked Imani",
+            2,
+            3
+          ],
+          [
+            "Join using a suitable conjunction: The path was steep. We kept walking.",
+            2,
+            2
+          ],
+          [
+            "Write a clear instruction beginning with an imperative verb.",
+            2,
+            1
+          ],
+          [
+            "Improve: The forest was nice. Add two precise sensory details.",
+            3,
+            2
+          ]
+        ],
+        "objectives": [
+          "Past tense",
+          "Direct speech",
+          "Conjunctions",
+          "Travel instructions",
+          "Descriptive language"
+        ]
+      },
+      {
+        "label": "Section C · Adventure writing",
+        "intro": "Write an original short adventure (approximately 6–10 sentences) about a journey to an unfamiliar place. Plan on spare paper if needed.",
+        "items": [
+          [
+            "Include a character and setting, a problem, a suspenseful moment and a resolution. Use past tense, descriptive language and direct speech. Write below or continue on lined paper.",
+            16,
+            10
+          ]
+        ],
+        "objectives": [
+          "Narrative composition"
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] Beside a bench.",
+        "2. [1 mark] A name.",
+        "3. [1 mark] Her uncle.",
+        "4. [2 marks] Helpful or responsible (1); she showed her uncle, kept it safe or hurried to the walker (1).",
+        "5. [2 marks] He may have lost the compass (1); he was searching or the compass had a name (1).",
+        "6. [3 marks] Plausible ending (1); uses a relevant clue (1); logical link (1)."
+      ],
+      [
+        "1. [2 marks] I took the ferry and met my friend; 1 per verb.",
+        "2. [3 marks] “Where are we going?” asked Imani. Capital (1); both speech marks (1); question mark inside (1).",
+        "3. [2 marks] Example: The path was steep, but we kept walking. Suitable conjunction (1); correct joined sentence (1).",
+        "4. [1 mark] Example: Turn left at the museum. Imperative verb and meaningful instruction (1).",
+        "5. [2 marks] 1 per suitable sensory detail in a coherent sentence."
+      ],
+      [
+        "1. [10 marks] Award up to 10: character and setting (2); clear problem (1); logical build-up/climax (2); resolution (1); descriptive or sensory detail (1); consistent past tense (1); correctly punctuated direct speech (1); mostly accurate sentence capitals/end punctuation (1). Accept any coherent original story."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-science-t2b-30",
+    "subject": "Science",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Mixed revision",
+    "collection": "Mixed revision",
+    "title": "Term 2B Science · 30-mark assessment",
+    "description": "Comprehensive end-of-half-term practice. 30 marks, original questions and a skill-linked marking scheme.",
+    "objective": "Check independent understanding of Mixed revision.",
+    "type": "Assessment",
+    "assessmentKind": "End-of-term assessment",
+    "level": "Independent",
+    "minutes": 45,
+    "marks": 30,
+    "featured": true,
+    "provisional": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "updated": "2026-12-16",
+    "pages": [
+      {
+        "label": "Section A · Particles and states",
+        "intro": "Use the models. The circles represent particles, not actual size.",
+        "diagram": "particle-states",
+        "items": [
+          [
+            "Which diagram represents a liquid?",
+            1,
+            1
+          ],
+          [
+            "Which represents a gas?",
+            1,
+            1
+          ],
+          [
+            "Name the state in which particles vibrate around fixed positions.",
+            1,
+            1
+          ],
+          [
+            "Classify a metal key, cooking oil and air.",
+            2,
+            3
+          ],
+          [
+            "Why can gases be compressed more easily than liquids?",
+            2,
+            2
+          ],
+          [
+            "Explain why a liquid takes the shape of its container.",
+            2,
+            2
+          ]
+        ],
+        "objectives": [
+          "Liquid particle model",
+          "Gas particle model",
+          "Solid particle motion",
+          "Classifying states",
+          "Compressibility",
+          "Liquid properties"
+        ]
+      },
+      {
+        "label": "Section B · Solids and liquids",
+        "intro": "Use examples and scientific words.",
+        "items": [
+          [
+            "Name one solid that can be poured when it is in small grains.",
+            1,
+            1
+          ],
+          [
+            "Explain why dry sand is still made of solids.",
+            2,
+            2
+          ],
+          [
+            "A child pours 100 ml of water from a tall cup into a wide bowl without spilling any. How much water is in the bowl?",
+            1,
+            1
+          ],
+          [
+            "Describe one difference between a wooden block and water in a cup.",
+            2,
+            2
+          ],
+          [
+            "Draw a particle model of a solid and a gas. Label both.",
+            5,
+            4,
+            "drawing"
+          ]
+        ],
+        "objectives": [
+          "Granular solids",
+          "Granular solids",
+          "Conservation of liquid volume",
+          "Comparing properties",
+          "Particle representations"
+        ]
+      },
+      {
+        "label": "Section C · Melting and investigations",
+        "intro": "Three identical ice cubes are placed on different surfaces at room temperature. Cube A melts in 13 minutes, B in 21 minutes and C in 17 minutes.",
+        "items": [
+          [
+            "Name the change from solid ice to liquid water.",
+            1,
+            1
+          ],
+          [
+            "Name the change from liquid water to solid ice.",
+            1,
+            1
+          ],
+          [
+            "Which cube melted fastest?",
+            1,
+            1
+          ],
+          [
+            "How much longer did B take than A?",
+            2,
+            2
+          ],
+          [
+            "Give two variables to keep the same for a fair test.",
+            2,
+            2
+          ],
+          [
+            "Explain why the test should be repeated.",
+            2,
+            2
+          ],
+          [
+            "Does melting ice create a new substance?",
+            1,
+            1
+          ]
+        ],
+        "objectives": [
+          "Melting",
+          "Solidifying",
+          "Reading results",
+          "Comparing results",
+          "Control variables",
+          "Repeating tests",
+          "Changes of state"
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] B.",
+        "2. [1 mark] C.",
+        "3. [1 mark] Solid.",
+        "4. [3 marks] Solid, liquid, gas; 1 each.",
+        "5. [2 marks] Particles are farther apart (1); the spaces can be reduced (1).",
+        "6. [2 marks] Particles can move past each other (1), so the liquid flows (1)."
+      ],
+      [
+        "1. [1 mark] Example: dry sand, rice or salt.",
+        "2. [2 marks] Each grain has its own shape (1); the grains can move past each other (1).",
+        "3. [1 mark] 100 ml.",
+        "4. [2 marks] Block keeps shape (1); water takes the container shape (1).",
+        "5. [4 marks] Solid close-packed (1), gas far apart (1), correct labels (2)."
+      ],
+      [
+        "1. [1 mark] Melting.",
+        "2. [1 mark] Freezing or solidifying.",
+        "3. [1 mark] A.",
+        "4. [2 marks] 8 minutes; subtraction method (1), correct answer (1).",
+        "5. [2 marks] Any two relevant controls: ice size, shape, start time, room conditions or measurement method. 1 each.",
+        "6. [2 marks] Check reliability (1); identify unusual results (1).",
+        "7. [1 mark] No."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-shapes-t2b-topic",
+    "subject": "Maths",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "2D shapes",
+    "collection": "2D shapes",
+    "title": "2D shapes · topic check",
+    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme.",
+    "objective": "Check independent understanding of 2D shapes.",
+    "type": "Assessment",
+    "assessmentKind": "End-of-topic assessment",
+    "level": "Independent",
+    "minutes": 20,
+    "marks": 10,
+    "featured": false,
+    "provisional": false,
+    "equipment": "Pencil, ruler and protractor if required.",
+    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "updated": "2026-12-16",
+    "guideId": "guide-t2b-shapes",
+    "pages": [
+      {
+        "label": "Section A · Shape properties",
+        "intro": "Look at shapes A–D.",
+        "diagram": "shapes",
+        "items": [
+          [
+            "Which is a square?",
+            1,
+            1
+          ],
+          [
+            "How many vertices does D have?",
+            1,
+            1
+          ],
+          [
+            "Which two shapes have four right angles?",
+            2,
+            2
+          ],
+          [
+            "Draw a non-square rectangle. Mark one pair of parallel sides.",
+            3,
+            2,
+            "drawing"
+          ],
+          [
+            "How many lines of symmetry does a square have?",
+            1,
+            1
+          ],
+          [
+            "Explain why circles alone cannot tessellate a flat surface.",
+            3,
+            3
+          ]
+        ],
+        "objectives": [
+          "Naming shapes",
+          "Counting vertices",
+          "Right angles",
+          "Parallel lines",
+          "Symmetry",
+          "Tessellation"
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] B.",
+        "2. [1 mark] 4.",
+        "3. [2 marks] A and B; 1 each.",
+        "4. [2 marks] Correct rectangle (1); opposite sides marked (1).",
+        "5. [1 mark] 4.",
+        "6. [3 marks] They leave gaps when placed edge-to-edge without overlapping; clear explanation (3), partial credit for gaps (1) and no overlap condition (1)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-fractions-t2b-topic",
+    "subject": "Maths",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Fractions",
+    "collection": "Fractions",
+    "title": "Fractions · topic check",
+    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme.",
+    "objective": "Check independent understanding of Fractions.",
+    "type": "Assessment",
+    "assessmentKind": "End-of-topic assessment",
+    "level": "Independent",
+    "minutes": 20,
+    "marks": 10,
+    "featured": false,
+    "provisional": false,
+    "equipment": "Pencil, ruler and protractor if required.",
+    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "updated": "2026-12-16",
+    "guideId": "guide-t2b-fractions",
+    "pages": [
+      {
+        "label": "Section A · Fraction skills",
+        "intro": "Show working where useful.",
+        "items": [
+          [
+            "Complete: 1/3 = ___/9.",
+            1,
+            1
+          ],
+          [
+            "Which is greater, 5/6 or 2/6?",
+            1,
+            1
+          ],
+          [
+            "Find 2/7 of 35.",
+            2,
+            2
+          ],
+          [
+            "Write 6/8 in simplest form.",
+            2,
+            2
+          ],
+          [
+            "3/4 of a number is 15. Find the whole.",
+            2,
+            2
+          ],
+          [
+            "Explain why 1/5 is smaller than 1/2 for equal wholes.",
+            3,
+            2
+          ]
+        ],
+        "objectives": [
+          "Equivalent fractions",
+          "Comparing fractions",
+          "Fractions of amounts",
+          "Simplifying fractions",
+          "Finding the whole",
+          "Fraction reasoning"
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] 3/9.",
+        "2. [1 mark] 5/6.",
+        "3. [2 marks] 35 ÷ 7 = 5 (1); 5 × 2 = 10 (1).",
+        "4. [2 marks] 3/4. Award 1 for each correct numerator and denominator.",
+        "5. [2 marks] 15 ÷ 3 = 5 (1); 5 × 4 = 20 (1).",
+        "6. [2 marks] More equal parts (1) means each part is smaller (1)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-angles-t2b-topic",
+    "subject": "Maths",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Angles",
+    "collection": "Angles",
+    "title": "Angles · topic check",
+    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme.",
+    "objective": "Check independent understanding of Angles.",
+    "type": "Assessment",
+    "assessmentKind": "End-of-topic assessment",
+    "level": "Independent",
+    "minutes": 20,
+    "marks": 10,
+    "featured": false,
+    "provisional": false,
+    "equipment": "Pencil, ruler and protractor if required.",
+    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "updated": "2026-12-16",
+    "guideId": "guide-t2b-angles",
+    "pages": [
+      {
+        "label": "Section A · Angle skills",
+        "intro": "Use a protractor for drawing.",
+        "items": [
+          [
+            "Name an angle of 90°.",
+            1,
+            1
+          ],
+          [
+            "Name an angle of 115°.",
+            1,
+            1
+          ],
+          [
+            "How many degrees are in a quarter-turn?",
+            1,
+            1
+          ],
+          [
+            "Draw a 55° angle and mark the vertex.",
+            4,
+            2,
+            "drawing"
+          ],
+          [
+            "Facing west, turn 180° clockwise. Where do you face?",
+            1,
+            1
+          ],
+          [
+            "Facing north, turn 90° clockwise, then 90° clockwise. Name the intermediate and final directions.",
+            2,
+            2
+          ],
+          [
+            "Explain why a 30° angle with long rays is smaller than a 120° angle with short rays.",
+            3,
+            2
+          ]
+        ],
+        "objectives": [
+          "Classifying angles",
+          "Classifying angles",
+          "Angle turns",
+          "Drawing angles",
+          "Compass turns",
+          "Sequential turns",
+          "Angle reasoning"
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] Right angle.",
+        "2. [1 mark] Obtuse.",
+        "3. [1 mark] 90°.",
+        "4. [2 marks] 55° within 2° (1); vertex marked (1).",
+        "5. [1 mark] East.",
+        "6. [2 marks] East (1), south (1).",
+        "7. [2 marks] 30° is less than 120° (1); ray length does not determine angle size (1)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-adventures-t2b-topic",
+    "subject": "English",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Adventures",
+    "collection": "Adventures",
+    "title": "Adventures · topic check",
+    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme.",
+    "objective": "Check independent understanding of Adventures.",
+    "type": "Assessment",
+    "assessmentKind": "End-of-topic assessment",
+    "level": "Independent",
+    "minutes": 20,
+    "marks": 10,
+    "featured": false,
+    "provisional": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "updated": "2026-12-16",
+    "guideId": "guide-t2b-adventure",
+    "pages": [
+      {
+        "label": "Section A · Reading and narrative",
+        "intro": "A gust rattled the window. Lina unfolded the map, took a deep breath and called for her brother. A red cross marked a place near the garden gate.",
+        "items": [
+          [
+            "What did Lina unfold?",
+            1,
+            1
+          ],
+          [
+            "What marked the place near the gate?",
+            1,
+            1
+          ],
+          [
+            "How might Lina feel? Give evidence.",
+            2,
+            2
+          ],
+          [
+            "Write two sentences that build suspense as Lina approaches the gate.",
+            3,
+            2
+          ],
+          [
+            "Write a short resolution, using past tense and a line of correctly punctuated direct speech.",
+            5,
+            4
+          ]
+        ],
+        "objectives": [
+          "Retrieval",
+          "Retrieval",
+          "Inference",
+          "Building suspense",
+          "Narrative resolution"
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] A map.",
+        "2. [1 mark] A red cross.",
+        "3. [2 marks] Nervous or curious (1); took a deep breath, called her brother or studied the map (1).",
+        "4. [2 marks] Coherent continuation (1); suspenseful sensory detail (1).",
+        "5. [4 marks] Logical resolution (1); past tense (1); speech marks (1); suitable punctuation within speech (1)."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-travel-t2b-topic",
+    "subject": "English",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Going places",
+    "collection": "Going places",
+    "title": "Going places · topic check",
+    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme.",
+    "objective": "Check independent understanding of Going places.",
+    "type": "Assessment",
+    "assessmentKind": "End-of-topic assessment",
+    "level": "Independent",
+    "minutes": 20,
+    "marks": 10,
+    "featured": false,
+    "provisional": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "updated": "2026-12-16",
+    "guideId": "guide-t2b-travel",
+    "pages": [
+      {
+        "label": "Section A · Directions and travel writing",
+        "intro": "North is at the top of the town map.",
+        "diagram": "town-map",
+        "items": [
+          [
+            "What is west of the library?",
+            1,
+            1
+          ],
+          [
+            "Give directions from the school to the park through the library.",
+            2,
+            2
+          ],
+          [
+            "Write one safe travel instruction beginning with an imperative verb.",
+            2,
+            2
+          ],
+          [
+            "Write a short postcard about an imaginary day in the town. Include greeting, one travel detail, one place, a feeling and sign-off.",
+            6,
+            5
+          ]
+        ],
+        "objectives": [
+          "Map vocabulary",
+          "Travel directions",
+          "Travel instructions",
+          "Postcard writing"
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] Station.",
+        "2. [2 marks] North to library (1), north to park (1).",
+        "3. [2 marks] Accept a clear safe instruction (1) beginning with an imperative verb (1).",
+        "4. [5 marks] 1 mark for each of the five features."
+      ]
+    ]
+  },
+  {
+    "id": "assessment-materials-t2b-topic",
+    "subject": "Science",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "topic": "Materials",
+    "collection": "Materials",
+    "title": "Materials · topic check",
+    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme.",
+    "objective": "Check independent understanding of Materials.",
+    "type": "Assessment",
+    "assessmentKind": "End-of-topic assessment",
+    "level": "Independent",
+    "minutes": 20,
+    "marks": 10,
+    "featured": false,
+    "provisional": false,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "updated": "2026-12-16",
+    "guideId": "guide-t2b-materials",
+    "pages": [
+      {
+        "label": "Section A · Matter and changes",
+        "intro": "Use scientific vocabulary.",
+        "diagram": "particle-states",
+        "items": [
+          [
+            "Which model is a solid?",
+            1,
+            1
+          ],
+          [
+            "Which model is a gas?",
+            1,
+            1
+          ],
+          [
+            "Name the change from liquid to solid.",
+            1,
+            1
+          ],
+          [
+            "Give one property of a liquid.",
+            1,
+            1
+          ],
+          [
+            "Explain why a gas fills its available container.",
+            2,
+            2
+          ],
+          [
+            "Plan a test comparing how fast two identical ice cubes melt on two different room-temperature surfaces. Name one thing to change, two to keep the same, and what to measure.",
+            4,
+            4
+          ]
+        ],
+        "objectives": [
+          "Particle models",
+          "Particle models",
+          "Changing state",
+          "Liquid properties",
+          "Gas properties",
+          "Fair testing"
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. [1 mark] A.",
+        "2. [1 mark] C.",
+        "3. [1 mark] Solidifying or freezing.",
+        "4. [1 mark] Flows, takes the shape of its container, or keeps its volume (under usual conditions).",
+        "5. [2 marks] Particles are far apart (1) and move freely in all directions (1).",
+        "6. [4 marks] Surface material (1); any two valid controls, such as size or start time (2); time to melt (1)."
       ]
     ]
   }
