@@ -1,6 +1,7 @@
 "use strict";
 // Original, monochrome teaching diagrams for A4 resource PDFs.
 function resourceDrawModel(ctx,key,x,y,w){
+ if(key.startsWith("quality-eal|"))return qualityEalDraw(ctx,key,x,y,w);
  if(key.startsWith("phonics-"))return phonicsModel(ctx,key,x,y,w);
  if(key.startsWith("lang-"))return languageDraw(ctx,key,x,y,w);
  ctx.save();ctx.translate(x,y);ctx.strokeStyle="#333";ctx.fillStyle="#222";ctx.lineWidth=1.25;
@@ -475,4 +476,62 @@ function enrichReading(catalog){
  for(const [set,collection] of cols.entries()){if(!set)continue;const pages=parts.map(([label,content])=>({kind:"guide",label,intro:content,items:[["Record one observation and the next practice step.",3]]}));catalog.push({id:"quality-teacher-"+set,subject:"Phonics",topic:collection,collection,term:"Anytime & holidays",halfTerm:"Anytime & holidays",type:"Knowledge organiser",title:"Adult intervention guide · Set "+set,description:"Short session routine, error correction and observation notes.",objective:"Support consistent adult-led intervention.",level:"Adult-led",minutes:17,equipment:"Sound cards and selected pupil pack.",parentTip:"Select according to assessed sound knowledge.",updated:"2026-12-16",premium:true,designVersion:3,curriculum:{status:"flexible",unit:collection,aim:"Support adult-led intervention.",lessons:[],note:"Original guidance, not official RWI training."},pages,answers:pages.map(()=>["1. Note the specific observation and a realistic next step."])});}
 }
 enrichReading(RESOURCE_CATALOG);
+function qualityEalDraw(ctx,key,x,y,w){
+ const [kind,mode,topic,raw]=key.split("|"),words=raw.split(","),cw=w/words.length;ctx.save();ctx.translate(x,y);ctx.strokeStyle="#33474e";ctx.fillStyle="#25343c";ctx.lineWidth=1.6;
+ const line=(a,b,c,d)=>{ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(c,d);ctx.stroke()};
+ const rect=(a,b,c,d)=>ctx.strokeRect(a,b,c,d);
+ const circle=(a,b,r)=>{ctx.beginPath();ctx.arc(a,b,r,0,Math.PI*2);ctx.stroke()};
+ const poly=(pts)=>{ctx.beginPath();pts.forEach(([a,b],i)=>i?ctx.lineTo(a,b):ctx.moveTo(a,b));ctx.closePath();ctx.stroke()};
+ const txt=(v,a,b,n=12)=>{ctx.font="bold "+n+"px Arial";ctx.textAlign="center";ctx.fillText(v,a,b)};
+ const arrow=(a,b,c,d)=>{line(a,b,c,d);const t=Math.atan2(d-b,c-a);line(c,d,c-10*Math.cos(t-.5),d-10*Math.sin(t-.5));line(c,d,c-10*Math.cos(t+.5),d-10*Math.sin(t+.5))};
+ const person=(legs="stand",arms="down")=>{circle(0,-24,9);line(0,-15,0,11);if(legs==="run"){line(0,11,-24,30);line(0,11,21,19);line(21,19,27,31)}else if(legs==="sit"){line(0,11,18,11);line(18,11,18,30);rect(-13,12,23,4)}else{line(0,11,-11,34);line(0,11,11,34)}if(arms==="up"){line(0,-9,-19,-23);line(0,-9,19,-23)}else{line(0,-9,-17,7);line(0,-9,17,7)}};
+ function art(word){
+ if(topic==="numbers"){const n=["one","two","three","four","five","six","seven","eight"].indexOf(word)+1;for(let j=0;j<n;j++)circle(-27+(j%4)*18,-12+Math.floor(j/4)*24,6);return}
+ if(topic==="positions"){rect(-22,-4,44,29);const pos={"in":[0,8],"on":[0,-12],"under":[0,34],"next to":[34,10],"above":[0,-29],"below":[0,40],"behind":[-19,-13],"between":[0,8]}[word];if(word==="between"){rect(-43,-4,26,29);rect(17,-4,26,29);/* erase central box using white fill */ctx.fillStyle="#fff";ctx.fillRect(-16,-6,32,34);ctx.fillStyle="#25343c"}circle(pos[0],pos[1],7);if(word==="behind"){line(-22,-4,-22,25);line(-22,-4,22,-4)}return}
+ if(topic==="directions"){if(word==="stop"){poly([[-15,-30],[15,-30],[30,-15],[30,15],[15,30],[-15,30],[-30,15],[-30,-15]]);txt("!",0,12,30)}else if(word==="start"){circle(0,0,28);poly([[-9,-16],[16,0],[-9,16]])}else if(word==="turn"){line(-25,23,-25,-15);arrow(-25,-15,26,-15)}else{const ends={"left":[30,0,-30,0],"right":[-30,0,30,0],"up":[0,30,0,-30],"down":[0,-30,0,30],"straight":[0,30,0,-30]}[word];arrow(...ends);if(word==="straight"){line(-13,30,-13,-30);line(13,30,13,-30)}}return}
+ if(topic==="maths"){if(word==="circle")circle(0,0,28);else if(word==="square")rect(-25,-25,50,50);else if(word==="triangle")poly([[0,-32],[-33,28],[33,28]]);else if(word==="rectangle")rect(-38,-20,76,40);else if(word==="half"){circle(0,0,27);line(0,-27,0,27);for(let a=-18;a<=18;a+=9)line(0,a,Math.sqrt(27*27-a*a)-2,a)}else if(word==="whole")circle(0,0,27);else {for(let j=0;j<3;j++)circle(-24+j*24,-15,6);for(let j=0;j<(word==="equal"?3:1);j++)circle(-24+j*24,15,6)}return}
+ if(topic==="body"){if(word==="head"){circle(0,-5,28);circle(-10,-9,2);circle(10,-9,2);line(-8,10,8,10)}else if(word==="eye"){ctx.beginPath();ctx.ellipse(0,0,34,17,0,0,Math.PI*2);ctx.stroke();circle(0,0,10);circle(0,0,4)}else if(word==="ear"){ctx.beginPath();ctx.ellipse(0,0,18,30,0,0,Math.PI*2);ctx.stroke();ctx.beginPath();ctx.ellipse(0,-3,8,17,0,0,Math.PI*2);ctx.stroke()}else if(word==="nose"){poly([[0,-29],[-17,14],[-7,22],[14,20],[20,14],[4,-29]]);circle(-7,15,2);circle(9,15,2)}else if(word==="mouth"){ctx.beginPath();ctx.ellipse(0,0,32,12,0,0,Math.PI*2);ctx.stroke();line(-32,0,32,0)}else if(word==="hand"){poly([[-20,32],[-28,4],[-33,-4],[-28,-12],[-17,-3],[-16,-27],[-9,-27],[-7,-6],[-5,-34],[2,-34],[4,-6],[7,-30],[14,-30],[15,-4],[20,-20],[26,-20],[25,12],[15,32]])}else if(word==="foot"){poly([[-13,-26],[8,-26],[11,0],[30,10],[35,20],[30,26],[-18,26],[-20,8]])}else{line(-27,-23,-4,0);line(-4,0,26,-18);line(-20,-30,3,-7);line(3,-7,23,-27);circle(27,-23,6)}return}
+ if(topic==="science"){if(word==="solid"||word==="freeze"||word==="melt"){rect(-26,-24,38,38);poly([[-26,-24],[-15,-34],[24,-34],[12,-24]]);poly([[12,-24],[24,-34],[24,4],[12,14]]);if(word!=="solid"){arrow(28,10,28,32);if(word==="melt"){ctx.beginPath();ctx.ellipse(-5,29,26,6,0,0,Math.PI*2);ctx.stroke()}else{for(let j=0;j<3;j++)line(-20+j*20,23,-24+j*20,32)}}}else if(word==="liquid"){poly([[-24,-30],[-20,29],[20,29],[24,-30]]);line(-22,0,22,0);for(let j=0;j<3;j++)line(-15,j*7,15,j*7)}else if(word==="gas"){for(let j=0;j<8;j++)circle(-25+(j%4)*17,-24+Math.floor(j/4)*35,3)}else{line(0,24,0,-27);ctx.beginPath();ctx.ellipse(-13,-8,14,7,-.5,0,Math.PI*2);ctx.stroke();ctx.beginPath();ctx.ellipse(13,-18,14,7,.5,0,Math.PI*2);ctx.stroke();line(-35,24,35,24);for(let j=-1;j<=1;j++)line(0,24,j*19,38);if(word==="root")arrow(31,34,8,30);if(word==="leaf")arrow(36,-30,20,-19)}return}
+ // Actions and routines: original simple pictograms. Use adult oral modelling alongside.
+ if(word==="read"){person("sit");poly([[5,-5],[25,-9],[25,7],[5,10]]);line(15,-7,15,8)}
+ else if(word==="write"){person("sit");rect(11,0,26,20);line(15,6,30,14);line(18,2,32,-13)}
+ else if(word==="eat"||word==="drink"){person("sit");if(word==="eat"){circle(25,1,12);line(12,-18,25,1)}else{rect(18,-20,13,22);line(7,-18,18,-12)}}
+ else if(word==="run"||word==="walk"||word==="play"){person("run");if(word==="play")circle(32,22,8);if(word==="run")for(let j=0;j<3;j++)line(-43,-8+j*8,-28,-8+j*8)}
+ else if(word==="sleep"||word==="wake up"){rect(-40,5,80,20);circle(-24,-5,9);line(-40,25,-40,34);line(40,25,40,34);if(word==="wake up"){arrow(4,1,4,-29);circle(30,-24,8)}else txt("z z",12,-14,15)}
+ else if(word==="sit")person("sit");else if(word==="wash"){person("stand");rect(14,-1,25,17);for(let j=0;j<3;j++)line(19+j*7,-16,19+j*7,-5)}else if(word==="dress"){person("stand","up");poly([[-9,-13],[-18,-6],[-10,1],[-7,-3],[-7,13],[7,13],[7,-3],[10,1],[18,-6],[9,-13]])}else person();
+ }
+ words.forEach((word,i)=>{ctx.save();ctx.translate((i+.5)*cw,48);rect(-cw/2+4,-45,cw-8,94);art(word);ctx.restore();txt(String.fromCharCode(65+i)+(mode==="label"?" · "+word:""),(i+.5)*cw,112,11)});
+ ctx.restore();return 120;
+}
+function expandVisualEal(catalog){
+ const topics=[
+ [1,"body","Body and health",["head","hand","foot","eye","ear","nose","mouth","arm"],"This is my hand.","I can see with my eyes.","Point to your nose, then your ear.","Name a body part you use to walk."],
+ [1,"numbers","Numbers and quantities",["one","two","three","four","five","six","seven","eight"],"I have three pencils.","There are five apples.","Show me four.","How many objects are in picture C?"],
+ [1,"actions","Everyday actions",["read","write","eat","drink","run","walk","sit","sleep"],"I read a book.","I drink water.","Show me how you walk.","What action do you do before going to bed?"],
+ [2,"positions","Prepositions and positions",["in","on","under","next to","above","below","behind","between"],"The ball is in the box.","The ball is under the box.","Draw a ball on a box.","Where is the ball in picture C?"],
+ [2,"directions","Directions and movement",["left","right","up","down","straight","turn","stop","start"],"Turn left.","Go straight, then stop.","Point to the arrow going down.","What does the stop sign tell you to do?"],
+ [2,"routines","Daily routines",["wake up","wash","dress","eat","walk","read","play","sleep"],"I wake up in the morning.","I read before I sleep.","Act out a morning routine.","What do you do before going to school?"],
+ [3,"maths","Maths language",["circle","square","triangle","rectangle","half","whole","equal","more"],"A triangle has three sides.","Two halves make a whole.","Point to a square.","Which picture shows two equal groups?"],
+ [3,"science","Science language",["solid","liquid","gas","melt","freeze","plant","root","leaf"],"Ice is a solid.","Ice melts when it warms.","Point to a liquid.","What happens to water when it freezes?"]
+ ];
+ const term="Anytime & holidays";
+ for(const [level,id,title,words,m1,m2,instruction,question] of topics){
+  const col=title,guideId="quality-eal-guide-"+id;const make=(rid,type,name,parts,extra={})=>({id:rid,subject:"EAL",topic:col,collection:col,term,halfTerm:term,type,title:name,description:"Visual vocabulary, speaking, listening, reading and sentence practice for "+title+".",objective:"Understand and communicate the eight target words or phrases.",level:"Green / blue / red",minutes:35,equipment:"Pencil; adult or partner.",parentTip:"Model the word, point or act it out, then rehearse a sentence orally. Allow home-language discussion.",updated:"2026-12-16",premium:true,designVersion:3,curriculum:{status:"flexible",unit:col,aim:"Understand and use the target vocabulary.",lessons:[],note:"Original EAL support; select by language readiness."},ealLevel:level,pages:parts.map(p=>({label:p.label,pathway:p.pathway,intro:p.intro,diagram:p.diagram,coach:p.coach,kind:p.kind,items:p.q.map(q=>[q[0],q[1]])})),answers:parts.map(p=>p.q.map((q,i)=>`${i+1}. ${q[2]}`)),...extra});
+  const pic=(w,labeled)=>"quality-eal|"+(labeled?"label":"blank")+"|"+id+"|"+w.join(",");
+  const first=words.slice(0,4),second=words.slice(4),mixed=[words[5],words[0],words[6],words[2]],review=[words[1],words[7],words[3],words[4]];
+  const part=(label,pathway,intro,diagram,q,coach,kind)=>({label,pathway,intro,diagram,q,coach,kind});
+  const matching=(w)=>w.map((x,i)=>String.fromCharCode(65+i)+" — "+x).join("; ");
+  const q1=[["Point to each picture and repeat its word or phrase.",1,"Adult checks comprehension and pronunciation."],["Copy the four words or phrases.",3,first.join(", ")],["Say one short sentence about a picture.",2,"Accept an understandable sentence."]];
+  const q2=[["Point to each picture and say its word or phrase.",1,"Adult checks each response."],["Copy the four words or phrases.",3,second.join(", ")],["Act out or describe one picture.",2,"Accept a relevant response."]];
+  const q3=[["Match the picture letters to the eight words in your dictionary. Write the four matches.",3,matching(mixed)],[`Which picture shows "${mixed[2]}"?`,1,"C."],["Cover the dictionary and recall two words.",2,"Accept any two correct target words."]];
+  const q4=[["Ask an adult to say the words in answer 1. Write the letters in that order.",2,`${review[3]}, ${review[1]}, ${review[0]}, ${review[2]}: D, B, A, C.`],["Listen to this instruction from your adult: "+instruction,2,"Adult checks an appropriate action or response."],["Say the four picture words without looking at labels.",2,matching(review)]];
+  const q5=[["Read and copy: "+m1,2,m1],["Read and copy: "+m2,2,m2],["Say and write a new sentence using a target word.",3,"Accept an understandable sentence with a relevant word."]];
+  const q6=[["Ask your partner: "+question,2,"Accept a relevant spoken response."],["Ask a new question about a picture.",2,"Accept a relevant question."],["Write a sentence describing or explaining one picture.",3,"Accept an understandable sentence."]];
+  const q7=[["Name all four pictures without a word bank.",2,matching(review)],["Choose four other words from the topic and say what they mean.",3,"Adult checks four other target words."],["Write two sentences using different topic words.",3,"Accept two meaningful sentences."]];
+  const parts=[part("01 · Picture dictionary A","Green","Point, say, copy and use.",pic(first,true),q1,m1),part("02 · Picture dictionary B","Green","Learn four more words or phrases.",pic(second,true),q2,m2),part("03 · Picture matching","Blue","Use your dictionary, then cover it.",pic(mixed,false),q3),part("04 · Listening and responding","Blue","Adult reads the answer guide; do not show the words first.",pic(review,false),q4),part("05 · Sentence building","Blue","Say each sentence before writing it.",pic(first,true),q5,m1+" "+m2),part("06 · Talk with a partner","Red","Listen carefully and respond in English.",pic(mixed,true),q6,question),part("07 · Independent recall","Red","Try without a word bank. Revisit any uncertain words.",pic(review,false),q7)];
+  catalog.push(make(guideId,"Knowledge organiser","Picture dictionary · "+title,[part("Vocabulary A","Green","Say the words and point.",pic(first,true),[["Name the four pictures.",2,matching(first)]],m1,"guide"),part("Vocabulary B","Green","Say the words and point.",pic(second,true),[["Name the four pictures.",2,matching(second)]],m2,"guide")]));
+  catalog.push(make("quality-eal-"+id,"Worksheet pack","Visual English workbook · "+title,parts,{guideId,minutes:55,listen:{words,example:m1+" "+m2,mode:"eal"}}));
+ }
+}
+expandVisualEal(RESOURCE_CATALOG);
 const PHONICS_ACADEMY=buildPhonicsAcademy(RESOURCE_CATALOG);
