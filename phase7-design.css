@@ -82,3 +82,15 @@
  @media(max-width:380px){.p7AreaGrid,.p7QuickGrid,.p7AcademyLayout .academySetGrid,#ealAcademy .academySetGrid{grid-template-columns:minmax(0,1fr)}.p7Area{min-height:90px;flex-direction:row;align-items:center;padding:12px 26px 12px 12px}.p7AcademyNav{grid-template-columns:repeat(2,minmax(0,1fr))}.p7PrimaryActions{grid-template-columns:1fr}.p7SubjectAction{padding:8px}.p7SubjectAction .hub3d{width:30px;height:30px}}
  @media(prefers-reduced-motion:reduce){.p7Area,.p7SubjectAction,.arcadeLanding .arcHomeGame{transition:none!important;transform:none!important}}
 }
+
+/* Follow-up accessibility and scroll refinements. */
+@media screen{
+ .academyOnly .academyHeader{position:static;z-index:auto;top:auto;padding:clamp(16px,3vw,26px)}
+ .p7SetNav{display:grid;grid-template-columns:1fr 1fr;gap:6px}.p7SetNav button{font-size:.82rem;text-align:center;padding:7px 5px}.p7SetNav button[aria-pressed=true]{background:#fff2d9;color:#774c13;border-color:#c9954d}
+ .resourceLibrary #resourceResultsHeading{scroll-margin-top:16px}
+ .resourceLibrary .p7PrimaryActions button{overflow-wrap:anywhere}
+ .resourceLibrary .p7PrimaryActions button .hub3d{flex:none}
+ .resourceLibrary .p7ResourceCard .resourcePreviewHeader{flex-wrap:wrap}
+ @media(max-width:700px){.p7SetNav{grid-column:1/-1;grid-template-columns:repeat(4,minmax(0,1fr))}.p7SetNav button{min-width:0;font-size:.8rem}.p7AcademyNav .p7SetNavLabel{display:none}}
+ @media(max-width:380px){.p7SetNav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+}
