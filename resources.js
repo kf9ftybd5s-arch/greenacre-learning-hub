@@ -1,7 +1,7 @@
 "use strict";
 /* Resource library: printable packs are generated locally, or supplied as approved static PDFs. */
 const RESOURCE_TERMS=[["Term 1A","First half · revise"],["Term 1B","Second half · revise"],["Term 2A","Current planning · practise"],["Term 1 overview","Combined revision"],["Anytime & holidays","Extra practice"]];
-const RESOURCE_SUBJECTS=[["Maths","calculator","maths"],["English","book","english"],["Science","science","science"],["Phonics","pencil","practice"],["EAL","globe","progress"]];
+const RESOURCE_SUBJECTS=[["Maths","calculator","maths"],["English","book","english"],["Science","science","science"],["SPaG","pencil","english"],["Phonics","pencil","practice"],["EAL","globe","progress"]];
 function resourceEsc(x){return String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function resourceFile(r,kind){const f=r[kind==="answers"?"answerPdf":"pupilPdf"];return typeof f==="string"&&/^resources\/pdfs\/[a-zA-Z0-9_-]+\.pdf$/.test(f)?f:""}
 function resourceAvailable(r,kind){return !!resourceFile(r,kind)||(kind==="answers"?Array.isArray(r.answers)&&r.answers.length>0:Array.isArray(r.pages)&&r.pages.length>0)}
@@ -123,7 +123,7 @@ function resourceVisualTopic(g){
  else if(/materials/.test(t))art=svg('<path d="M17 31L42 15L66 30L42 46Z" fill="#b9d6ea" '+stroke+'/><path d="M17 31V61L42 77V46M42 77L66 60V30" fill="none" '+stroke+'/><path d="M91 20V37L78 70Q77 77 87 77H124Q135 77 131 69L118 37V20" fill="#a6dcca" '+stroke+'/><path d="M86 57H124M87 20H122" '+stroke+'/>');
  else if(/skeleton|body|health/.test(t))art=svg('<circle cx="72" cy="16" r="11" fill="#fff" '+stroke+'/><path d="M72 27V64M52 35L72 30L92 35M52 35L33 58M92 35L111 58M72 64L53 85M72 64L91 85" fill="none" '+stroke+'/><g fill="none" '+stroke+'><ellipse cx="72" cy="42" rx="18" ry="8"/><ellipse cx="72" cy="52" rx="14" ry="6"/></g>');
  else if(s==="Phonics"){const sample=/set 1/.test(t)?"m a s":/set 2/.test(t)?"ay ee":/set 3/.test(t)?"ea oi":"sh ch";art=svg('<rect x="9" y="15" width="126" height="62" rx="12" fill="#fff" stroke="#bd9d62" stroke-width="2"/><text x="72" y="54" fill="#80571f" font-size="27" text-anchor="middle" font-weight="bold">'+e(sample)+'</text>')}
- else if(s==="English")art=svg('<path d="M17 19Q45 13 72 29Q99 13 127 19V72Q99 65 72 81Q45 65 17 72Z" fill="#fff" '+stroke+'/><path d="M72 29V81M28 34L59 39M28 45L59 50M84 39L115 34M84 50L115 45" fill="none" stroke="#7953ac" stroke-width="2"/>');
+ else if(s==="English"||s==="SPaG")art=svg('<path d="M17 19Q45 13 72 29Q99 13 127 19V72Q99 65 72 81Q45 65 17 72Z" fill="#fff" '+stroke+'/><path d="M72 29V81M28 34L59 39M28 45L59 50M84 39L115 34M84 50L115 45" fill="none" stroke="#7953ac" stroke-width="2"/>');
  else if(s==="EAL"){const pict=g.records.flatMap(r=>r.pages||[]).find(p=>/^(lang-pics|quality-eal)\|/.test(p.diagram||""));if(pict)return '<span class="p9TopicArt" data-eal-art="'+e(pict.diagram)+'">'+hubIcon("globe","large")+'</span>'}
  if(!art)art=hubIcon((RESOURCE_SUBJECTS.find(x=>x[0]===s)||RESOURCE_SUBJECTS[0])[1],"large");
  return '<span class="p9TopicArt">'+art+'</span>';
@@ -202,7 +202,7 @@ const RESOURCE_PRINT_TEMPLATES=Object.freeze({
     "marker": "circle"
   }
 });
-function resourceTemplateFor(subject){return RESOURCE_PRINT_TEMPLATES[subject]||RESOURCE_PRINT_TEMPLATES.Science}
+function resourceTemplateFor(subject){return RESOURCE_PRINT_TEMPLATES[subject==="SPaG"?"English":subject]||RESOURCE_PRINT_TEMPLATES.Science}
 function resourceTemplateResponse(r,p,q){
  const [question,lines,marks,format]=q;
  if(format)return format;
@@ -236,7 +236,7 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
    // Identifiable subject motifs: drawn as vectors, independent of device emoji fonts.
    const xx=W-M-38, yy=29;
    if(r.subject==="Maths"){for(let i=0;i<3;i++)ctx.strokeRect(xx+i*12,yy,8,8)}
-   else if(r.subject==="English"){ctx.beginPath();ctx.moveTo(xx,yy+1);ctx.lineTo(xx+16,yy+5);ctx.lineTo(xx+32,yy+1);ctx.moveTo(xx+16,yy+5);ctx.lineTo(xx+16,yy+10);ctx.strokeStyle=accent;ctx.stroke()}
+   else if(r.subject==="English"||r.subject==="SPaG"){ctx.beginPath();ctx.moveTo(xx,yy+1);ctx.lineTo(xx+16,yy+5);ctx.lineTo(xx+32,yy+1);ctx.moveTo(xx+16,yy+5);ctx.lineTo(xx+16,yy+10);ctx.strokeStyle=accent;ctx.stroke()}
    else if(r.subject==="Science"){ctx.strokeStyle=accent;for(let i=0;i<3;i++){ctx.beginPath();ctx.arc(xx+5+i*13,yy+4,3,0,2*Math.PI);ctx.stroke()}}
    else if(r.subject==="Phonics"){line("ay · ee",xx-5,yy+7,8,true,accent)}
    else if(r.subject==="EAL"){ctx.strokeStyle=accent;ctx.strokeRect(xx,yy,14,9);ctx.strokeRect(xx+18,yy,14,9)}
