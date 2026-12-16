@@ -123,7 +123,8 @@ const RESOURCE_CATALOG=[
     "objective": "Identify polygons by sides, vertices, right angles and parallel lines.",
     "equipment": "Pencil, ruler.",
     "parentTip": "Ask the child to explain a property, not just name a shape.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1B"
   },
   {
     "id": "english-inference",
@@ -229,7 +230,8 @@ const RESOURCE_CATALOG=[
     "objective": "Retrieve information and support inferences with evidence.",
     "equipment": "Pencil.",
     "parentTip": "Ask which words in the text support an idea.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1B"
   },
   {
     "id": "science-energy",
@@ -348,7 +350,8 @@ const RESOURCE_CATALOG=[
     "objective": "Identify useful outputs and explain energy transfers.",
     "equipment": "Pencil.",
     "parentTip": "Ask where energy is transferred; energy is not destroyed.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1B"
   },
   {
     "id": "phonics-digraphs",
@@ -429,7 +432,8 @@ const RESOURCE_CATALOG=[
     "objective": "Blend and spell sh, ch, th and ng words.",
     "equipment": "Pencil.",
     "parentTip": "Say pure sounds where possible; dictate the answer-list words without showing them.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Anytime & holidays"
   },
   {
     "id": "eal-school",
@@ -510,7 +514,8 @@ const RESOURCE_CATALOG=[
     "objective": "Name classroom objects and use simple classroom sentences.",
     "equipment": "Pencil, familiar classroom objects if available.",
     "parentTip": "Model one sentence, then encourage the child to say their own.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Anytime & holidays"
   },
   {
     "id": "maths-place-value",
@@ -632,7 +637,8 @@ const RESOURCE_CATALOG=[
     "objective": "Read, partition, compare and round whole numbers.",
     "equipment": "Pencil.",
     "parentTip": "Ask what each digit represents; avoid telling the answer.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1A"
   },
   {
     "id": "maths-add-subtract",
@@ -750,7 +756,8 @@ const RESOURCE_CATALOG=[
     "objective": "Use regrouping, inverse operations and estimation.",
     "equipment": "Pencil; squared paper if helpful.",
     "parentTip": "Ask the child to explain how they checked the result.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1B"
   },
   {
     "id": "maths-multiples",
@@ -869,7 +876,8 @@ const RESOURCE_CATALOG=[
     "objective": "Identify factors and multiples and apply multiplication.",
     "equipment": "Pencil; counters if helpful.",
     "parentTip": "Encourage equal groups or arrays before written methods.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1B"
   },
   {
     "id": "maths-parity",
@@ -981,7 +989,8 @@ const RESOURCE_CATALOG=[
     "objective": "Explain odd and even number patterns.",
     "equipment": "Pencil; optional counters.",
     "parentTip": "Ask the child to show pairs and justify a prediction.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1B"
   },
   {
     "id": "maths-probability",
@@ -1098,7 +1107,8 @@ const RESOURCE_CATALOG=[
     "objective": "Compare likelihood and recognise fair games.",
     "equipment": "Pencil, coin; optional counters.",
     "parentTip": "Use the actual outcomes, even if they differ from the prediction.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1B"
   },
   {
     "id": "maths-depth",
@@ -1165,7 +1175,8 @@ const RESOURCE_CATALOG=[
     "objective": "Reason systematically and justify solutions.",
     "equipment": "Pencil, spare paper.",
     "parentTip": "Ask how the child knows all possibilities have been found.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1 overview"
   },
   {
     "id": "english-spag",
@@ -1286,7 +1297,8 @@ const RESOURCE_CATALOG=[
     "objective": "Apply sentence structure, punctuation and tense.",
     "equipment": "Pencil.",
     "parentTip": "Encourage the child to reread sentences aloud.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1 overview"
   },
   {
     "id": "english-diary",
@@ -1401,7 +1413,8 @@ const RESOURCE_CATALOG=[
     "objective": "Plan, write and reflect in first person and past tense.",
     "equipment": "Pencil, spare lined paper.",
     "parentTip": "Discuss ideas before writing, then let the child write independently.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1B"
   },
   {
     "id": "english-persuasive",
@@ -1502,7 +1515,8 @@ const RESOURCE_CATALOG=[
     "objective": "Develop an opinion with reasons and a polite request.",
     "equipment": "Pencil, spare lined paper.",
     "parentTip": "Ask why a reason might persuade the reader.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1B"
   },
   {
     "id": "english-reading-space",
@@ -1608,7 +1622,8 @@ const RESOURCE_CATALOG=[
     "objective": "Retrieve facts and infer from a non-fiction passage.",
     "equipment": "Pencil.",
     "parentTip": "Encourage rereading the passage before answering.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1B"
   },
   {
     "id": "english-spelling",
@@ -1729,7 +1744,8 @@ const RESOURCE_CATALOG=[
     "objective": "Apply prefixes, suffixes and homophones.",
     "equipment": "Pencil.",
     "parentTip": "Say the word aloud and ask the child to check the spelling.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1 overview"
   },
   {
     "id": "science-skeletons",
@@ -1851,7 +1867,8 @@ const RESOURCE_CATALOG=[
     "objective": "Explain skeleton functions, joints and vertebrate classification.",
     "equipment": "Pencil.",
     "parentTip": "Ask how a structure helps the body.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1A"
   },
   {
     "id": "science-health",
@@ -1965,7 +1982,8 @@ const RESOURCE_CATALOG=[
     "objective": "Describe infection prevention and safe medicine use.",
     "equipment": "Pencil.",
     "parentTip": "Discuss hygiene. Never use actual medicines as an activity.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1A"
   },
   {
     "id": "science-energy-investigation",
@@ -2074,7 +2092,8 @@ const RESOURCE_CATALOG=[
     "objective": "Plan, conduct and interpret a fair test.",
     "equipment": "Toy car, stable low ramp, ruler/tape, clear floor; adult supervision.",
     "parentTip": "Keep the setup safe, do not push the car, and use actual measurements.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1B"
   },
   {
     "id": "phonics-vowels",
@@ -2155,7 +2174,8 @@ const RESOURCE_CATALOG=[
     "objective": "Blend and spell ay, ee, igh and ow as in snow.",
     "equipment": "Pencil.",
     "parentTip": "Listen to blending before asking for spelling.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Anytime & holidays"
   },
   {
     "id": "phonics-blending",
@@ -2231,7 +2251,8 @@ const RESOURCE_CATALOG=[
     "objective": "Blend consonant clusters and short-vowel words.",
     "equipment": "Pencil.",
     "parentTip": "Say each sound, blend, then reread the whole word.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Anytime & holidays"
   },
   {
     "id": "eal-space",
@@ -2307,7 +2328,8 @@ const RESOURCE_CATALOG=[
     "objective": "Use familiar space vocabulary in short sentences.",
     "equipment": "Pencil.",
     "parentTip": "Point to the pictures and encourage speaking before writing.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1B"
   },
   {
     "id": "eal-nature",
@@ -2383,7 +2405,8 @@ const RESOURCE_CATALOG=[
     "objective": "Describe a natural place using connected sentences.",
     "equipment": "Pencil.",
     "parentTip": "Ask the child to add an adjective or reason, without rewriting their work.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Anytime & holidays"
   },
   {
     "id": "assessment-maths-t1",
@@ -2541,7 +2564,8 @@ const RESOURCE_CATALOG=[
     "objective": "Check independent understanding of selected Term 1 topics.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
     "parentTip": "Keep the marking scheme separate. Allow the stated time, then mark using the guidance and record topic totals.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1 overview"
   },
   {
     "id": "assessment-english-t1",
@@ -2690,7 +2714,8 @@ const RESOURCE_CATALOG=[
     "objective": "Check independent understanding of selected Term 1 topics.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
     "parentTip": "Keep the marking scheme separate. Allow the stated time, then mark using the guidance and record topic totals.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1 overview"
   },
   {
     "id": "assessment-science-t1",
@@ -2866,7 +2891,8 @@ const RESOURCE_CATALOG=[
     "objective": "Check independent understanding of selected Term 1 topics.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
     "parentTip": "Keep the marking scheme separate. Allow the stated time, then mark using the guidance and record topic totals.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1 overview"
   },
   {
     "id": "workbook-maths-t1",
@@ -3648,7 +3674,8 @@ const RESOURCE_CATALOG=[
     "objective": "Review key skills and identify next steps.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
     "parentTip": "Complete in short sessions; review the answer guidance after each topic.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1 overview"
   },
   {
     "id": "workbook-english-t1",
@@ -4303,7 +4330,8 @@ const RESOURCE_CATALOG=[
     "objective": "Review key skills and identify next steps.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
     "parentTip": "Complete in short sessions; review the answer guidance after each topic.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1 overview"
   },
   {
     "id": "workbook-science-t1",
@@ -4796,7 +4824,8 @@ const RESOURCE_CATALOG=[
     "objective": "Review key skills and identify next steps.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
     "parentTip": "Complete in short sessions; review the answer guidance after each topic.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1 overview"
   },
   {
     "id": "maths-sorting",
@@ -4892,7 +4921,8 @@ const RESOURCE_CATALOG=[
     "objective": "Classify numbers and shapes using Carroll and Venn diagrams.",
     "equipment": "Pencil, ruler.",
     "parentTip": "Check that every item is placed once in the correct region.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "halfTerm": "Term 1B"
   },
   {
     "id": "holiday-revision-mini",
@@ -4971,6 +5001,426 @@ const RESOURCE_CATALOG=[
         "2. 1, 2, 4, 5, 10, 20.",
         "3. Equally likely.",
         "4. Example: 21 and 39. Two odd numbers have two unpaired items that make a pair."
+      ]
+    ],
+    "halfTerm": "Anytime & holidays"
+  },
+  {
+    "id": "maths-t2a-lines",
+    "subject": "Maths",
+    "topic": "Geometry",
+    "title": "Shape detectives",
+    "description": "Recognise parallel and perpendicular lines and explain shape properties.",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "type": "Worksheet pack",
+    "level": "Green / blue / red",
+    "minutes": 30,
+    "objective": "Recognise parallel and perpendicular lines and explain shape properties.",
+    "equipment": "Pencil and ruler.",
+    "parentTip": "Encourage your child to explain their thinking. Check the answers afterwards.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "pages": [
+      {
+        "label": "Green · Build confidence",
+        "pathway": "Green",
+        "intro": "Look at shapes A–D. A right angle is a square corner.",
+        "diagram": "shapes",
+        "items": [
+          [
+            "Which shapes have four right angles?",
+            1
+          ],
+          [
+            "Which shape has three vertices?",
+            1
+          ],
+          [
+            "Name a pair of parallel sides on A.",
+            2
+          ],
+          [
+            "Draw two perpendicular lines and mark the right angle.",
+            4,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Blue · Apply independently",
+        "pathway": "Blue",
+        "intro": "Parallel lines never meet when extended. Perpendicular lines meet at 90°.",
+        "items": [
+          [
+            "Draw a non-square rectangle and mark two pairs of parallel sides.",
+            5,
+            0,
+            "drawing"
+          ],
+          [
+            "Draw a triangle with exactly one right angle.",
+            4,
+            0,
+            "drawing"
+          ],
+          [
+            "Can straight lines intersect without being perpendicular? Explain.",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Red · Reason and challenge",
+        "pathway": "Red",
+        "intro": "Think like a shape detective. Explain your reasoning.",
+        "items": [
+          [
+            "Why is a square also a rectangle?",
+            3
+          ],
+          [
+            "Draw a quadrilateral with four equal sides but no right angles.",
+            5,
+            0,
+            "drawing"
+          ],
+          [
+            "Explain why not all intersecting lines are perpendicular.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. A and B.",
+        "2. C.",
+        "3. Top and bottom, or left and right.",
+        "4. Two straight lines meeting at 90°, with the right angle marked."
+      ],
+      [
+        "1. Both pairs of opposite sides marked as parallel.",
+        "2. A triangle with one 90° angle.",
+        "3. Yes. For example, they can meet at 45°."
+      ],
+      [
+        "1. It has four right angles.",
+        "2. A non-square rhombus.",
+        "3. Only lines meeting at 90° are perpendicular."
+      ]
+    ]
+  },
+  {
+    "id": "maths-t2a-fractions",
+    "subject": "Maths",
+    "topic": "Fractions",
+    "title": "Fraction explorers",
+    "description": "Recognise and compare fractions of equal wholes.",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "type": "Worksheet pack",
+    "level": "Green / blue / red",
+    "minutes": 30,
+    "objective": "Recognise and compare fractions of equal wholes.",
+    "equipment": "Pencil and ruler.",
+    "parentTip": "Encourage your child to explain their thinking. Check the answers afterwards.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "pages": [
+      {
+        "label": "Green · Build confidence",
+        "pathway": "Green",
+        "intro": "The bars are equal in length. Shading shows the selected equal parts.",
+        "diagram": "fraction-bars",
+        "items": [
+          [
+            "What fraction of bar A is shaded?",
+            1
+          ],
+          [
+            "What fraction of B is shaded?",
+            1
+          ],
+          [
+            "What fraction of C is shaded?",
+            1
+          ],
+          [
+            "Draw a bar divided into four equal parts and shade three.",
+            4,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Blue · Apply independently",
+        "pathway": "Blue",
+        "intro": "Equivalent fractions cover the same amount of an equal whole.",
+        "diagram": "fraction-bars",
+        "items": [
+          [
+            "Which two bars show equivalent fractions?",
+            1
+          ],
+          [
+            "Which bar shows the greatest fraction?",
+            1
+          ],
+          [
+            "Complete: 1/2 = ___/8.",
+            1
+          ],
+          [
+            "Explain why 2/4 and 1/2 are equal.",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Red · Reason and challenge",
+        "pathway": "Red",
+        "intro": "Use diagrams or numbers to explain.",
+        "items": [
+          [
+            "A pupil says 1/8 is greater than 1/4 because 8 is greater than 4. Explain.",
+            3
+          ],
+          [
+            "Draw equal bars showing 3/6 and 2/4. Are the fractions equal?",
+            5,
+            0,
+            "drawing"
+          ],
+          [
+            "Find a fraction with denominator 12 equivalent to 3/4.",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 1/2.",
+        "2. 2/4.",
+        "3. 3/4.",
+        "4. Four equal parts, three shaded."
+      ],
+      [
+        "1. A and B.",
+        "2. C.",
+        "3. 4/8.",
+        "4. Both represent one half of the same-sized whole."
+      ],
+      [
+        "1. More equal parts of the same whole means smaller parts; 1/8 is less than 1/4.",
+        "2. Both show half shaded, so yes.",
+        "3. 9/12."
+      ]
+    ]
+  },
+  {
+    "id": "maths-t2b-time",
+    "subject": "Maths",
+    "topic": "Time",
+    "title": "Time travellers",
+    "description": "Read analogue clocks and calculate durations.",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "type": "Worksheet pack",
+    "level": "Green / blue / red",
+    "minutes": 30,
+    "objective": "Read analogue clocks and calculate durations.",
+    "equipment": "Pencil and ruler.",
+    "parentTip": "Encourage your child to explain their thinking. Check the answers afterwards.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "pages": [
+      {
+        "label": "Green · Build confidence",
+        "pathway": "Green",
+        "intro": "The short hand shows hours and the long hand shows minutes.",
+        "diagram": "clock-trio",
+        "items": [
+          [
+            "Write the time on clock A.",
+            1
+          ],
+          [
+            "Write the time on clock B.",
+            1
+          ],
+          [
+            "Write the time on clock C.",
+            1
+          ],
+          [
+            "How many minutes are in one hour?",
+            1
+          ]
+        ]
+      },
+      {
+        "label": "Blue · Apply independently",
+        "pathway": "Blue",
+        "intro": "Use a timeline to calculate durations.",
+        "items": [
+          [
+            "A lesson starts at 9:20 and ends at 10:00. How long is it?",
+            2
+          ],
+          [
+            "Lunch starts at 12:15 and lasts 35 minutes. When does it finish?",
+            2
+          ],
+          [
+            "A bus leaves at 14:45 and arrives at 15:10. How long is the journey?",
+            3
+          ]
+        ]
+      },
+      {
+        "label": "Red · Reason and challenge",
+        "pathway": "Red",
+        "intro": "Show your working.",
+        "items": [
+          [
+            "A train departs at 10:48 and arrives at 12:07. Find its journey time.",
+            4
+          ],
+          [
+            "A film lasts 95 minutes and ends at 16:20. When did it start?",
+            4
+          ],
+          [
+            "Two activities last 35 and 50 minutes, with a 15-minute break between them. Find the total.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 3:00.",
+        "2. 6:30.",
+        "3. 9:15.",
+        "4. 60."
+      ],
+      [
+        "1. 40 minutes.",
+        "2. 12:50.",
+        "3. 25 minutes."
+      ],
+      [
+        "1. 1 hour 19 minutes.",
+        "2. 14:45.",
+        "3. 100 minutes, or 1 hour 40 minutes."
+      ]
+    ]
+  },
+  {
+    "id": "maths-t2b-symmetry",
+    "subject": "Maths",
+    "topic": "Geometry",
+    "title": "Mirror magic",
+    "description": "Identify lines of symmetry and construct reflections.",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "type": "Worksheet pack",
+    "level": "Green / blue / red",
+    "minutes": 30,
+    "objective": "Identify lines of symmetry and construct reflections.",
+    "equipment": "Pencil and ruler.",
+    "parentTip": "Encourage your child to explain their thinking. Check the answers afterwards.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "pages": [
+      {
+        "label": "Green · Build confidence",
+        "pathway": "Green",
+        "intro": "A line of symmetry divides a shape into matching mirror halves.",
+        "diagram": "shapes",
+        "items": [
+          [
+            "Which shape has exactly four lines of symmetry?",
+            1
+          ],
+          [
+            "How many lines of symmetry does the non-square rectangle A have?",
+            1
+          ],
+          [
+            "Draw a square and mark two different lines of symmetry.",
+            4,
+            0,
+            "drawing"
+          ]
+        ]
+      },
+      {
+        "label": "Blue · Apply independently",
+        "pathway": "Blue",
+        "intro": "A reflection has the same size and shape as the original.",
+        "items": [
+          [
+            "Draw a vertical mirror line. Draw a triangle to its left and its reflection to its right.",
+            6,
+            0,
+            "grid"
+          ],
+          [
+            "Draw a non-square rectangle and mark every line of symmetry.",
+            4,
+            0,
+            "drawing"
+          ],
+          [
+            "Does every quadrilateral have a line of symmetry?",
+            2
+          ]
+        ]
+      },
+      {
+        "label": "Red · Reason and challenge",
+        "pathway": "Red",
+        "intro": "Use drawings to explain your ideas.",
+        "items": [
+          [
+            "Explain why a diagonal of a non-square rectangle is not a line of symmetry.",
+            3
+          ],
+          [
+            "Draw a shape with exactly one line of symmetry. Mark it.",
+            5,
+            0,
+            "drawing"
+          ],
+          [
+            "Draw a shape with no lines of symmetry and explain.",
+            4,
+            0,
+            "drawing"
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. B.",
+        "2. Two.",
+        "3. Any two of the horizontal, vertical or two diagonal lines through the centre."
+      ],
+      [
+        "1. Matching triangles with corresponding points equally far from the mirror line.",
+        "2. Two lines through the midpoints of opposite sides.",
+        "3. No; a general slanted parallelogram with unequal adjacent sides need not have one."
+      ],
+      [
+        "1. Its reflection across a diagonal does not coincide with the original rectangle.",
+        "2. Example: a non-equilateral isosceles triangle, with an axis through the apex and midpoint of the base.",
+        "3. Example: a scalene triangle; no reflection maps it onto itself."
       ]
     ]
   }
