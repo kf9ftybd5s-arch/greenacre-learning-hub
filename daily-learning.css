@@ -1,0 +1,8 @@
+/* Daily learning report: compact cards for both themes. */
+.dailyFinishCard{display:flex;align-items:center;gap:14px;margin:16px 0;padding:16px;min-width:0}
+.dailyFinishCard>div{flex:1;min-width:0}.dailyFinishCard>.hub3d{flex:0 0 auto;width:56px;height:56px}
+.dailyFinishCard h2{font-size:1.12rem;margin:0 0 4px}.dailyFinishCard p{font-size:.9rem;margin:0 0 8px}
+.dailyFinishButton{display:inline-block;min-height:44px;padding:10px 14px;border-radius:10px;background:#24654e;color:white!important;font-weight:700;text-decoration:none}
+.dailyReportActions{display:flex;flex-wrap:wrap;gap:6px}.dailyReportActions>*{margin:0}
+@media(max-width:500px){.dailyFinishCard{padding:12px;gap:10px}.dailyFinishCard>.hub3d{width:42px;height:42px}.dailyFinishButton{width:100%;text-align:center}.dailyReportActions>*{flex:1 1 100%}}
+@media print{.dailyFinishCard{display:none!important}}
