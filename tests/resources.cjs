@@ -21,8 +21,10 @@ for(const r of RESOURCE_CATALOG){
  assert(resourceMatches(r,{term:r.halfTerm,subject:r.subject,topic:resourceTopic(r),type:r.type}));assert(!resourceMatches(r,{term:"invalid term"}));
  assert.equal(r.pages.length,r.answers.length,r.id);assert(resourceFilename(r,"pupil").endsWith(".pdf"));assert(!resourceCard(r).includes("undefined"),r.id);
  if(r.guideId)assert(RESOURCE_CATALOG.some(g=>g.id===r.guideId&&g.type==="Knowledge organiser"),r.id);
- if(r.marks){assert.equal(r.pages.reduce((n,p)=>n+p.items.reduce((s,q)=>s+q[2],0),0),r.marks);marks+=r.marks}
- if(r.type==="Revision workbook"){assert.equal(r.pages[0].kind,"cover");assert.equal(r.pages[1].kind,"contents");for(const e of r.pages[1].entries)assert(e.page>=3&&e.page<=r.pages.length)}
+ if(r.marks){assert.equal(r.pages.reduce((n,p)=>n+p.items.reduce((s,q)=>s+q[2],0),0),r.marks);marks+=r.marks;
+ const feedback=r.pages.at(-1);assert.equal(feedback.kind,"feedback",r.id);assert.equal(feedback.feedback.reduce((s,g)=>s+g.marks,0),r.marks);const refs=feedback.feedback.flatMap(g=>g.refs);assert.equal(new Set(refs).size,refs.length);assert.equal(refs.length,r.pages.slice(0,-1).reduce((n,p)=>n+p.items.length,0));for(const g of feedback.feedback)assert(RESOURCE_CATALOG.some(x=>x.id===g.guideId&&x.type==="Knowledge organiser"),g.guideId);
+ }
+ if(r.type==="Revision workbook"){assert.equal(r.pages[0].kind,"cover");assert.equal(r.pages[1].kind,"contents");for(const e of r.pages[1].entries)assert(e.page>=3&&e.page<=r.pages.length);assert.equal(r.pages.at(-1).sourceTitle,"My revision plan");assert.equal(r.pages.at(-2).label,"Independent check · new questions")}
  for(let i=0;i<r.pages.length;i++){
   const p=r.pages[i];assert.equal(p.items.length,r.answers[i].length,r.id);questions+=p.items.length;
   if(r.marks){assert.equal(p.objectives.length,p.items.length,r.id);assessmentQuestions+=p.items.length}

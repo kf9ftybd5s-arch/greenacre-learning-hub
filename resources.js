@@ -176,6 +176,26 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
    paragraph(answer?"Page references match the pupil workbook.":"Use the page numbers to find a topic. Complete the review before the practice assessment.",13,false,12);
    for(const entry of p.entries||[]){const title=String(entry.title),num=String(entry.page);const rows=wrap(title,13.5,true,W-2*M-62);
     const start=y;for(const row of rows){line(row,M+6,y+13.5*density,13.5,true);y+=19*density}font(13.5,true);line(num,W-M-8-ctx.measureText(num).width,start+13.5*density,13.5,true,accent);rule(M,W-M,y+4*density);y+=12*density}
+  }else if(p.kind==="feedback"){
+   head(answer?"Skill review and next steps":"My assessment reflection",r.subject+" • "+(answer?"Parent / teacher feedback":"After marking • unscored"));
+   if(answer){
+    paragraph("Add the marks earned for the question references in each row. Revisit the groups with missed marks; these are practice targets, not grade boundaries.",12,false,8);
+    paragraph("Overall score: _____ / "+r.marks,14,true,8,0,accent);
+    for(const g of p.feedback||[]){
+     const refs=g.refs.join(", ");
+     const lines=wrap(g.title,13,true,W-2*M-95);
+     const top=y;for(const row of lines){line(row,M,y+13*density,13,true,accent);y+=18*density}
+     font(12,true);const score="____ / "+g.marks;line(score,W-M-ctx.measureText(score).width,top+13*density,12,true);
+     paragraph("Questions "+refs,10.5,false,3,0,"#536269");
+     paragraph(g.action,12,false,5);
+     rule(M,W-M,y);y+=6*density;
+    }
+    paragraph("Find the named guide in the Learning Resource Library. Choose one skill to practise, then try a fresh question.",11.5,false,5);
+   }else{
+    paragraph("Complete this page only after your paper has been marked. This page is not scored.",13,false,12);
+    paragraph("My score: _____ / "+r.marks,16,true,15,0,accent);
+    for(const prompt of ["One skill I understand well:","One mistake I can now correct:","One topic I will practise next:"]){paragraph(prompt,14,true,5);for(let j=0;j<4;j++){y+=20*density;rule(M,W-M,y)}y+=13*density}
+   }
   }else{
    head(p.sourceTitle||r.title,r.subject+" • "+(answer?(r.marks?"Marking scheme":"Answer guidance"):(p.sourceLabel||p.label)));
    if(!answer&&!guide&&!cards&&!board){line("Name: __________________________",M,y+12*density,12);line("Date: ______________",W-M-165,y+12*density,12);y+=23*density;}
@@ -184,7 +204,7 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
     paragraph(p.sourceLabel||p.label,15,true,6,0,accent);
     paragraph(r.marks?"Award marks as shown. Accept equivalent correct answers.":guide?"Quick-check answers. Revisit the key ideas on the pupil page.":"Try the tasks before checking. Accept equivalent correct explanations and drawings.",12,false,9);
     for(const [i,t] of r.answers[index].entries()){paragraph(t,13.5,false,10);if(p.objectives?.[i])paragraph("Skill: "+p.objectives[i],10.5,true,6,10,accent)}
-    if(r.marks){paragraph("Section score: _____ / "+p.items.reduce((s,q)=>s+q[2],0),13,true,6);if(index===total-1)paragraph("Overall score: _____ / "+r.marks+"   •   Revisit the skills beside missed marks.",12,true,6)}
+    if(r.marks){paragraph("Section score: _____ / "+p.items.reduce((s,q)=>s+q[2],0),13,true,6);if(index===total-1||r.pages[index+1]?.kind==="feedback")paragraph("Overall score: _____ / "+r.marks+"   •   Revisit the skills beside missed marks.",12,true,6)}
    }else{
     if(p.intro){
      const read=r.subject==="English"&&p.intro.length>155;
@@ -224,7 +244,7 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
      }else{for(let j=0;j<n;j++){y+=(r.marks?19:theme.answerStep)*density;rule(M+28,W-M-3,y)}y+=7*density}
     }
     if(p.reflect)paragraph("CHECK YOUR LEARNING  •  "+p.reflect,11.5,true,7,0,accent);
-    if(r.marks){paragraph("Section score: _____ / "+p.items.reduce((s,q)=>s+q[2],0),12,true,4);if(index===total-1)paragraph("Overall score: _____ / "+r.marks,12,true,4)}
+    if(r.marks){paragraph("Section score: _____ / "+p.items.reduce((s,q)=>s+q[2],0),12,true,4);if(index===total-1||r.pages[index+1]?.kind==="feedback")paragraph("Overall score: _____ / "+r.marks,12,true,4)}
    }
   }
   if(y>limit)return false;
@@ -246,7 +266,8 @@ function resourceDownload(r,kind,open=false){
  catch(e){if(url)URL.revokeObjectURL(url);a.remove();throw e}
 }
 function resourcePreviewText(r,kind){
- return kind==="answers"?r.answers.map((p,i)=>'<section><h4>Page '+(i+1)+'</h4><ul>'+p.map(x=>'<li>'+resourceEsc(x)+'</li>').join("")+'</ul></section>').join(""):r.pages.map((p,i)=>'<section><h4>Page '+(i+1)+' · '+resourceEsc((p.sourceTitle?p.sourceTitle+' · ':'')+p.label)+'</h4><p style="white-space:pre-line">'+resourceEsc(p.intro)+'</p>'+(p.coach?'<h5>Worked example</h5><p>'+resourceEsc(p.coach)+'</p>':'')+((p.entries||[]).map(e=>'<p>'+resourceEsc(e.title)+' — page '+resourceEsc(e.page)+'</p>').join(''))+((p.blocks||[]).map(b=>'<h5>'+resourceEsc(b.label)+'</h5><p>'+resourceEsc(b.text)+'</p>').join(''))+'<ol>'+p.items.map(x=>'<li>'+resourceEsc(x[0])+(x[2]?" ["+x[2]+"]":"")+'</li>').join("")+'</ol></section>').join("");
+ const feedbackText=p=>'<p>Overall score: ___ / '+r.marks+'</p>'+p.feedback.map(g=>'<h5>'+resourceEsc(g.title)+' — ___ / '+g.marks+'</h5><p>Questions '+resourceEsc(g.refs.join(", "))+'</p><p>'+resourceEsc(g.action)+'</p>').join("");
+ return kind==="answers"?r.answers.map((p,i)=>'<section><h4>Page '+(i+1)+'</h4>'+(r.pages[i].kind==='feedback'?feedbackText(r.pages[i]):'')+'<ul>'+p.map(x=>'<li>'+resourceEsc(x)+'</li>').join("")+'</ul></section>').join(""):r.pages.map((p,i)=>'<section><h4>Page '+(i+1)+' · '+resourceEsc((p.sourceTitle?p.sourceTitle+' · ':'')+p.label)+'</h4><p style="white-space:pre-line">'+resourceEsc(p.intro)+'</p>'+(p.kind==='feedback'?'<p>My score: ___ / '+r.marks+'</p><p>One skill I understand well; one mistake I can correct; one topic to practise next.</p>':'')+(p.coach?'<h5>Worked example</h5><p>'+resourceEsc(p.coach)+'</p>':'')+((p.entries||[]).map(e=>'<p>'+resourceEsc(e.title)+' — page '+resourceEsc(e.page)+'</p>').join(''))+((p.blocks||[]).map(b=>'<h5>'+resourceEsc(b.label)+'</h5><p>'+resourceEsc(b.text)+'</p>').join(''))+'<ol>'+p.items.map(x=>'<li>'+resourceEsc(x[0])+(x[2]?" ["+x[2]+"]":"")+'</li>').join("")+'</ol></section>').join("");
 }
 
 function resourcePreviewBody(r,kind,start=0){

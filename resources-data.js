@@ -2552,7 +2552,7 @@ const RESOURCE_CATALOG=[
     "subject": "Maths",
     "title": "Term 1 Maths practice assessment",
     "topic": "Mixed revision",
-    "description": "30 marks covering number, calculation, factors, probability and shape properties.",
+    "description": "30 marks covering number, calculation, factors, probability and shape properties. Includes a diagnostic feedback sheet.",
     "term": "Term 1 revision",
     "level": "Independent",
     "type": "Assessment",
@@ -2612,7 +2612,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Predict whether 37 + 45 is odd or even. Explain.",
+            "Predict whether 37 + 45 is odd or even. Explain using the odd/even rule.",
             3,
             2
           ],
@@ -2695,6 +2695,80 @@ const RESOURCE_CATALOG=[
           "Parallel lines",
           "Ordering likelihood"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t1a-place",
+            "title": "Place value detective guide",
+            "action": "Use a place-value chart; partition and compare two four-digit numbers.",
+            "marks": 3,
+            "refs": [
+              "A1",
+              "A2",
+              "D1"
+            ]
+          },
+          {
+            "guideId": "guide-t1b-calculation",
+            "title": "Calculation and inverse guide",
+            "action": "Practise one regrouping calculation and check it with the inverse.",
+            "marks": 6,
+            "refs": [
+              "A3",
+              "A4",
+              "D2"
+            ]
+          },
+          {
+            "guideId": "guide-t1b-factors",
+            "title": "Multiplication, factors and multiples guide",
+            "action": "List factor pairs and multiples systematically; check with division.",
+            "marks": 8,
+            "refs": [
+              "A5",
+              "B1",
+              "B2",
+              "D3"
+            ]
+          },
+          {
+            "guideId": "guide-t1b-parity",
+            "title": "Odd and even patterns guide",
+            "action": "Use pairs to explain odd and even sums.",
+            "marks": 3,
+            "refs": [
+              "B3",
+              "C3"
+            ]
+          },
+          {
+            "guideId": "guide-t1b-probability",
+            "title": "Chance and fairness guide",
+            "action": "Compare equally sized sections and explain likelihood.",
+            "marks": 5,
+            "refs": [
+              "B4",
+              "D5"
+            ]
+          },
+          {
+            "guideId": "guide-t1b-shapes",
+            "title": "Shape properties and sorting guide",
+            "action": "Draw and classify shapes; mark sides, vertices and line relationships.",
+            "marks": 5,
+            "refs": [
+              "C1",
+              "C2",
+              "D4"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -2708,7 +2782,7 @@ const RESOURCE_CATALOG=[
       [
         "1. [2 marks] 635. 1 for method; 1 for answer.",
         "2. [2 marks] 168. 1 for 24 × 7; 1 for 168.",
-        "3. [2 marks] Even (1); the sum of two odd numbers is even / 82 (1).",
+        "3. [2 marks] Even (1); two odd numbers add to an even number because their unpaired ones make another pair, or equivalent rule-based explanation (1).",
         "4. [2 marks] Blue (1); there are more blue counters (1)."
       ],
       [
@@ -2717,28 +2791,30 @@ const RESOURCE_CATALOG=[
         "3. [1 mark] Yes: it ends in 0 / is divisible by 2. Award 1 for a correct justified statement."
       ],
       [
-        "1. [1 mark] 7,000 + 400 + 0 + 6 (1).",
+        "1. [1 mark] 7,000 + 400 + 6; accept explicit zero tens.",
         "2. [2 marks] 4,734 (1); valid method (1).",
         "3. [2 marks] 24 (1); evidence of a valid method or lists of multiples (1).",
         "4. [2 marks] Suitable four-sided shape with exactly one pair of parallel sides (1); correct pair marked (1).",
         "5. [3 marks] Green, red, blue (2: 1 if only least or most correct); more sections of a colour means a greater chance (1)."
-      ]
+      ],
+      []
     ],
     "featured": true,
     "objective": "Check independent understanding of selected Term 1 topics.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
     "collection": "Mixed revision",
-    "assessmentKind": "End-of-term revision"
+    "assessmentKind": "End-of-term revision",
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-english-t1",
     "subject": "English",
     "title": "Term 1 English practice assessment",
     "topic": "Mixed revision",
-    "description": "30 marks for reading, grammar, punctuation and an independently written diary entry.",
+    "description": "30 marks for reading, grammar, punctuation and an independently written diary entry. Includes a diagnostic feedback sheet.",
     "term": "Term 1 revision",
     "level": "Independent",
     "type": "Assessment",
@@ -2872,6 +2948,55 @@ const RESOURCE_CATALOG=[
           "Speech punctuation",
           "Adverbs"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t1b-reading",
+            "title": "Reading between the lines guide",
+            "action": "Give an inference and support it with a precise clue from the text.",
+            "marks": 11,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "D1",
+              "D2",
+              "D3"
+            ]
+          },
+          {
+            "guideId": "guide-spag",
+            "title": "Sentence and punctuation toolkit",
+            "action": "Rewrite two sentences, checking tense, capitals and punctuation.",
+            "marks": 12,
+            "refs": [
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "B5",
+              "D4",
+              "D5",
+              "D6"
+            ]
+          },
+          {
+            "guideId": "guide-t1b-diary",
+            "title": "Explorer's diary guide",
+            "action": "Plan ordered events and write in first person and past tense.",
+            "marks": 7,
+            "refs": [
+              "C1"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -2898,23 +3023,25 @@ const RESOURCE_CATALOG=[
         "4. [2 marks] studied (1), moved (1).",
         "5. [2 marks] “Are you ready?” asked Nina. 1 for capital and question mark; 1 for paired speech marks.",
         "6. [1 mark] carefully (or still, used as an adverb) (1)."
-      ]
+      ],
+      []
     ],
     "featured": true,
     "objective": "Check independent understanding of selected Term 1 topics.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
     "collection": "Mixed revision",
-    "assessmentKind": "End-of-term revision"
+    "assessmentKind": "End-of-term revision",
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-science-t1",
     "subject": "Science",
     "title": "Term 1 Science practice assessment",
     "topic": "Mixed revision",
-    "description": "30 marks on living things, health, energy and scientific investigation.",
+    "description": "30 marks on living things, health, energy and scientific investigation. Includes a diagnostic feedback sheet.",
     "term": "Term 1 revision",
     "level": "Independent",
     "type": "Assessment",
@@ -3075,6 +3202,58 @@ const RESOURCE_CATALOG=[
           "Useful and unwanted outputs",
           "Vertebrate classification"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t1a-skeleton",
+            "title": "Skeletons and movement guide",
+            "action": "Label a skeleton and explain support, protection and movement.",
+            "marks": 7,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "E2"
+            ]
+          },
+          {
+            "guideId": "guide-t1a-health",
+            "title": "Healthy habits guide",
+            "action": "Explain safe hygiene habits and how they reduce infection spread.",
+            "marks": 2,
+            "refs": [
+              "A4"
+            ]
+          },
+          {
+            "guideId": "guide-t1b-energy",
+            "title": "Energy transfer guide",
+            "action": "Identify useful energy outputs; practise describing a fair test.",
+            "marks": 21,
+            "refs": [
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "C1",
+              "C2",
+              "C3",
+              "C4",
+              "C5",
+              "D1",
+              "D2",
+              "D3",
+              "D4",
+              "E1"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -3106,33 +3285,35 @@ const RESOURCE_CATALOG=[
       [
         "1. [2 marks] Movement/kinetic energy (1); sound or heating (1).",
         "2. [2 marks] A snail has a shell (1) but no backbone, so it is an invertebrate (1)."
-      ]
+      ],
+      []
     ],
     "featured": true,
     "objective": "Check independent understanding of selected Term 1 topics.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
     "collection": "Mixed revision",
-    "assessmentKind": "End-of-term revision"
+    "assessmentKind": "End-of-term revision",
+    "feedbackVersion": 1
   },
   {
     "id": "workbook-maths-t1",
     "subject": "Maths",
     "topic": "Mixed revision",
     "title": "Term 1 Maths revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 33 pages; separate answer guide.",
+    "description": "Complete Maths revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 41 pupil pages and a separate answer guide.",
     "term": "Term 1 revision",
     "level": "Green / blue / red",
     "type": "Revision workbook",
-    "minutes": 290,
+    "minutes": 305,
     "pages": [
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "Maths • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "Maths • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "shapes",
         "items": []
       },
@@ -3147,47 +3328,55 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Knowledge organiser",
-            "page": 9
+            "page": 15
           },
           {
             "title": "Place value",
-            "page": 10
-          },
-          {
-            "title": "Addition and subtraction",
-            "page": 13
-          },
-          {
-            "title": "Multiplication and factors",
             "page": 16
           },
           {
-            "title": "Odd and even numbers",
+            "title": "Addition and subtraction",
             "page": 19
           },
           {
-            "title": "Probability",
+            "title": "Multiplication and factors",
             "page": 22
           },
           {
-            "title": "Geometry",
+            "title": "Odd and even numbers",
             "page": 25
           },
           {
-            "title": "Sorting and geometry",
+            "title": "Probability",
             "page": 28
           },
           {
-            "title": "Mixed mini-check",
+            "title": "Geometry",
             "page": 31
           },
           {
+            "title": "Sorting and geometry",
+            "page": 34
+          },
+          {
+            "title": "Mixed mini-check",
+            "page": 37
+          },
+          {
             "title": "Reflect and plan your next steps",
-            "page": 32
+            "page": 38
           },
           {
             "title": "Fresh mixed revision",
-            "page": 33
+            "page": 39
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 40
+          },
+          {
+            "title": "My revision plan",
+            "page": 41
           }
         ],
         "items": []
@@ -3229,6 +3418,37 @@ const RESOURCE_CATALOG=[
       },
       {
         "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "place",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Compare from the largest place. If thousands match, compare hundreds, then tens, then ones.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "5,208 < 5,280 because 0 tens is less than 8 tens.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "What is 100 more than 3,950?",
+            2
+          ],
+          [
+            "Write 7,016 in expanded form.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Place value detective guide",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
+        "kind": "guide",
         "label": "Discover · key ideas",
         "intro": "Use place value to line up thousands, hundreds, tens and ones. Regroup when a column needs it.",
         "blocks": [
@@ -3261,6 +3481,37 @@ const RESOURCE_CATALOG=[
         "diagram": "column-addition",
         "sourceTitle": "Calculation and inverse guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "column-addition",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Regroup ten ones as one ten, or ten tens as one hundred. Use inverse operations to check.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "358 + 176 = 534. Check: 534 − 176 = 358.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Calculate 427 + 186.",
+            2
+          ],
+          [
+            "Calculate 800 − 345.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Calculation and inverse guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "kind": "guide",
@@ -3299,6 +3550,37 @@ const RESOURCE_CATALOG=[
       },
       {
         "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "factor-pairs",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Find factors in pairs, working upwards until the smaller factor meets the larger one.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Factor pairs of 16: 1×16, 2×8, 4×4.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "List all positive factors of 15.",
+            2
+          ],
+          [
+            "Give the first four positive multiples of 8.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Multiplication, factors and multiples guide",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
+        "kind": "guide",
         "label": "Discover · key ideas",
         "intro": "An even whole number can be grouped into pairs with none left over. An odd number has one left over.",
         "blocks": [
@@ -3331,6 +3613,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Odd and even patterns guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "pairs",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Even + even = even. Odd + odd = even. Odd + even = odd.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Two unpaired ones from two odd groups make one new pair.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Is 37 + 21 odd or even? Explain.",
+            2
+          ],
+          [
+            "Give two odd numbers with a sum of 20.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Odd and even patterns guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "kind": "guide",
@@ -3369,6 +3682,37 @@ const RESOURCE_CATALOG=[
       },
       {
         "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "spinner",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "On a fair spinner, equally sized sectors have equal chances. More sectors of a colour means a greater chance.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "A bag has 3 red and 1 blue equal counters. Red is more likely but not certain.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "A fair die has six faces. Is rolling 7 possible?",
+            2
+          ],
+          [
+            "A bag contains only yellow counters. Describe the chance of yellow.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Chance and fairness guide",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
+        "kind": "guide",
         "label": "Discover · key ideas",
         "intro": "A polygon is a closed flat shape with straight sides. Classify shapes by their properties.",
         "blocks": [
@@ -3401,6 +3745,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Shape properties and sorting guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "shapes",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "A square is a rectangle with four equal sides. A rectangle need not be a square.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "A Venn overlap represents both rules; outside both circles represents neither.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "How many parallel pairs has a rectangle?",
+            2
+          ],
+          [
+            "Is a square a quadrilateral? Explain.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Shape properties and sorting guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Knowledge organiser · Key ideas",
@@ -4065,6 +4440,56 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Calculate 1,804 − 679. Show your working.",
+            3,
+            0,
+            "grid"
+          ],
+          [
+            "Write the first five positive multiples of 9.",
+            2
+          ],
+          [
+            "A fair spinner has 3 equal green sections and 1 yellow section. Which colour is less likely? Explain.",
+            2
+          ],
+          [
+            "Draw a non-square rectangle and mark both pairs of parallel sides.",
+            4,
+            0,
+            "drawing"
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 1 Maths practice assessment” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -4075,24 +4500,48 @@ const RESOURCE_CATALOG=[
         "2. 4,672."
       ],
       [
+        "1. 4,050.",
+        "2. 7,000 + 10 + 6."
+      ],
+      [
         "1. 504.",
         "2. 504 − 158 = 346."
+      ],
+      [
+        "1. 613.",
+        "2. 455."
       ],
       [
         "1. 1, 2, 3, 4, 6, 12.",
         "2. 24."
       ],
       [
+        "1. 1, 3, 5, 15.",
+        "2. 8, 16, 24, 32."
+      ],
+      [
         "1. Even.",
         "2. Yes; all objects can still be grouped into pairs."
+      ],
+      [
+        "1. Even; the two unpaired ones form a pair.",
+        "2. Examples: 9 and 11; 7 and 13."
       ],
       [
         "1. A.",
         "2. Yes, each has one equal section."
       ],
       [
+        "1. No, impossible.",
+        "2. Certain."
+      ],
+      [
         "1. A and B.",
         "2. Three."
+      ],
+      [
+        "1. Two.",
+        "2. Yes, it has four straight sides."
       ],
       [
         "1. 4,000 + 200 + 5.",
@@ -4252,12 +4701,23 @@ const RESOURCE_CATALOG=[
         "3. 1, 2, 3, 4, 6, 8, 12, 24.",
         "4. Blue; six of eight sections are blue.",
         "5. A suitable trapezium, with the parallel sides marked."
+      ],
+      [
+        "1. 1,125.",
+        "2. 9, 18, 27, 36, 45.",
+        "3. Yellow; only one of four equal sections is yellow.",
+        "4. A rectangle with opposite sides marked as parallel in both pairs."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "featured": true,
     "objective": "Review key skills and identify next steps.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
     "collection": "Mixed revision",
@@ -4268,17 +4728,17 @@ const RESOURCE_CATALOG=[
     "subject": "English",
     "topic": "Mixed revision",
     "title": "Term 1 English revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 29 pages; separate answer guide.",
+    "description": "Complete English revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 37 pupil pages and a separate answer guide.",
     "term": "Term 1 revision",
     "level": "Green / blue / red",
     "type": "Revision workbook",
-    "minutes": 290,
+    "minutes": 305,
     "pages": [
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "English • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "English • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "story-map",
         "items": []
       },
@@ -4293,43 +4753,55 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Knowledge organiser",
-            "page": 7
-          },
-          {
-            "title": "Reading comprehension · classroom story",
-            "page": 8
-          },
-          {
-            "title": "Spelling, punctuation and grammar",
             "page": 11
           },
           {
-            "title": "Diary writing",
-            "page": 14
+            "title": "Reading comprehension · classroom story",
+            "page": 12
           },
           {
-            "title": "Persuasive writing",
+            "title": "Spelling, punctuation and grammar",
+            "page": 15
+          },
+          {
+            "title": "Diary writing",
             "page": 18
           },
           {
+            "title": "Persuasive writing",
+            "page": 22
+          },
+          {
             "title": "Reading comprehension · Mars rover",
-            "page": 21
+            "page": 25
           },
           {
             "title": "Spelling",
-            "page": 24
-          },
-          {
-            "title": "Mixed mini-check",
-            "page": 27
-          },
-          {
-            "title": "Reflect and plan your next steps",
             "page": 28
           },
           {
+            "title": "Mixed mini-check",
+            "page": 31
+          },
+          {
+            "title": "Reflect and plan your next steps",
+            "page": 32
+          },
+          {
             "title": "Fresh mixed revision",
-            "page": 29
+            "page": 33
+          },
+          {
+            "title": "Extra language and spelling guides",
+            "page": 34
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 36
+          },
+          {
+            "title": "My revision plan",
+            "page": 37
           }
         ],
         "items": []
@@ -4371,6 +4843,37 @@ const RESOURCE_CATALOG=[
       },
       {
         "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "sentence-parts",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Read the question before searching for evidence. Write the answer as a complete sentence.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Text: Bea grabbed her umbrella. Inference: She expected rain because she grabbed an umbrella.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Correct: where is my coat",
+            2
+          ],
+          [
+            "Text: Alex smiled and clapped. What might Alex feel? Give a clue.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Reading and sentence toolkit",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
+        "kind": "guide",
         "label": "Discover · key ideas",
         "intro": "Retrieval answers are found in the text. Inference answers use a clue and your own understanding.",
         "blocks": [
@@ -4403,6 +4906,37 @@ const RESOURCE_CATALOG=[
         "diagram": "evidence-chain",
         "sourceTitle": "Reading between the lines guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "evidence-chain",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "An inference is a possible explanation supported by the text, not a guess without evidence.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Text: The girl pulled her coat tighter. She may be cold because she tightened her coat.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Text: Omar ran to hug his friend. What might he feel?",
+            2
+          ],
+          [
+            "Write a sentence starter for evidence.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Reading between the lines guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "kind": "guide",
@@ -4441,6 +4975,37 @@ const RESOURCE_CATALOG=[
       },
       {
         "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "diary-timeline",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Plan four paragraphs: arrival, events, discovery, reflection. Keep events in order.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Example: Later that day, I heard a strange sound. My hands trembled.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Change 'I find a shell' to past tense.",
+            2
+          ],
+          [
+            "Write a sentence showing excitement without using excited.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Explorer's diary guide",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
+        "kind": "guide",
         "label": "Discover · key ideas",
         "intro": "A persuasive letter explains a view and tries to convince a specific reader to act.",
         "blocks": [
@@ -4473,6 +5038,37 @@ const RESOURCE_CATALOG=[
         "diagram": "argument-chain",
         "sourceTitle": "Persuasive letter guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "argument-chain",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "A convincing reason explains a benefit to the intended reader. End with a polite request.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Please consider adding a book corner so pupils can read comfortably at breaktime.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Write a reason for planting more trees.",
+            2
+          ],
+          [
+            "Write a polite closing.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Persuasive letter guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Knowledge organiser · Key ideas",
@@ -5018,6 +5614,114 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas and recall",
+        "intro": "Build complete sentences and use punctuation to make meaning clear.",
+        "diagram": "sentence-parts",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "capital • full stop • question mark • adjective • adverb • conjunction.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "After lunch, the small cat slept quietly. The time phrase is followed by a comma.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Correct: where is the book",
+            2
+          ],
+          [
+            "Join: I stayed home. It was raining.",
+            2
+          ]
+        ],
+        "reflect": "Can I explain the model in my own words?",
+        "sourceTitle": "Sentence and punctuation toolkit",
+        "sourceLabel": "Discover · key ideas and recall"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas and recall",
+        "intro": "Prefixes come before a base word; suffixes come after it.",
+        "diagram": "word-building",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "prefix • suffix • base word • homophone • plural.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "un + kind = unkind. hope + ing = hoping; drop the final e.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Add re- to start.",
+            2
+          ],
+          [
+            "Choose: I can hear / here the bell.",
+            2
+          ]
+        ],
+        "reflect": "Can I explain the model in my own words?",
+        "sourceTitle": "Spelling patterns toolkit",
+        "sourceLabel": "Discover · key ideas and recall"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Read: The bell rang. Arlo checked his pocket twice, then smiled when he found his ticket. Infer his feeling at the end and use a clue.",
+            3
+          ],
+          [
+            "Punctuate: we found it said arlo",
+            2
+          ],
+          [
+            "Write a polite request for more playground equipment and explain one benefit.",
+            3
+          ],
+          [
+            "Write two diary sentences about finding something you thought you had lost.",
+            4
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 1 English practice assessment” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -5028,16 +5732,32 @@ const RESOURCE_CATALOG=[
         "2. Because."
       ],
       [
+        "1. Where is my coat?",
+        "2. Happy or excited, because Alex smiled or clapped."
+      ],
+      [
         "1. Gripped the rail or took a deep breath.",
         "2. Because."
+      ],
+      [
+        "1. Happy or excited, supported by running to hug his friend.",
+        "2. Example: I think ... because the text says ..."
       ],
       [
         "1. I saw land.",
         "2. Example: I grinned and raced towards the rail."
       ],
       [
+        "1. I found a shell.",
+        "2. Example: I grinned and jumped in the air."
+      ],
+      [
         "1. Example: Please consider providing more books.",
         "2. Because."
+      ],
+      [
+        "1. Example: Trees provide shade for pupils.",
+        "2. Example: Thank you for considering my idea."
       ],
       [
         "1. Example: I walked to the beach.",
@@ -5176,12 +5896,31 @@ const RESOURCE_CATALOG=[
         "2. I took a breath and wrote a note.",
         "3. Accept a clear polite request with a reason.",
         "4. Accept two linked sentences using first person and past tense."
+      ],
+      [
+        "1. Where is the book?",
+        "2. Example: I stayed home because it was raining."
+      ],
+      [
+        "1. restart.",
+        "2. hear."
+      ],
+      [
+        "1. Relieved or pleased; he smiled when he found his ticket.",
+        "2. “We found it,” said Arlo.",
+        "3. Accept a relevant polite request with a clear benefit.",
+        "4. Accept first-person, past-tense sentences showing a feeling."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "featured": true,
     "objective": "Review key skills and identify next steps.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
     "collection": "Mixed revision",
@@ -5192,17 +5931,17 @@ const RESOURCE_CATALOG=[
     "subject": "Science",
     "topic": "Mixed revision",
     "title": "Term 1 Science revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 21 pages; separate answer guide.",
+    "description": "Complete Science revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 26 pupil pages and a separate answer guide.",
     "term": "Term 1 revision",
     "level": "Green / blue / red",
     "type": "Revision workbook",
-    "minutes": 200,
+    "minutes": 215,
     "pages": [
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "Science • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "Science • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "trial-data",
         "items": []
       },
@@ -5217,31 +5956,39 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Knowledge organiser",
-            "page": 6
+            "page": 9
           },
           {
             "title": "Living things and skeletons",
-            "page": 7
-          },
-          {
-            "title": "Medicines and infectious disease",
             "page": 10
           },
           {
-            "title": "Energy",
+            "title": "Medicines and infectious disease",
             "page": 13
           },
           {
+            "title": "Energy",
+            "page": 16
+          },
+          {
             "title": "Mixed mini-check",
-            "page": 19
+            "page": 22
           },
           {
             "title": "Reflect and plan your next steps",
-            "page": 20
+            "page": 23
           },
           {
             "title": "Fresh mixed revision",
-            "page": 21
+            "page": 24
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 25
+          },
+          {
+            "title": "My revision plan",
+            "page": 26
           }
         ],
         "items": []
@@ -5283,6 +6030,37 @@ const RESOURCE_CATALOG=[
       },
       {
         "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "animal-skeletons",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Internal skeletons support bodies from inside. Exoskeletons support and protect from outside.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Bird: backbone and internal skeleton. Crab: hard outer skeleton and no backbone.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Name one vertebrate.",
+            2
+          ],
+          [
+            "Why are joints useful?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Skeletons and movement guide",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
+        "kind": "guide",
         "label": "Discover · key ideas",
         "intro": "Some microorganisms cause infectious diseases. They can spread in different ways.",
         "blocks": [
@@ -5318,6 +6096,37 @@ const RESOURCE_CATALOG=[
       },
       {
         "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "hygiene",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Wash hands before eating and after using the toilet. Cover coughs and put tissues in the bin.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Never share medicines; a responsible adult or healthcare professional should guide their use.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Name one way germs can spread.",
+            2
+          ],
+          [
+            "Why wash hands with soap?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Healthy habits guide",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
+        "kind": "guide",
         "label": "Discover · key ideas",
         "intro": "Energy is transferred between stores and surroundings. It is not created or destroyed.",
         "blocks": [
@@ -5350,6 +6159,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Energy transfer guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "energy-devices",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Devices often transfer energy in more than one way. Identify the useful output and other transfers.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "A fan produces useful movement; it can also transfer energy by sound and heating.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "What is the useful output of a speaker?",
+            2
+          ],
+          [
+            "Why may a device become warm?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Energy transfer guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Knowledge organiser · Key ideas",
@@ -5768,6 +6608,56 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Name two functions of the skeleton.",
+            2
+          ],
+          [
+            "Explain why a butterfly is an invertebrate.",
+            2
+          ],
+          [
+            "Describe one way to reduce the spread of infection when coughing.",
+            2
+          ],
+          [
+            "A battery-powered fan runs. Name its useful output and another energy transfer.",
+            3
+          ],
+          [
+            "How could you make a toy-car ramp investigation fair?",
+            3
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 1 Science practice assessment” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -5778,12 +6668,24 @@ const RESOURCE_CATALOG=[
         "2. Yes, it has a backbone."
       ],
       [
+        "1. Example: bird or fish.",
+        "2. They allow movement where bones meet."
+      ],
+      [
         "1. For example, wash hands with soap and water.",
         "2. A responsible trusted adult or healthcare professional."
       ],
       [
+        "1. For example, by touching a contaminated surface or through droplets.",
+        "2. It helps remove germs and reduces their transfer."
+      ],
+      [
         "1. Light and heating.",
         "2. To check reliability or identify unusual results."
+      ],
+      [
+        "1. Sound.",
+        "2. Some energy is transferred by heating."
       ],
       [
         "1. A backbone.",
@@ -5887,12 +6789,24 @@ const RESOURCE_CATALOG=[
         "3. For example, washing hands and covering coughs.",
         "4. Same car, ramp surface, release method or measuring method; any two.",
         "5. By light and by heating."
+      ],
+      [
+        "1. Any two: support, protection, helping movement.",
+        "2. It has no backbone.",
+        "3. Cover mouth and nose with a tissue or elbow; dispose of tissue and wash hands as appropriate.",
+        "4. Movement; sound or heating.",
+        "5. Change only ramp height; keep the car, surface and release method the same."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "featured": true,
     "objective": "Review key skills and identify next steps.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
     "collection": "Mixed revision",
@@ -9618,7 +10532,7 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1A",
     "topic": "Mixed practice",
     "title": "Term 1A Maths practice",
-    "description": "Review place value, comparing and representing whole numbers.",
+    "description": "Review place value, comparing and representing whole numbers. Includes a diagnostic feedback sheet.",
     "objective": "Review place value, comparing and representing whole numbers.",
     "type": "Assessment",
     "level": "Independent",
@@ -9626,7 +10540,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -9705,6 +10619,33 @@ const RESOURCE_CATALOG=[
           "Number constraints",
           "Place value reasoning"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t1a-place",
+            "title": "Place value detective guide",
+            "action": "Use a place-value chart; partition and compare two four-digit numbers.",
+            "marks": 20,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "B5"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -9721,10 +10662,12 @@ const RESOURCE_CATALOG=[
         "3. [2 marks] 5,928. Award 1 for a valid subtraction method and 1 for the answer.",
         "4. [2 marks] Any two distinct valid numbers, e.g. 2,815 and 2,875. 1 each.",
         "5. [4 marks] Both have 4 thousands (1); 6 hundreds compared with 0 hundreds (2); conclusion correct (1)."
-      ]
+      ],
+      []
     ],
     "collection": "Mixed revision",
-    "assessmentKind": "Half-term practice"
+    "assessmentKind": "Half-term practice",
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-english-t1a",
@@ -9733,7 +10676,7 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1A",
     "topic": "Mixed practice",
     "title": "Term 1A English skills check",
-    "description": "Check core reading and sentence-writing skills.",
+    "description": "Check core reading and sentence-writing skills. Includes a diagnostic feedback sheet.",
     "objective": "Check core reading and sentence-writing skills.",
     "type": "Assessment",
     "level": "Independent",
@@ -9741,7 +10684,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "provisional": true,
     "pages": [
@@ -9820,6 +10763,33 @@ const RESOURCE_CATALOG=[
           "Question punctuation",
           "Connected sentences"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t1a-reading",
+            "title": "Reading and sentence toolkit",
+            "action": "Read twice, find a clue and answer in a complete sentence.",
+            "marks": 20,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6",
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -9836,10 +10806,12 @@ const RESOURCE_CATALOG=[
         "2. [2 marks] I was hungry, so I ate a sandwich; or because I was hungry, I ate a sandwich. Suitable conjunction (1), complete sentence (1).",
         "3. [2 marks] Meaningful question (1); capital and question mark (1).",
         "4. [4 marks] Coherent linked ideas (2), capitals and end punctuation (1), suitable descriptive detail (1)."
-      ]
+      ],
+      []
     ],
     "collection": "Mixed revision",
-    "assessmentKind": "Half-term practice"
+    "assessmentKind": "Half-term practice",
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-science-t1a",
@@ -9848,7 +10820,7 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1A",
     "topic": "Mixed practice",
     "title": "Term 1A Science practice",
-    "description": "Review skeletons, movement and keeping healthy.",
+    "description": "Review skeletons, movement and keeping healthy. Includes a diagnostic feedback sheet.",
     "objective": "Review skeletons, movement and keeping healthy.",
     "type": "Assessment",
     "level": "Independent",
@@ -9856,7 +10828,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -9942,6 +10914,42 @@ const RESOURCE_CATALOG=[
           "Healthy habits",
           "Microorganisms"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t1a-skeleton",
+            "title": "Skeletons and movement guide",
+            "action": "Label a skeleton and explain support, protection and movement.",
+            "marks": 10,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6"
+            ]
+          },
+          {
+            "guideId": "guide-t1a-health",
+            "title": "Healthy habits guide",
+            "action": "Explain safe hygiene habits and how they reduce infection spread.",
+            "marks": 10,
+            "refs": [
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "B5"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -9959,10 +10967,12 @@ const RESOURCE_CATALOG=[
         "3. [1 mark] A trusted adult responsible for their care, such as a parent or healthcare professional.",
         "4. [1 mark] Appropriate physical activity or balanced diet.",
         "5. [4 marks] Not all microorganisms cause illness (2); some are harmless or helpful (2)."
-      ]
+      ],
+      []
     ],
     "collection": "Mixed revision",
-    "assessmentKind": "Half-term practice"
+    "assessmentKind": "Half-term practice",
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-maths-t1b",
@@ -9971,7 +10981,7 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "topic": "Mixed practice",
     "title": "Term 1B Maths practice",
-    "description": "Review operations, factors, probability and shape properties.",
+    "description": "Review operations, factors, probability and shape properties. Includes a diagnostic feedback sheet.",
     "objective": "Review operations, factors, probability and shape properties.",
     "type": "Assessment",
     "level": "Independent",
@@ -9979,7 +10989,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -10065,6 +11075,66 @@ const RESOURCE_CATALOG=[
           "Equal likelihood",
           "Multiples and parity"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t1b-calculation",
+            "title": "Calculation and inverse guide",
+            "action": "Practise one regrouping calculation and check it with the inverse.",
+            "marks": 4,
+            "refs": [
+              "A1",
+              "A2"
+            ]
+          },
+          {
+            "guideId": "guide-t1b-factors",
+            "title": "Multiplication, factors and multiples guide",
+            "action": "List factor pairs and multiples systematically; check with division.",
+            "marks": 4,
+            "refs": [
+              "A3",
+              "A4"
+            ]
+          },
+          {
+            "guideId": "guide-t1b-parity",
+            "title": "Odd and even patterns guide",
+            "action": "Use pairs to explain odd and even sums.",
+            "marks": 4,
+            "refs": [
+              "A5",
+              "B6"
+            ]
+          },
+          {
+            "guideId": "guide-t1b-shapes",
+            "title": "Shape properties and sorting guide",
+            "action": "Draw and classify shapes; mark sides, vertices and line relationships.",
+            "marks": 5,
+            "refs": [
+              "B1",
+              "B2",
+              "B3"
+            ]
+          },
+          {
+            "guideId": "guide-t1b-probability",
+            "title": "Chance and fairness guide",
+            "action": "Compare equally sized sections and explain likelihood.",
+            "marks": 3,
+            "refs": [
+              "B4",
+              "B5"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -10082,10 +11152,12 @@ const RESOURCE_CATALOG=[
         "4. [1 mark] Yellow.",
         "5. [2 marks] One section each (1); all sections are equal (1).",
         "6. [2 marks] Any valid example e.g. 24; 1 for even and >20, 1 for multiple of 3."
-      ]
+      ],
+      []
     ],
     "collection": "Mixed revision",
-    "assessmentKind": "Half-term practice"
+    "assessmentKind": "Half-term practice",
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-english-t1b",
@@ -10094,7 +11166,7 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "topic": "Mixed practice",
     "title": "Term 1B English practice",
-    "description": "Assess reading inference, persuasive language and diary writing.",
+    "description": "Assess reading inference, persuasive language and diary writing. Includes a diagnostic feedback sheet.",
     "objective": "Assess reading inference, persuasive language and diary writing.",
     "type": "Assessment",
     "level": "Independent",
@@ -10102,7 +11174,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -10175,6 +11247,56 @@ const RESOURCE_CATALOG=[
           "Past tense",
           "Diary writing"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t1b-reading",
+            "title": "Reading between the lines guide",
+            "action": "Give an inference and support it with a precise clue from the text.",
+            "marks": 10,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6"
+            ]
+          },
+          {
+            "guideId": "guide-t1b-persuasive",
+            "title": "Persuasive letter guide",
+            "action": "State a clear opinion, explain a reason and make a polite request.",
+            "marks": 2,
+            "refs": [
+              "B1"
+            ]
+          },
+          {
+            "guideId": "guide-spag",
+            "title": "Sentence and punctuation toolkit",
+            "action": "Rewrite two sentences, checking tense, capitals and punctuation.",
+            "marks": 2,
+            "refs": [
+              "B2"
+            ]
+          },
+          {
+            "guideId": "guide-t1b-diary",
+            "title": "Explorer's diary guide",
+            "action": "Plan ordered events and write in first person and past tense.",
+            "marks": 6,
+            "refs": [
+              "B3"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -10190,10 +11312,12 @@ const RESOURCE_CATALOG=[
         "1. [2 marks] Clear request (1), convincing reason (1).",
         "2. [2 marks] I walked to the beach and saw a boat. 1 each verb.",
         "3. [6 marks] First person (1), past tense (1), time or setting detail (1), feelings (1), coherent detail (1), accurate capitals and end punctuation (1)."
-      ]
+      ],
+      []
     ],
     "collection": "Mixed revision",
-    "assessmentKind": "Half-term practice"
+    "assessmentKind": "Half-term practice",
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-science-t1b",
@@ -10202,7 +11326,7 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "topic": "Mixed practice",
     "title": "Term 1B Science practice",
-    "description": "Review energy transfers and fair investigations.",
+    "description": "Review energy transfers and fair investigations. Includes a diagnostic feedback sheet.",
     "objective": "Review energy transfers and fair investigations.",
     "type": "Assessment",
     "level": "Independent",
@@ -10210,7 +11334,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -10302,6 +11426,35 @@ const RESOURCE_CATALOG=[
           "Repeating tests",
           "Describing patterns"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t1b-energy",
+            "title": "Energy transfer guide",
+            "action": "Identify useful energy outputs; practise describing a fair test.",
+            "marks": 20,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6",
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "B5",
+              "B6"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -10320,10 +11473,12 @@ const RESOURCE_CATALOG=[
         "4. [2 marks] Car, ramp surface, release method or measuring method; 1 each.",
         "5. [2 marks] To check reliability (1) and identify unusual results (1).",
         "6. [2 marks] As height increases (1), distance increases (1)."
-      ]
+      ],
+      []
     ],
     "collection": "Mixed revision",
-    "assessmentKind": "Half-term practice"
+    "assessmentKind": "Half-term practice",
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-maths-t2a",
@@ -10332,7 +11487,7 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2A",
     "topic": "Mixed practice",
     "title": "Term 2A Maths readiness check",
-    "description": "Practise prerequisite multiplication, shapes and fraction concepts.",
+    "description": "Practise prerequisite multiplication, shapes and fraction concepts. Includes a diagnostic feedback sheet.",
     "objective": "Practise prerequisite multiplication, shapes and fraction concepts.",
     "type": "Assessment",
     "level": "Independent",
@@ -10340,7 +11495,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "provisional": true,
     "pages": [
@@ -10427,6 +11582,34 @@ const RESOURCE_CATALOG=[
           "Perpendicular lines",
           "Quadrilateral reasoning"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2a-maths",
+            "title": "Maths readiness guide",
+            "action": "Refresh multiplication facts, equal fraction groups and shape properties.",
+            "marks": 20,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6",
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "B5"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -10444,10 +11627,12 @@ const RESOURCE_CATALOG=[
         "3. [1 mark] Trapezium.",
         "4. [2 marks] Lines meet at 90° (1), right-angle mark (1).",
         "5. [4 marks] Rectangles have four right angles (1), opposite sides equal (1), adjacent sides need not be equal (1), example or drawing (1)."
-      ]
+      ],
+      []
     ],
     "collection": "Mixed revision",
-    "assessmentKind": "Readiness diagnostic"
+    "assessmentKind": "Readiness diagnostic",
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-english-t2a",
@@ -10456,7 +11641,7 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2A",
     "topic": "Mixed practice",
     "title": "Term 2A English readiness check",
-    "description": "Review narrative comprehension, past tense and speech punctuation.",
+    "description": "Review narrative comprehension, past tense and speech punctuation. Includes a diagnostic feedback sheet.",
     "objective": "Review narrative comprehension, past tense and speech punctuation.",
     "type": "Assessment",
     "level": "Independent",
@@ -10464,7 +11649,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "provisional": true,
     "pages": [
@@ -10543,6 +11728,33 @@ const RESOURCE_CATALOG=[
           "Descriptive language",
           "Narrative opening"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2a-english",
+            "title": "Adventure language readiness guide",
+            "action": "Practise past tense, evidence and correctly punctuated dialogue.",
+            "marks": 20,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6",
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -10559,10 +11771,12 @@ const RESOURCE_CATALOG=[
         "2. [2 marks] “Look!” shouted Asha. Speech marks (1), end punctuation inside (1).",
         "3. [2 marks] A relevant descriptive detail (1), complete sentence (1).",
         "4. [4 marks] Character (1), setting (1), past tense (1), accurate sentence punctuation (1)."
-      ]
+      ],
+      []
     ],
     "collection": "Mixed revision",
-    "assessmentKind": "Readiness diagnostic"
+    "assessmentKind": "Readiness diagnostic",
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-science-t2a",
@@ -10571,7 +11785,7 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2A",
     "topic": "Mixed practice",
     "title": "Term 2A Science readiness check",
-    "description": "Review observation, measurement and fair testing.",
+    "description": "Review observation, measurement and fair testing. Includes a diagnostic feedback sheet.",
     "objective": "Review observation, measurement and fair testing.",
     "type": "Assessment",
     "level": "Independent",
@@ -10579,7 +11793,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "provisional": true,
     "pages": [
@@ -10665,6 +11879,34 @@ const RESOURCE_CATALOG=[
           "Comparing results",
           "Reliable measurements"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2a-science",
+            "title": "Investigation readiness guide",
+            "action": "Identify what to change, measure and keep the same in a test.",
+            "marks": 20,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6",
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "B5"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -10682,10 +11924,12 @@ const RESOURCE_CATALOG=[
         "3. [2 marks] Piece size, amount of water, time or method; 1 each.",
         "4. [2 marks] A (1), 6 ml (1).",
         "5. [4 marks] Repeat to check reliability (2); record in a consistent way to compare results (2)."
-      ]
+      ],
+      []
     ],
     "collection": "Mixed revision",
-    "assessmentKind": "Readiness diagnostic"
+    "assessmentKind": "Readiness diagnostic",
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-maths-t2b",
@@ -10694,7 +11938,7 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2B",
     "topic": "Mixed practice",
     "title": "Term 2B Maths practice",
-    "description": "Check shapes, fractions, angles and turns.",
+    "description": "Check shapes, fractions, angles and turns. Includes a diagnostic feedback sheet.",
     "objective": "Check shapes, fractions, angles and turns.",
     "type": "Assessment",
     "level": "Independent",
@@ -10702,7 +11946,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -10795,6 +12039,51 @@ const RESOURCE_CATALOG=[
           "Drawing and classifying angles",
           "Tessellation reasoning"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2b-shapes",
+            "title": "Shape explorer's knowledge organiser",
+            "action": "Draw shapes, mark symmetry and explain how tiles fit.",
+            "marks": 6,
+            "refs": [
+              "A1",
+              "A2",
+              "B6"
+            ]
+          },
+          {
+            "guideId": "guide-t2b-fractions",
+            "title": "Fraction explorer's knowledge organiser",
+            "action": "Use equal-sized bar models and divide then multiply for fractions of amounts.",
+            "marks": 8,
+            "refs": [
+              "A3",
+              "A4",
+              "A5",
+              "A6"
+            ]
+          },
+          {
+            "guideId": "guide-t2b-angles",
+            "title": "Angle explorer's knowledge organiser",
+            "action": "Compare with a right angle; track turns and practise using a protractor.",
+            "marks": 6,
+            "refs": [
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "B5"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -10813,10 +12102,12 @@ const RESOURCE_CATALOG=[
         "4. [1 mark] North.",
         "5. [2 marks] Valid obtuse angle (1), label obtuse (1).",
         "6. [4 marks] Each corner is 90° (1); four corners meet (1); total 360° (1); no gap or overlap (1)."
-      ]
+      ],
+      []
     ],
     "collection": "Mixed revision",
-    "assessmentKind": "Half-term practice"
+    "assessmentKind": "Half-term practice",
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-english-t2b",
@@ -10825,7 +12116,7 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2B",
     "topic": "Mixed practice",
     "title": "Term 2B English practice",
-    "description": "Assess Adventures and Going Places reading, grammar and writing.",
+    "description": "Assess Adventures and Going Places reading, grammar and writing. Includes a diagnostic feedback sheet.",
     "objective": "Assess Adventures and Going Places reading, grammar and writing.",
     "type": "Assessment",
     "level": "Independent",
@@ -10833,7 +12124,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -10906,6 +12197,40 @@ const RESOURCE_CATALOG=[
           "Travel instructions",
           "Postcard writing"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2b-adventure",
+            "title": "Adventure writer's knowledge organiser",
+            "action": "Plan an opening, problem, climax and resolution; support inferences with clues.",
+            "marks": 12,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6",
+              "B1"
+            ]
+          },
+          {
+            "guideId": "guide-t2b-travel",
+            "title": "Travel writer's knowledge organiser",
+            "action": "Practise ordered directions and a short postcard with all key features.",
+            "marks": 8,
+            "refs": [
+              "B2",
+              "B3"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -10921,10 +12246,12 @@ const RESOURCE_CATALOG=[
         "1. [2 marks] I travelled to town and saw a bus. 1 each verb.",
         "2. [2 marks] Two clear relevant instructions, 1 each.",
         "3. [6 marks] Greeting (1), transport detail (1), place detail (1), personal feeling (1), past tense and punctuation mostly accurate (1), sign-off (1)."
-      ]
+      ],
+      []
     ],
     "collection": "Mixed revision",
-    "assessmentKind": "Half-term practice"
+    "assessmentKind": "Half-term practice",
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-science-t2b",
@@ -10933,7 +12260,7 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2B",
     "topic": "Mixed practice",
     "title": "Term 2B Science practice",
-    "description": "Assess materials, particle models and changes of state.",
+    "description": "Assess materials, particle models and changes of state. Includes a diagnostic feedback sheet.",
     "objective": "Assess materials, particle models and changes of state.",
     "type": "Assessment",
     "level": "Independent",
@@ -10941,7 +12268,7 @@ const RESOURCE_CATALOG=[
     "marks": 20,
     "featured": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Use the separate marking scheme. Record missed marks by the named skill and revisit that topic's knowledge organiser or worksheet.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "provisional": false,
     "pages": [
@@ -11005,7 +12332,7 @@ const RESOURCE_CATALOG=[
             1
           ],
           [
-            "How much quicker was the first cube?",
+            "How much quicker was the first cube? Show your calculation.",
             2,
             2
           ],
@@ -11033,6 +12360,35 @@ const RESOURCE_CATALOG=[
           "Changes of state",
           "Repeating tests"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2b-materials",
+            "title": "Materials and particles knowledge organiser",
+            "action": "Compare particle models, changes of state and fair investigation variables.",
+            "marks": 20,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6",
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "B5",
+              "B6"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -11051,10 +12407,12 @@ const RESOURCE_CATALOG=[
         "4. [2 marks] Ice cube size, shape, start time or measuring method; 1 each.",
         "5. [2 marks] No (1), both ice and liquid water are water (1).",
         "6. [2 marks] Check reliability (1) and identify unusual results (1)."
-      ]
+      ],
+      []
     ],
     "collection": "Mixed revision",
-    "assessmentKind": "Half-term practice"
+    "assessmentKind": "Half-term practice",
+    "feedbackVersion": 1
   },
   {
     "id": "workbook-maths-t1a",
@@ -11063,13 +12421,13 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1A",
     "topic": "Mixed revision",
     "title": "Term 1A Maths revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 10 pages; separate answer guide.",
+    "description": "Complete Maths revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 13 pupil pages and a separate answer guide.",
     "objective": "Read place value from left to right. A digit's position determines its value.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 85,
+    "minutes": 100,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
@@ -11077,8 +12435,8 @@ const RESOURCE_CATALOG=[
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "Maths • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "Maths • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "place",
         "items": []
       },
@@ -11093,7 +12451,15 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Fresh mixed revision",
-            "page": 10
+            "page": 11
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 12
+          },
+          {
+            "title": "My revision plan",
+            "page": 13
           }
         ],
         "items": []
@@ -11132,6 +12498,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Place value detective guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "place",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Compare from the largest place. If thousands match, compare hundreds, then tens, then ones.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "5,208 < 5,280 because 0 tens is less than 8 tens.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "What is 100 more than 3,950?",
+            2
+          ],
+          [
+            "Write 7,016 in expanded form.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Place value detective guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -11325,6 +12722,56 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Write 9,042 in words.",
+            2
+          ],
+          [
+            "Round 5,849 to the nearest hundred.",
+            2
+          ],
+          [
+            "Find 100 more than 7,963.",
+            2
+          ],
+          [
+            "Use 0, 2, 6 and 9 exactly once to make the smallest four-digit number.",
+            2
+          ],
+          [
+            "Explain why 3,801 is greater than 3,180.",
+            3
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 1A Maths practice” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -11333,6 +12780,10 @@ const RESOURCE_CATALOG=[
       [
         "1. 20.",
         "2. 4,672."
+      ],
+      [
+        "1. 4,050.",
+        "2. 7,000 + 10 + 6."
       ],
       [
         "1. Five thousand and eighty-three.",
@@ -11378,6 +12829,18 @@ const RESOURCE_CATALOG=[
         "3. 3,104; 3,140; 3,401; 3,410.",
         "4. 5,310 and 1,035.",
         "5. Both have 4 thousands; 0 hundreds is less than 8 hundreds."
+      ],
+      [
+        "1. Nine thousand and forty-two.",
+        "2. 5,800.",
+        "3. 8,063.",
+        "4. 2,069.",
+        "5. Thousands match; 8 hundreds is greater than 1 hundred."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "sourcePacks": [
@@ -11394,13 +12857,13 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1A",
     "topic": "Mixed revision",
     "title": "Term 1A English revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 10 pages; separate answer guide.",
+    "description": "Complete English revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 13 pupil pages and a separate answer guide.",
     "objective": "Read carefully, answer with evidence and check capital letters and punctuation.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 80,
+    "minutes": 95,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": true,
@@ -11408,8 +12871,8 @@ const RESOURCE_CATALOG=[
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "English • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "English • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "story-map",
         "items": []
       },
@@ -11424,7 +12887,15 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Fresh mixed revision",
-            "page": 10
+            "page": 11
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 12
+          },
+          {
+            "title": "My revision plan",
+            "page": 13
           }
         ],
         "items": []
@@ -11463,6 +12934,37 @@ const RESOURCE_CATALOG=[
         "diagram": "sentence-parts",
         "sourceTitle": "Reading and sentence toolkit",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "sentence-parts",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Read the question before searching for evidence. Write the answer as a complete sentence.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Text: Bea grabbed her umbrella. Inference: She expected rain because she grabbed an umbrella.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Correct: where is my coat",
+            2
+          ],
+          [
+            "Text: Alex smiled and clapped. What might Alex feel? Give a clue.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Reading and sentence toolkit",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -11628,6 +13130,52 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Read: Nia found a scarf on a bench. She looked for its owner before handing it to a teacher. What does this suggest about her? Give a clue.",
+            3
+          ],
+          [
+            "Correct: where is my blue pencil",
+            2
+          ],
+          [
+            "Join: I was thirsty. I drank water.",
+            2
+          ],
+          [
+            "Write three linked sentences about helping someone.",
+            5
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 1A English skills check” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -11636,6 +13184,10 @@ const RESOURCE_CATALOG=[
       [
         "1. The dog ran home.",
         "2. Because."
+      ],
+      [
+        "1. Where is my coat?",
+        "2. Happy or excited, because Alex smiled or clapped."
       ],
       [
         "1. At dusk.",
@@ -11674,6 +13226,17 @@ const RESOURCE_CATALOG=[
         "2. The parcel belonged to Mr Lee.",
         "3. The box was heavy, so Ella carried it carefully; other sensible conjunction accepted.",
         "4. Accept three linked sentences with correct capital letters and end punctuation."
+      ],
+      [
+        "1. Helpful or responsible; she looked for the owner or gave it to a teacher.",
+        "2. Where is my blue pencil?",
+        "3. Example: I drank water because I was thirsty.",
+        "4. Accept coherent linked sentences with capital letters and appropriate end punctuation."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "sourcePacks": [
@@ -11690,13 +13253,13 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1A",
     "topic": "Mixed revision",
     "title": "Term 1A Science revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 14 pages; separate answer guide.",
+    "description": "Complete Science revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 18 pupil pages and a separate answer guide.",
     "objective": "Skeletons support, protect and help movement. Vertebrates have backbones. Healthy habits help reduce the spread of disease.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 120,
+    "minutes": 135,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
@@ -11704,8 +13267,8 @@ const RESOURCE_CATALOG=[
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "Science • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "Science • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "skeleton",
         "items": []
       },
@@ -11720,11 +13283,19 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Health & disease",
-            "page": 10
+            "page": 11
           },
           {
             "title": "Fresh mixed revision",
-            "page": 14
+            "page": 16
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 17
+          },
+          {
+            "title": "My revision plan",
+            "page": 18
           }
         ],
         "items": []
@@ -11763,6 +13334,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Skeletons and movement guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "animal-skeletons",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Internal skeletons support bodies from inside. Exoskeletons support and protect from outside.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Bird: backbone and internal skeleton. Crab: hard outer skeleton and no backbone.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Name one vertebrate.",
+            2
+          ],
+          [
+            "Why are joints useful?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Skeletons and movement guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -11962,6 +13564,37 @@ const RESOURCE_CATALOG=[
         "sourceLabel": "Discover · key ideas"
       },
       {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "hygiene",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Wash hands before eating and after using the toilet. Cover coughs and put tissues in the bin.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Never share medicines; a responsible adult or healthcare professional should guide their use.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Name one way germs can spread.",
+            2
+          ],
+          [
+            "Why wash hands with soap?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Healthy habits guide",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
         "label": "Green · Build confidence",
         "intro": "Some microorganisms can cause infectious diseases. Good hygiene can reduce their spread.",
         "items": [
@@ -12075,6 +13708,58 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Which has a backbone: a lizard or a snail?",
+            1
+          ],
+          [
+            "Name the structure that protects the brain.",
+            1
+          ],
+          [
+            "Explain how a joint helps movement.",
+            3
+          ],
+          [
+            "Draw and label an animal with an exoskeleton.",
+            4,
+            0,
+            "drawing"
+          ],
+          [
+            "Explain why medicines should not be shared with friends.",
+            3
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 1A Science practice” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -12083,6 +13768,10 @@ const RESOURCE_CATALOG=[
       [
         "1. The skull.",
         "2. Yes, it has a backbone."
+      ],
+      [
+        "1. Example: bird or fish.",
+        "2. They allow movement where bones meet."
       ],
       [
         "1. Brain.",
@@ -12126,6 +13815,10 @@ const RESOURCE_CATALOG=[
         "2. A responsible trusted adult or healthcare professional."
       ],
       [
+        "1. For example, by touching a contaminated surface or through droplets.",
+        "2. It helps remove germs and reduces their transfer."
+      ],
+      [
         "1. Able to spread from one organism to another, directly or indirectly.",
         "2. Examples: washing hands, covering coughs, staying home when unwell as advised.",
         "3. To reduce the chance of transferring harmful microorganisms to food or our mouths.",
@@ -12150,6 +13843,18 @@ const RESOURCE_CATALOG=[
         "3. Crab: external skeleton; human: internal skeleton.",
         "4. It helps remove germs and reduce their transfer to food or the mouth.",
         "5. Two arm sections connected at the elbow, with the joint labelled."
+      ],
+      [
+        "1. Lizard.",
+        "2. Skull.",
+        "3. It allows bones to move relative to each other, with muscles pulling on them.",
+        "4. Accept a recognisable example such as a crab or beetle with its outer skeleton labelled.",
+        "5. A medicine may be unsuitable or harmful to another person; a responsible adult or healthcare professional should guide use."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "sourcePacks": [
@@ -12167,13 +13872,13 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "topic": "Mixed revision",
     "title": "Term 1B Maths revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 26 pages; separate answer guide.",
+    "description": "Complete Maths revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 33 pupil pages and a separate answer guide.",
     "objective": "Check calculations with inverse operations. Look for factors, multiples, shape properties and probability.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 230,
+    "minutes": 245,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
@@ -12181,8 +13886,8 @@ const RESOURCE_CATALOG=[
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "Maths • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "Maths • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "shapes",
         "items": []
       },
@@ -12197,23 +13902,31 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Multiplication & factors",
-            "page": 7
+            "page": 8
           },
           {
             "title": "Odd & even",
-            "page": 11
+            "page": 13
           },
           {
             "title": "Probability",
-            "page": 15
+            "page": 18
           },
           {
             "title": "2D shapes & sorting",
-            "page": 19
+            "page": 23
           },
           {
             "title": "Fresh mixed revision",
-            "page": 26
+            "page": 31
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 32
+          },
+          {
+            "title": "My revision plan",
+            "page": 33
           }
         ],
         "items": []
@@ -12252,6 +13965,37 @@ const RESOURCE_CATALOG=[
         "diagram": "column-addition",
         "sourceTitle": "Calculation and inverse guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "column-addition",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Regroup ten ones as one ten, or ten tens as one hundred. Use inverse operations to check.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "358 + 176 = 534. Check: 534 − 176 = 358.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Calculate 427 + 186.",
+            2
+          ],
+          [
+            "Calculate 800 − 345.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Calculation and inverse guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -12379,6 +14123,37 @@ const RESOURCE_CATALOG=[
         "sourceLabel": "Discover · key ideas"
       },
       {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "factor-pairs",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Find factors in pairs, working upwards until the smaller factor meets the larger one.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Factor pairs of 16: 1×16, 2×8, 4×4.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "List all positive factors of 15.",
+            2
+          ],
+          [
+            "Give the first four positive multiples of 8.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Multiplication, factors and multiples guide",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
         "label": "Green · Build confidence",
         "intro": "A factor divides a number exactly. Multiples of 6 include 6, 12 and 18.",
         "items": [
@@ -12502,6 +14277,37 @@ const RESOURCE_CATALOG=[
         "sourceLabel": "Discover · key ideas"
       },
       {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "pairs",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Even + even = even. Odd + odd = even. Odd + even = odd.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Two unpaired ones from two odd groups make one new pair.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Is 37 + 21 odd or even? Explain.",
+            2
+          ],
+          [
+            "Give two odd numbers with a sum of 20.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Odd and even patterns guide",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
         "label": "Green · Build confidence",
         "intro": "Even numbers can be arranged in pairs with none left over.",
         "items": [
@@ -12617,6 +14423,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Chance and fairness guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "spinner",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "On a fair spinner, equally sized sectors have equal chances. More sectors of a colour means a greater chance.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "A bag has 3 red and 1 blue equal counters. Red is more likely but not certain.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "A fair die has six faces. Is rolling 7 possible?",
+            2
+          ],
+          [
+            "A bag contains only yellow counters. Describe the chance of yellow.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Chance and fairness guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -12740,6 +14577,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Shape properties and sorting guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "shapes",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "A square is a rectangle with four equal sides. A rectangle need not be a square.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "A Venn overlap represents both rules; outside both circles represents neither.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "How many parallel pairs has a rectangle?",
+            2
+          ],
+          [
+            "Is a square a quadrilateral? Explain.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Shape properties and sorting guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -12939,6 +14807,60 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Calculate 2,736 + 1,859.",
+            3,
+            0,
+            "grid"
+          ],
+          [
+            "Calculate 1,302 − 568.",
+            3,
+            0,
+            "grid"
+          ],
+          [
+            "Find all positive factors of 28.",
+            2
+          ],
+          [
+            "Is 56 + 73 odd or even? Explain.",
+            2
+          ],
+          [
+            "A fair die is rolled. Is rolling a 7 certain, possible or impossible?",
+            1
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 1B Maths practice” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -12947,6 +14869,10 @@ const RESOURCE_CATALOG=[
       [
         "1. 504.",
         "2. 504 − 158 = 346."
+      ],
+      [
+        "1. 613.",
+        "2. 455."
       ],
       [
         "1. 615.",
@@ -12969,6 +14895,10 @@ const RESOURCE_CATALOG=[
       [
         "1. 1, 2, 3, 4, 6, 12.",
         "2. 24."
+      ],
+      [
+        "1. 1, 3, 5, 15.",
+        "2. 8, 16, 24, 32."
       ],
       [
         "1. 7, 14, 21, 28, 35.",
@@ -12995,6 +14925,10 @@ const RESOURCE_CATALOG=[
         "2. Yes; all objects can still be grouped into pairs."
       ],
       [
+        "1. Even; the two unpaired ones form a pair.",
+        "2. Examples: 9 and 11; 7 and 13."
+      ],
+      [
         "1. 28, 62, 104.",
         "2. Odd; its ones digit is 7.",
         "3. 41, odd.",
@@ -13016,6 +14950,10 @@ const RESOURCE_CATALOG=[
       [
         "1. A.",
         "2. Yes, each has one equal section."
+      ],
+      [
+        "1. No, impossible.",
+        "2. Certain."
       ],
       [
         "1. Impossible.",
@@ -13040,6 +14978,10 @@ const RESOURCE_CATALOG=[
       [
         "1. A and B.",
         "2. Three."
+      ],
+      [
+        "1. Two.",
+        "2. Yes, it has four straight sides."
       ],
       [
         "1. 5 sides and 5 vertices.",
@@ -13083,6 +15025,18 @@ const RESOURCE_CATALOG=[
         "3. Examples: 24, 32, 40.",
         "4. Even; two leftover ones form a pair.",
         "5. Any valid parallelogram, rectangle, rhombus or square."
+      ],
+      [
+        "1. 4,595.",
+        "2. 734.",
+        "3. 1, 2, 4, 7, 14, 28.",
+        "4. Odd; an even and an odd number have an odd sum (129).",
+        "5. Impossible."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "sourcePacks": [
@@ -13103,13 +15057,13 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "topic": "Mixed revision",
     "title": "Term 1B English revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 22 pages; separate answer guide.",
+    "description": "Complete English revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 27 pupil pages and a separate answer guide.",
     "objective": "Retrieve facts, infer from clues, use first-person past tense in a diary and give reasons in persuasive writing.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 225,
+    "minutes": 240,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
@@ -13117,8 +15071,8 @@ const RESOURCE_CATALOG=[
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "English • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "English • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "story-map",
         "items": []
       },
@@ -13133,15 +15087,23 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Diary writing",
-            "page": 13
+            "page": 14
           },
           {
             "title": "Persuasive writing",
-            "page": 18
+            "page": 20
           },
           {
             "title": "Fresh mixed revision",
-            "page": 22
+            "page": 25
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 26
+          },
+          {
+            "title": "My revision plan",
+            "page": 27
           }
         ],
         "items": []
@@ -13180,6 +15142,37 @@ const RESOURCE_CATALOG=[
         "diagram": "evidence-chain",
         "sourceTitle": "Reading between the lines guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "evidence-chain",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "An inference is a possible explanation supported by the text, not a guess without evidence.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Text: The girl pulled her coat tighter. She may be cold because she tightened her coat.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Text: Omar ran to hug his friend. What might he feel?",
+            2
+          ],
+          [
+            "Write a sentence starter for evidence.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Reading between the lines guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -13443,6 +15436,37 @@ const RESOURCE_CATALOG=[
         "sourceLabel": "Discover · key ideas"
       },
       {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "diary-timeline",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Plan four paragraphs: arrival, events, discovery, reflection. Keep events in order.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Example: Later that day, I heard a strange sound. My hands trembled.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Change 'I find a shell' to past tense.",
+            2
+          ],
+          [
+            "Write a sentence showing excitement without using excited.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Explorer's diary guide",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
         "label": "Green · Plan your diary",
         "intro": "Imagine you are an explorer arriving at an unfamiliar island. This is a fictional experience.",
         "items": [
@@ -13565,6 +15589,37 @@ const RESOURCE_CATALOG=[
         "sourceLabel": "Discover · key ideas"
       },
       {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "argument-chain",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "A convincing reason explains a benefit to the intended reader. End with a polite request.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Please consider adding a book corner so pupils can read comfortably at breaktime.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Write a reason for planting more trees.",
+            2
+          ],
+          [
+            "Write a polite closing.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Persuasive letter guide",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
         "label": "Green · Plan and persuade",
         "intro": "Imagine you want the school to provide more shaded reading spaces.",
         "items": [
@@ -13662,6 +15717,52 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Read: The waves rose above the rocks. Rosa gripped the rail and whispered, “Keep going.” What might she feel? Give evidence.",
+            3
+          ],
+          [
+            "Write a dated first-person diary opening about a surprising discovery.",
+            4
+          ],
+          [
+            "Write a persuasive reason for reducing litter in school.",
+            2
+          ],
+          [
+            "Write one sentence describing a rainbow using a precise verb and adjective.",
+            3
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 1B English practice” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -13670,6 +15771,10 @@ const RESOURCE_CATALOG=[
       [
         "1. Gripped the rail or took a deep breath.",
         "2. Because."
+      ],
+      [
+        "1. Happy or excited, supported by running to hug his friend.",
+        "2. Example: I think ... because the text says ..."
       ],
       [
         "1. At the classroom door.",
@@ -13728,6 +15833,10 @@ const RESOURCE_CATALOG=[
         "2. Example: I grinned and raced towards the rail."
       ],
       [
+        "1. I found a shell.",
+        "2. Example: I grinned and jumped in the air."
+      ],
+      [
         "1. Example: I stepped onto a sandy beach and saw tall trees.",
         "2. Example: Later that morning, we followed a narrow path.",
         "3. Example: I felt nervous when I heard a strange noise.",
@@ -13752,6 +15861,10 @@ const RESOURCE_CATALOG=[
         "2. Because."
       ],
       [
+        "1. Example: Trees provide shade for pupils.",
+        "2. Example: Thank you for considering my idea."
+      ],
+      [
         "1. Example: I believe our school should provide more shaded reading spaces.",
         "2. Examples: a cooler space and a quiet place to read.",
         "3. Example: Please consider adding a shaded reading corner.",
@@ -13773,6 +15886,17 @@ const RESOURCE_CATALOG=[
         "2. Example: I grinned when I spotted the island.",
         "3. Accept a clear polite request and relevant reason.",
         "4. Accept a meaningful sentence with two sensory details."
+      ],
+      [
+        "1. Nervous or worried; she gripped the rail or whispered. Accept other supported inferences.",
+        "2. Accept a dated opening, first person, past tense and a discovery.",
+        "3. Example: Less litter makes the playground cleaner and safer.",
+        "4. Accept a coherent sentence with both features, e.g. A brilliant rainbow arched above the field."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "sourcePacks": [
@@ -13792,13 +15916,13 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "topic": "Mixed revision",
     "title": "Term 1B Science revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 13 pages; separate answer guide.",
+    "description": "Complete Science revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 16 pupil pages and a separate answer guide.",
     "objective": "Energy is transferred, not created or destroyed. In a fair test, change one thing and measure the result.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 135,
+    "minutes": 150,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
@@ -13806,8 +15930,8 @@ const RESOURCE_CATALOG=[
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "Science • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "Science • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "energy",
         "items": []
       },
@@ -13822,7 +15946,15 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Fresh mixed revision",
-            "page": 13
+            "page": 14
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 15
+          },
+          {
+            "title": "My revision plan",
+            "page": 16
           }
         ],
         "items": []
@@ -13861,6 +15993,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Energy transfer guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "energy-devices",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Devices often transfer energy in more than one way. Identify the useful output and other transfers.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "A fan produces useful movement; it can also transfer energy by sound and heating.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "What is the useful output of a speaker?",
+            2
+          ],
+          [
+            "Why may a device become warm?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Energy transfer guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -14134,6 +16297,58 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "What useful energy output does a kettle produce?",
+            1
+          ],
+          [
+            "Explain why a working speaker can become warm.",
+            3
+          ],
+          [
+            "Draw an energy transfer diagram for a battery-powered toy car.",
+            4,
+            0,
+            "drawing"
+          ],
+          [
+            "A car travels 36 cm in trial 1 and 42 cm in trial 2. What is the difference?",
+            2
+          ],
+          [
+            "Name two conditions to keep the same in a test comparing ramp heights.",
+            2
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 1B Science practice” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -14142,6 +16357,10 @@ const RESOURCE_CATALOG=[
       [
         "1. Light and heating.",
         "2. To check reliability or identify unusual results."
+      ],
+      [
+        "1. Sound.",
+        "2. Some energy is transferred by heating."
       ],
       [
         "1. Light energy.",
@@ -14203,6 +16422,18 @@ const RESOURCE_CATALOG=[
         "3. Ramp height.",
         "4. It helps check reliability or notice unusual results.",
         "5. Battery chemical energy store → fan → movement, with possible sound and heating."
+      ],
+      [
+        "1. Heating the water.",
+        "2. Some energy is transferred by heating its parts and surroundings.",
+        "3. Chemical energy store in battery → movement, with heating/sound transfers also possible.",
+        "4. 6 cm.",
+        "5. Any two: car, surface, release method, measurement method."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "sourcePacks": [
@@ -14220,13 +16451,13 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2A",
     "topic": "Mixed revision",
     "title": "Term 2A Maths revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 13 pages; separate answer guide.",
+    "description": "Complete Maths revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 16 pupil pages and a separate answer guide.",
     "objective": "Refresh multiplication, division, shape properties and basic fraction models before the next units.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 110,
+    "minutes": 125,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": true,
@@ -14234,8 +16465,8 @@ const RESOURCE_CATALOG=[
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "Maths • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "Maths • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "shapes",
         "items": []
       },
@@ -14250,7 +16481,15 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Fresh mixed revision",
-            "page": 13
+            "page": 14
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 15
+          },
+          {
+            "title": "My revision plan",
+            "page": 16
           }
         ],
         "items": []
@@ -14289,6 +16528,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Maths readiness guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "fraction-groups",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Divide a whole into equal groups before finding a fraction. Use inverse facts to check.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "2/3 of 15 = 15 ÷ 3 × 2 = 10.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Find 3/4 of 16.",
+            2
+          ],
+          [
+            "Calculate 63 ÷ 7.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Maths readiness guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -14551,6 +16821,58 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Calculate 9 × 6 and write a related division fact.",
+            2
+          ],
+          [
+            "Find 2/3 of 24.",
+            2
+          ],
+          [
+            "Complete: 1/4 = ___/12.",
+            1
+          ],
+          [
+            "Draw a shape with four right angles but not four equal sides.",
+            4,
+            0,
+            "drawing"
+          ],
+          [
+            "Explain the difference between parallel and perpendicular lines.",
+            3
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 2A Maths readiness check” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -14559,6 +16881,10 @@ const RESOURCE_CATALOG=[
       [
         "1. 6.",
         "2. A and B."
+      ],
+      [
+        "1. 12.",
+        "2. 9."
       ],
       [
         "1. A and B.",
@@ -14616,6 +16942,18 @@ const RESOURCE_CATALOG=[
         "3. Two non-meeting parallel lines; two lines meeting at 90°.",
         "4. 8/12.",
         "5. It has four right angles, satisfying the definition of a rectangle."
+      ],
+      [
+        "1. 54; 54 ÷ 9 = 6 or 54 ÷ 6 = 9.",
+        "2. 16.",
+        "3. 3/12.",
+        "4. A non-square rectangle.",
+        "5. Parallel lines in a plane never meet; perpendicular lines meet at 90°."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "sourcePacks": [
@@ -14633,13 +16971,13 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2A",
     "topic": "Mixed revision",
     "title": "Term 2A English revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 10 pages; separate answer guide.",
+    "description": "Complete English revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 13 pupil pages and a separate answer guide.",
     "objective": "Prepare for adventure reading by using clues, past tense, descriptive words and speech punctuation.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 80,
+    "minutes": 95,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": true,
@@ -14647,8 +16985,8 @@ const RESOURCE_CATALOG=[
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "English • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "English • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "story-map",
         "items": []
       },
@@ -14663,7 +17001,15 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Fresh mixed revision",
-            "page": 10
+            "page": 11
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 12
+          },
+          {
+            "title": "My revision plan",
+            "page": 13
           }
         ],
         "items": []
@@ -14702,6 +17048,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Adventure language readiness guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "tense-change",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Past tense describes completed events. Use precise verbs and dialogue to build suspense.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "The gate rattled. 'Stay close,' said Dad.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Change 'I go to the gate' to past tense.",
+            2
+          ],
+          [
+            "Write one phrase that sets a mysterious scene.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Adventure language readiness guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -14871,6 +17248,52 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Read: The gate creaked as Anya reached for her mother's hand. Infer a feeling and give evidence.",
+            3
+          ],
+          [
+            "Change to past tense: I go outside and hear a sound.",
+            2
+          ],
+          [
+            "Punctuate: come back called mum",
+            2
+          ],
+          [
+            "Write three linked sentences beginning an adventure near a garden gate.",
+            5
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 2A English readiness check” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -14879,6 +17302,10 @@ const RESOURCE_CATALOG=[
       [
         "1. I found a key.",
         "2. The gate creaked, or the narrator gripped Dad's hand."
+      ],
+      [
+        "1. I went to the gate.",
+        "2. Example: In the moonlit garden."
       ],
       [
         "1. Walked.",
@@ -14918,6 +17345,17 @@ const RESOURCE_CATALOG=[
         "2. I ran to the gate and found a clue.",
         "3. “Wait!” called my sister.",
         "4. Accept two linked sentences establishing the setting and a sensory detail."
+      ],
+      [
+        "1. Nervous or unsure; she reached for her mother's hand or the gate creaked.",
+        "2. I went outside and heard a sound.",
+        "3. “Come back!” called Mum. Accept comma if appropriate.",
+        "4. Accept a coherent opening using past tense, setting and a sensory detail."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "sourcePacks": [
@@ -14934,13 +17372,13 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2A",
     "topic": "Mixed revision",
     "title": "Term 2A Science revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 10 pages; separate answer guide.",
+    "description": "Complete Science revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 13 pupil pages and a separate answer guide.",
     "objective": "Prepare for Materials by observing, comparing, measuring and planning fair tests.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 80,
+    "minutes": 95,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": true,
@@ -14948,8 +17386,8 @@ const RESOURCE_CATALOG=[
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "Science • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "Science • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "trial-data",
         "items": []
       },
@@ -14964,7 +17402,15 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Fresh mixed revision",
-            "page": 10
+            "page": 11
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 12
+          },
+          {
+            "title": "My revision plan",
+            "page": 13
           }
         ],
         "items": []
@@ -15003,6 +17449,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Investigation readiness guide",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "trial-data",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Change one variable, keep relevant conditions constant, and measure in the same way.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "To compare ramp heights, use the same car and release method. Record distance in cm.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Name one thing to measure in a melting test.",
+            2
+          ],
+          [
+            "Why record units?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Investigation readiness guide",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -15168,6 +17645,56 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Which is a direct visual observation: The cup is clear OR The cup will break tomorrow?",
+            1
+          ],
+          [
+            "Name a tool to measure length.",
+            1
+          ],
+          [
+            "Plan a fair comparison of two types of paper towel. What changes?",
+            2
+          ],
+          [
+            "What two conditions should remain the same?",
+            2
+          ],
+          [
+            "Why repeat measurements and write the units?",
+            3
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 2A Science readiness check” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -15176,6 +17703,10 @@ const RESOURCE_CATALOG=[
       [
         "1. 20 cm.",
         "2. For example, the car, surface or release method."
+      ],
+      [
+        "1. Time taken to melt or amount melted at a fixed time.",
+        "2. So measurements are meaningful and can be compared."
       ],
       [
         "1. Metal, wood or plastic, depending on the spoon.",
@@ -15214,6 +17745,18 @@ const RESOURCE_CATALOG=[
         "3. Type of paper towel.",
         "4. Equal-sized pieces, same water volume, time or method; any two.",
         "5. To compare results fairly and avoid confusion."
+      ],
+      [
+        "1. The cup is clear.",
+        "2. Ruler or tape measure.",
+        "3. Type of paper towel.",
+        "4. Any two: towel area, water volume, time, measurement method.",
+        "5. Repeat to check reliability; units allow meaningful comparison."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "sourcePacks": [
@@ -15230,13 +17773,13 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2B",
     "topic": "Mixed revision",
     "title": "Term 2B Maths revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 30 pages; separate answer guide.",
+    "description": "Complete Maths revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 35 pupil pages and a separate answer guide.",
     "objective": "Explore shape properties, tessellation, symmetry, fractions and angles. Use models and explain your reasoning.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 260,
+    "minutes": 275,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
@@ -15244,8 +17787,8 @@ const RESOURCE_CATALOG=[
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "Maths • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "Maths • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "fraction-bars",
         "items": []
       },
@@ -15260,15 +17803,23 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Fractions",
-            "page": 10
+            "page": 11
           },
           {
             "title": "Angles",
-            "page": 20
+            "page": 22
           },
           {
             "title": "Fresh mixed revision",
-            "page": 30
+            "page": 33
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 34
+          },
+          {
+            "title": "My revision plan",
+            "page": 35
           }
         ],
         "items": []
@@ -15307,6 +17858,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Shape explorer's knowledge organiser",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "tile-pattern",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "A tessellation covers a flat surface with no gaps or overlaps. Reflection makes a matching mirror image.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Four 90° square corners fit around a point: 4 × 90° = 360°.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "How many symmetry lines does a non-square rectangle have?",
+            2
+          ],
+          [
+            "Can a regular hexagon tessellate on its own?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Shape explorer's knowledge organiser",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -15490,6 +18072,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Fraction explorer's knowledge organiser",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "quarter-line",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "To compare same-denominator fractions, compare numerators. For equal wholes, equal parts must be the same size.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "2/5 of 20 = 20 ÷ 5 × 2 = 8. To find the whole from 2/5 = 8, divide by 2 then multiply by 5.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Complete 2/3 = ___/12.",
+            2
+          ],
+          [
+            "Find 3/5 of 25.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Fraction explorer's knowledge organiser",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -15753,6 +18366,37 @@ const RESOURCE_CATALOG=[
         "sourceLabel": "Discover · key ideas"
       },
       {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "compass-four",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Clockwise turns follow clock hands. Anticlockwise turns go the opposite way. Draw an arrow to track your direction.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Face west and turn 90° anticlockwise: south.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Classify 125°.",
+            2
+          ],
+          [
+            "Face south and turn 180°. Where do you face?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Angle explorer's knowledge organiser",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
         "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Angles measure turns. A right angle is 90°.",
@@ -16011,6 +18655,58 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Find 3/8 of 40.",
+            2
+          ],
+          [
+            "Complete 5/6 = ___/18.",
+            2
+          ],
+          [
+            "Which is greater: 3/4 or 2/3? Explain.",
+            3
+          ],
+          [
+            "Face west, then turn 90° anticlockwise. Where do you face?",
+            2
+          ],
+          [
+            "Draw a 125° angle using a protractor and classify it.",
+            4,
+            0,
+            "drawing"
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 2B Maths practice” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -16019,6 +18715,10 @@ const RESOURCE_CATALOG=[
       [
         "1. C.",
         "2. No."
+      ],
+      [
+        "1. Two.",
+        "2. Yes, three 120° corners meet at a point."
       ],
       [
         "1. B.",
@@ -16053,6 +18753,10 @@ const RESOURCE_CATALOG=[
       [
         "1. A and B.",
         "2. 12."
+      ],
+      [
+        "1. 8/12.",
+        "2. 15."
       ],
       [
         "1. 1/4.",
@@ -16110,6 +18814,10 @@ const RESOURCE_CATALOG=[
         "2. 270°."
       ],
       [
+        "1. Obtuse.",
+        "2. North."
+      ],
+      [
         "1. A.",
         "2. B.",
         "3. C.",
@@ -16164,6 +18872,18 @@ const RESOURCE_CATALOG=[
         "4. East.",
         "5. Each corner is 90°; 4 × 90° = 360°.",
         "6. 110° within 2° tolerance; obtuse."
+      ],
+      [
+        "1. 15.",
+        "2. 15/18.",
+        "3. 3/4, since 9/12 > 8/12.",
+        "4. South.",
+        "5. 125° within 2°; obtuse."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "sourcePacks": [
@@ -16186,13 +18906,13 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2B",
     "topic": "Mixed revision",
     "title": "Term 2B English revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 17 pages; separate answer guide.",
+    "description": "Complete English revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 21 pupil pages and a separate answer guide.",
     "objective": "Adventures have characters, settings, problems and resolutions. Travel writing uses precise details and directions.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 140,
+    "minutes": 155,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
@@ -16200,8 +18920,8 @@ const RESOURCE_CATALOG=[
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "English • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "English • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "story-map",
         "items": []
       },
@@ -16216,11 +18936,19 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Going places",
-            "page": 10
+            "page": 11
           },
           {
             "title": "Fresh mixed revision",
-            "page": 17
+            "page": 19
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 20
+          },
+          {
+            "title": "My revision plan",
+            "page": 21
           }
         ],
         "items": []
@@ -16259,6 +18987,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Adventure writer's knowledge organiser",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "story-map",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Plan a believable problem and a resolution that links back to it. Show emotions through actions.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "The missing map was under the bench. Jo laughed with relief as she picked it up.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Write a sentence showing nervousness.",
+            2
+          ],
+          [
+            "Write a suitable time phrase to start a climax.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Adventure writer's knowledge organiser",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -16424,6 +19183,37 @@ const RESOURCE_CATALOG=[
         "sourceLabel": "Discover · key ideas"
       },
       {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "town-map",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Directions should be precise and sequential. Use landmarks and imperative verbs.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "From the school, go north to the library, then west to the station.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Give directions from the park to the café via the library.",
+            2
+          ],
+          [
+            "Name two features of a postcard.",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Travel writer's knowledge organiser",
+        "sourceLabel": "Remember · cover, recall and apply"
+      },
+      {
         "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Use the map. North is at the top. Lines are paths.",
@@ -16583,6 +19373,52 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Read: At the harbour, Tomas spotted a bag under a bench. He showed it to his aunt before looking for a name tag. What does his action suggest? Give evidence.",
+            3
+          ],
+          [
+            "Write two directions using imperative verbs and a landmark.",
+            3
+          ],
+          [
+            "Write a sentence that shows a character is frightened without naming the feeling.",
+            3
+          ],
+          [
+            "Write a short adventure ending that resolves a lost-map problem.",
+            5
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 2B English practice” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -16591,6 +19427,10 @@ const RESOURCE_CATALOG=[
       [
         "1. The bridge creaked, or Asha gripped the rail.",
         "2. Example: A moment later."
+      ],
+      [
+        "1. Example: Her hands shook as she opened the gate.",
+        "2. Example: Suddenly, without warning."
       ],
       [
         "1. Caught among the rocks.",
@@ -16624,6 +19464,10 @@ const RESOURCE_CATALOG=[
       [
         "1. The school.",
         "2. Go or follow."
+      ],
+      [
+        "1. Go south to the library, then east to the café.",
+        "2. Any two: greeting, journey details, personal comment, sign-off."
       ],
       [
         "1. The park.",
@@ -16661,6 +19505,17 @@ const RESOURCE_CATALOG=[
         "2. Accept two ordered, specific, sensible instructions.",
         "3. Example: I shivered as a cold gust whispered through the dark cave.",
         "4. Accept a linked resolution and feeling shown through description or action."
+      ],
+      [
+        "1. Responsible or thoughtful; he showed his aunt and looked for a name tag.",
+        "2. Accept two clear, ordered directions with a named landmark.",
+        "3. Example: Her hands trembled as she reached for the door.",
+        "4. Accept a logical resolution and a detail showing a character's feeling."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "sourcePacks": [
@@ -16679,13 +19534,13 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2B",
     "topic": "Mixed revision",
     "title": "Term 2B Science revision workbook",
-    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 13 pages; separate answer guide.",
+    "description": "Complete Science revision workbook with visual knowledge organisers, guided and differentiated practice, independent checks and a personal revision plan. 16 pupil pages and a separate answer guide.",
     "objective": "Solids, liquids and gases have different particle arrangements. Melting and solidifying are changes of state.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 110,
+    "minutes": 125,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
+    "parentTip": "Choose one section at a time. Use the guides for practice, then attempt the independent checks without help. Mark together and choose a specific next step. This book includes existing topic worksheets; avoid printing them twice.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
@@ -16693,8 +19548,8 @@ const RESOURCE_CATALOG=[
       {
         "kind": "cover",
         "label": "Front cover",
-        "subtitle": "Science • Learn, practise, review",
-        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "subtitle": "Science • Discover, practise, recall, review",
+        "intro": "Discover the key ideas, cover and recall them, then work through the topic activities. Finish with two independent mixed checks and a revision plan. Print selected sections if preferred.",
         "diagram": "particle-states",
         "items": []
       },
@@ -16709,7 +19564,15 @@ const RESOURCE_CATALOG=[
           },
           {
             "title": "Fresh mixed revision",
-            "page": 13
+            "page": 14
+          },
+          {
+            "title": "Independent check · new questions",
+            "page": 15
+          },
+          {
+            "title": "My revision plan",
+            "page": 16
           }
         ],
         "items": []
@@ -16748,6 +19611,37 @@ const RESOURCE_CATALOG=[
         ],
         "sourceTitle": "Materials and particles knowledge organiser",
         "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Remember · cover, recall and apply",
+        "intro": "Read the key ideas, cover them, then explain them aloud before completing the quick check.",
+        "diagram": "melting-cycle",
+        "blocks": [
+          {
+            "label": "REMEMBER",
+            "text": "Melting and solidifying are reversible changes of state for water. Particles do not become larger when heated.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "Ice absorbs energy as it melts; liquid water releases energy when it freezes.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Name the change when water becomes ice.",
+            2
+          ],
+          [
+            "Why can a liquid flow?",
+            2
+          ]
+        ],
+        "reflect": "Which idea can I explain without looking?",
+        "sourceTitle": "Materials and particles knowledge organiser",
+        "sourceLabel": "Remember · cover, recall and apply"
       },
       {
         "label": "Green · Build confidence",
@@ -16999,6 +19893,56 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "reflect": "Which skill should I revisit next?"
+      },
+      {
+        "kind": "review",
+        "label": "Independent check · new questions",
+        "sourceTitle": "Check your understanding",
+        "intro": "Complete this page without looking back. Then check your answers and choose one skill to revisit.",
+        "items": [
+          [
+            "Classify a pencil, honey and air as solid, liquid or gas.",
+            2
+          ],
+          [
+            "Explain why a gas can be compressed more easily than a liquid.",
+            3
+          ],
+          [
+            "Name the change when liquid water becomes ice.",
+            1
+          ],
+          [
+            "Two identical ice cubes melt in 15 and 22 minutes. Find the difference.",
+            2
+          ],
+          [
+            "Explain why using the same size ice cubes helps make the test fair.",
+            3
+          ]
+        ],
+        "reflect": "Which answer can I explain confidently?"
+      },
+      {
+        "kind": "review",
+        "sourceTitle": "My revision plan",
+        "label": "Reflect · choose your next step",
+        "intro": "Complete this after marking the independent check. Find the relevant knowledge organiser or topic practice if you need more help.",
+        "items": [
+          [
+            "Which skill can you now explain without looking at the guide?",
+            3
+          ],
+          [
+            "Choose one question you got wrong. Explain the mistake and correct it.",
+            5
+          ],
+          [
+            "Write one specific learning goal for your next practice session.",
+            3
+          ]
+        ],
+        "coach": "When ready, find “Term 2B Science practice” in the Learning Resource Library. Complete it independently before checking the marking scheme."
       }
     ],
     "answers": [
@@ -17007,6 +19951,10 @@ const RESOURCE_CATALOG=[
       [
         "1. C.",
         "2. Solidifying (freezing for water)."
+      ],
+      [
+        "1. Freezing or solidifying.",
+        "2. Its particles can move past one another."
       ],
       [
         "1. A.",
@@ -17064,6 +20012,18 @@ const RESOURCE_CATALOG=[
         "3. Solidifying.",
         "4. 5 minutes.",
         "5. Size can affect melting time; keep it the same so the chosen variable is compared."
+      ],
+      [
+        "1. Pencil: solid; honey: liquid; air: gas.",
+        "2. Gas particles have more space between them that can be reduced.",
+        "3. Freezing or solidifying.",
+        "4. 7 minutes.",
+        "5. It controls ice size/amount, so differences are more likely due to the changed variable."
+      ],
+      [
+        "1. Accept a specific skill with a meaningful explanation.",
+        "2. Check the correction against the question and answer guidance.",
+        "3. Accept a specific achievable learning goal, e.g. explain equivalent fractions using a bar model."
       ]
     ],
     "sourcePacks": [
@@ -19338,7 +22298,7 @@ const RESOURCE_CATALOG=[
     "topic": "Mixed revision",
     "collection": "Mixed revision",
     "title": "Term 2B Maths · 30-mark assessment",
-    "description": "Comprehensive end-of-half-term practice. 30 marks, original questions and a skill-linked marking scheme.",
+    "description": "Comprehensive end-of-half-term practice. 30 marks, original questions and a skill-linked marking scheme. Includes a diagnostic feedback sheet.",
     "objective": "Check independent understanding of Mixed revision.",
     "type": "Assessment",
     "assessmentKind": "End-of-term assessment",
@@ -19348,7 +22308,7 @@ const RESOURCE_CATALOG=[
     "featured": true,
     "provisional": false,
     "equipment": "Pencil, ruler and protractor if required.",
-    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "pages": [
       {
@@ -19491,6 +22451,58 @@ const RESOURCE_CATALOG=[
           "Angle calculation",
           "Angle reasoning"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2b-shapes",
+            "title": "Shape explorer's knowledge organiser",
+            "action": "Draw shapes, mark symmetry and explain how tiles fit.",
+            "marks": 10,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6"
+            ]
+          },
+          {
+            "guideId": "guide-t2b-fractions",
+            "title": "Fraction explorer's knowledge organiser",
+            "action": "Use equal-sized bar models and divide then multiply for fractions of amounts.",
+            "marks": 10,
+            "refs": [
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "B5",
+              "B6"
+            ]
+          },
+          {
+            "guideId": "guide-t2b-angles",
+            "title": "Angle explorer's knowledge organiser",
+            "action": "Compare with a right angle; track turns and practise using a protractor.",
+            "marks": 10,
+            "refs": [
+              "C1",
+              "C2",
+              "C3",
+              "C4",
+              "C5",
+              "C6",
+              "C7"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -19518,8 +22530,10 @@ const RESOURCE_CATALOG=[
         "5. [2 marks] First north (1); final south (1).",
         "6. [1 mark] 53°.",
         "7. [2 marks] Angle measures amount of turn/opening (1), not ray length (1)."
-      ]
-    ]
+      ],
+      []
+    ],
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-english-t2b-30",
@@ -19529,7 +22543,7 @@ const RESOURCE_CATALOG=[
     "topic": "Mixed revision",
     "collection": "Mixed revision",
     "title": "Term 2B English · 30-mark assessment",
-    "description": "Comprehensive end-of-half-term practice. 30 marks, original questions and a skill-linked marking scheme.",
+    "description": "Comprehensive end-of-half-term practice. 30 marks, original questions and a skill-linked marking scheme. Includes a diagnostic feedback sheet.",
     "objective": "Check independent understanding of Mixed revision.",
     "type": "Assessment",
     "assessmentKind": "End-of-term assessment",
@@ -19539,7 +22553,7 @@ const RESOURCE_CATALOG=[
     "featured": true,
     "provisional": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "pages": [
       {
@@ -19567,7 +22581,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Why might the walker be searching his backpack?",
+            "Why might the walker be searching his backpack? Give a clue from the text.",
             2,
             2
           ],
@@ -19637,6 +22651,43 @@ const RESOURCE_CATALOG=[
         "objectives": [
           "Narrative composition"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2b-adventure",
+            "title": "Adventure writer's knowledge organiser",
+            "action": "Plan an opening, problem, climax and resolution; support inferences with clues.",
+            "marks": 29,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6",
+              "B1",
+              "B2",
+              "B3",
+              "B5",
+              "C1"
+            ]
+          },
+          {
+            "guideId": "guide-t2b-travel",
+            "title": "Travel writer's knowledge organiser",
+            "action": "Practise ordered directions and a short postcard with all key features.",
+            "marks": 1,
+            "refs": [
+              "B4"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -19657,8 +22708,10 @@ const RESOURCE_CATALOG=[
       ],
       [
         "1. [10 marks] Award up to 10: character and setting (2); clear problem (1); logical build-up/climax (2); resolution (1); descriptive or sensory detail (1); consistent past tense (1); correctly punctuated direct speech (1); mostly accurate sentence capitals/end punctuation (1). Accept any coherent original story."
-      ]
-    ]
+      ],
+      []
+    ],
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-science-t2b-30",
@@ -19668,7 +22721,7 @@ const RESOURCE_CATALOG=[
     "topic": "Mixed revision",
     "collection": "Mixed revision",
     "title": "Term 2B Science · 30-mark assessment",
-    "description": "Comprehensive end-of-half-term practice. 30 marks, original questions and a skill-linked marking scheme.",
+    "description": "Comprehensive end-of-half-term practice. 30 marks, original questions and a skill-linked marking scheme. Includes a diagnostic feedback sheet.",
     "objective": "Check independent understanding of Mixed revision.",
     "type": "Assessment",
     "assessmentKind": "End-of-term assessment",
@@ -19678,7 +22731,7 @@ const RESOURCE_CATALOG=[
     "featured": true,
     "provisional": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "pages": [
       {
@@ -19702,7 +22755,7 @@ const RESOURCE_CATALOG=[
             1
           ],
           [
-            "Classify a metal key, cooking oil and air.",
+            "Classify a metal key, cooking oil and air as solid, liquid or gas.",
             2,
             3
           ],
@@ -19814,6 +22867,41 @@ const RESOURCE_CATALOG=[
           "Repeating tests",
           "Changes of state"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2b-materials",
+            "title": "Materials and particles knowledge organiser",
+            "action": "Compare particle models, changes of state and fair investigation variables.",
+            "marks": 30,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6",
+              "B1",
+              "B2",
+              "B3",
+              "B4",
+              "B5",
+              "C1",
+              "C2",
+              "C3",
+              "C4",
+              "C5",
+              "C6",
+              "C7"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -19840,8 +22928,10 @@ const RESOURCE_CATALOG=[
         "5. [2 marks] Any two relevant controls: ice size, shape, start time, room conditions or measurement method. 1 each.",
         "6. [2 marks] Check reliability (1); identify unusual results (1).",
         "7. [1 mark] No."
-      ]
-    ]
+      ],
+      []
+    ],
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-shapes-t2b-topic",
@@ -19851,7 +22941,7 @@ const RESOURCE_CATALOG=[
     "topic": "2D shapes",
     "collection": "2D shapes",
     "title": "2D shapes · topic check",
-    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme.",
+    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme. Includes a diagnostic feedback sheet.",
     "objective": "Check independent understanding of 2D shapes.",
     "type": "Assessment",
     "assessmentKind": "End-of-topic assessment",
@@ -19861,7 +22951,7 @@ const RESOURCE_CATALOG=[
     "featured": false,
     "provisional": false,
     "equipment": "Pencil, ruler and protractor if required.",
-    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "guideId": "guide-t2b-shapes",
     "pages": [
@@ -19910,6 +23000,29 @@ const RESOURCE_CATALOG=[
           "Symmetry",
           "Tessellation"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2b-shapes",
+            "title": "Shape explorer's knowledge organiser",
+            "action": "Draw shapes, mark symmetry and explain how tiles fit.",
+            "marks": 10,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -19920,8 +23033,10 @@ const RESOURCE_CATALOG=[
         "4. [2 marks] Correct rectangle (1); opposite sides marked (1).",
         "5. [1 mark] 4.",
         "6. [3 marks] Touching circles have curved edges (1); spaces remain between the circles (1); filling those spaces using identical circles alone would require overlap (1). Accept equivalent reasoning."
-      ]
-    ]
+      ],
+      []
+    ],
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-fractions-t2b-topic",
@@ -19931,7 +23046,7 @@ const RESOURCE_CATALOG=[
     "topic": "Fractions",
     "collection": "Fractions",
     "title": "Fractions · topic check",
-    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme.",
+    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme. Includes a diagnostic feedback sheet.",
     "objective": "Check independent understanding of Fractions.",
     "type": "Assessment",
     "assessmentKind": "End-of-topic assessment",
@@ -19941,7 +23056,7 @@ const RESOURCE_CATALOG=[
     "featured": false,
     "provisional": false,
     "equipment": "Pencil, ruler and protractor if required.",
-    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "guideId": "guide-t2b-fractions",
     "pages": [
@@ -19965,7 +23080,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Write 6/8 in simplest form.",
+            "Write 6/8 in simplest form. Show the common factor used.",
             2,
             2
           ],
@@ -19988,6 +23103,29 @@ const RESOURCE_CATALOG=[
           "Finding the whole",
           "Fraction reasoning"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2b-fractions",
+            "title": "Fraction explorer's knowledge organiser",
+            "action": "Use equal-sized bar models and divide then multiply for fractions of amounts.",
+            "marks": 10,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -19995,11 +23133,13 @@ const RESOURCE_CATALOG=[
         "1. [1 mark] 3/9.",
         "2. [1 mark] 5/6.",
         "3. [2 marks] 35 ÷ 7 = 5 (1); 5 × 2 = 10 (1).",
-        "4. [2 marks] 3/4. Award 1 for each correct numerator and denominator.",
+        "4. [2 marks] 3/4 (1); dividing numerator and denominator by 2 (1).",
         "5. [2 marks] 15 ÷ 3 = 5 (1); 5 × 4 = 20 (1).",
         "6. [2 marks] More equal parts (1) means each part is smaller (1)."
-      ]
-    ]
+      ],
+      []
+    ],
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-angles-t2b-topic",
@@ -20009,7 +23149,7 @@ const RESOURCE_CATALOG=[
     "topic": "Angles",
     "collection": "Angles",
     "title": "Angles · topic check",
-    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme.",
+    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme. Includes a diagnostic feedback sheet.",
     "objective": "Check independent understanding of Angles.",
     "type": "Assessment",
     "assessmentKind": "End-of-topic assessment",
@@ -20019,7 +23159,7 @@ const RESOURCE_CATALOG=[
     "featured": false,
     "provisional": false,
     "equipment": "Pencil, ruler and protractor if required.",
-    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "guideId": "guide-t2b-angles",
     "pages": [
@@ -20073,6 +23213,30 @@ const RESOURCE_CATALOG=[
           "Sequential turns",
           "Angle reasoning"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2b-angles",
+            "title": "Angle explorer's knowledge organiser",
+            "action": "Compare with a right angle; track turns and practise using a protractor.",
+            "marks": 10,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6",
+              "A7"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -20084,8 +23248,10 @@ const RESOURCE_CATALOG=[
         "5. [1 mark] East.",
         "6. [2 marks] East (1), south (1).",
         "7. [2 marks] 30° is less than 120° (1); ray length does not determine angle size (1)."
-      ]
-    ]
+      ],
+      []
+    ],
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-adventures-t2b-topic",
@@ -20095,7 +23261,7 @@ const RESOURCE_CATALOG=[
     "topic": "Adventures",
     "collection": "Adventures",
     "title": "Adventures · topic check",
-    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme.",
+    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme. Includes a diagnostic feedback sheet.",
     "objective": "Check independent understanding of Adventures.",
     "type": "Assessment",
     "assessmentKind": "End-of-topic assessment",
@@ -20105,7 +23271,7 @@ const RESOURCE_CATALOG=[
     "featured": false,
     "provisional": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "guideId": "guide-t2b-adventure",
     "pages": [
@@ -20146,6 +23312,28 @@ const RESOURCE_CATALOG=[
           "Building suspense",
           "Narrative resolution"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2b-adventure",
+            "title": "Adventure writer's knowledge organiser",
+            "action": "Plan an opening, problem, climax and resolution; support inferences with clues.",
+            "marks": 10,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -20155,8 +23343,10 @@ const RESOURCE_CATALOG=[
         "3. [2 marks] Nervous or curious (1); took a deep breath, called her brother or studied the map (1).",
         "4. [2 marks] Coherent continuation (1); suspenseful sensory detail (1).",
         "5. [4 marks] Logical resolution (1); past tense (1); speech marks (1); suitable punctuation within speech (1)."
-      ]
-    ]
+      ],
+      []
+    ],
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-travel-t2b-topic",
@@ -20166,7 +23356,7 @@ const RESOURCE_CATALOG=[
     "topic": "Going places",
     "collection": "Going places",
     "title": "Going places · topic check",
-    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme.",
+    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme. Includes a diagnostic feedback sheet.",
     "objective": "Check independent understanding of Going places.",
     "type": "Assessment",
     "assessmentKind": "End-of-topic assessment",
@@ -20176,7 +23366,7 @@ const RESOURCE_CATALOG=[
     "featured": false,
     "provisional": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "guideId": "guide-t2b-travel",
     "pages": [
@@ -20212,6 +23402,27 @@ const RESOURCE_CATALOG=[
           "Travel instructions",
           "Postcard writing"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2b-travel",
+            "title": "Travel writer's knowledge organiser",
+            "action": "Practise ordered directions and a short postcard with all key features.",
+            "marks": 10,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -20220,8 +23431,10 @@ const RESOURCE_CATALOG=[
         "2. [2 marks] North to library (1), north to park (1).",
         "3. [2 marks] Accept a clear safe instruction (1) beginning with an imperative verb (1).",
         "4. [5 marks] 1 mark for each of the five features."
-      ]
-    ]
+      ],
+      []
+    ],
+    "feedbackVersion": 1
   },
   {
     "id": "assessment-materials-t2b-topic",
@@ -20231,7 +23444,7 @@ const RESOURCE_CATALOG=[
     "topic": "Materials",
     "collection": "Materials",
     "title": "Materials · topic check",
-    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme.",
+    "description": "Focused end-of-topic practice. 10 marks, original questions and a skill-linked marking scheme. Includes a diagnostic feedback sheet.",
     "objective": "Check independent understanding of Materials.",
     "type": "Assessment",
     "assessmentKind": "End-of-topic assessment",
@@ -20241,7 +23454,7 @@ const RESOURCE_CATALOG=[
     "featured": false,
     "provisional": false,
     "equipment": "Pencil and paper.",
-    "parentTip": "Let the child attempt the paper independently. Mark the work using the separate scheme, then revisit the skills beside missed marks.",
+    "parentTip": "Complete the scored paper independently first. Award marks with the marking scheme, then use the skill review on its final page to choose specific revision resources. The reflection page is unscored.",
     "updated": "2026-12-16",
     "guideId": "guide-t2b-materials",
     "pages": [
@@ -20289,6 +23502,29 @@ const RESOURCE_CATALOG=[
           "Gas properties",
           "Fair testing"
         ]
+      },
+      {
+        "kind": "feedback",
+        "label": "After marking · my next steps",
+        "intro": "Complete this page only after the assessment has been marked. It is not part of the scored paper.",
+        "items": [],
+        "objectives": [],
+        "feedback": [
+          {
+            "guideId": "guide-t2b-materials",
+            "title": "Materials and particles knowledge organiser",
+            "action": "Compare particle models, changes of state and fair investigation variables.",
+            "marks": 10,
+            "refs": [
+              "A1",
+              "A2",
+              "A3",
+              "A4",
+              "A5",
+              "A6"
+            ]
+          }
+        ]
       }
     ],
     "answers": [
@@ -20299,8 +23535,10 @@ const RESOURCE_CATALOG=[
         "4. [1 mark] Flows, takes the shape of its container, or keeps its volume (under usual conditions).",
         "5. [2 marks] Particles are far apart (1) and move freely in all directions (1).",
         "6. [4 marks] Surface material (1); any two valid controls, such as size or start time (2); time to melt (1)."
-      ]
-    ]
+      ],
+      []
+    ],
+    "feedbackVersion": 1
   },
   {
     "id": "game-fraction-trail",
