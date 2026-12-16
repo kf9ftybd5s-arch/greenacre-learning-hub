@@ -3,8 +3,15 @@
 const fs=require("node:fs"),assert=require("node:assert/strict"),vm=require("node:vm");
 const read=p=>fs.readFileSync(p,"utf8"),ctx=vm.createContext({console,hubIcon:()=>"<svg></svg>"});
 for(const path of ["resources-data.js","resources-diagrams.js","resources.js"])vm.runInContext(read(path),ctx,{filename:path});
-const {RESOURCE_CATALOG,RESOURCE_TERMS,RESOURCE_SUBJECTS,resourceTopic,resourceMatches,resourceCollections,resourceCard,resourceLibraryPage,resourceRenderPage,resourceRenderImages,resourceFilename}=vm.runInContext("({RESOURCE_CATALOG,RESOURCE_TERMS,RESOURCE_SUBJECTS,resourceTopic,resourceMatches,resourceCollections,resourceCard,resourceLibraryPage,resourceRenderPage,resourceRenderImages,resourceFilename})",ctx);
+const {RESOURCE_CATALOG,RESOURCE_TERMS,RESOURCE_SUBJECTS,resourceTopic,resourceMatches,resourceCollections,resourceCard,resourceLibraryPage,resourceRenderPage,resourceRenderImages,resourceFilename,RESOURCE_PRINT_TEMPLATES,resourceTemplateFor,resourceTemplateResponse}=vm.runInContext("({RESOURCE_CATALOG,RESOURCE_TERMS,RESOURCE_SUBJECTS,resourceTopic,resourceMatches,resourceCollections,resourceCard,resourceLibraryPage,resourceRenderPage,resourceRenderImages,resourceFilename,RESOURCE_PRINT_TEMPLATES,resourceTemplateFor,resourceTemplateResponse})",ctx);
 function mockDoc(mult=1.13){const ctx={font:"14px Arial",setTransform(){},fillRect(){},fillText(){},beginPath(){},moveTo(){},lineTo(){},stroke(){},save(){},restore(){},translate(){},arc(){},ellipse(){},closePath(){},strokeRect(){},measureText(s){const size=Number(this.font.match(/([0-9.]+)px/)[1]);let width=0;for(const ch of String(s))width+=/[ilI1.,'!:;| ]/.test(ch)?.29:/[MW@%]/.test(ch)?.85:/[A-Z0-9]/.test(ch)?.64:.53;return{width:width*size*mult*(this.font.startsWith("bold")?1.06:1)}}};return{createElement(){return{getContext(){return ctx},toDataURL(){return "data:image/jpeg;base64,FAKE"}}}}}
+assert.equal(Object.keys(RESOURCE_PRINT_TEMPLATES).length,5);
+for(const [subject] of RESOURCE_SUBJECTS){const p=resourceTemplateFor(subject);assert(p.name&&p.modelLabel&&p.marker);assert(p.questionSize>=14&&p.answerStep>=19)}
+assert.equal(resourceTemplateResponse({subject:"Maths"},{},["Calculate 346 + 179.",3]),"grid");
+assert.equal(resourceTemplateResponse({subject:"Maths",marks:20},{},["Calculate 346 + 179.",3]),"lines");
+assert.equal(resourceTemplateResponse({subject:"English"},{},["Write a paragraph.",5]),"lines");
+assert.equal(resourceTemplateResponse({subject:"Science"},{},["Draw a model.",3]),"drawing");
+assert.equal(resourceTemplateResponse({subject:"Science"},{},["Record results.",5,0,"melting-results"]),"melting-results");
 const ids=new Set(),termNames=new Set(RESOURCE_TERMS.map(x=>x[0]));let pages=0,questions=0,compact=0,marks=0,assessmentQuestions=0,collections=0;
 const html=resourceLibraryPage();for(const id of ["resourceCollectionGrid","resourceResults","resourceMore","resourceSearch","resourceFilter-topic","resourceAllTopics","resourceAllTerms","resourceReset","resourceBreadcrumb"])assert(html.includes('id="'+id+'"'),id);
 assert(!html.includes("undefined"));

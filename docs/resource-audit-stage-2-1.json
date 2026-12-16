@@ -1,0 +1,1511 @@
+{
+  "date": "2026-12-16",
+  "auditedCommit": "fc0042273ae8abcb6fb1668613e9f969e7637581",
+  "packs": 136,
+  "pupilPages": 545,
+  "answerPages": 545,
+  "questionEntries": 1941,
+  "assessmentMarks": 480,
+  "structuralIssues": [],
+  "subjects": {
+    "Maths": 53,
+    "English": 39,
+    "Science": 32,
+    "Phonics": 6,
+    "EAL": 6
+  },
+  "flags": {
+    "Implicit drawing area; make explicit during redesign": 11,
+    "Review visual teaching support": 10,
+    "Review passage readability": 13,
+    "Check extended writing space": 11,
+    "Curriculum placement provisional": 21
+  },
+  "layoutChecks": 1090,
+  "compactPages": 1,
+  "minDensity": 0.95,
+  "resources": [
+    {
+      "id": "maths-shapes",
+      "title": "2D shapes and properties",
+      "subject": "Maths",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Implicit drawing area; make explicit during redesign"
+      ]
+    },
+    {
+      "id": "english-inference",
+      "title": "Read between the lines",
+      "subject": "English",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 0,
+      "flags": [
+        "Review visual teaching support",
+        "Review passage readability"
+      ]
+    },
+    {
+      "id": "science-energy",
+      "title": "Energy in everyday life",
+      "subject": "Science",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Implicit drawing area; make explicit during redesign"
+      ]
+    },
+    {
+      "id": "phonics-digraphs",
+      "title": "Read and write sh, ch, th, ng",
+      "subject": "Phonics",
+      "term": "Anytime & holidays",
+      "type": "Worksheet pack",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "eal-school",
+      "title": "My classroom words",
+      "subject": "EAL",
+      "term": "Anytime & holidays",
+      "type": "Worksheet pack",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": [
+        "Implicit drawing area; make explicit during redesign"
+      ]
+    },
+    {
+      "id": "maths-place-value",
+      "title": "Place value to 10,000",
+      "subject": "Maths",
+      "term": "Term 1A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "maths-add-subtract",
+      "title": "Add, subtract and check",
+      "subject": "Maths",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 0,
+      "flags": [
+        "Review visual teaching support"
+      ]
+    },
+    {
+      "id": "maths-multiples",
+      "title": "Multiples, factors and multiplication",
+      "subject": "Maths",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "maths-parity",
+      "title": "Odd and even patterns",
+      "subject": "Maths",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "maths-probability",
+      "title": "Chance and fair games",
+      "subject": "Maths",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Implicit drawing area; make explicit during redesign"
+      ]
+    },
+    {
+      "id": "maths-depth",
+      "title": "Greater depth number investigations",
+      "subject": "Maths",
+      "term": "Term 1 overview",
+      "type": "Worksheet pack",
+      "pages": 2,
+      "diagramPages": 0,
+      "flags": [
+        "Review visual teaching support"
+      ]
+    },
+    {
+      "id": "english-spag",
+      "title": "Sentence skills and punctuation",
+      "subject": "English",
+      "term": "Term 1 overview",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 0,
+      "flags": [
+        "Review visual teaching support"
+      ]
+    },
+    {
+      "id": "english-diary",
+      "title": "Write an explorer's diary",
+      "subject": "English",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 4,
+      "diagramPages": 0,
+      "flags": [
+        "Review visual teaching support"
+      ]
+    },
+    {
+      "id": "english-persuasive",
+      "title": "Write a letter to improve your school",
+      "subject": "English",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 0,
+      "flags": [
+        "Review visual teaching support"
+      ]
+    },
+    {
+      "id": "english-reading-space",
+      "title": "A rover on Mars",
+      "subject": "English",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 0,
+      "flags": [
+        "Review visual teaching support",
+        "Review passage readability"
+      ]
+    },
+    {
+      "id": "english-spelling",
+      "title": "Word patterns and endings",
+      "subject": "English",
+      "term": "Term 1 overview",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 0,
+      "flags": [
+        "Review visual teaching support"
+      ]
+    },
+    {
+      "id": "science-skeletons",
+      "title": "Bones, muscles and movement",
+      "subject": "Science",
+      "term": "Term 1A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Implicit drawing area; make explicit during redesign"
+      ]
+    },
+    {
+      "id": "science-health",
+      "title": "Keeping healthy",
+      "subject": "Science",
+      "term": "Term 1A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "science-energy-investigation",
+      "title": "Investigate a moving toy car",
+      "subject": "Science",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "phonics-vowels",
+      "title": "Read and spell ay, ee, igh, ow",
+      "subject": "Phonics",
+      "term": "Anytime & holidays",
+      "type": "Worksheet pack",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "phonics-blending",
+      "title": "Blend, read and write",
+      "subject": "Phonics",
+      "term": "Anytime & holidays",
+      "type": "Worksheet pack",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "eal-space",
+      "title": "Space words and sentences",
+      "subject": "EAL",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": [
+        "Implicit drawing area; make explicit during redesign"
+      ]
+    },
+    {
+      "id": "eal-nature",
+      "title": "Describe the natural world",
+      "subject": "EAL",
+      "term": "Anytime & holidays",
+      "type": "Worksheet pack",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "assessment-maths-t1",
+      "title": "Term 1 Maths practice assessment",
+      "subject": "Maths",
+      "term": "Term 1 overview",
+      "type": "Assessment",
+      "pages": 4,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "assessment-english-t1",
+      "title": "Term 1 English practice assessment",
+      "subject": "English",
+      "term": "Term 1 overview",
+      "type": "Assessment",
+      "pages": 4,
+      "diagramPages": 0,
+      "flags": [
+        "Check extended writing space"
+      ]
+    },
+    {
+      "id": "assessment-science-t1",
+      "title": "Term 1 Science practice assessment",
+      "subject": "Science",
+      "term": "Term 1 overview",
+      "type": "Assessment",
+      "pages": 5,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "workbook-maths-t1",
+      "title": "Term 1 Maths revision workbook",
+      "subject": "Maths",
+      "term": "Term 1 overview",
+      "type": "Revision workbook",
+      "pages": 33,
+      "diagramPages": 13,
+      "flags": [
+        "Implicit drawing area; make explicit during redesign"
+      ]
+    },
+    {
+      "id": "workbook-english-t1",
+      "title": "Term 1 English revision workbook",
+      "subject": "English",
+      "term": "Term 1 overview",
+      "type": "Revision workbook",
+      "pages": 29,
+      "diagramPages": 1,
+      "flags": [
+        "Review passage readability"
+      ]
+    },
+    {
+      "id": "workbook-science-t1",
+      "title": "Term 1 Science revision workbook",
+      "subject": "Science",
+      "term": "Term 1 overview",
+      "type": "Revision workbook",
+      "pages": 21,
+      "diagramPages": 9,
+      "flags": [
+        "Implicit drawing area; make explicit during redesign"
+      ]
+    },
+    {
+      "id": "maths-sorting",
+      "title": "Sort shapes with Carroll and Venn diagrams",
+      "subject": "Maths",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "holiday-revision-mini",
+      "title": "Christmas holiday · Maths mini pack",
+      "subject": "Maths",
+      "term": "Anytime & holidays",
+      "type": "Holiday pack",
+      "pages": 2,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "maths-t2a-lines",
+      "title": "Shape detectives",
+      "subject": "Maths",
+      "term": "Term 2A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "maths-t2a-fractions",
+      "title": "Fraction explorers",
+      "subject": "Maths",
+      "term": "Term 2A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 2,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "maths-t2b-time",
+      "title": "Time travellers",
+      "subject": "Maths",
+      "term": "Anytime & holidays",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "maths-t2b-symmetry",
+      "title": "Mirror magic",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "maths-t1a-number-detectives",
+      "title": "Number detectives",
+      "subject": "Maths",
+      "term": "Term 1A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "english-t1a-story-clues",
+      "title": "The unexpected visitor",
+      "subject": "English",
+      "term": "Term 1A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "english-t1a-sentence-builder",
+      "title": "Sentence workshop",
+      "subject": "English",
+      "term": "Term 1A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 0,
+      "flags": [
+        "Curriculum placement provisional",
+        "Review visual teaching support"
+      ]
+    },
+    {
+      "id": "science-t1a-skeleton-types",
+      "title": "Animal skeleton explorers",
+      "subject": "Science",
+      "term": "Term 1A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "english-t1b-natural-wonders",
+      "title": "A rainbow after the storm",
+      "subject": "English",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "science-t1b-energy-devices",
+      "title": "Energy detectives",
+      "subject": "Science",
+      "term": "Term 1B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "maths-t2a-multiplication-refresh",
+      "title": "Multiplication mission",
+      "subject": "Maths",
+      "term": "Term 2A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "english-t2a-language-bridge",
+      "title": "Language launchpad",
+      "subject": "English",
+      "term": "Term 2A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 0,
+      "flags": [
+        "Curriculum placement provisional",
+        "Review visual teaching support"
+      ]
+    },
+    {
+      "id": "science-t2a-observations",
+      "title": "Science observation lab",
+      "subject": "Science",
+      "term": "Term 2A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "maths-t2b-tessellation",
+      "title": "Tiling the world",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 4,
+      "diagramPages": 2,
+      "flags": []
+    },
+    {
+      "id": "maths-t2b-fraction-line",
+      "title": "Fraction number-line quest",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "maths-t2b-fraction-amounts",
+      "title": "Fraction café",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "maths-t2b-angle-lab",
+      "title": "Angle explorers",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 4,
+      "diagramPages": 2,
+      "flags": []
+    },
+    {
+      "id": "maths-t2b-directions",
+      "title": "Compass challenge",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 2,
+      "flags": []
+    },
+    {
+      "id": "english-t2b-adventure-reading",
+      "title": "The island message",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Review passage readability"
+      ]
+    },
+    {
+      "id": "english-t2b-adventure-writer",
+      "title": "Adventure story builder",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 4,
+      "diagramPages": 2,
+      "flags": []
+    },
+    {
+      "id": "english-t2b-going-places",
+      "title": "Explore a town",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 4,
+      "diagramPages": 2,
+      "flags": []
+    },
+    {
+      "id": "english-t2b-travel-postcard",
+      "title": "Postcard from the coast",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Review passage readability",
+        "Check extended writing space"
+      ]
+    },
+    {
+      "id": "science-t2b-particles",
+      "title": "Particle detectives",
+      "subject": "Science",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 4,
+      "diagramPages": 2,
+      "flags": []
+    },
+    {
+      "id": "science-t2b-solids-liquids",
+      "title": "Material explorers",
+      "subject": "Science",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "science-t2b-melting",
+      "title": "Ice cube investigation",
+      "subject": "Science",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "english-t2a-reading-ready",
+      "title": "The lantern mystery",
+      "subject": "English",
+      "term": "Term 2A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "science-t2a-fair-testing",
+      "title": "Fair test workshop",
+      "subject": "Science",
+      "term": "Term 2A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "maths-t2b-equivalent",
+      "title": "Equivalent fraction workshop",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 4,
+      "diagramPages": 2,
+      "flags": []
+    },
+    {
+      "id": "maths-t2b-angle-measure",
+      "title": "Protractor practice",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "phonics-t2a-vowel-review",
+      "title": "Sound detectives",
+      "subject": "Phonics",
+      "term": "Term 2A",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "eal-t2b-travel-words",
+      "title": "My town and my journey",
+      "subject": "EAL",
+      "term": "Term 2B",
+      "type": "Worksheet pack",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "assessment-maths-t1a",
+      "title": "Term 1A Maths practice",
+      "subject": "Maths",
+      "term": "Term 1A",
+      "type": "Assessment",
+      "pages": 2,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "assessment-english-t1a",
+      "title": "Term 1A English skills check",
+      "subject": "English",
+      "term": "Term 1A",
+      "type": "Assessment",
+      "pages": 2,
+      "diagramPages": 0,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "assessment-science-t1a",
+      "title": "Term 1A Science practice",
+      "subject": "Science",
+      "term": "Term 1A",
+      "type": "Assessment",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "assessment-maths-t1b",
+      "title": "Term 1B Maths practice",
+      "subject": "Maths",
+      "term": "Term 1B",
+      "type": "Assessment",
+      "pages": 2,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "assessment-english-t1b",
+      "title": "Term 1B English practice",
+      "subject": "English",
+      "term": "Term 1B",
+      "type": "Assessment",
+      "pages": 2,
+      "diagramPages": 0,
+      "flags": [
+        "Check extended writing space"
+      ]
+    },
+    {
+      "id": "assessment-science-t1b",
+      "title": "Term 1B Science practice",
+      "subject": "Science",
+      "term": "Term 1B",
+      "type": "Assessment",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "assessment-maths-t2a",
+      "title": "Term 2A Maths readiness check",
+      "subject": "Maths",
+      "term": "Term 2A",
+      "type": "Assessment",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "assessment-english-t2a",
+      "title": "Term 2A English readiness check",
+      "subject": "English",
+      "term": "Term 2A",
+      "type": "Assessment",
+      "pages": 2,
+      "diagramPages": 0,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "assessment-science-t2a",
+      "title": "Term 2A Science readiness check",
+      "subject": "Science",
+      "term": "Term 2A",
+      "type": "Assessment",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "assessment-maths-t2b",
+      "title": "Term 2B Maths practice",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Assessment",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "assessment-english-t2b",
+      "title": "Term 2B English practice",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Assessment",
+      "pages": 2,
+      "diagramPages": 0,
+      "flags": [
+        "Review passage readability",
+        "Check extended writing space"
+      ]
+    },
+    {
+      "id": "assessment-science-t2b",
+      "title": "Term 2B Science practice",
+      "subject": "Science",
+      "term": "Term 2B",
+      "type": "Assessment",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "workbook-maths-t1a",
+      "title": "Term 1A Maths revision workbook",
+      "subject": "Maths",
+      "term": "Term 1A",
+      "type": "Revision workbook",
+      "pages": 10,
+      "diagramPages": 4,
+      "flags": []
+    },
+    {
+      "id": "workbook-english-t1a",
+      "title": "Term 1A English revision workbook",
+      "subject": "English",
+      "term": "Term 1A",
+      "type": "Revision workbook",
+      "pages": 10,
+      "diagramPages": 2,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "workbook-science-t1a",
+      "title": "Term 1A Science revision workbook",
+      "subject": "Science",
+      "term": "Term 1A",
+      "type": "Revision workbook",
+      "pages": 14,
+      "diagramPages": 6,
+      "flags": [
+        "Implicit drawing area; make explicit during redesign"
+      ]
+    },
+    {
+      "id": "workbook-maths-t1b",
+      "title": "Term 1B Maths revision workbook",
+      "subject": "Maths",
+      "term": "Term 1B",
+      "type": "Revision workbook",
+      "pages": 26,
+      "diagramPages": 10,
+      "flags": [
+        "Implicit drawing area; make explicit during redesign"
+      ]
+    },
+    {
+      "id": "workbook-english-t1b",
+      "title": "Term 1B English revision workbook",
+      "subject": "English",
+      "term": "Term 1B",
+      "type": "Revision workbook",
+      "pages": 22,
+      "diagramPages": 2,
+      "flags": [
+        "Review passage readability"
+      ]
+    },
+    {
+      "id": "workbook-science-t1b",
+      "title": "Term 1B Science revision workbook",
+      "subject": "Science",
+      "term": "Term 1B",
+      "type": "Revision workbook",
+      "pages": 13,
+      "diagramPages": 5,
+      "flags": [
+        "Implicit drawing area; make explicit during redesign"
+      ]
+    },
+    {
+      "id": "workbook-maths-t2a",
+      "title": "Term 2A Maths revision workbook",
+      "subject": "Maths",
+      "term": "Term 2A",
+      "type": "Revision workbook",
+      "pages": 13,
+      "diagramPages": 6,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "workbook-english-t2a",
+      "title": "Term 2A English revision workbook",
+      "subject": "English",
+      "term": "Term 2A",
+      "type": "Revision workbook",
+      "pages": 10,
+      "diagramPages": 3,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "workbook-science-t2a",
+      "title": "Term 2A Science revision workbook",
+      "subject": "Science",
+      "term": "Term 2A",
+      "type": "Revision workbook",
+      "pages": 10,
+      "diagramPages": 4,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "workbook-maths-t2b",
+      "title": "Term 2B Maths revision workbook",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Revision workbook",
+      "pages": 30,
+      "diagramPages": 13,
+      "flags": []
+    },
+    {
+      "id": "workbook-english-t2b",
+      "title": "Term 2B English revision workbook",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Revision workbook",
+      "pages": 17,
+      "diagramPages": 7,
+      "flags": [
+        "Review passage readability",
+        "Check extended writing space"
+      ]
+    },
+    {
+      "id": "workbook-science-t2b",
+      "title": "Term 2B Science revision workbook",
+      "subject": "Science",
+      "term": "Term 2B",
+      "type": "Revision workbook",
+      "pages": 13,
+      "diagramPages": 5,
+      "flags": []
+    },
+    {
+      "id": "guide-t1a-place",
+      "title": "Place value detective guide",
+      "subject": "Maths",
+      "term": "Term 1A",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-t1a-reading",
+      "title": "Reading and sentence toolkit",
+      "subject": "English",
+      "term": "Term 1A",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "guide-t1a-skeleton",
+      "title": "Skeletons and movement guide",
+      "subject": "Science",
+      "term": "Term 1A",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-t1a-health",
+      "title": "Healthy habits guide",
+      "subject": "Science",
+      "term": "Term 1A",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-t1b-calculation",
+      "title": "Calculation and inverse guide",
+      "subject": "Maths",
+      "term": "Term 1B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "guide-t1b-factors",
+      "title": "Multiplication, factors and multiples guide",
+      "subject": "Maths",
+      "term": "Term 1B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-t1b-parity",
+      "title": "Odd and even patterns guide",
+      "subject": "Maths",
+      "term": "Term 1B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-t1b-probability",
+      "title": "Chance and fairness guide",
+      "subject": "Maths",
+      "term": "Term 1B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-t1b-shapes",
+      "title": "Shape properties and sorting guide",
+      "subject": "Maths",
+      "term": "Term 1B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-t1b-reading",
+      "title": "Reading between the lines guide",
+      "subject": "English",
+      "term": "Term 1B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "guide-t1b-diary",
+      "title": "Explorer's diary guide",
+      "subject": "English",
+      "term": "Term 1B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "guide-t1b-persuasive",
+      "title": "Persuasive letter guide",
+      "subject": "English",
+      "term": "Term 1B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "guide-t1b-energy",
+      "title": "Energy transfer guide",
+      "subject": "Science",
+      "term": "Term 1B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-t2a-maths",
+      "title": "Maths readiness guide",
+      "subject": "Maths",
+      "term": "Term 2A",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "guide-t2a-english",
+      "title": "Adventure language readiness guide",
+      "subject": "English",
+      "term": "Term 2A",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "guide-t2a-science",
+      "title": "Investigation readiness guide",
+      "subject": "Science",
+      "term": "Term 2A",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": [
+        "Curriculum placement provisional"
+      ]
+    },
+    {
+      "id": "guide-t2b-shapes",
+      "title": "Shape explorer's knowledge organiser",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-t2b-fractions",
+      "title": "Fraction explorer's knowledge organiser",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-t2b-angles",
+      "title": "Angle explorer's knowledge organiser",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-t2b-adventure",
+      "title": "Adventure writer's knowledge organiser",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-t2b-travel",
+      "title": "Travel writer's knowledge organiser",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-t2b-materials",
+      "title": "Materials and particles knowledge organiser",
+      "subject": "Science",
+      "term": "Term 2B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-phonics-vowels",
+      "title": "Sound studio reference guide",
+      "subject": "Phonics",
+      "term": "Anytime & holidays",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "guide-eal-travel",
+      "title": "Travel words and sentence guide",
+      "subject": "EAL",
+      "term": "Term 2B",
+      "type": "Knowledge organiser",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "assessment-maths-t2b-30",
+      "title": "Term 2B Maths · 30-mark assessment",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Assessment",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "assessment-english-t2b-30",
+      "title": "Term 2B English · 30-mark assessment",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Assessment",
+      "pages": 3,
+      "diagramPages": 0,
+      "flags": [
+        "Review passage readability",
+        "Check extended writing space"
+      ]
+    },
+    {
+      "id": "assessment-science-t2b-30",
+      "title": "Term 2B Science · 30-mark assessment",
+      "subject": "Science",
+      "term": "Term 2B",
+      "type": "Assessment",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "assessment-shapes-t2b-topic",
+      "title": "2D shapes · topic check",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Assessment",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "assessment-fractions-t2b-topic",
+      "title": "Fractions · topic check",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Assessment",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "assessment-angles-t2b-topic",
+      "title": "Angles · topic check",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Assessment",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "assessment-adventures-t2b-topic",
+      "title": "Adventures · topic check",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Assessment",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "assessment-travel-t2b-topic",
+      "title": "Going places · topic check",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Assessment",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "assessment-materials-t2b-topic",
+      "title": "Materials · topic check",
+      "subject": "Science",
+      "term": "Term 2B",
+      "type": "Assessment",
+      "pages": 1,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "game-fraction-trail",
+      "title": "Fraction trail board game",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Board game",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": [
+        "Review passage readability"
+      ]
+    },
+    {
+      "id": "game-angle-trail",
+      "title": "Compass explorers board game",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Board game",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": [
+        "Review passage readability"
+      ]
+    },
+    {
+      "id": "cards-shape-properties",
+      "title": "Shape detective flashcards",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Flashcards",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "cards-materials-vocabulary",
+      "title": "Materials vocabulary cards",
+      "subject": "Science",
+      "term": "Term 2B",
+      "type": "Flashcards",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "cards-phonics-vowels",
+      "title": "Sound and blend cards",
+      "subject": "Phonics",
+      "term": "Anytime & holidays",
+      "type": "Activity cards",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "cards-eal-travel",
+      "title": "Travel talk cards",
+      "subject": "EAL",
+      "term": "Term 2B",
+      "type": "Activity cards",
+      "pages": 1,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "puzzle-maths-number-code",
+      "title": "Number detective code breaker",
+      "subject": "Maths",
+      "term": "Term 1A",
+      "type": "Puzzle",
+      "pages": 2,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "puzzle-fraction-code",
+      "title": "Fraction code breaker",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Puzzle",
+      "pages": 2,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "project-shape-mosaic",
+      "title": "Design a mosaic",
+      "subject": "Maths",
+      "term": "Term 2B",
+      "type": "Independent project",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": [
+        "Check extended writing space"
+      ]
+    },
+    {
+      "id": "reading-lighthouse-story",
+      "title": "The secret of the lighthouse",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Illustrated reading",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Review passage readability",
+        "Check extended writing space"
+      ]
+    },
+    {
+      "id": "reading-travel-guide",
+      "title": "A day in Harbour Town",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Illustrated reading",
+      "pages": 3,
+      "diagramPages": 1,
+      "flags": [
+        "Review passage readability",
+        "Check extended writing space"
+      ]
+    },
+    {
+      "id": "project-travel-brochure",
+      "title": "Create a travel brochure",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Independent project",
+      "pages": 2,
+      "diagramPages": 0,
+      "flags": [
+        "Check extended writing space"
+      ]
+    },
+    {
+      "id": "project-adventure-comic",
+      "title": "Four-frame adventure comic",
+      "subject": "English",
+      "term": "Term 2B",
+      "type": "Independent project",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": [
+        "Check extended writing space"
+      ]
+    },
+    {
+      "id": "investigation-melting-surfaces",
+      "title": "Ice cube science lab",
+      "subject": "Science",
+      "term": "Term 2B",
+      "type": "Investigation",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "investigation-materials-detective",
+      "title": "Materials detective survey",
+      "subject": "Science",
+      "term": "Term 2B",
+      "type": "Investigation",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": []
+    },
+    {
+      "id": "holiday-maths-puzzles",
+      "title": "Holiday maths puzzle booklet",
+      "subject": "Maths",
+      "term": "Anytime & holidays",
+      "type": "Holiday pack",
+      "pages": 3,
+      "diagramPages": 0,
+      "flags": []
+    },
+    {
+      "id": "puzzle-energy-detective",
+      "title": "Energy detective riddles",
+      "subject": "Science",
+      "term": "Term 1B",
+      "type": "Puzzle",
+      "pages": 2,
+      "diagramPages": 1,
+      "flags": []
+    }
+  ]
+}

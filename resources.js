@@ -53,13 +53,83 @@ function resourceCard(r){
 }
 
 /* A4 page layout. The same rendered pages are used for preview and PDF export. */
+// Phase 2.2: five independently configurable, low-ink print design profiles.
+const RESOURCE_PRINT_TEMPLATES=Object.freeze({
+  "Maths": {
+    "accent": "#245980",
+    "pale": "#edf4f9",
+    "name": "MATHS LAB",
+    "font": "\"Comic Sans MS\",\"Comic Neue\",\"Arial Rounded MT Bold\",Arial,sans-serif",
+    "prompt": "Think • calculate • explain",
+    "questionSize": 14,
+    "answerStep": 19,
+    "modelLabel": "MODEL / EXAMPLE",
+    "introLabel": "THINK MATHEMATICALLY",
+    "marker": "square"
+  },
+  "English": {
+    "accent": "#744991",
+    "pale": "#f5eff9",
+    "name": "READ & WRITE",
+    "font": "\"Trebuchet MS\",\"Comic Sans MS\",Arial,sans-serif",
+    "prompt": "Read • think • write",
+    "questionSize": 14,
+    "answerStep": 20,
+    "modelLabel": "STORY / TEXT SUPPORT",
+    "introLabel": "READ / THINK",
+    "marker": "underline"
+  },
+  "Science": {
+    "accent": "#28745d",
+    "pale": "#edf6f0",
+    "name": "SCIENCE EXPLORERS",
+    "font": "\"Trebuchet MS\",\"Comic Sans MS\",Arial,sans-serif",
+    "prompt": "Observe • predict • explain",
+    "questionSize": 14,
+    "answerStep": 19,
+    "modelLabel": "SCIENTIFIC MODEL",
+    "introLabel": "OBSERVE / THINK",
+    "marker": "circle"
+  },
+  "Phonics": {
+    "accent": "#9a572a",
+    "pale": "#fbf4e9",
+    "name": "SOUND STUDIO",
+    "font": "\"Comic Sans MS\",\"Chalkboard SE\",\"Comic Neue\",Arial,sans-serif",
+    "prompt": "Say • blend • read • write",
+    "questionSize": 15,
+    "answerStep": 21,
+    "modelLabel": "SOUND / WORD MODEL",
+    "introLabel": "SAY / BLEND / READ",
+    "marker": "underline"
+  },
+  "EAL": {
+    "accent": "#28747a",
+    "pale": "#edf6f6",
+    "name": "WORD STUDIO",
+    "font": "\"Comic Sans MS\",\"Comic Neue\",Arial,sans-serif",
+    "prompt": "Look • say • practise",
+    "questionSize": 15,
+    "answerStep": 20,
+    "modelLabel": "PICTURE / WORD SUPPORT",
+    "introLabel": "LOOK / SAY",
+    "marker": "circle"
+  }
+});
+function resourceTemplateFor(subject){return RESOURCE_PRINT_TEMPLATES[subject]||RESOURCE_PRINT_TEMPLATES.Science}
+function resourceTemplateResponse(r,p,q){
+ const [question,lines,marks,format]=q;
+ if(format)return format;
+ if(/^Draw\b/i.test(question))return "drawing";
+ if(r.subject==="Maths"&&!r.marks&&p.kind!=="guide"&&Number(lines)>=3&&/^(Calculate|Work out|Find the sum|Find the difference)\b/i.test(question))return "grid";
+ return "lines";
+}
 function resourceRenderPage(r,kind,index,doc=document,opts={}){
  const W=620,H=877,M=39,limit=H-51,scale=opts.scale||2;
  const canvas=doc.createElement("canvas");canvas.width=Math.round(W*scale);canvas.height=Math.round(H*scale);
  const ctx=canvas.getContext("2d");if(!ctx)throw Error("Printable page rendering unavailable");
  const answer=kind==="answers",p=r.pages?.[index],total=answer?r.answers.length:r.pages.length;if(!p)throw Error("Missing printable page");
- const themes={Maths:{accent:"#245980",pale:"#edf4f9",name:"MATHS LAB",font:'"Comic Sans MS","Comic Neue","Arial Rounded MT Bold",Arial,sans-serif',prompt:"Think • calculate • explain"},English:{accent:"#744991",pale:"#f5eff9",name:"READ & WRITE",font:'"Trebuchet MS","Comic Sans MS",Arial,sans-serif',prompt:"Read • think • write"},Science:{accent:"#28745d",pale:"#edf6f0",name:"SCIENCE EXPLORERS",font:'"Trebuchet MS","Comic Sans MS",Arial,sans-serif',prompt:"Observe • predict • explain"},Phonics:{accent:"#9a572a",pale:"#fbf4e9",name:"SOUND STUDIO",font:'"Comic Sans MS","Chalkboard SE","Comic Neue",Arial,sans-serif',prompt:"Say • blend • read • write"},EAL:{accent:"#28747a",pale:"#edf6f6",name:"WORD STUDIO",font:'"Comic Sans MS","Comic Neue",Arial,sans-serif',prompt:"Look • say • practise"}};
- const theme=themes[r.subject]||themes.Science,accent=theme.accent,pale=theme.pale;
+ const theme=resourceTemplateFor(r.subject),accent=theme.accent,pale=theme.pale;
  const tint=answer?"#f2f3f3":({Green:"#e7f1e8",Blue:"#e6eef6",Red:"#f8e9e8"})[p.pathway]||pale;
  function attempt(density){
   ctx.setTransform(scale,0,0,scale,0,0);ctx.fillStyle="#fff";ctx.fillRect(0,0,W,H);ctx.textAlign="left";let y=M;
@@ -76,7 +146,14 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
    for(const row of rows){line(row,M+11,yy+13.5*density,13.5);yy+=13.5*1.37*density}y+=h+9*density;
   }
   function head(title,sub){
-   ctx.fillStyle=accent;ctx.fillRect(M,20,W-2*M,4);
+   ctx.fillStyle=accent;ctx.fillRect(M,20,W-2*M,3);
+   // Identifiable subject motifs: drawn as vectors, independent of device emoji fonts.
+   const xx=W-M-38, yy=29;
+   if(r.subject==="Maths"){for(let i=0;i<3;i++)ctx.strokeRect(xx+i*12,yy,8,8)}
+   else if(r.subject==="English"){ctx.beginPath();ctx.moveTo(xx,yy+1);ctx.lineTo(xx+16,yy+5);ctx.lineTo(xx+32,yy+1);ctx.moveTo(xx+16,yy+5);ctx.lineTo(xx+16,yy+10);ctx.strokeStyle=accent;ctx.stroke()}
+   else if(r.subject==="Science"){ctx.strokeStyle=accent;for(let i=0;i<3;i++){ctx.beginPath();ctx.arc(xx+5+i*13,yy+4,3,0,2*Math.PI);ctx.stroke()}}
+   else if(r.subject==="Phonics"){line("ay · ee",xx-5,yy+7,8,true,accent)}
+   else if(r.subject==="EAL"){ctx.strokeStyle=accent;ctx.strokeRect(xx,yy,14,9);ctx.strokeRect(xx+18,yy,14,9)}
    line("GREENACRE LEARNING HUB",M,y+9*density,10,true,accent);font(10,true);const right=theme.name;line(right,W-M-ctx.measureText(right).width,y+9*density,10,true,accent);y+=19*density;
    paragraph((r.halfTerm||r.term||"").toUpperCase()+"  •  YEAR 4",10,true,5,0,"#536269");
    paragraph(title,24,true,4);
@@ -110,11 +187,15 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
     if(r.marks){paragraph("Section score: _____ / "+p.items.reduce((s,q)=>s+q[2],0),13,true,6);if(index===total-1)paragraph("Overall score: _____ / "+r.marks+"   •   Revisit the skills beside missed marks.",12,true,6)}
    }else{
     if(p.intro){
-     const read= r.subject==="English"&&p.intro.length>155;
-     if(guide||read)panel(guide?"DISCOVER": "READ / THINK",p.intro,"tint");
+     const read=r.subject==="English"&&p.intro.length>155;
+     // Assessment prompts must not receive new explanations or hints.
+     if(guide||read)panel(guide?"DISCOVER":theme.introLabel,p.intro,"tint");
      else{const rows=wrap(p.intro,13.5,false,W-2*M-15);ctx.fillStyle=accent;ctx.fillRect(M,y,3,rows.length*13.5*1.37*density+2);paragraph(p.intro,13.5,false,9,10)}
     }
-    if(p.diagram){y+=resourceDrawModel(ctx,p.diagram,M,y,W-2*M)+8*density}
+    if(p.diagram){
+     if(!r.marks&&p.kind!=="guide"&&!cards&&!board){paragraph(theme.modelLabel,9.5,true,2,0,accent)}
+     y+=resourceDrawModel(ctx,p.diagram,M,y,W-2*M)+8*density
+    }
     if(guide||investigation){for(const b of p.blocks||[])panel(b.label,b.text,b.tone||"plain");if(guide&&p.items.length)paragraph("QUICK CHECK  /  Try before looking at the answers",11,true,6,0,accent)}
     if(review)paragraph("MIXED PRACTICE  /  Explain how you know",11,true,5,0,accent);
     if(cards||board){
@@ -129,19 +210,24 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
      paragraph(board?"Follow the numbers in order. Use the answer guide to check each challenge.":"Cut along the borders to make your cards. The answer guide uses the same numbers.",11,false,8,0,accent);
     }else for(let i=0;i<p.items.length;i++){
      const [question,lines,marks,format]=p.items[i],n=Math.max(1,Math.min(16,Number(lines)||1));
-     ctx.fillStyle=tint;ctx.fillRect(M,y+1,21*density,19*density);line(String(i+1),M+4*density,y+14*density,12,true,accent);
-     paragraph(question+(marks?" ["+marks+"]":""),14,true,4,28);
-     if(format||/^Draw\b/i.test(question)){
-      const mode=format||"drawing",height=mode==="venn"?Math.max(142,n*19*density):mode==="carroll"?Math.max(112,n*19*density):["investigation","melting-results","material-table"].includes(mode)?Math.max(112,n*19*density):mode==="comic"?Math.max(210,n*19*density):n*19*density;
+     ctx.fillStyle=tint;
+     if(theme.marker==="circle"){ctx.beginPath();ctx.arc(M+10*density,y+10*density,9*density,0,2*Math.PI);ctx.strokeStyle=accent;ctx.lineWidth=.8;ctx.stroke()}
+     else if(theme.marker==="underline"){ctx.fillRect(M,y+16*density,21*density,2*density);ctx.fillRect(M,y+1,3*density,15*density)}
+     else ctx.fillRect(M,y+1,21*density,19*density);
+     line(String(i+1),M+4*density,y+14*density,12,true,accent);
+     paragraph(question+(marks?" ["+marks+"]":""),r.marks?14:theme.questionSize,true,4,28);
+     const response=resourceTemplateResponse(r,p,p.items[i]);
+     if(response!=="lines"){
+      const mode=response,height=mode==="venn"?Math.max(142,n*19*density):mode==="carroll"?Math.max(112,n*19*density):["investigation","melting-results","material-table"].includes(mode)?Math.max(112,n*19*density):mode==="comic"?Math.max(210,n*19*density):n*19*density;
       resourceDrawAnswerArea(ctx,mode,M+28,y,W-2*M-28,height);y+=height+8*density;
-     }else{for(let j=0;j<n;j++){y+=19*density;rule(M+28,W-M-3,y)}y+=7*density}
+     }else{for(let j=0;j<n;j++){y+=(r.marks?19:theme.answerStep)*density;rule(M+28,W-M-3,y)}y+=7*density}
     }
-    if(p.reflect&&y+38*density<=limit)paragraph("CHECK YOUR LEARNING  •  "+p.reflect,11.5,true,7,0,accent);
+    if(p.reflect)paragraph("CHECK YOUR LEARNING  •  "+p.reflect,11.5,true,7,0,accent);
     if(r.marks){paragraph("Section score: _____ / "+p.items.reduce((s,q)=>s+q[2],0),12,true,4);if(index===total-1)paragraph("Overall score: _____ / "+r.marks,12,true,4)}
    }
   }
   if(y>limit)return false;
-  footer();if(opts.audit)opts.audit({density,bottom:y,limit});return true;
+  footer();if(opts.audit)opts.audit({density,bottom:y,limit,template:r.subject});return true;
  }
  for(const d of [1,.95,.90,.86,.82])if(attempt(d))return canvas;
  throw Error("Worksheet page exceeds its printable area: "+r.id+" "+kind+" "+(index+1));
