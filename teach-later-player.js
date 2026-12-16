@@ -3,7 +3,7 @@
 const laterPreviousSlides=earlySlides,laterPreviousMarkup=earlyMarkup;
 earlySlides=function(d){
  if(!d.later)return laterPreviousSlides(d);
- const u=d.source,q=(i,tag,title)=>({type:"quiz",tag,title,q:earlyQuiz(u.qs[i])}),task=(title,tag,question,answer)=>({type:"transfer",tag,title,task:question,answer});
+ const u=d.source,q=(i,tag,title)=>({type:"quiz",tag,title,q:earlyQuiz({...u.qs[i],q:u.readingText?u.readingText+"\n\n"+u.qs[i].q:u.qs[i].q})}),task=(title,tag,question,answer)=>({type:"transfer",tag,title,task:u.readingText?u.readingText+"\n\n"+question:question,answer});
  const slides=[
  {type:"intro",tag:"Welcome",title:u.title},
  {type:"laterIdea",tag:"Learn",title:"The key idea"},
