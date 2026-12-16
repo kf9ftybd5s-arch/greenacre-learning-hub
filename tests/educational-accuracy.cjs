@@ -5,7 +5,7 @@ const read=p=>fs.readFileSync(p,"utf8");
 const index=read("index.html");
 const source=index.slice(index.indexOf("const DATA="),index.indexOf("const S="));
 const ctx=vm.createContext({});
-vm.runInContext(read("maths-skills.js")+"\n"+source+"\n"+read("extension-data.js")+"\n"+read("reading-data.js")+"\n"+read("education-visuals.js"),ctx);
+vm.runInContext(read("maths-skills.js")+"\n"+read("extension-data.js")+"\n"+source+"\n"+read("reading-data.js")+"\n"+read("education-visuals.js"),ctx);
 const data=vm.runInContext("DATA",ctx),assessments=vm.runInContext("ASSESSMENTS",ctx),reading=vm.runInContext("READING",ctx);
 const engine=vm.runInContext("({eduQuestionSpec,eduQuestionVisual,eduWorkedVisual,eduPlaceValue,eduParticlePanel})",ctx);
 let count=0,visuals=0;
