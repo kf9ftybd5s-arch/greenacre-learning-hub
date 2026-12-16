@@ -208,7 +208,29 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1am1"
+    "termUnit": "t1am1",
+    "writtenPractice": [
+      [
+        "Write the next four numbers: −11, −8, −5, __.",
+        "−2, 1, 4, 7."
+      ],
+      [
+        "Count backwards in fours from 10 for six terms.",
+        "10, 6, 2, −2, −6, −10."
+      ],
+      [
+        "Find the missing two terms: 18, 12, __, __, −6.",
+        "6, 0."
+      ],
+      [
+        "A thermometer starts at −9°C and rises 3°C every hour for five hours. List each hourly reading.",
+        "−6, −3, 0, 3, 6°C."
+      ],
+      [
+        "Create a sequence that starts below zero and crosses it on the fourth term. Explain the rule.",
+        "Example −7, −4, −1, 2, 5: add 3."
+      ]
+    ]
   },
   {
     "id": "t1alinear",
@@ -325,7 +347,29 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1am1"
+    "termUnit": "t1am1",
+    "writtenPractice": [
+      [
+        "Continue 17, 24, 31 for three more terms.",
+        "38, 45, 52."
+      ],
+      [
+        "Find the rule: 84, 73, 62, 51.",
+        "Subtract 11."
+      ],
+      [
+        "Find two missing terms: −9, __, 5, __, 19.",
+        "−2, 12."
+      ],
+      [
+        "A sequence starts at 5 and adds 8. Find the eighth term and explain.",
+        "61: seven additions of 8."
+      ],
+      [
+        "Find the first term of a sequence whose fifth term is 26 and rule is subtract 4.",
+        "42; work backwards adding 4 four times."
+      ]
+    ]
   },
   {
     "id": "t1asquare",
@@ -442,7 +486,29 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1am1"
+    "termUnit": "t1am1",
+    "writtenPractice": [
+      [
+        "Draw 3 by 3 and 5 by 5 square arrays; label totals.",
+        "9 and 25."
+      ],
+      [
+        "Write square numbers from 1² to 7².",
+        "1, 4, 9, 16, 25, 36, 49."
+      ],
+      [
+        "Find the differences between 16, 25, 36 and 49.",
+        "9, 11, 13."
+      ],
+      [
+        "A child says 30 is a square number because 5 × 6 = 30. Explain.",
+        "Square arrays must have equal row and column counts; 5 and 6 are unequal."
+      ],
+      [
+        "Find the next square after 64 without multiplying 9 × 9 directly; explain using a growing border.",
+        "64 + 17 = 81; add a row and column with shared corner counted once."
+      ]
+    ]
   },
   {
     "id": "t1anegative",
@@ -559,7 +625,29 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1am1"
+    "termUnit": "t1am1",
+    "writtenPractice": [
+      [
+        "Order −12, 4, −3, 0 and 8.",
+        "−12, −3, 0, 4, 8."
+      ],
+      [
+        "At dawn it is −6°C; it rises 9°C. What is it now?",
+        "3°C."
+      ],
+      [
+        "A diver at −4 m descends 7 m and rises 3 m. Find position.",
+        "−8 m."
+      ],
+      [
+        "A lift moves from floor −2 to floor 6. How many floors does it travel?",
+        "8 floors."
+      ],
+      [
+        "Compare a change from −8°C to −1°C with a change from 2°C to 8°C. Which rise is greater?",
+        "7°C versus 6°C; first greater by 1°C."
+      ]
+    ]
   },
   {
     "id": "t1aplace",
@@ -676,7 +764,29 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1am1"
+    "termUnit": "t1am1",
+    "writtenPractice": [
+      [
+        "Write 830,406 in expanded form.",
+        "800,000 + 30,000 + 400 + 6."
+      ],
+      [
+        "Write four hundred and six thousand and seventy-two as digits.",
+        "406,072."
+      ],
+      [
+        "Give the value of 5 in 951,304 and 508,209.",
+        "50,000 and 500,000."
+      ],
+      [
+        "Make a six-digit number with 3 hundred thousands, 8 thousands, 2 tens and 9 ones; all other digits zero.",
+        "308,029."
+      ],
+      [
+        "Explain why 702,015 and 720,015 differ by 18,000.",
+        "The 2 moves from thousands (2,000) to ten thousands (20,000)."
+      ]
+    ]
   },
   {
     "id": "t1apowers",
@@ -793,7 +903,29 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1am1"
+    "termUnit": "t1am1",
+    "writtenPractice": [
+      [
+        "Calculate 8,306 × 10 and 209 × 100.",
+        "83,060 and 20,900."
+      ],
+      [
+        "Calculate 92,000 ÷ 100 and 6,840 ÷ 10.",
+        "920 and 684."
+      ],
+      [
+        "Fill the missing numbers: □ × 100 = 54,700; □ ÷ 10 = 91.",
+        "547; 910."
+      ],
+      [
+        "A school buys 100 boxes of 48 pencils. How many pencils?",
+        "4,800."
+      ],
+      [
+        "A pupil writes 4,050 × 10 = 4,500. Explain the error using place value.",
+        "Correct 40,500; digits each become ten times their value."
+      ]
+    ]
   },
   {
     "id": "t1aunits",
@@ -910,18 +1042,40 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1am2"
+    "termUnit": "t1am2",
+    "writtenPractice": [
+      [
+        "Convert 6 minutes to seconds and 5 hours to minutes.",
+        "360 seconds; 300 minutes."
+      ],
+      [
+        "Convert 2 days 3 hours to hours.",
+        "51 hours."
+      ],
+      [
+        "Compare 2 hours 20 minutes and 135 minutes.",
+        "140 > 135 by 5 minutes."
+      ],
+      [
+        "A club meets for 45 minutes on each of 4 days. Find total hours.",
+        "180 minutes = 3 hours."
+      ],
+      [
+        "Plan a 90-minute morning with three activities and one break. Show the total.",
+        "Accept sensible durations summing to 90 minutes."
+      ]
+    ]
   },
   {
     "id": "t1aclock",
     "s": "Maths",
     "topic": "Term 1A · Time and timetables",
-    "title": "Analogue, digital and 24-hour clocks",
-    "goal": "Tell time and convert 12-hour and 24-hour notation.",
+    "title": "Converting 12-hour and 24-hour times",
+    "goal": "Convert digital clock notation accurately, including midnight and midday.",
     "lesson": "The minute hand moves five minutes per numeral. The hour hand moves between numbers. Afternoon hours 1–11 pm become 13–23.",
     "example": "Quarter past three in the afternoon = 3:15 pm = 15:15. Midnight = 00:00; midday = 12:00.",
-    "challenge": "Draw clock faces for 08:45 and 18:20. Write their 12-hour times.",
-    "model": "8:45 am and 6:20 pm. Minute hands point to 9 and 4 respectively.",
+    "challenge": "Convert 00:15, 11:50, 12:10 and 21:35 into 12-hour notation and explain the midday/midnight distinction.",
+    "model": "12:15 am, 11:50 am, 12:10 pm and 9:35 pm. Midnight is 00:00; midday is 12:00.",
     "extension": "Explain 12 am and 12 pm with two examples.",
     "extensionModel": "12 am is midnight; 12 pm is midday.",
     "qs": [
@@ -1027,7 +1181,29 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1am2"
+    "termUnit": "t1am2",
+    "writtenPractice": [
+      [
+        "Convert 06:35, 13:45 and 22:10 to 12-hour time.",
+        "6:35 am, 1:45 pm, 10:10 pm."
+      ],
+      [
+        "Convert 8:05 am, 12:25 pm and 11:15 pm to 24-hour time.",
+        "08:05, 12:25, 23:15."
+      ],
+      [
+        "Write quarter to six in the afternoon in both formats.",
+        "5:45 pm; 17:45."
+      ],
+      [
+        "A notice says 07:30 pm in 24-hour format. Correct the notation.",
+        "19:30 in 24-hour notation, or 7:30 pm in 12-hour."
+      ],
+      [
+        "Explain why 00:30 and 12:30 are twelve hours apart, not equal.",
+        "00:30 is half an hour after midnight; 12:30 is half an hour after noon."
+      ]
+    ]
   },
   {
     "id": "t1atable",
@@ -1144,7 +1320,29 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1am2"
+    "termUnit": "t1am2",
+    "writtenPractice": [
+      [
+        "A schedule lists reading 09:05–09:30 and art 09:40–10:20. Find both durations.",
+        "25 and 40 minutes."
+      ],
+      [
+        "Find the gap between those activities.",
+        "10 minutes."
+      ],
+      [
+        "A club starts 10:35 and finishes 11:25. How long?",
+        "50 minutes."
+      ],
+      [
+        "Three activities last 20, 35 and 45 min, with two 5-min breaks. Find total time.",
+        "110 minutes."
+      ],
+      [
+        "Make a morning timetable for four activities between 09:00 and 11:00, including breaks. Explain how you checked it.",
+        "Accept accurate non-overlapping schedule with durations summing to 120 minutes."
+      ]
+    ]
   },
   {
     "id": "t1amissing",
@@ -1261,124 +1459,168 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1am3"
+    "termUnit": "t1am3",
+    "writtenPractice": [
+      [
+        "Solve □ + 36 = 94 and check.",
+        "58; 58 + 36 = 94."
+      ],
+      [
+        "Solve 180 − □ = 72.",
+        "108."
+      ],
+      [
+        "Insert + or −: 94 □ 36 = 130; 94 □ 36 = 58.",
+        "+; −."
+      ],
+      [
+        "Find □ in □ − 287 = 615. Explain inverse.",
+        "902; 615 + 287."
+      ],
+      [
+        "Write a word problem represented by 245 + □ = 600 and solve it.",
+        "E.g. 245 collected towards 600; need 355."
+      ]
+    ]
   },
   {
     "id": "t1aregroup",
     "s": "Maths",
     "topic": "Term 1A · Addition and subtraction of whole numbers",
-    "title": "Adding and subtracting with regrouping",
-    "goal": "Compose, partition and regroup whole numbers.",
-    "lesson": "Align digits by place value. Exchange groups of ten when adding or regrouping when subtracting.",
-    "example": "3,486 + 2,758 = 6,244; 5,002 − 786 = 4,216.",
-    "challenge": "Calculate 7,003 − 2,468. Explain the exchanges.",
-    "model": "4,535; check 4,535 + 2,468 = 7,003.",
-    "extension": "A library has 3,876 books, receives 1,659 and lends 487. How many remain?",
-    "extensionModel": "3,876 + 1,659 − 487 = 5,048.",
+    "title": "Spot and correct calculation errors",
+    "goal": "Diagnose errors in place-value alignment, exchanges and inverse checks.",
+    "lesson": "Review a calculation for digit alignment, regrouping and reasonableness. Explain the precise error, correct it and verify with an inverse operation.",
+    "example": "A pupil writes 402 − 176 = 374 by subtracting the smaller digit in each column. Correct: regroup to get 226; check 226 + 176 = 402.",
+    "challenge": "A pupil writes 2,006 − 789 = 1,383. Explain a possible error, calculate correctly and check.",
+    "model": "Correct 1,217. Align place values and regroup across the zeros; do not reverse subtraction in individual columns. Check 1,217 + 789 = 2,006.",
+    "extension": "A pupil writes 3,876 + 1,659 = 4,425. Explain how to estimate first, then correct the column addition.",
+    "extensionModel": "Estimate 3,900 + 1,700 = 5,600. Exact 5,535. Regroup 15 ones, 13 tens and 15 hundreds correctly.",
     "qs": [
       {
-        "q": "348 + 276",
+        "q": "A pupil writes 583 + 268 = 741. Correct sum?",
         "a": [
-          "624",
-          "514",
-          "614"
+          "851",
+          "741",
+          "841"
         ],
         "correct": 0,
-        "why": "Add with regrouping."
+        "why": "Regroup ones, tens and hundreds."
       },
       {
-        "q": "704 − 286",
+        "q": "Why is 502 − 178 = 476 impossible?",
         "a": [
-          "522",
-          "418",
-          "428"
+          "The numbers are odd.",
+          "The difference should be about 300, not 476.",
+          "Subtraction always gives zero."
         ],
         "correct": 1,
-        "why": "Regroup across zero."
+        "why": "500 − 200 is about 300."
       },
       {
-        "q": "2,568 + 1,794",
+        "q": "In 8 + 7 ones, record what?",
         "a": [
-          "4,252",
-          "3,352",
-          "4,362"
+          "15 tens",
+          "1 one and carry 5 tens",
+          "5 ones and carry 1 ten"
         ],
         "correct": 2,
-        "why": "Regroup each column."
+        "why": "15 ones exchange for 1 ten and 5 ones."
       },
       {
-        "q": "6,000 − 1,857",
+        "q": "A pupil writes 7,009 − 4,005 = 3,004. Check?",
         "a": [
-          "4,143",
-          "4,153",
-          "5,143"
+          "Correct",
+          "Incorrect: 3,014",
+          "Incorrect: 2,004"
         ],
         "correct": 0,
-        "why": "Exchange across zeros."
+        "why": "3,004 + 4,005 = 7,009."
       },
       {
-        "q": "487 + 389",
+        "q": "Why align the ones columns?",
         "a": [
-          "866",
-          "876",
-          "766"
+          "Always align left edges.",
+          "Digits of the same value must be combined.",
+          "Make the answer look longer."
         ],
         "correct": 1,
-        "why": "Add the columns."
+        "why": "Alignment preserves place value."
       },
       {
-        "q": "923 − 478",
+        "q": "Which verifies 6,108 − 2,429 = 3,679?",
         "a": [
-          "455",
-          "555",
-          "445"
+          "6,108 + 2,429 = 3,679",
+          "3,679 − 2,429 = 6,108",
+          "3,679 + 2,429 = 6,108"
         ],
         "correct": 2,
-        "why": "Subtract with regrouping."
+        "why": "Addition is the inverse."
       },
       {
-        "q": "3,409 + 2,608",
+        "q": "A pupil adds 9,800 + 2,100 and gets 1,900. What is likely missing?",
         "a": [
-          "6,017",
-          "5,917",
-          "6,107"
+          "10,000",
+          "100",
+          "10"
         ],
         "correct": 0,
-        "why": "Add each place value."
+        "why": "Correct total 11,900."
       },
       {
-        "q": "8,001 − 3,756",
+        "q": "Which result is reasonable for 27,900 − 8,100?",
         "a": [
-          "5,245",
-          "4,245",
-          "4,255"
+          "2,800",
+          "19,800",
+          "36,000"
         ],
         "correct": 1,
-        "why": "Regroup from thousands."
+        "why": "About 28,000 − 8,000 = 20,000."
       },
       {
-        "q": "2,345 + 6,789",
+        "q": "When subtracting across zeros, what must you do?",
         "a": [
-          "9,024",
-          "8,134",
-          "9,134"
+          "Ignore the zeros.",
+          "Subtract the smaller digit from the larger.",
+          "Exchange from a non-zero column and pass the value along."
         ],
         "correct": 2,
-        "why": "Add all columns."
+        "why": "Regrouping keeps total value unchanged."
       },
       {
-        "q": "10,000 − 4,368",
+        "q": "Which is the best written explanation of a correction?",
         "a": [
-          "5,632",
-          "6,632",
-          "5,642"
+          "Name the exchange error, show the corrected calculation and inverse check.",
+          "Just say wrong.",
+          "Change the answer without working."
         ],
         "correct": 0,
-        "why": "Check by addition."
+        "why": "Evidence shows why the correction is valid."
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1am3"
+    "termUnit": "t1am3",
+    "writtenPractice": [
+      [
+        "A pupil calculates 468 + 257 = 615. Find the correct answer and identify a likely regrouping error.",
+        "725; a ten or hundred may have been omitted; show correct column sums."
+      ],
+      [
+        "A pupil writes 703 − 285 = 582. Explain why subtracting the smaller digit in each column is wrong.",
+        "Correct 418; regroup rather than reverse subtraction within columns."
+      ],
+      [
+        "Use inverse operations to check whether 4,586 + 2,794 = 7,380.",
+        "Correct; 7,380 − 2,794 = 4,586."
+      ],
+      [
+        "Correct 9,002 − 4,786 and check your result.",
+        "4,216; 4,216 + 4,786 = 9,002."
+      ],
+      [
+        "Create an incorrect column calculation and a corrected version. Explain the exact misconception.",
+        "Accept a clear error, correct calculation and accurate explanation."
+      ]
+    ]
   },
   {
     "id": "t1aestimate",
@@ -1495,7 +1737,29 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1am3"
+    "termUnit": "t1am3",
+    "writtenPractice": [
+      [
+        "Estimate 692 + 417 to nearest hundred, then calculate.",
+        "700 + 400 = 1,100; exact 1,109."
+      ],
+      [
+        "Estimate 4,981 − 2,012 to nearest thousand.",
+        "5,000 − 2,000 = 3,000."
+      ],
+      [
+        "Use compensation to calculate 699 + 248.",
+        "700 + 248 − 1 = 947."
+      ],
+      [
+        "Choose a method for 12,006 − 7,998. Calculate and justify.",
+        "Subtract 8,000 then add 2 = 4,008; valid written method too."
+      ],
+      [
+        "A pupil says 8,000 − 3,200 = 9,800. Use an estimate and the meaning of subtraction to explain why this cannot be correct.",
+        "The difference is near 5,000 (8,000 − 3,000) and cannot exceed 8,000. Exact 4,800."
+      ]
+    ]
   },
   {
     "id": "t1aparity",
@@ -1612,7 +1876,29 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1am3"
+    "termUnit": "t1am3",
+    "writtenPractice": [
+      [
+        "Classify 43, 86, 109 and 420 as odd/even.",
+        "Odd, even, odd, even."
+      ],
+      [
+        "Predict whether 57 + 38 and 71 + 45 are odd/even before calculating.",
+        "Odd and even."
+      ],
+      [
+        "Test even − odd using three non-negative examples.",
+        "E.g. 10−3=7, 12−5=7, 18−9=9; odd."
+      ],
+      [
+        "Explain why the sum of three odd numbers is odd using pairs.",
+        "Two leftovers pair; the third remains."
+      ],
+      [
+        "Create two different addition calculations with odd results and two with even results. Explain the rule.",
+        "Odd: even+odd. Even: even+even or odd+odd."
+      ]
+    ]
   },
   {
     "id": "t1afamily",
@@ -1729,7 +2015,22 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1ae1"
+    "termUnit": "t1ae1",
+    "readingText": "At the weekend, the fictional Arun family meets at a small table to cook lunch. Mei washes vegetables while her uncle prepares rice. Their neighbour sometimes joins them when she is alone. After lunch, everyone chooses a job and helps clear the table. Mei says that sharing small tasks makes their home feel welcoming. On busy days, they cannot all eat together, but they still find time to ask how everyone is feeling.",
+    "readingQuestions": [
+      [
+        "Name two ways the family supports others.",
+        "Mei and her uncle share cooking jobs; the neighbour is invited; everyone helps clear up or asks how others feel."
+      ],
+      [
+        "Why might the neighbour appreciate joining them? Use evidence.",
+        "She may feel included because she sometimes joins when alone."
+      ],
+      [
+        "Write a 60–90-word description of a fictional family tradition. Explain how it helps people feel included.",
+        "Describe a specific tradition, explain its benefits and use respectful vocabulary and because."
+      ]
+    ]
   },
   {
     "id": "t1asport",
@@ -1846,7 +2147,22 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1ae1"
+    "termUnit": "t1ae1",
+    "readingText": "Niko likes playing basketball, but he prefers practising passes to scoring baskets. When his friend joined the team, Niko offered to explain the rules. He enjoys showing beginners how to move into space. On Friday, the team lost a close match. Niko did not blame anyone. He wants to help the group improve before the next game.",
+    "readingQuestions": [
+      [
+        "Find two verb patterns from the text and explain their forms.",
+        "Likes playing, enjoys showing: verb + -ing; wants to help: want + to-infinitive."
+      ],
+      [
+        "How does Niko react to losing? What does that suggest?",
+        "He does not blame anyone and wants to help improve; suggests teamwork and resilience."
+      ],
+      [
+        "Write a 75-word profile of an imaginary sports player. Use like, enjoy, prefer and want in grammatically correct patterns.",
+        "Use like/enjoy/prefer with appropriate -ing forms or like/prefer + to-infinitive, and want + to-infinitive. Include an action showing character."
+      ]
+    ]
   },
   {
     "id": "t1ainterview",
@@ -1963,7 +2279,22 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1ae1"
+    "termUnit": "t1ae1",
+    "readingText": "Interviewer: What happens before the school gates open? Helper: I check that the paths are clear and put out signs. Interviewer: Why do the signs matter? Helper: They remind people where to walk safely. Interviewer: What is the best part of your work? Helper: Seeing pupils arrive ready for a good day. Interviewer: Thank you for explaining.",
+    "readingQuestions": [
+      [
+        "Identify one open question and explain why it invites a detailed answer.",
+        "What happens before the school gates open? asks for an explanation, not just yes/no."
+      ],
+      [
+        "Write three concise notes capturing the helper’s duties and motivation.",
+        "Checks paths; puts out signs to remind people where to walk safely; enjoys seeing pupils arrive ready."
+      ],
+      [
+        "Write six questions for a fictional interview with a school gardener, including two follow-up questions. Add a polite introduction and closing.",
+        "Relevant open questions about role, routines and impact; follow-ups ask for detail; polite opening and thanks."
+      ]
+    ]
   },
   {
     "id": "t1aleaflet",
@@ -2080,7 +2411,22 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1ae1"
+    "termUnit": "t1ae1",
+    "readingText": "COMMUNITY SEED SWAP. Sunday, 10 am–12 noon, village hall. Bring labelled seeds in small envelopes if you have them; beginners may attend without seeds. Learn simple planting tips at 10:30. Children must attend with an adult. Entry is free. Please bring a reusable bag. Together we can share seeds and help our gardens grow.",
+    "readingQuestions": [
+      [
+        "List the event's time, place and two instructions for visitors.",
+        "Sunday 10 am–12 noon, village hall; bring labelled seeds if available, reusable bag, children with adult."
+      ],
+      [
+        "Explain how the leaflet makes beginners feel welcome.",
+        "It explicitly says beginners may attend without seeds."
+      ],
+      [
+        "Design a leaflet for a fictional school craft swap. Include heading, time, location, entry information, instructions and invitation. Use short sections.",
+        "All essential details, clear headings, useful instructions, polite invitation and accurate punctuation."
+      ]
+    ]
   },
   {
     "id": "t1astory",
@@ -2197,7 +2543,22 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1ae1"
+    "termUnit": "t1ae1",
+    "readingText": "In the playground, Amara noticed a folded paper boat lying beside a bench. Inside, someone had written, ‘You can try again tomorrow.’ She remembered a pupil who had been disappointed after a game. She placed the boat beside his water bottle, with a drawing of a sun. At the next break he showed it to a friend and smiled. Amara felt glad that such a small message could make a difference.",
+    "readingQuestions": [
+      [
+        "Why might the pupil need encouragement? Use a clue.",
+        "He had been disappointed after a game; the note encourages trying again."
+      ],
+      [
+        "What does the paper boat represent? Explain using two details.",
+        "Hope or kindness; its encouraging message, Amara's drawing and the pupil smiling."
+      ],
+      [
+        "Write a 100-word continuation in which the pupil passes encouragement to someone else. Use actions to show feelings.",
+        "Build on the theme, show a clear action and feeling through behaviour, use past tense and a thoughtful ending."
+      ]
+    ]
   },
   {
     "id": "t1aproject",
@@ -2314,7 +2675,22 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1ae1"
+    "termUnit": "t1ae1",
+    "readingText": "A fictional school grounds helper arrives early to sweep the entrance and check that walkways are safe. During the morning, they arrange tools for a gardening group. After lunch, they collect fallen branches and refill watering cans. They work with teachers to keep outdoor spaces ready for learning. Pupils can support them by returning equipment and treating plants carefully.",
+    "readingQuestions": [
+      [
+        "Make a chronological table of three tasks and times of day.",
+        "Early: sweep/check paths; morning: arrange tools; after lunch: collect branches/refill cans."
+      ],
+      [
+        "Explain two ways pupils can support the helper and why they matter.",
+        "Return equipment so it is available and safe; treat plants carefully so they remain healthy."
+      ],
+      [
+        "Produce a 120–150-word project report titled A day in the life of a school helper. Include an introduction, two organised paragraphs and a conclusion.",
+        "Accurate chronological information, explanation of impact, specific pupil support and coherent paragraphs."
+      ]
+    ]
   },
   {
     "id": "t1apurpose",
@@ -2380,7 +2756,7 @@ const T1A_LESSONS=[
         "why": "I think signals judgement."
       },
       {
-        "q": "Which is respectful?",
+        "q": "Persuasion: audience, purpose and viewpoint: Which is respectful?",
         "a": [
           "You must agree or else.",
           "Your ideas are terrible.",
@@ -2431,7 +2807,22 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1aep"
+    "termUnit": "t1aep",
+    "readingText": "Dear School Leader, I would like to suggest a lunchtime drawing table. Some pupils enjoy quiet activities, and a small table with paper and pencils could give them another choice at break. Pupils could share ideas and display their work if they wish. Please consider a short trial before deciding whether to continue. Thank you for reading this suggestion.",
+    "readingQuestions": [
+      [
+        "Identify the audience, purpose and requested action.",
+        "School leader; persuade them to consider a lunchtime drawing table; request a short trial."
+      ],
+      [
+        "Give two reasons the writer uses and explain which you find most convincing.",
+        "Quiet choice, share ideas/display work; accept a justified choice linked to the audience."
+      ],
+      [
+        "Write a 70–90-word opening and first reason for a different imaginary school improvement. State your audience clearly.",
+        "Formal greeting, direct request, relevant developed reason and respectful language."
+      ]
+    ]
   },
   {
     "id": "t1adevices",
@@ -2548,7 +2939,22 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1aep"
+    "termUnit": "t1aep",
+    "readingText": "Wouldn't it be wonderful to see every pupil enjoying breaktime? Imagine a playground filled with friendly games, cheerful conversations and welcoming spaces. A small activity station could help us create that atmosphere. We can start with three simple games and invite pupils to suggest others. A little choice could make a big difference.",
+    "readingQuestions": [
+      [
+        "Find a rhetorical question, a list of three and one emotive word or phrase.",
+        "First question; friendly games, cheerful conversations and welcoming spaces; e.g. welcoming, cheerful."
+      ],
+      [
+        "Explain the intended effect of one technique. Does it prove the proposal will work?",
+        "It invites the reader to imagine benefits or feel positive; persuasive language alone is not evidence."
+      ],
+      [
+        "Write a 90-word persuasive paragraph encouraging a school book swap. Use a rhetorical question and a three-part list without making exaggerated claims.",
+        "Use devices naturally, give a relevant reason and make a realistic request."
+      ]
+    ]
   },
   {
     "id": "t1aletter",
@@ -2624,7 +3030,7 @@ const T1A_LESSONS=[
         "why": "Specific vocabulary."
       },
       {
-        "q": "Which is correct?",
+        "q": "Write and edit a persuasive letter: Which is correct?",
         "a": [
           "We could start a club because pupils enjoy reading.",
           "we could start a club because pupils enjoy reading",
@@ -2665,7 +3071,22 @@ const T1A_LESSONS=[
       }
     ],
     "halfTerm": "Term 1A",
-    "termUnit": "t1aep"
+    "termUnit": "t1aep",
+    "readingText": "Dear School Leader, I would like to suggest a small lunchtime puzzle club. First, puzzles could help pupils practise careful thinking in an enjoyable way. For example, pairs could solve a logic problem together. Second, a club could offer a quiet choice for pupils who prefer not to play active games. We could begin with a few donated puzzles. Thank you for considering my proposal. Yours faithfully, A Year 4 pupil.",
+    "readingQuestions": [
+      [
+        "Identify the greeting, request, two reasons and closing.",
+        "Dear School Leader; puzzle club; careful thinking and quiet choice; thank you/Yours faithfully."
+      ],
+      [
+        "How does the writer make the proposal practical?",
+        "Suggests beginning with a few donated puzzles."
+      ],
+      [
+        "Plan and write a 120–160-word persuasive letter proposing a different school club. Include two developed reasons, an example, realistic action and sign-off.",
+        "Clear formal structure, relevant reasons, specific examples, polite conclusion, accurate sentences."
+      ]
+    ]
   },
   {
     "id": "t1anumberline",
@@ -2782,7 +3203,29 @@ const T1A_LESSONS=[
     "challenge": "Draw a number line from −15 to 15 with six equal intervals. Label every tick and explain the scale.",
     "model": "Step 5; −15, −10, −5, 0, 5, 10, 15.",
     "extension": "Draw a scale from 120,000 to 180,000 with four equal intervals. Explain where 142,500 belongs.",
-    "extensionModel": "Step 15,000; ticks 120,000, 135,000, 150,000, 165,000, 180,000. 142,500 is halfway between 135,000 and 150,000."
+    "extensionModel": "Step 15,000; ticks 120,000, 135,000, 150,000, 165,000, 180,000. 142,500 is halfway between 135,000 and 150,000.",
+    "writtenPractice": [
+      [
+        "Draw a scale from −8 to 8 with four equal intervals.",
+        "−8, −4, 0, 4, 8."
+      ],
+      [
+        "A number line has six equal gaps between 30 and 90. Find the scale.",
+        "10."
+      ],
+      [
+        "Label the middle tick between −18 and −6.",
+        "−12."
+      ],
+      [
+        "Draw a five-interval scale from 250 to 500. Mark 375.",
+        "Step 50; 375 is halfway between 350 and 400."
+      ],
+      [
+        "Explain how to find missing labels on a scale from 20 to 80 with three gaps.",
+        "60 ÷ 3 = 20; labels 20, 40, 60, 80."
+      ]
+    ]
   },
   {
     "id": "t1apatternreason",
@@ -2899,7 +3342,29 @@ const T1A_LESSONS=[
     "challenge": "Draw figures 1–4 of a dot staircase. Make a table of totals and increases.",
     "model": "1, 3, 6, 10; increases 2, 3, 4.",
     "extension": "A row of seven joined squares uses 22 sticks. Explain how to find the number for ten joined squares without drawing all ten.",
-    "extensionModel": "Add 3 per extra square: 22 + 9 = 31. Alternatively 4 + 9 × 3."
+    "extensionModel": "Add 3 per extra square: 22 + 9 = 31. Alternatively 4 + 9 × 3.",
+    "writtenPractice": [
+      [
+        "A matchstick pattern uses 5, 9, 13, 17. Continue it twice.",
+        "21, 25."
+      ],
+      [
+        "Write the first five triangular numbers starting at 1.",
+        "1, 3, 6, 10, 15."
+      ],
+      [
+        "Compare the differences in 3, 6, 9, 12 and 1, 3, 6, 10.",
+        "First constant 3; second 2, 3, 4."
+      ],
+      [
+        "A pattern of connected triangles uses 3, 5, 7, 9 sticks. Predict figure 8 and explain.",
+        "17 sticks; start 3 and add 2 seven times."
+      ],
+      [
+        "Create a growing dot pattern with increasing differences. Draw four figures and explain how you would predict the fifth.",
+        "Accept coherent drawn pattern, totals and justified prediction."
+      ]
+    ]
   },
   {
     "id": "t1acompare",
@@ -2928,7 +3393,7 @@ const T1A_LESSONS=[
           "<"
         ],
         "correct": 1,
-        "why": "Tens digit 2 exceeds 1."
+        "why": "The tens digit is 2 in 321 and 1 in 312, so 408,321 is greater."
       },
       {
         "q": "Smallest?",
@@ -3016,7 +3481,29 @@ const T1A_LESSONS=[
     "challenge": "Order 507,090; 570,009; 507,900; 570,090 from smallest to largest and explain the decisive digits.",
     "model": "507,090; 507,900; 570,009; 570,090. Compare ten thousands then hundreds or tens.",
     "extension": "Make two different six-digit numbers using 0, 1, 2, 4, 7, 8 once. Ensure their difference is exactly 90 and explain.",
-    "extensionModel": "Example 874,210 and 874,120; 210 − 120 = 90."
+    "extensionModel": "Example 874,210 and 874,120; 210 − 120 = 90.",
+    "writtenPractice": [
+      [
+        "Order 601,240; 610,024; 601,204; 610,240.",
+        "601,204; 601,240; 610,024; 610,240."
+      ],
+      [
+        "Insert <, > or =: 309,080 __ 309,800.",
+        "<."
+      ],
+      [
+        "Find two integers between 499,998 and 500,002.",
+        "Any two of 499,999, 500,000, 500,001."
+      ],
+      [
+        "Use 0, 2, 3, 6, 8, 9 once to make the greatest and smallest six-digit numbers.",
+        "986,320 and 203,689."
+      ],
+      [
+        "Explain why comparing only the last three digits can give an incorrect result. Give a counterexample.",
+        "E.g. 100,001 > 99,999 despite 001 < 999; compare highest place first."
+      ]
+    ]
   },
   {
     "id": "t1ainversepowers",
@@ -3133,7 +3620,29 @@ const T1A_LESSONS=[
     "challenge": "Complete and reverse: □ × 100 ÷ 10 = 7,200. Show each step.",
     "model": "Start 720; 720 × 100 = 72,000; ÷10 = 7,200. Reverse ×10 then ÷100.",
     "extension": "Find two different two-step chains using ×10, ×100, ÷10 or ÷100 which take 350 to 3,500, or explain why there is only one order pair.",
-    "extensionModel": "×100 then ÷10, or ÷10 then ×100; both have net ×10."
+    "extensionModel": "×100 then ÷10, or ÷10 then ×100; both have net ×10.",
+    "writtenPractice": [
+      [
+        "Start with 86; ×100 then ÷10. Record both steps.",
+        "8,600; 860."
+      ],
+      [
+        "Start with 6,500; ÷100 then ×10.",
+        "65; 650."
+      ],
+      [
+        "Find □ if □ × 10 ÷ 100 = 74.",
+        "740."
+      ],
+      [
+        "Find two two-step chains that leave 320 unchanged.",
+        "×10 then ÷10; ×100 then ÷100 (or reverse each)."
+      ],
+      [
+        "Explain why 47 × 100 ÷ 10 and 47 × 10 give equal answers.",
+        "Both have net multiplication by 10: 470."
+      ]
+    ]
   },
   {
     "id": "t1aseconds",
@@ -3250,7 +3759,29 @@ const T1A_LESSONS=[
     "challenge": "Record times 1 min 42 s, 96 s and 1 min 39 s in seconds. Rank fastest to slowest.",
     "model": "102 s, 96 s, 99 s; 96, 99, 102.",
     "extension": "Design a 4-minute exercise circuit of three different timed activities with a 15-second rest between activities. Give a schedule that adds to four minutes.",
-    "extensionModel": "Example 60 + 15 + 75 + 15 + 75 = 240 s."
+    "extensionModel": "Example 60 + 15 + 75 + 15 + 75 = 240 s.",
+    "writtenPractice": [
+      [
+        "Convert 2 min 19 s and 3 min 4 s to seconds.",
+        "139 s; 184 s."
+      ],
+      [
+        "Convert 155 seconds to minutes and seconds.",
+        "2 min 35 s."
+      ],
+      [
+        "Compare 1 min 51 s with 107 s.",
+        "111 s versus 107 s; 107 s shorter by 4 s."
+      ],
+      [
+        "Two runners take 86 s and 1 min 28 s. Find their difference.",
+        "2 seconds."
+      ],
+      [
+        "A timer starts at 3 min and stops at 1 min 36 s remaining. Calculate elapsed time and explain.",
+        "180 − 96 = 84 seconds = 1 min 24 s."
+      ]
+    ]
   },
   {
     "id": "t1acalendar",
@@ -3367,7 +3898,29 @@ const T1A_LESSONS=[
     "challenge": "Draw a calendar strip beginning Tuesday 1st for 14 dates. Mark the Fridays and explain your pattern.",
     "model": "Fridays 4th and 11th, seven days apart.",
     "extension": "An event runs from 6th to 10th inclusive. A second begins three days after it ends. Give its start date and number of dates in the first event.",
-    "extensionModel": "13th; five dates, 6–10 inclusive."
+    "extensionModel": "13th; five dates, 6–10 inclusive.",
+    "writtenPractice": [
+      [
+        "Thursday 5th: what dates are the following Thursday and Sunday?",
+        "12th and 8th."
+      ],
+      [
+        "Convert 5 weeks 3 days to days.",
+        "38 days."
+      ],
+      [
+        "A 30-day month ends on Friday. What day is the 1st of the next month?",
+        "Saturday."
+      ],
+      [
+        "An event starts on the 9th and ends on the 14th. Give elapsed days and inclusive dates.",
+        "5 elapsed days; 6 dates."
+      ],
+      [
+        "If Tuesday is the 2nd, explain how to find the weekday of the 23rd without drawing every date.",
+        "21 days = 3 weeks, so Tuesday."
+      ]
+    ]
   },
   {
     "id": "t1aanalogue",
@@ -3484,7 +4037,29 @@ const T1A_LESSONS=[
     "challenge": "Draw faces showing 10:25, 3:50 and 12:05. Describe both hands for each.",
     "model": "Minute hand at 5, 10, 1; hour hand just under halfway to 11, near 4, just after 12.",
     "extension": "Explain why drawing the hour hand exactly on 8 at 8:55 is incorrect. Draw a corrected face.",
-    "extensionModel": "55 minutes into eight means the hour hand is nearly at nine."
+    "extensionModel": "55 minutes into eight means the hour hand is nearly at nine.",
+    "writtenPractice": [
+      [
+        "Draw faces showing 4:15 and 7:40, with both hands.",
+        "Minute hands at 3 and 8; hour hands just after 4 and nearer 8."
+      ],
+      [
+        "Write the time if minute hand is at 8 and hour hand between 11 and 12.",
+        "11:40."
+      ],
+      [
+        "Draw 2:37, placing the minute hand two ticks after 7.",
+        "Minute hand at 37 minutes; hour hand between 2 and 3."
+      ],
+      [
+        "Explain where the hour hand sits at 6:50.",
+        "Between 6 and 7, near 7."
+      ],
+      [
+        "Describe an incorrect clock showing 9:30 with hour hand exactly at 9. Draw a corrected one.",
+        "Hour hand should be halfway between 9 and 10, minute hand at 6."
+      ]
+    ]
   },
   {
     "id": "t1adaynight",
@@ -3601,7 +4176,29 @@ const T1A_LESSONS=[
     "challenge": "Put these events in order and write 24-hour times: dinner 6:20 pm, breakfast 7:05 am, lunch 12:15 pm, bedtime 9:30 pm.",
     "model": "07:05, 12:15, 18:20, 21:30.",
     "extension": "Write a fictional daily routine with five times, including one before noon and one after noon. Explain how you avoided AM/PM confusion.",
-    "extensionModel": "Accept accurate 12-/24-hour equivalents and chronological order."
+    "extensionModel": "Accept accurate 12-/24-hour equivalents and chronological order.",
+    "writtenPractice": [
+      [
+        "Order 4 pm, 9 am, 12:10 am, 12 pm.",
+        "12:10 am, 9 am, 12 pm, 4 pm."
+      ],
+      [
+        "Write 11:40 am and 11:40 pm in 24-hour notation.",
+        "11:40; 23:40."
+      ],
+      [
+        "A flight in a fictional schedule leaves 11:55 pm and lasts 20 min. Give arrival day and time.",
+        "12:15 am next day (00:15)."
+      ],
+      [
+        "A class starts at 11:45 am and lasts 35 minutes. Give finish time.",
+        "12:20 pm."
+      ],
+      [
+        "Create a sequence of five fictional events spanning morning, midday, evening and midnight. Use AM/PM correctly.",
+        "Accept chronological events and accurate notation."
+      ]
+    ]
   },
   {
     "id": "t1atimeline",
@@ -3718,7 +4315,29 @@ const T1A_LESSONS=[
     "challenge": "A club finishes at 16:25 and lasts 1 h 15 min. Draw a backward timeline.",
     "model": "15:10 start; back 25 to 16:00, then 50 to 15:10.",
     "extension": "A film ends 19:05. It lasts 1 h 40 min, including a 10-minute interval. Find start and actual film duration.",
-    "extensionModel": "17:25; actual film 90 minutes."
+    "extensionModel": "17:25; actual film 90 minutes.",
+    "writtenPractice": [
+      [
+        "Find finish: 08:48 + 27 min.",
+        "09:15."
+      ],
+      [
+        "Find start: finish 13:12, duration 38 min.",
+        "12:34."
+      ],
+      [
+        "Find elapsed time from 16:35 to 18:10.",
+        "95 min (1 h 35)."
+      ],
+      [
+        "A match ends 20:05 and lasts 1 h 25 min. Draw a backward timeline.",
+        "18:40."
+      ],
+      [
+        "A fictional trip begins 23:30 and ends 01:05 next day. Explain the duration.",
+        "30 min to midnight + 65 min = 95 min."
+      ]
+    ]
   },
   {
     "id": "t1abusgrid",
@@ -3835,7 +4454,29 @@ const T1A_LESSONS=[
     "challenge": "Copy the two-service timetable as a table. Add a Bus C leaving Park at 08:45, taking 16 min to School and 19 more to Pier.",
     "model": "C: Park 08:45; School 09:01; Pier 09:20.",
     "extension": "You need to reach the Pier before 09:10 and cannot reach Park until 08:15. Explain which bus works and your total time if you arrive Park at 08:15.",
-    "extensionModel": "B: wait 10 min, journey 35 min, total 45 min; arrive 09:00."
+    "extensionModel": "B: wait 10 min, journey 35 min, total 45 min; arrive 09:00.",
+    "writtenPractice": [
+      [
+        "Train A: Lake 07:15, Hill 07:38, Town 08:10. Train B: Lake 07:40, Hill 08:00, Town 08:28. Write both in a table.",
+        "Two correctly labelled services and three stops."
+      ],
+      [
+        "Which train reaches Hill at 08:00?",
+        "B."
+      ],
+      [
+        "Find both Lake-to-Town durations.",
+        "A 55 min; B 48 min."
+      ],
+      [
+        "A pupil reaches Lake at 07:25 and must reach Town by 08:30. Choose a service and calculate waiting plus journey time.",
+        "B: wait 15 min, journey 48 min, total 63 min; arrives 08:28."
+      ],
+      [
+        "Add Train C leaving Lake 08:05, taking 21 min to Hill and 30 min to Town. Explain which service is quickest overall.",
+        "C 08:26 Hill, 08:56 Town; B shortest 48 min versus C 51 and A 55."
+      ]
+    ]
   },
   {
     "id": "t1ajourney",
@@ -3952,7 +4593,29 @@ const T1A_LESSONS=[
     "challenge": "Plan to reach a library by 10:30. Walk 15 min to bus, wait 10 min, ride 25 min, walk 5 min. Find latest departure.",
     "model": "55 minutes total; leave by 09:35.",
     "extension": "Two routes: A departs 09:10, rides 40 min, then walks 8; B departs 09:25, rides 20, then walks 12. Which arrives earlier and by how much?",
-    "extensionModel": "A 09:58; B 09:57; B one minute earlier."
+    "extensionModel": "A 09:58; B 09:57; B one minute earlier.",
+    "writtenPractice": [
+      [
+        "A walk takes 18 min, wait 7 min and bus 32 min. Total?",
+        "57 minutes."
+      ],
+      [
+        "Start 08:23 with that journey. Arrival?",
+        "09:20."
+      ],
+      [
+        "Need to arrive 13:45; total travel 52 min. Latest start?",
+        "12:53."
+      ],
+      [
+        "Route X takes 20 min + 15 min wait + 25 min travel. Y takes 35 min + 10 min wait + 12 min travel. Compare.",
+        "X 60 min, Y 57 min; Y 3 min faster."
+      ],
+      [
+        "Plan a fictional trip to a park by 10:15, including two travel legs and a 10-minute safety buffer. Show latest departure.",
+        "Accept accurate total, realistic legs and start calculated backwards."
+      ]
+    ]
   },
   {
     "id": "t1aequations",
@@ -4069,7 +4732,29 @@ const T1A_LESSONS=[
     "challenge": "Complete three balanced equations: 48 + 26 = 50 + □; 93 − 38 = 95 − □; 27 + □ = 30 + 15.",
     "model": "24; 40; 18. Explain both sides have the same value.",
     "extension": "Write two equivalent forms of 198 + 357 and two of 503 − 198. Explain compensation.",
-    "extensionModel": "200 + 355; 197 + 358. 505 − 200; 500 − 195."
+    "extensionModel": "200 + 355; 197 + 358. 505 − 200; 500 − 195.",
+    "writtenPractice": [
+      [
+        "Complete 29 + 38 = 30 + □.",
+        "37."
+      ],
+      [
+        "Complete 100 − 47 = 103 − □.",
+        "50."
+      ],
+      [
+        "Find □ in 55 + □ = 49 + 26.",
+        "20."
+      ],
+      [
+        "Write two equivalent additions for 397 + 126 using compensation.",
+        "400 + 123; 396 + 127."
+      ],
+      [
+        "Explain why 86 − 29 = 87 − 30 using a number line or words.",
+        "Both endpoints increased by 1, so difference unchanged."
+      ]
+    ]
   },
   {
     "id": "t1apartition",
@@ -4186,7 +4871,29 @@ const T1A_LESSONS=[
     "challenge": "Write three different partitions of 6,304, including one with more than nine hundreds.",
     "model": "6,000 + 300 + 4; 5,000 + 1,300 + 4; 6,000 + 290 + 14.",
     "extension": "Use flexible partitioning to calculate 3,002 − 786. Show each exchange or mental step.",
-    "extensionModel": "3,002 − 800 + 14 = 2,216; or valid regrouping."
+    "extensionModel": "3,002 − 800 + 14 = 2,216; or valid regrouping.",
+    "writtenPractice": [
+      [
+        "Partition 8,062 in standard expanded form.",
+        "8,000 + 60 + 2."
+      ],
+      [
+        "Write 8,062 with 7 thousands and remaining hundreds, tens and ones.",
+        "7,000 + 1,000 + 60 + 2, or 7,000 + 10 hundreds + 60 + 2."
+      ],
+      [
+        "Exchange 2 thousands into hundreds and 4 hundreds into tens.",
+        "20 hundreds; 40 tens."
+      ],
+      [
+        "Use flexible partitioning to calculate 1,503 − 298.",
+        "1,503 − 300 + 2 = 1,205."
+      ],
+      [
+        "Give two partitions of 4,010 useful for subtracting 576, explaining why.",
+        "E.g. 3,000 + 1,000 + 10, or 3,000 + 900 + 110; allows regrouping."
+      ]
+    ]
   },
   {
     "id": "t1aadd",
@@ -4303,7 +5010,29 @@ const T1A_LESSONS=[
     "challenge": "Calculate 47,586 + 28,749 and explain two exchanges.",
     "model": "76,335. Ones 6+9=15; tens 8+4+1=13; hundreds 5+7+1=13; thousands 7+8+1=16.",
     "extension": "Three classes collect 1,486, 2,975 and 3,608 points. Show written addition and check with an estimate.",
-    "extensionModel": "8,069; estimate 1,500 + 3,000 + 3,600 = 8,100."
+    "extensionModel": "8,069; estimate 1,500 + 3,000 + 3,600 = 8,100.",
+    "writtenPractice": [
+      [
+        "Calculate 6,879 + 4,246.",
+        "11,125."
+      ],
+      [
+        "Calculate 28,560 + 9,847.",
+        "38,407."
+      ],
+      [
+        "Show column addition of 7,508 + 3,695.",
+        "11,203."
+      ],
+      [
+        "Find the total of 12,487, 6,032 and 795.",
+        "19,314."
+      ],
+      [
+        "A collection contains 18,695 books and gains 4,827. Estimate then calculate and explain the difference.",
+        "Exact 23,522; e.g. estimate 19,000 + 5,000 = 24,000 (nearest thousand)."
+      ]
+    ]
   },
   {
     "id": "t1asubtract",
@@ -4420,7 +5149,29 @@ const T1A_LESSONS=[
     "challenge": "Calculate 50,002 − 18,675. Show regrouping and inverse check.",
     "model": "31,327; 31,327 + 18,675 = 50,002.",
     "extension": "A stadium has 26,000 tickets; 18,946 sold. Then 125 more sell. How many remain?",
-    "extensionModel": "26,000 − 18,946 − 125 = 6,929."
+    "extensionModel": "26,000 − 18,946 − 125 = 6,929.",
+    "writtenPractice": [
+      [
+        "Calculate 8,000 − 2,675.",
+        "5,325."
+      ],
+      [
+        "Calculate 40,006 − 15,849.",
+        "24,157."
+      ],
+      [
+        "Show exchanges for 10,003 − 7,568.",
+        "2,435."
+      ],
+      [
+        "Find 65,000 − 38,749 and check by addition.",
+        "26,251; 26,251 + 38,749 = 65,000."
+      ],
+      [
+        "A warehouse has 30,020 items and sends 18,986. Explain a written or compensation method.",
+        "11,034; e.g. subtract 19,000 then add 14."
+      ]
+    ]
   },
   {
     "id": "t1awordproblems",
@@ -4537,7 +5288,29 @@ const T1A_LESSONS=[
     "challenge": "A school fair raises 8,240 baht, spends 2,785 on materials and receives another 1,396. Write a calculation and explain the result.",
     "model": "8,240 − 2,785 + 1,396 = 6,851 baht.",
     "extension": "Create a two-step comparison problem involving three classes; draw a bar model and solve it.",
-    "extensionModel": "Accept a coherent problem, correct operations and context-labelled answer."
+    "extensionModel": "Accept a coherent problem, correct operations and context-labelled answer.",
+    "writtenPractice": [
+      [
+        "A class has 1,560 tokens, earns 785 and spends 429. Find total.",
+        "1,916."
+      ],
+      [
+        "One school collects 3,285 books, another 894 fewer. Find second school's collection.",
+        "2,391."
+      ],
+      [
+        "Find combined total of those two collections.",
+        "5,676."
+      ],
+      [
+        "A fund has 12,000 baht; spends 3,475 and 1,986, receives 890. How much remains?",
+        "7,429 baht."
+      ],
+      [
+        "Write and solve a two-step problem where the final amount is 2,500. Explain each operation.",
+        "Accept valid story, two correct operations and final amount."
+      ]
+    ]
   },
   {
     "id": "t1aprove",
@@ -4654,7 +5427,29 @@ const T1A_LESSONS=[
     "challenge": "Decide always, sometimes or never: the sum of two even numbers is a multiple of four. Give examples and a counterexample.",
     "model": "Sometimes: 2+6=8, but 2+4=6.",
     "extension": "Explain using pairs why an odd number plus an odd number plus an even number is always even.",
-    "extensionModel": "Each odd has one leftover; the two leftovers make a pair; even group has only pairs."
+    "extensionModel": "Each odd has one leftover; the two leftovers make a pair; even group has only pairs.",
+    "writtenPractice": [
+      [
+        "Give a counterexample to ‘all odd numbers are greater than 10’.",
+        "Any odd number ≤10, e.g. 7."
+      ],
+      [
+        "Decide always/sometimes/never: two even numbers have an odd sum.",
+        "Never."
+      ],
+      [
+        "Decide always/sometimes/never: two odd numbers have a sum divisible by 4. Give evidence.",
+        "Sometimes: 1+3=4; 3+3=6."
+      ],
+      [
+        "Test the claim: adding 2 to an odd number makes it even.",
+        "False; e.g. 5+2=7. Adding a pair preserves parity."
+      ],
+      [
+        "Write your own always/sometimes/never statement about odd and even addition or subtraction and prove or disprove it.",
+        "Accept correctly classified statement and general explanation or counterexample."
+      ]
+    ]
   },
   {
     "id": "t1acommunityvocab",
@@ -4771,7 +5566,22 @@ const T1A_LESSONS=[
     "challenge": "Explain the meaning of contribution in your own words. Quote a clue and write a new sentence using it.",
     "model": "A contribution is something someone gives to help. The neighbour thanks everyone for their work. Example: My contribution was a drawing for the display.",
     "extension": "Write a 70-word notice thanking the volunteers. Include three words from the text, using them accurately.",
-    "extensionModel": "A clear notice identifies the work, thanks the volunteers and accurately uses words such as volunteer, restore and contribution."
+    "extensionModel": "A clear notice identifies the work, thanks the volunteers and accurately uses words such as volunteer, restore and contribution.",
+    "readingText": "The community centre launched a repair café. Instead of throwing away damaged objects, visitors brought them to volunteers who knew how to mend things. A broken toy was restored to working condition. At another table, an instructor demonstrated how to sew a loose button. Visitors left with useful skills and less waste. The organiser hoped the project would become a regular event.",
+    "readingQuestions": [
+      [
+        "What do mend and restored mean? Explain using context.",
+        "Mend means repair; restored means returned to working condition, supported by the toy example."
+      ],
+      [
+        "Why might the project reduce waste? Explain a cause and effect.",
+        "Objects are repaired rather than thrown away, so fewer become waste."
+      ],
+      [
+        "Write a short dictionary entry for demonstrated, with a definition and a new example sentence, then write a 60-word invitation to the repair café.",
+        "Demonstrated means showed how to do something; e.g. The coach demonstrated a pass. Invitation explains the activity and encourages attendance."
+      ]
+    ]
   },
   {
     "id": "t1aprofile",
@@ -4888,7 +5698,22 @@ const T1A_LESSONS=[
     "challenge": "Answer in full sentences: what difficulty did Mali face, how did she respond, and what shows she is considerate? Use two details from the text.",
     "model": "She finished last. She asked for advice and practised twice weekly. She helped a worried new swimmer breathe steadily, showing consideration.",
     "extension": "Write a 90–120-word profile of an imaginary person who improves a skill and helps others. Include a setback, action and outcome.",
-    "extensionModel": "A clear chronological profile gives specific evidence of improvement, an inspiring quality and a thoughtful closing sentence."
+    "extensionModel": "A clear chronological profile gives specific evidence of improvement, an inspiring quality and a thoughtful closing sentence.",
+    "readingText": "Leena wanted to finish a long cycling route. On her first attempt she became tired halfway and stopped. She planned shorter rides, gradually increased their distance and kept a record of her progress. Weeks later, she completed the route. At the finish, she helped another cyclist fix a loose chain. The organiser praised her patience and generosity rather than her speed.",
+    "readingQuestions": [
+      [
+        "Describe the setback and two actions Leena took.",
+        "She became tired and stopped; planned shorter rides, increased distance gradually and recorded progress."
+      ],
+      [
+        "What does the final sentence suggest about success? Use evidence.",
+        "Success can include patience and helping others, not just speed; the organiser praised generosity."
+      ],
+      [
+        "Write a 100-word profile of a fictional learner who develops a skill through practice. Include a chronological sequence and evidence of a character quality.",
+        "A clear introduction, setback, actions, result and relevant concluding inference."
+      ]
+    ]
   },
   {
     "id": "t1ainterviewreport",
@@ -4950,7 +5775,7 @@ const T1A_LESSONS=[
         "why": "Keep the original fact."
       },
       {
-        "q": "Which is a concise note?",
+        "q": "From interview notes to a report: Which is a concise note?",
         "a": [
           "I think the helper is famous",
           "books books books",
@@ -5005,7 +5830,22 @@ const T1A_LESSONS=[
     "challenge": "Make a four-row notes table with headings Before school, Busy time, Pupil help and Enjoyment. Turn two notes into full third-person sentences.",
     "model": "Unlocks library/checks shelves; lunchtime/borrowing; return books correctly; helps readers choose books. Example: The helper unlocks the library before school.",
     "extension": "Write an 80–100-word report about the library helper. Use two paragraphs and a concluding sentence about why the role matters.",
-    "extensionModel": "Include accurate routine, busy period, ways pupils help and enjoyment. Keep third person and present tense."
+    "extensionModel": "Include accurate routine, busy period, ways pupils help and enjoyment. Keep third person and present tense.",
+    "readingText": "Notes from a fictional canteen helper: arrives 7:00; checks clean tables; prepares fruit; busiest at lunch; pupils can place trays in the correct area; enjoys seeing pupils try new foods. The helper says, ‘A little preparation makes lunchtime easier for everyone.’ The interviewer has permission to use this quotation in a class report.",
+    "readingQuestions": [
+      [
+        "Turn three notes into accurate complete third-person sentences.",
+        "The helper arrives at 7:00, checks tables are clean and prepares fruit; busiest at lunch."
+      ],
+      [
+        "Which direct quotation could be included? Why should it stay unchanged?",
+        "‘A little preparation makes lunchtime easier for everyone.’ Direct quotations reproduce the speaker’s words accurately."
+      ],
+      [
+        "Write an 80–110-word report with two paragraphs based only on these notes. Include the quotation and explain the helper’s contribution.",
+        "Accurate facts, clear organisation, third person, quotation punctuation and relevant conclusion."
+      ]
+    ]
   },
   {
     "id": "t1astorycraft",
@@ -5122,7 +5962,22 @@ const T1A_LESSONS=[
     "challenge": "Write four full-sentence answers explaining the problem, the turning point, the resolution and the theme. Include two textual clues.",
     "model": "Ben's painting is missing; Zara remembers moving it; they find it behind the board; Ben helps Zara in return. His tightened stomach and relieved laugh show changing feelings.",
     "extension": "Retell the scene in 100–130 words from Zara's viewpoint. Include what she noticed, remembered and did; use first person and past tense.",
-    "extensionModel": "Start with Zara noticing Ben; include her memory of the wet window, the search and the resolution. Maintain I/my and past tense."
+    "extensionModel": "Start with Zara noticing Ben; include her memory of the wet window, the search and the resolution. Maintain I/my and past tense.",
+    "readingText": "Sam was carrying a tray of seedlings towards the classroom when one pot slipped and soil scattered across the floor. He froze, worried that everyone would laugh. Noor fetched a dustpan while another pupil held the tray. Together they replanted the seedling. The teacher thanked the group for working calmly. Sam finally took a deep breath and offered to help clean the remaining tables.",
+    "readingQuestions": [
+      [
+        "Identify the problem, turning point and resolution.",
+        "Pot slips and soil spills; Noor and another pupil help; seedling is replanted and the floor cleared."
+      ],
+      [
+        "How do Sam’s feelings change? Give two clues.",
+        "Worried: he froze, feared laughter. Relieved: he took a deep breath and offered help."
+      ],
+      [
+        "Retell this event from Noor's viewpoint in 100–130 words. Use I, past tense and one detail about what Noor noticed.",
+        "A first-person narrative preserving events, with an observation, response and resolution."
+      ]
+    ]
   },
   {
     "id": "t1afactopinion",
@@ -5164,7 +6019,7 @@ const T1A_LESSONS=[
         "why": "The sample size is stated."
       },
       {
-        "q": "Which is an opinion?",
+        "q": "Facts, opinions and reliable evidence: Which is an opinion?",
         "a": [
           "I believe a reading club would make lunchtime calmer.",
           "Six chose neither.",
@@ -5239,7 +6094,22 @@ const T1A_LESSONS=[
     "challenge": "Write four sentences: one fact from the survey, one opinion, one reason for a club and one limitation of the evidence.",
     "model": "24 of 40 chose reading; I think a club is useful; it may offer quiet activity; the survey does not represent every pupil.",
     "extension": "Write a paragraph of 70–100 words making a case for a reading club using the fictional data accurately. Explain what the survey can and cannot show.",
-    "extensionModel": "Use 24 of 40, not everyone; connect interest to the proposal and acknowledge that preference does not guarantee outcomes."
+    "extensionModel": "Use 24 of 40, not everyone; connect interest to the proposal and acknowledge that preference does not guarantee outcomes.",
+    "readingText": "In a fictional class poll, 30 pupils chose a preferred outdoor activity. Twelve selected skipping, nine selected throwing games, six selected walking and three selected drawing outside. The class representative wrote, ‘I think offering several activities would make breaktime more enjoyable.’ The poll only asked one class, so the results may not reflect other classes' preferences.",
+    "readingQuestions": [
+      [
+        "Write two checkable facts from the poll and one opinion.",
+        "E.g. 30 answered; 12 chose skipping; opinion: offering several activities would make breaktime more enjoyable."
+      ],
+      [
+        "Why should the writer not claim every pupil wants skipping?",
+        "Only 12 of 30 chose it and only one class was asked."
+      ],
+      [
+        "Write an 80–100-word evidence-based proposal for two outdoor activities. Use at least two accurate numbers and acknowledge the sample's limitation.",
+        "Use accurate data (e.g. skipping 12, throwing 9), distinguish evidence from opinion and note one-class sample."
+      ]
+    ]
   },
   {
     "id": "t1areasons",
@@ -5291,7 +6161,7 @@ const T1A_LESSONS=[
         "why": "It explains impact."
       },
       {
-        "q": "Which develops a reason?",
+        "q": "Building an argument with reasons and examples: Which develops a reason?",
         "a": [
           "Shade is shade.",
           "Shade helps pupils rest because it reduces direct sun exposure.",
@@ -5356,7 +6226,22 @@ const T1A_LESSONS=[
     "challenge": "Identify the point, reason, example and link in the model. Rewrite a weak sentence: We should plant trees because trees are nice.",
     "model": "Point: games zone; reason: activity choice; example: throwing station; link: more participation. Improved: Trees could provide shade, giving pupils a cooler place to rest.",
     "extension": "Write two 60–80-word paragraphs proposing a school garden. Give a different reason in each, with an example and explanation.",
-    "extensionModel": "One paragraph could focus on learning about plants; another on responsibility for a shared space. Each reason must be developed, not repeated."
+    "extensionModel": "One paragraph could focus on learning about plants; another on responsibility for a shared space. Each reason must be developed, not repeated.",
+    "readingText": "A small school reading corner could offer a calm alternative to noisy games. For example, pupils who feel tired could choose a short story before returning to class. A second benefit is access to books: a shared shelf would let pupils try stories they might not have at home. A simple borrowing system could help books remain available to everyone.",
+    "readingQuestions": [
+      [
+        "Identify the two distinct reasons and a supporting example for each.",
+        "Calm alternative: tired pupils read; access to books: shared shelf and borrowing system."
+      ],
+      [
+        "Which sentence links the second reason to a practical solution?",
+        "A simple borrowing system could help books remain available to everyone."
+      ],
+      [
+        "Write two separate 60-word paragraphs arguing for a community noticeboard. Give one distinct reason, example and explanation in each.",
+        "One reason could be sharing event details; another helping people find local support. Develop each with a relevant example."
+      ]
+    ]
   },
   {
     "id": "t1alanguage",
@@ -5368,7 +6253,7 @@ const T1A_LESSONS=[
     "example": "Too forceful: You must build a garden now or nobody will be happy. Revised: We believe a small garden could make our school more welcoming. Pupils could care for seedlings and learn how plants grow. We hope you will consider the idea.",
     "qs": [
       {
-        "q": "Which is a modal verb?",
+        "q": "Word choice, modal verbs and persuasive tone: Which is a modal verb?",
         "a": [
           "could",
           "seedling",
@@ -5418,7 +6303,7 @@ const T1A_LESSONS=[
         "why": "It describes the atmosphere."
       },
       {
-        "q": "Which avoids exaggeration?",
+        "q": "Word choice, modal verbs and persuasive tone: Which avoids exaggeration?",
         "a": [
           "Every pupil will be happy forever.",
           "Nobody will ever disagree.",
@@ -5473,7 +6358,22 @@ const T1A_LESSONS=[
     "challenge": "Rewrite three demands as respectful requests: Buy us games now! Make every pupil join! You have to agree! Explain your modal choices.",
     "model": "Please consider providing games. Pupils could choose to join. We hope you will consider the proposal. Could offers possibility; please softens requests.",
     "extension": "Write a 90-word proposal for a welcoming quiet space. Use at least three different modal verbs accurately and explain one language choice.",
-    "extensionModel": "Use could for possibility, might for uncertainty and should for a reasoned suggestion. Avoid absolute guarantees."
+    "extensionModel": "Use could for possibility, might for uncertainty and should for a reasoned suggestion. Avoid absolute guarantees.",
+    "readingText": "Draft A: You must give us a club now! It will make absolutely everyone happy. Draft B: We would welcome a chance to try a craft club. It could offer pupils a creative activity during lunch. Some pupils might enjoy learning new techniques, and a small trial would help us discover whether the club is useful.",
+    "readingQuestions": [
+      [
+        "Compare the tone of the two drafts and quote evidence.",
+        "A is demanding/exaggerated: ‘must’ and ‘absolutely everyone’; B is respectful/cautious: ‘could’, ‘might’, ‘trial’."
+      ],
+      [
+        "Explain the difference between could and must in these examples.",
+        "Could expresses a possible benefit; must expresses strong obligation."
+      ],
+      [
+        "Rewrite an imaginary demand for new sports equipment as a 70–100-word polite request. Include could, might and should appropriately.",
+        "Use precise language, realistic benefits and respectful tone; modal choices should match certainty."
+      ]
+    ]
   },
   {
     "id": "t1acounter",
@@ -5590,7 +6490,22 @@ const T1A_LESSONS=[
     "challenge": "Write responses to two concerns about a school garden: cost and maintenance. Use although or however.",
     "model": "Although tools cost money, families could donate suitable items. Some may worry about maintenance; however, a rota could share responsibility.",
     "extension": "Write a 100-word balanced paragraph proposing a sports equipment station. Acknowledge a safety concern and give a realistic solution.",
-    "extensionModel": "Recognise supervision or safe use; suggest age-appropriate equipment, agreed rules and a supervised trial. Do not dismiss concerns."
+    "extensionModel": "Recognise supervision or safe use; suggest age-appropriate equipment, agreed rules and a supervised trial. Do not dismiss concerns.",
+    "readingText": "A pupil committee suggests an outdoor art area. Some teachers worry that materials could be left outside in the rain. The committee proposes a labelled waterproof storage box and a five-minute tidy-up routine. Another concern is space. The pupils suggest using one small corner rather than the whole playground. They invite staff to review the arrangement after two weeks.",
+    "readingQuestions": [
+      [
+        "Identify both concerns and their proposed solutions.",
+        "Weather/storage: waterproof box and tidy routine; space: one small corner."
+      ],
+      [
+        "Why might a two-week review reassure staff?",
+        "It allows the trial to be evaluated and changes made if needed."
+      ],
+      [
+        "Write a 100-word response to two reasonable objections to a proposed school garden. Acknowledge each and provide practical solutions.",
+        "Address e.g. water use, upkeep, cost or space with feasible solutions; avoid dismissing concerns."
+      ]
+    ]
   },
   {
     "id": "t1acohesion",
@@ -5612,7 +6527,7 @@ const T1A_LESSONS=[
         "why": "Signals order."
       },
       {
-        "q": "Which introduces an example?",
+        "q": "Paragraphing, linking words and cohesion: Which introduces an example?",
         "a": [
           "However",
           "For example",
@@ -5707,7 +6622,22 @@ const T1A_LESSONS=[
     "challenge": "Separate the model into four logical paragraphs and label the purpose of each.",
     "model": "Learning reason; responsibility reason; concern and solution; conclusion. Explain why the order makes sense.",
     "extension": "Write a four-paragraph proposal for a school art club. Use linking words with at least three different functions.",
-    "extensionModel": "Opening request; first developed reason; second developed reason with appropriate linking; polite conclusion. Use linking words naturally."
+    "extensionModel": "Opening request; first developed reason; second developed reason with appropriate linking; polite conclusion. Use linking words naturally.",
+    "readingText": "We would like a school display board for pupils' achievements. First, it could celebrate different talents, including writing, art and sport. In addition, it might encourage pupils to try new activities. However, the board would need regular updates. Therefore, a class rota could share the responsibility. In conclusion, a small display board would be worth trying.",
+    "readingQuestions": [
+      [
+        "Group the sentences by purpose: proposal, reasons, concern and solution, conclusion.",
+        "Proposal first; First/In addition reasons; However/Therefore concern and response; In conclusion closing."
+      ],
+      [
+        "Explain how However and Therefore connect ideas.",
+        "However introduces a contrasting concern; Therefore links it to a proposed solution."
+      ],
+      [
+        "Reorder and develop these notes into four paragraphs: reading club request, quiet alternative, share stories, storage concern and solution, polite closing. Use varied links.",
+        "Clear opening, two developed reasons, concern/solution where appropriate, conclusion. Use links logically."
+      ]
+    ]
   },
   {
     "id": "t1aspeech",
@@ -5824,7 +6754,22 @@ const T1A_LESSONS=[
     "challenge": "Identify four speech techniques in the model and explain their effect on listeners.",
     "model": "Imagine creates a picture; rhetorical question invites thought; list of three highlights benefits; we includes listeners; trial is a call to action.",
     "extension": "Write a 100–130-word speech encouraging pupils to look after shared school spaces. Read it aloud or silently rehearse, then revise one sentence.",
-    "extensionModel": "Address listeners, open strongly, give two realistic reasons, use a rhetorical question or list of three, end with a clear action."
+    "extensionModel": "Address listeners, open strongly, give two realistic reasons, use a rhetorical question or list of three, end with a clear action.",
+    "readingText": "Think about the last time someone helped you at school. A kind word, a shared pencil or an invitation to play can make a difference. We can help make our community more welcoming by noticing pupils who are left out. We do not need expensive equipment to show kindness. This week, let us each try one small helpful action. Thank you for listening.",
+    "readingQuestions": [
+      [
+        "Find two ways the speaker directly involves the listeners.",
+        "Think about… invites reflection; we/let us include listeners; this week invites action."
+      ],
+      [
+        "What action is requested? Explain why it is realistic.",
+        "Each listener tries one small helpful action; it needs no expensive equipment."
+      ],
+      [
+        "Write a 100–130-word speech encouraging a fictional class to keep shared spaces tidy. Use a strong opening, two developed reasons and a clear call to action. Rehearse and edit one sentence.",
+        "Direct audience address, relevant reasons, appropriate spoken language and specific action."
+      ]
+    ]
   },
   {
     "id": "t1aediting",
@@ -5941,7 +6886,22 @@ const T1A_LESSONS=[
     "challenge": "Rewrite the whole draft with a polite opening, two distinct reasons and accurate punctuation. Remove the exaggerated claim.",
     "model": "Example: Dear Headteacher, I would like to propose an art club. Pupils could develop creative skills through painting. They could also learn teamwork by making shared displays. Thank you for considering my idea.",
     "extension": "Write your own 120–160-word persuasive letter on a new school improvement. Edit it using the three-pass method and explain two changes you made.",
-    "extensionModel": "Check purpose, developed reasons, evidence or examples, respectful tone, paragraphing and accurate sentences. Explain two genuine revisions."
+    "extensionModel": "Check purpose, developed reasons, evidence or examples, respectful tone, paragraphing and accurate sentences. Explain two genuine revisions.",
+    "readingText": "Draft: dear school leader we need more shade it is good and it is good. every pupil will be happy forever. we can sit outside and read. also it will help us at break. please do it now. The writer wants to improve the argument before checking capitals and full stops.",
+    "readingQuestions": [
+      [
+        "Identify two weaknesses in the argument and three punctuation or capital errors.",
+        "Repeated vague reason and unsupported absolute claim; lowercase greeting/every/we, missing sentence boundary, missing greeting comma."
+      ],
+      [
+        "Replace the exaggerated claim and develop two distinct benefits.",
+        "Shade could offer a cooler place to rest; it could also make outdoor reading or quiet activities more comfortable."
+      ],
+      [
+        "Rewrite as a 100–140-word polished letter. Add a practical suggestion and a polite closing. Explain two edits and why they improve the draft.",
+        "Coherent request, two distinct developed reasons, practical suggestion, accurate punctuation, respectful tone and two explained revisions."
+      ]
+    ]
   }
 ];
 const T1A_ASSESSMENTS=[
@@ -6497,12 +7457,27 @@ function t1aAddResources(catalog){
   const guidePages=lessons.map(u=>({kind:"guide",label:u.title,intro:"Read the key idea and worked example. Cover them and explain the skill.",blocks:[{label:"KEY IDEA",text:u.lesson,tone:"tint"},{label:"WORKED EXAMPLE",text:u.example,tone:"plain"}],items:[[t1aQuestionText(u.qs[0]),2]]}));
   catalog.push({...t1aResourceBase(guideId,g,g.title+" · knowledge organiser","Recall key ideas and worked examples for the unit.","Knowledge organiser"),pages:guidePages,answers:lessons.map(u=>["1. "+t1aAnswer(u.qs[0])])});
   for(const u of lessons){
-   const pages=[
-    {label:"Green · Recall",pathway:"Green",intro:"Read the model and answer the questions.",coach:u.example,items:u.qs.slice(0,4).map(q=>[t1aQuestionText(q),1])},
-    {label:"Blue · Apply",pathway:"Blue",intro:"Choose the best answers. Show working or evidence where appropriate.",items:u.qs.slice(4).map(q=>[t1aQuestionText(q),1])},
-    {label:"Red · Reason and explain",pathway:"Red",intro:"Work independently before checking the models.",items:[[u.challenge,5],[u.extension,6]]}
-   ];
-   catalog.push({...t1aResourceBase("pack-"+u.id,g,u.title+" · practice",u.goal,"Worksheet pack"),level:"Green / blue / red",guideId,designVersion:3,pages,answers:[u.qs.slice(0,4).map((q,i)=>(i+1)+". "+t1aAnswer(q)),u.qs.slice(4).map((q,i)=>(i+1)+". "+t1aAnswer(q)),["1. "+u.model,"2. "+u.extensionModel]],curriculum:{...t1aResourceBase("",g,"",u.goal,"").curriculum,lessons:[u.id]}});
+   let pages,answers;
+   if(u.s==="English"){
+    const p=u.readingQuestions;
+    pages=[
+     {label:"Green · Read and retrieve",pathway:"Green",intro:"Read the original text. Answer in complete sentences using your own words where possible.",readingText:u.readingText,items:[[p[0][0],4]]},
+     {label:"Blue · Read, infer and explain",pathway:"Blue",intro:"Return to the text on the previous page. Explain your thinking using a detail or example.",items:[[p[1][0],6]],strategy:"Answer + evidence + explanation."},
+     {label:"Red · Write and edit",pathway:"Red",intro:"Plan, write and reread your response. Check meaning, structure, vocabulary, spelling and punctuation.",items:[[p[2][0],12]]}
+    ];
+    // A compact model on the first page satisfies the differentiated pack's worked-example convention.
+    pages[0].coach="Read the question, find a useful detail, then write a full sentence.";
+    answers=p.map(([q,a])=>["1. "+a]);
+   }else{
+    const p=u.writtenPractice;
+    pages=[
+     {label:"Green · Recall and calculate",pathway:"Green",intro:"Read the worked example. Write each answer and show your method.",coach:u.example,items:p.slice(0,2).map(([q])=>[q,4])},
+     {label:"Blue · Apply",pathway:"Blue",intro:"Work independently. Use diagrams, tables or written calculations as needed.",items:p.slice(2,4).map(([q])=>[q,5])},
+     {label:"Red · Reason and explain",pathway:"Red",intro:"Write a reasoned response. Check that your answer makes sense.",items:[[p[4][0],10]]}
+    ];
+    answers=[p.slice(0,2),p.slice(2,4),p.slice(4)].map(part=>part.map(([q,a],i)=>(i+1)+". "+a));
+   }
+   catalog.push({...t1aResourceBase("pack-"+u.id,g,u.title+" · written practice",u.goal,"Worksheet pack"),level:"Green / blue / red",guideId,designVersion:3,pages,answers,curriculum:{...t1aResourceBase("",g,"",u.goal,"").curriculum,lessons:[u.id]}});
   }
   const a=T1A_ASSESSMENTS.find(x=>x.unit===g.id);
   const pages=[0,5].map((n,i)=>({label:"Section "+String.fromCharCode(65+i)+" · Independent check",intro:"Choose one answer for each question. Use paper for working.",items:a.qs.slice(n,n+5).map(q=>[t1aQuestionText(q),2,1]),objectives:a.qs.slice(n,n+5).map(q=>q.q)}));
