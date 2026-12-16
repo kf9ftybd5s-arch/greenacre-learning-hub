@@ -2963,12 +2963,285 @@ const RESOURCE_CATALOG=[
     "subject": "Maths",
     "topic": "Mixed revision",
     "title": "Term 1 Maths revision workbook",
-    "description": "Structured revision with a knowledge organiser, worked examples, three practice pathways, mixed mini-check and reflection. Topic pages are also available separately.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 33 pages; separate answer guide.",
     "term": "Term 1 revision",
     "level": "Green / blue / red",
     "type": "Revision workbook",
-    "minutes": 270,
+    "minutes": 290,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "Maths • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "shapes",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Key knowledge organisers",
+            "page": 3
+          },
+          {
+            "title": "Knowledge organiser",
+            "page": 9
+          },
+          {
+            "title": "Place value",
+            "page": 10
+          },
+          {
+            "title": "Addition and subtraction",
+            "page": 13
+          },
+          {
+            "title": "Multiplication and factors",
+            "page": 16
+          },
+          {
+            "title": "Odd and even numbers",
+            "page": 19
+          },
+          {
+            "title": "Probability",
+            "page": 22
+          },
+          {
+            "title": "Geometry",
+            "page": 25
+          },
+          {
+            "title": "Sorting and geometry",
+            "page": 28
+          },
+          {
+            "title": "Mixed mini-check",
+            "page": 31
+          },
+          {
+            "title": "Reflect and plan your next steps",
+            "page": 32
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 33
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "A digit has a value because of its position in a number. Read from the thousands column towards the ones.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Digit • thousands • hundreds • tens • ones • expanded form.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "4,627 = 4,000 + 600 + 20 + 7. The digit 6 represents 600.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "In 4,072 the zero holds the hundreds place. To compare numbers, start at the left.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "place",
+        "items": [
+          [
+            "What is the value of 2 in 4,627?",
+            1
+          ],
+          [
+            "Which is greater: 4,627 or 4,672?",
+            1
+          ]
+        ],
+        "sourceTitle": "Place value detective guide",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Use place value to line up thousands, hundreds, tens and ones. Regroup when a column needs it.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Add • subtract • sum • difference • regroup • inverse.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "468 + 257 = 725. Check with 725 − 257 = 468.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "Subtracting a larger digit from a smaller digit in one column may require regrouping. Do not simply reverse the digits.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Calculate 346 + 158.",
+            2
+          ],
+          [
+            "Check the answer using subtraction.",
+            2
+          ]
+        ],
+        "sourceTitle": "Calculation and inverse guide",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "An array shows equal rows and columns. Multiplication and division are inverse operations.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Factor • multiple • product • equal groups • division.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "3 × 6 = 18, so 3 and 6 are factors of 18. 18 is a multiple of 3 and 6.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "A factor divides a whole number exactly. A multiple is a result of multiplying by a whole number.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "array",
+        "items": [
+          [
+            "Find all positive factors of 12.",
+            2
+          ],
+          [
+            "Give the next multiple of 6 after 18.",
+            1
+          ]
+        ],
+        "sourceTitle": "Multiplication, factors and multiples guide",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "An even whole number can be grouped into pairs with none left over. An odd number has one left over.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Odd • even • pair • pattern • sum.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "5 + 7 = 12: the two unpaired ones make another pair, so the result is even.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "A number's last digit tells you whether it is odd or even, not its first digit.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "pairs",
+        "items": [
+          [
+            "Is 3,106 odd or even?",
+            1
+          ],
+          [
+            "Is the sum of two even numbers always even?",
+            1
+          ]
+        ],
+        "sourceTitle": "Odd and even patterns guide",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Probability describes how likely an event is. Equal-sized spinner sections have equal chances on a fair spinner.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Certain • likely • equally likely • unlikely • impossible.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "If 2 of 4 equal sections are blue, blue has a chance of 2/4 or 1/2.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "A likely outcome is not guaranteed. The actual results of a few spins can differ from expectations.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "spinner",
+        "items": [
+          [
+            "On the pictured spinner, which letter is most likely?",
+            1
+          ],
+          [
+            "Are B and C equally likely?",
+            1
+          ]
+        ],
+        "sourceTitle": "Chance and fairness guide",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "A polygon is a closed flat shape with straight sides. Classify shapes by their properties.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Side • vertex • right angle • parallel • quadrilateral.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "A square has four equal sides and four right angles. It is also a rectangle.",
+            "tone": "plain"
+          },
+          {
+            "label": "SORTING RULE",
+            "text": "In a Venn diagram the overlap is for items that satisfy both rules. A Carroll diagram has four cells for two yes/no rules.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "shapes",
+        "items": [
+          [
+            "Which pictured shapes have four right angles?",
+            1
+          ],
+          [
+            "How many vertices does a triangle have?",
+            1
+          ]
+        ],
+        "sourceTitle": "Shape properties and sorting guide",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Knowledge organiser · Key ideas",
         "intro": "Revisit the key ideas before you begin. Use the worked examples to remind yourself of the methods.",
@@ -3578,9 +3851,66 @@ const RESOURCE_CATALOG=[
             4
           ]
         ]
+      },
+      {
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
+        "items": [
+          [
+            "Write 7,083 in expanded form.",
+            2
+          ],
+          [
+            "Calculate 935 − 478. Check using addition.",
+            3
+          ],
+          [
+            "List all positive factors of 24.",
+            3
+          ],
+          [
+            "A fair spinner has 2 red and 6 blue equal sections. Which colour is more likely and why?",
+            3
+          ],
+          [
+            "Draw a quadrilateral with one pair of parallel sides and no right angles.",
+            4,
+            0,
+            "drawing"
+          ]
+        ],
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. 20.",
+        "2. 4,672."
+      ],
+      [
+        "1. 504.",
+        "2. 504 − 158 = 346."
+      ],
+      [
+        "1. 1, 2, 3, 4, 6, 12.",
+        "2. 24."
+      ],
+      [
+        "1. Even.",
+        "2. Yes; all objects can still be grouped into pairs."
+      ],
+      [
+        "1. A.",
+        "2. Yes, each has one equal section."
+      ],
+      [
+        "1. A and B.",
+        "2. Three."
+      ],
       [
         "1. 4,000 + 200 + 5.",
         "2. Use subtraction: 91 − 39 = 52.",
@@ -3732,27 +4062,231 @@ const RESOURCE_CATALOG=[
         "1. Personal reflection; look for a specific skill.",
         "2. Personal reflection; identify a specific next step.",
         "3. Accept a realistic, achievable learning target."
+      ],
+      [
+        "1. 7,000 + 80 + 3.",
+        "2. 457; 457 + 478 = 935.",
+        "3. 1, 2, 3, 4, 6, 8, 12, 24.",
+        "4. Blue; six of eight sections are blue.",
+        "5. A suitable trapezium, with the parallel sides marked."
       ]
     ],
     "featured": true,
     "objective": "Review key skills and identify next steps.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
-    "parentTip": "Complete in short sessions; review the answer guidance after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "workbook-english-t1",
     "subject": "English",
     "topic": "Mixed revision",
     "title": "Term 1 English revision workbook",
-    "description": "Structured revision with a knowledge organiser, worked examples, three practice pathways, mixed mini-check and reflection. Topic pages are also available separately.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 29 pages; separate answer guide.",
     "term": "Term 1 revision",
     "level": "Green / blue / red",
     "type": "Revision workbook",
-    "minutes": 270,
+    "minutes": 290,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "English • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "story-map",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Key knowledge organisers",
+            "page": 3
+          },
+          {
+            "title": "Knowledge organiser",
+            "page": 7
+          },
+          {
+            "title": "Reading comprehension",
+            "page": 8
+          },
+          {
+            "title": "Spelling, punctuation and grammar",
+            "page": 11
+          },
+          {
+            "title": "Diary writing",
+            "page": 14
+          },
+          {
+            "title": "Persuasive writing",
+            "page": 18
+          },
+          {
+            "title": "Reading comprehension",
+            "page": 21
+          },
+          {
+            "title": "Spelling",
+            "page": 24
+          },
+          {
+            "title": "Mixed mini-check",
+            "page": 27
+          },
+          {
+            "title": "Reflect and plan your next steps",
+            "page": 28
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 29
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Read a text twice: first for meaning, then to find clues. A complete sentence expresses a whole idea.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Retrieve = find a fact. Infer = work out an idea from clues. Evidence = the words that support it.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL",
+            "text": "Text: The child hid behind the door. Inference: They might be nervous because they hid.",
+            "tone": "plain"
+          },
+          {
+            "label": "CHECK YOUR WRITING",
+            "text": "Begin with a capital letter; finish with suitable punctuation. Use because to explain a reason.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Correct: the dog ran home",
+            1
+          ],
+          [
+            "Which word helps you introduce a reason: but or because?",
+            1
+          ]
+        ],
+        "sourceTitle": "Reading and sentence toolkit",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Retrieval answers are found in the text. Inference answers use a clue and your own understanding.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Retrieve • infer • evidence • vocabulary • prediction.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL ANSWER",
+            "text": "Text: Sam gripped the rail and took a deep breath. I think Sam is nervous because he gripped the rail and took a deep breath.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "Do not simply copy the question or give a feeling without explaining the evidence.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "In the example, give one clue from the text.",
+            1
+          ],
+          [
+            "Which word introduces the evidence in the model?",
+            1
+          ]
+        ],
+        "sourceTitle": "Reading between the lines guide",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "A diary records personal experiences and feelings. It often uses first person and past tense.",
+        "blocks": [
+          {
+            "label": "WRITING STRUCTURE",
+            "text": "Date and opening → events build → exciting or difficult moment → reflection and feelings.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL",
+            "text": "10 October. I stepped onto the deck as the wind tugged at my coat. My heart raced when I spotted land.",
+            "tone": "plain"
+          },
+          {
+            "label": "CHECKLIST",
+            "text": "Use I/we, time clues, past-tense verbs and sensory details. Show feelings through actions.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Change 'I see land' to past tense.",
+            1
+          ],
+          [
+            "Write one first-person sentence showing excitement.",
+            2
+          ]
+        ],
+        "sourceTitle": "Explorer's diary guide",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "A persuasive letter explains a view and tries to convince a specific reader to act.",
+        "blocks": [
+          {
+            "label": "WRITING STRUCTURE",
+            "text": "Greeting → request → reasons with evidence → polite conclusion and sign-off.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL",
+            "text": "Please consider adding shaded reading areas because children need a comfortable place to read during sunny breaks.",
+            "tone": "plain"
+          },
+          {
+            "label": "CHECKLIST",
+            "text": "Use polite language, clear reasons and connectives such as because, therefore and also.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Write one polite request.",
+            1
+          ],
+          [
+            "Which word introduces a reason in the model?",
+            1
+          ]
+        ],
+        "sourceTitle": "Persuasive letter guide",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Knowledge organiser · Key ideas",
         "intro": "Read, think, plan and check. Retrieval uses facts from a text; inference uses clues. A diary is personal and a persuasive letter gives reasons.",
@@ -4255,9 +4789,52 @@ const RESOURCE_CATALOG=[
             4
           ]
         ]
+      },
+      {
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
+        "items": [
+          [
+            "Read: A bell rang as Tia hurried towards the gate. She clutched her bag and sighed when she saw the bus still waiting. How did she feel at the end? Give evidence.",
+            3
+          ],
+          [
+            "Change to past tense: I take a breath and write a note.",
+            2
+          ],
+          [
+            "Write a persuasive request for a new library book, with a reason.",
+            3
+          ],
+          [
+            "Write two sentences for a diary about an unexpected event. Use first person and past tense.",
+            4
+          ]
+        ],
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. The dog ran home.",
+        "2. Because."
+      ],
+      [
+        "1. Gripped the rail or took a deep breath.",
+        "2. Because."
+      ],
+      [
+        "1. I saw land.",
+        "2. Example: I grinned and raced towards the rail."
+      ],
+      [
+        "1. Example: Please consider providing more books.",
+        "2. Because."
+      ],
       [
         "1. Example: I walked to the beach.",
         "2. Example: After lunch, we explored the garden.",
@@ -4389,27 +4966,187 @@ const RESOURCE_CATALOG=[
         "1. Personal reflection; look for a specific skill.",
         "2. Personal reflection; identify a specific next step.",
         "3. Accept a realistic, achievable learning target."
+      ],
+      [
+        "1. Relieved; she sighed when she saw the bus still waiting.",
+        "2. I took a breath and wrote a note.",
+        "3. Accept a clear polite request with a reason.",
+        "4. Accept two linked sentences using first person and past tense."
       ]
     ],
     "featured": true,
     "objective": "Review key skills and identify next steps.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
-    "parentTip": "Complete in short sessions; review the answer guidance after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "workbook-science-t1",
     "subject": "Science",
     "topic": "Mixed revision",
     "title": "Term 1 Science revision workbook",
-    "description": "Structured revision with a knowledge organiser, worked examples, three practice pathways, mixed mini-check and reflection. Topic pages are also available separately.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 21 pages; separate answer guide.",
     "term": "Term 1 revision",
     "level": "Green / blue / red",
     "type": "Revision workbook",
-    "minutes": 180,
+    "minutes": 200,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "Science • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "trial-data",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Key knowledge organisers",
+            "page": 3
+          },
+          {
+            "title": "Knowledge organiser",
+            "page": 6
+          },
+          {
+            "title": "Living things and skeletons",
+            "page": 7
+          },
+          {
+            "title": "Medicines and infectious disease",
+            "page": 10
+          },
+          {
+            "title": "Energy",
+            "page": 13
+          },
+          {
+            "title": "Mixed mini-check",
+            "page": 19
+          },
+          {
+            "title": "Reflect and plan your next steps",
+            "page": 20
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 21
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "A skeleton supports the body, protects organs and helps movement. The model shows an example of an internal skeleton.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Skull • spine • rib cage • joints • muscles • vertebrate • invertebrate.",
+            "tone": "tint"
+          },
+          {
+            "label": "KEY IDEA",
+            "text": "A vertebrate has a backbone. Muscles contract and pull on bones, moving them at joints.",
+            "tone": "plain"
+          },
+          {
+            "label": "REMEMBER",
+            "text": "Crabs have external skeletons. Not every invertebrate has a hard skeleton.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "skeleton",
+        "items": [
+          [
+            "What protects the brain?",
+            1
+          ],
+          [
+            "Is a fish a vertebrate? Why?",
+            2
+          ]
+        ],
+        "sourceTitle": "Skeletons and movement guide",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Some microorganisms cause infectious diseases. They can spread in different ways.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Infection • disease • hygiene • medicine • microorganism.",
+            "tone": "tint"
+          },
+          {
+            "label": "GOOD HABITS",
+            "text": "Wash hands with soap and water, cover coughs and sneezes, and ask a trusted adult before taking medicine.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "Not all microorganisms cause illness. Some are harmless or helpful.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "hygiene",
+        "items": [
+          [
+            "Name one way to reduce the spread of infection.",
+            1
+          ],
+          [
+            "Who should help a child make decisions about medicine?",
+            1
+          ]
+        ],
+        "sourceTitle": "Healthy habits guide",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Energy is transferred between stores and surroundings. It is not created or destroyed.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Energy • transfer • light • sound • heating • movement.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL",
+            "text": "A battery-powered torch transfers energy from its chemical store to the surroundings by light and heating.",
+            "tone": "plain"
+          },
+          {
+            "label": "FAIR TEST",
+            "text": "Change one factor, keep relevant conditions the same, measure consistently and repeat.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "energy",
+        "items": [
+          [
+            "Name two outputs of a switched-on torch.",
+            1
+          ],
+          [
+            "Why repeat a measurement?",
+            2
+          ]
+        ],
+        "sourceTitle": "Energy transfer guide",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Knowledge organiser · Key ideas",
         "intro": "Key vocabulary: skeleton, vertebrate, invertebrate, muscle, energy, transfer, fair test. Scientists use evidence to support explanations.",
@@ -4786,9 +5523,52 @@ const RESOURCE_CATALOG=[
             4
           ]
         ]
+      },
+      {
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
+        "items": [
+          [
+            "Name the body structure that protects the heart and lungs.",
+            1
+          ],
+          [
+            "Explain one way muscles help movement.",
+            3
+          ],
+          [
+            "Name two habits that reduce the spread of infections.",
+            2
+          ],
+          [
+            "A toy car rolls down a ramp. Name two things to keep the same when comparing different heights.",
+            3
+          ],
+          [
+            "Describe two ways a switched-on lamp transfers energy to its surroundings.",
+            2
+          ]
+        ],
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. The skull.",
+        "2. Yes, it has a backbone."
+      ],
+      [
+        "1. For example, wash hands with soap and water.",
+        "2. A responsible trusted adult or healthcare professional."
+      ],
+      [
+        "1. Light and heating.",
+        "2. To check reliability or identify unusual results."
+      ],
       [
         "1. A backbone.",
         "2. Any two: support, protection, movement.",
@@ -4884,15 +5664,23 @@ const RESOURCE_CATALOG=[
         "1. Personal reflection; look for a specific skill.",
         "2. Personal reflection; identify a specific next step.",
         "3. Accept a realistic, achievable learning target."
+      ],
+      [
+        "1. Rib cage.",
+        "2. Muscles contract and pull on bones at joints.",
+        "3. For example, washing hands and covering coughs.",
+        "4. Same car, ramp surface, release method or measuring method; any two.",
+        "5. By light and by heating."
       ]
     ],
     "featured": true,
     "objective": "Review key skills and identify next steps.",
     "equipment": "Pencil, A4 paper; ruler for diagrams if needed.",
-    "parentTip": "Complete in short sessions; review the answer guidance after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "maths-sorting",
@@ -9810,17 +10598,76 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1A",
     "topic": "Mixed revision",
     "title": "Term 1A Maths revision workbook",
-    "description": "Combined printable workbook containing 2 topic packs in sequence. Includes 6 learning pages and a separate answer booklet.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 10 pages; separate answer guide.",
     "objective": "Read place value from left to right. A digit's position determines its value.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 65,
+    "minutes": 85,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "Maths • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "place",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Place value",
+            "page": 3
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 10
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "A digit has a value because of its position in a number. Read from the thousands column towards the ones.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Digit • thousands • hundreds • tens • ones • expanded form.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "4,627 = 4,000 + 600 + 20 + 7. The digit 6 represents 600.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "In 4,072 the zero holds the hundreds place. To compare numbers, start at the left.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "place",
+        "items": [
+          [
+            "What is the value of 2 in 4,627?",
+            1
+          ],
+          [
+            "Which is greater: 4,627 or 4,672?",
+            1
+          ]
+        ],
+        "sourceTitle": "Place value detective guide",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Green · Build confidence",
         "intro": "Example: 3,406 = 3,000 + 400 + 6. The zero means there are no tens.",
@@ -9906,6 +10753,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Red",
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "Place value to 10,000",
         "sourceLabel": "Red · reasoning"
       },
@@ -9978,11 +10826,47 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "Number detectives",
         "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
+        "items": [
+          [
+            "Write the value of 9 in 6,902.",
+            1
+          ],
+          [
+            "Write the number with 8 thousands, 2 hundreds and 6 ones.",
+            1
+          ],
+          [
+            "Order 3,410; 3,401; 3,140; 3,104 from smallest to largest.",
+            2
+          ],
+          [
+            "Use 1, 3, 5 and 0 exactly once to make the greatest and smallest four-digit numbers.",
+            3
+          ],
+          [
+            "Explain why 4,089 is smaller than 4,809.",
+            3
+          ]
+        ],
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. 20.",
+        "2. 4,672."
+      ],
       [
         "1. Five thousand and eighty-three.",
         "2. 7,000.",
@@ -10020,13 +10904,21 @@ const RESOURCE_CATALOG=[
         "1. Compare the hundreds: 0 hundreds is less than 7 hundreds; 6,071 < 6,701.",
         "2. For example, 5,318 and 5,398.",
         "3. 5,050; the hundreds regroup into a thousand."
+      ],
+      [
+        "1. 900.",
+        "2. 8,206.",
+        "3. 3,104; 3,140; 3,401; 3,410.",
+        "4. 5,310 and 1,035.",
+        "5. Both have 4 thousands; 0 hundreds is less than 8 hundreds."
       ]
     ],
     "sourcePacks": [
       "maths-place-value",
       "maths-t1a-number-detectives"
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "workbook-english-t1a",
@@ -10035,17 +10927,75 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1A",
     "topic": "Mixed revision",
     "title": "Term 1A English revision workbook",
-    "description": "Combined printable workbook containing 2 topic packs in sequence. Includes 6 learning pages and a separate answer booklet.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 10 pages; separate answer guide.",
     "objective": "Read carefully, answer with evidence and check capital letters and punctuation.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 60,
+    "minutes": 80,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": true,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "English • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "story-map",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Reading & sentence skills",
+            "page": 3
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 10
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Read a text twice: first for meaning, then to find clues. A complete sentence expresses a whole idea.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Retrieve = find a fact. Infer = work out an idea from clues. Evidence = the words that support it.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL",
+            "text": "Text: The child hid behind the door. Inference: They might be nervous because they hid.",
+            "tone": "plain"
+          },
+          {
+            "label": "CHECK YOUR WRITING",
+            "text": "Begin with a capital letter; finish with suitable punctuation. Use because to explain a reason.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Correct: the dog ran home",
+            1
+          ],
+          [
+            "Which word helps you introduce a reason: but or because?",
+            1
+          ]
+        ],
+        "sourceTitle": "Reading and sentence toolkit",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Green · Build confidence",
         "pathway": "Green",
@@ -10111,6 +11061,7 @@ const RESOURCE_CATALOG=[
             5
           ]
         ],
+        "reflect": "Can I check my evidence, spelling and punctuation?",
         "sourceTitle": "The unexpected visitor",
         "sourceLabel": "Red · Reason and challenge"
       },
@@ -10178,11 +11129,43 @@ const RESOURCE_CATALOG=[
             5
           ]
         ],
+        "reflect": "Can I check my evidence, spelling and punctuation?",
         "sourceTitle": "Sentence workshop",
         "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
+        "items": [
+          [
+            "Read: A small parcel lay on the step. Ella checked the label before carrying it to her neighbour. What does this suggest about Ella? Give evidence.",
+            3
+          ],
+          [
+            "Correct: the parcel belonged to mr lee",
+            2
+          ],
+          [
+            "Join: The box was heavy. Ella carried it carefully.",
+            2
+          ],
+          [
+            "Write three sentences describing a helpful action.",
+            5
+          ]
+        ],
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. The dog ran home.",
+        "2. Because."
+      ],
       [
         "1. At dusk.",
         "2. A tiny, wet dog.",
@@ -10214,13 +11197,20 @@ const RESOURCE_CATALOG=[
         "1. My friend and I walked to the library. It was closed.",
         "2. Example: I wore a coat because it was cold.",
         "3. Accept three coherent sentences with correct capitals and end punctuation."
+      ],
+      [
+        "1. She is thoughtful or responsible because she checked the label and returned the parcel.",
+        "2. The parcel belonged to Mr Lee.",
+        "3. The box was heavy, so Ella carried it carefully; other sensible conjunction accepted.",
+        "4. Accept three linked sentences with correct capital letters and end punctuation."
       ]
     ],
     "sourcePacks": [
       "english-t1a-story-clues",
       "english-t1a-sentence-builder"
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "workbook-science-t1a",
@@ -10229,17 +11219,80 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1A",
     "topic": "Mixed revision",
     "title": "Term 1A Science revision workbook",
-    "description": "Combined printable workbook containing 3 topic packs in sequence. Includes 9 learning pages and a separate answer booklet.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 14 pages; separate answer guide.",
     "objective": "Skeletons support, protect and help movement. Vertebrates have backbones. Healthy habits help reduce the spread of disease.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 100,
+    "minutes": 120,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "Science • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "skeleton",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Skeletons & movement",
+            "page": 3
+          },
+          {
+            "title": "Health & disease",
+            "page": 10
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 14
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "A skeleton supports the body, protects organs and helps movement. The model shows an example of an internal skeleton.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Skull • spine • rib cage • joints • muscles • vertebrate • invertebrate.",
+            "tone": "tint"
+          },
+          {
+            "label": "KEY IDEA",
+            "text": "A vertebrate has a backbone. Muscles contract and pull on bones, moving them at joints.",
+            "tone": "plain"
+          },
+          {
+            "label": "REMEMBER",
+            "text": "Crabs have external skeletons. Not every invertebrate has a hard skeleton.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "skeleton",
+        "items": [
+          [
+            "What protects the brain?",
+            1
+          ],
+          [
+            "Is a fish a vertebrate? Why?",
+            2
+          ]
+        ],
+        "sourceTitle": "Skeletons and movement guide",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Green · Build confidence",
         "intro": "A skeleton supports the body, protects organs and helps movement.",
@@ -10325,8 +11378,113 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Red",
+        "reflect": "Can I use evidence and scientific words?",
         "sourceTitle": "Bones, muscles and movement",
         "sourceLabel": "Red · reasoning"
+      },
+      {
+        "label": "Green · Build confidence",
+        "pathway": "Green",
+        "intro": "A vertebrate has a backbone. An invertebrate does not.",
+        "diagram": "animal-skeletons",
+        "items": [
+          [
+            "Which pictured animal is a vertebrate?",
+            1
+          ],
+          [
+            "Which pictured animal has a hard outer skeleton?",
+            1
+          ],
+          [
+            "Is the worm a vertebrate or an invertebrate?",
+            1
+          ],
+          [
+            "Name one job of a human skeleton.",
+            2
+          ]
+        ],
+        "sourceTitle": "Animal skeleton explorers",
+        "sourceLabel": "Green · Build confidence"
+      },
+      {
+        "label": "Blue · Apply independently",
+        "pathway": "Blue",
+        "intro": "A crab has an exoskeleton. A fish has an internal skeleton.",
+        "items": [
+          [
+            "Explain one way the crab's outer skeleton helps it.",
+            3
+          ],
+          [
+            "Which bone protects the brain?",
+            1
+          ],
+          [
+            "Why do muscles and bones work together?",
+            3
+          ]
+        ],
+        "sourceTitle": "Animal skeleton explorers",
+        "sourceLabel": "Blue · Apply independently"
+      },
+      {
+        "label": "Red · Reason and challenge",
+        "pathway": "Red",
+        "intro": "Use scientific words to compare animals.",
+        "items": [
+          [
+            "Compare the skeleton of a human and a crab.",
+            3
+          ],
+          [
+            "A worm has no hard skeleton. How can it still move?",
+            3
+          ],
+          [
+            "A pupil says all invertebrates are soft. Explain why this is false.",
+            3
+          ]
+        ],
+        "reflect": "Can I use evidence and scientific words?",
+        "sourceTitle": "Animal skeleton explorers",
+        "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Some microorganisms cause infectious diseases. They can spread in different ways.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Infection • disease • hygiene • medicine • microorganism.",
+            "tone": "tint"
+          },
+          {
+            "label": "GOOD HABITS",
+            "text": "Wash hands with soap and water, cover coughs and sneezes, and ask a trusted adult before taking medicine.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "Not all microorganisms cause illness. Some are harmless or helpful.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "hygiene",
+        "items": [
+          [
+            "Name one way to reduce the spread of infection.",
+            1
+          ],
+          [
+            "Who should help a child make decisions about medicine?",
+            1
+          ]
+        ],
+        "sourceTitle": "Healthy habits guide",
+        "sourceLabel": "Discover · key ideas"
       },
       {
         "label": "Green · Build confidence",
@@ -10407,79 +11565,49 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Red",
+        "reflect": "Can I use evidence and scientific words?",
         "sourceTitle": "Keeping healthy",
         "sourceLabel": "Red · reasoning"
       },
       {
-        "label": "Green · Build confidence",
-        "pathway": "Green",
-        "intro": "A vertebrate has a backbone. An invertebrate does not.",
-        "diagram": "animal-skeletons",
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
         "items": [
           [
-            "Which pictured animal is a vertebrate?",
-            1
-          ],
-          [
-            "Which pictured animal has a hard outer skeleton?",
-            1
-          ],
-          [
-            "Is the worm a vertebrate or an invertebrate?",
-            1
-          ],
-          [
-            "Name one job of a human skeleton.",
+            "Name one function of the spine.",
             2
+          ],
+          [
+            "Is a butterfly a vertebrate or an invertebrate? Explain.",
+            2
+          ],
+          [
+            "How are a crab's skeleton and a human's skeleton different?",
+            3
+          ],
+          [
+            "Explain why washing hands before eating is useful.",
+            3
+          ],
+          [
+            "Draw and label a simple human arm showing an elbow joint.",
+            4,
+            0,
+            "drawing"
           ]
         ],
-        "sourceTitle": "Animal skeleton explorers",
-        "sourceLabel": "Green · Build confidence"
-      },
-      {
-        "label": "Blue · Apply independently",
-        "pathway": "Blue",
-        "intro": "A crab has an exoskeleton. A fish has an internal skeleton.",
-        "items": [
-          [
-            "Explain one way the crab's outer skeleton helps it.",
-            3
-          ],
-          [
-            "Which bone protects the brain?",
-            1
-          ],
-          [
-            "Why do muscles and bones work together?",
-            3
-          ]
-        ],
-        "sourceTitle": "Animal skeleton explorers",
-        "sourceLabel": "Blue · Apply independently"
-      },
-      {
-        "label": "Red · Reason and challenge",
-        "pathway": "Red",
-        "intro": "Use scientific words to compare animals.",
-        "items": [
-          [
-            "Compare the skeleton of a human and a crab.",
-            3
-          ],
-          [
-            "A worm has no hard skeleton. How can it still move?",
-            3
-          ],
-          [
-            "A pupil says all invertebrates are soft. Explain why this is false.",
-            3
-          ]
-        ],
-        "sourceTitle": "Animal skeleton explorers",
-        "sourceLabel": "Red · Reason and challenge"
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. The skull.",
+        "2. Yes, it has a backbone."
+      ],
       [
         "1. Brain.",
         "2. Heart and lungs.",
@@ -10502,6 +11630,26 @@ const RESOURCE_CATALOG=[
         "4. Examples: bones support wings; joints allow wing movement."
       ],
       [
+        "1. A, the fish.",
+        "2. B, the crab.",
+        "3. Invertebrate.",
+        "4. Support, protection or helping movement."
+      ],
+      [
+        "1. It protects or supports its body.",
+        "2. Skull.",
+        "3. Muscles pull on bones to produce movement."
+      ],
+      [
+        "1. Humans have an internal skeleton; crabs have an external skeleton.",
+        "2. Muscles work with fluid pressure in its body to change shape and move.",
+        "3. Some, such as crabs and beetles, have hard exoskeletons."
+      ],
+      [
+        "1. For example, wash hands with soap and water.",
+        "2. A responsible trusted adult or healthcare professional."
+      ],
+      [
         "1. Able to spread from one organism to another, directly or indirectly.",
         "2. Examples: washing hands, covering coughs, staying home when unwell as advised.",
         "3. To reduce the chance of transferring harmful microorganisms to food or our mouths.",
@@ -10521,20 +11669,11 @@ const RESOURCE_CATALOG=[
         "4. A common cold is caused by viruses; antibiotics target bacteria."
       ],
       [
-        "1. A, the fish.",
-        "2. B, the crab.",
-        "3. Invertebrate.",
-        "4. Support, protection or helping movement."
-      ],
-      [
-        "1. It protects or supports its body.",
-        "2. Skull.",
-        "3. Muscles pull on bones to produce movement."
-      ],
-      [
-        "1. Humans have an internal skeleton; crabs have an external skeleton.",
-        "2. Muscles work with fluid pressure in its body to change shape and move.",
-        "3. Some, such as crabs and beetles, have hard exoskeletons."
+        "1. Support, protection of the spinal cord, or helping movement.",
+        "2. Invertebrate; it has no backbone.",
+        "3. Crab: external skeleton; human: internal skeleton.",
+        "4. It helps remove germs and reduce their transfer to food or the mouth.",
+        "5. Two arm sections connected at the elbow, with the joint labelled."
       ]
     ],
     "sourcePacks": [
@@ -10542,7 +11681,8 @@ const RESOURCE_CATALOG=[
       "science-health",
       "science-t1a-skeleton-types"
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "workbook-maths-t1b",
@@ -10551,17 +11691,572 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "topic": "Mixed revision",
     "title": "Term 1B Maths revision workbook",
-    "description": "Combined printable workbook containing 6 topic packs in sequence. Includes 18 learning pages and a separate answer booklet.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 26 pages; separate answer guide.",
     "objective": "Check calculations with inverse operations. Look for factors, multiples, shape properties and probability.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 210,
+    "minutes": 230,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "Maths • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "shapes",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Addition & subtraction",
+            "page": 3
+          },
+          {
+            "title": "Multiplication & factors",
+            "page": 7
+          },
+          {
+            "title": "Odd & even",
+            "page": 11
+          },
+          {
+            "title": "Probability",
+            "page": 15
+          },
+          {
+            "title": "2D shapes & sorting",
+            "page": 19
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 26
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Use place value to line up thousands, hundreds, tens and ones. Regroup when a column needs it.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Add • subtract • sum • difference • regroup • inverse.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "468 + 257 = 725. Check with 725 − 257 = 468.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "Subtracting a larger digit from a smaller digit in one column may require regrouping. Do not simply reverse the digits.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Calculate 346 + 158.",
+            2
+          ],
+          [
+            "Check the answer using subtraction.",
+            2
+          ]
+        ],
+        "sourceTitle": "Calculation and inverse guide",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "label": "Green · Build confidence",
+        "intro": "Example: 426 + 185 = 611. Check: 611 - 185 = 426. Show your working.",
+        "items": [
+          [
+            "368 + 247",
+            3,
+            0,
+            "grid"
+          ],
+          [
+            "1,458 + 2,376",
+            3,
+            0,
+            "grid"
+          ],
+          [
+            "904 - 376",
+            3,
+            0,
+            "grid"
+          ],
+          [
+            "5,002 - 1,486",
+            3,
+            0,
+            "grid"
+          ]
+        ],
+        "pathway": "Green",
+        "sourceTitle": "Add, subtract and check",
+        "sourceLabel": "Green · Build confidence"
+      },
+      {
+        "label": "Blue · Apply independently",
+        "intro": "Set out each calculation carefully. Use the blank grids for working.",
+        "items": [
+          [
+            "2,765 + 1,468",
+            5,
+            0,
+            "grid"
+          ],
+          [
+            "6,103 − 2,849",
+            5,
+            0,
+            "grid"
+          ],
+          [
+            "A shop sold 675 tickets on Saturday and 489 on Sunday. How many altogether?",
+            3
+          ],
+          [
+            "Check your answer to question 3 with subtraction.",
+            2
+          ]
+        ],
+        "pathway": "Blue",
+        "sourceTitle": "Add, subtract and check",
+        "sourceLabel": "Blue · Apply independently"
+      },
+      {
+        "label": "Red · reasoning",
+        "intro": "Use an estimate or inverse calculation to check each answer.",
+        "items": [
+          [
+            "A library has 1,248 books and buys 386 more. It then lends 279. How many books remain?",
+            4
+          ],
+          [
+            "Find the missing number: 2,604 + ___ = 4,031.",
+            3
+          ],
+          [
+            "A pupil calculates 701 - 298 = 497. Explain the error using an estimate and find the correct answer.",
+            3
+          ],
+          [
+            "Find two different pairs of whole numbers with a difference of 325.",
+            2
+          ]
+        ],
+        "pathway": "Red",
+        "reflect": "Can I explain my method without help?",
+        "sourceTitle": "Add, subtract and check",
+        "sourceLabel": "Red · reasoning"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "An array shows equal rows and columns. Multiplication and division are inverse operations.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Factor • multiple • product • equal groups • division.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "3 × 6 = 18, so 3 and 6 are factors of 18. 18 is a multiple of 3 and 6.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "A factor divides a whole number exactly. A multiple is a result of multiplying by a whole number.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "array",
+        "items": [
+          [
+            "Find all positive factors of 12.",
+            2
+          ],
+          [
+            "Give the next multiple of 6 after 18.",
+            1
+          ]
+        ],
+        "sourceTitle": "Multiplication, factors and multiples guide",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "label": "Green · Build confidence",
+        "intro": "A factor divides a number exactly. Multiples of 6 include 6, 12 and 18.",
+        "items": [
+          [
+            "List the first five positive multiples of 7.",
+            2
+          ],
+          [
+            "List all positive factors of 24.",
+            2
+          ],
+          [
+            "36 × 4",
+            3
+          ],
+          [
+            "128 × 6",
+            3
+          ],
+          [
+            "Find the missing factor: 8 × ___ = 56.",
+            1
+          ]
+        ],
+        "pathway": "Green",
+        "sourceTitle": "Multiples, factors and multiplication",
+        "sourceLabel": "Green · Build confidence"
+      },
+      {
+        "label": "Blue · Apply independently",
+        "intro": "An array shows equal rows. Use multiplication to describe it.",
+        "items": [
+          [
+            "Write two multiplication facts for the array.",
+            2
+          ],
+          [
+            "List the positive factors of 30.",
+            2
+          ],
+          [
+            "Which of 18, 25, 36 and 42 are multiples of 6?",
+            2
+          ],
+          [
+            "Calculate 207 × 4.",
+            4,
+            0,
+            "grid"
+          ]
+        ],
+        "diagram": "array",
+        "pathway": "Blue",
+        "sourceTitle": "Multiples, factors and multiplication",
+        "sourceLabel": "Blue · Apply independently"
+      },
+      {
+        "label": "Red · reasoning",
+        "intro": "Show calculations and explain patterns.",
+        "items": [
+          [
+            "Find all common positive factors of 18 and 24.",
+            3
+          ],
+          [
+            "Find the smallest positive common multiple of 4 and 6.",
+            2
+          ],
+          [
+            "There are 8 boxes with 136 pencils in each. How many pencils are there?",
+            3
+          ],
+          [
+            "A number is a multiple of 6 and a factor of 48. Find every possibility.",
+            3
+          ],
+          [
+            "Explain why every multiple of 8 is also a multiple of 4.",
+            2
+          ]
+        ],
+        "pathway": "Red",
+        "reflect": "Can I explain my method without help?",
+        "sourceTitle": "Multiples, factors and multiplication",
+        "sourceLabel": "Red · reasoning"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "An even whole number can be grouped into pairs with none left over. An odd number has one left over.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Odd • even • pair • pattern • sum.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "5 + 7 = 12: the two unpaired ones make another pair, so the result is even.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "A number's last digit tells you whether it is odd or even, not its first digit.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "pairs",
+        "items": [
+          [
+            "Is 3,106 odd or even?",
+            1
+          ],
+          [
+            "Is the sum of two even numbers always even?",
+            1
+          ]
+        ],
+        "sourceTitle": "Odd and even patterns guide",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "label": "Green · Build confidence",
+        "intro": "Even numbers can be arranged in pairs with none left over.",
+        "items": [
+          [
+            "Copy only the even numbers: 13, 28, 45, 62, 99, 104.",
+            2
+          ],
+          [
+            "Is 317 odd or even? Explain.",
+            2
+          ],
+          [
+            "Calculate 23 + 18. Is the answer odd or even?",
+            2
+          ],
+          [
+            "Calculate 45 + 17. Is the answer odd or even?",
+            2
+          ],
+          [
+            "Continue: 18, 24, 30, ___, ___.",
+            1
+          ]
+        ],
+        "pathway": "Green",
+        "sourceTitle": "Odd and even patterns",
+        "sourceLabel": "Green · Build confidence"
+      },
+      {
+        "label": "Blue · Apply independently",
+        "intro": "Look at the two groups of counters. Pair them without leaving out a counter.",
+        "items": [
+          [
+            "Which group is odd? Explain.",
+            2
+          ],
+          [
+            "Predict the parity of 63 + 51. Check.",
+            2
+          ],
+          [
+            "Predict the parity of 42 + 75. Check.",
+            2
+          ],
+          [
+            "Find three different even numbers that add to 30.",
+            3
+          ]
+        ],
+        "diagram": "pairs",
+        "pathway": "Blue",
+        "sourceTitle": "Odd and even patterns",
+        "sourceLabel": "Blue · Apply independently"
+      },
+      {
+        "label": "Red · reasoning",
+        "intro": "Use examples and a general explanation.",
+        "items": [
+          [
+            "Predict whether the sum of two odd numbers is odd or even. Explain using pairs.",
+            3
+          ],
+          [
+            "Can the sum of an even and an odd number be even? Explain.",
+            3
+          ],
+          [
+            "Find three different pairs of odd numbers with a sum of 40.",
+            3
+          ],
+          [
+            "Explain why an odd number multiplied by an even number is always even.",
+            3
+          ]
+        ],
+        "pathway": "Red",
+        "reflect": "Can I explain my method without help?",
+        "sourceTitle": "Odd and even patterns",
+        "sourceLabel": "Red · reasoning"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Probability describes how likely an event is. Equal-sized spinner sections have equal chances on a fair spinner.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Certain • likely • equally likely • unlikely • impossible.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "If 2 of 4 equal sections are blue, blue has a chance of 2/4 or 1/2.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "A likely outcome is not guaranteed. The actual results of a few spins can differ from expectations.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "spinner",
+        "items": [
+          [
+            "On the pictured spinner, which letter is most likely?",
+            1
+          ],
+          [
+            "Are B and C equally likely?",
+            1
+          ]
+        ],
+        "sourceTitle": "Chance and fairness guide",
+        "sourceLabel": "Discover · key ideas"
+      },
+      {
+        "label": "Green · Build confidence",
+        "intro": "Use impossible, unlikely, equally likely, likely or certain.",
+        "items": [
+          [
+            "A bag contains 5 red counters and no blue counters. Describe the chance of choosing blue.",
+            2
+          ],
+          [
+            "A fair coin is tossed. Compare the chances of heads and tails.",
+            2
+          ],
+          [
+            "A bag has 8 green and 2 yellow counters. Which colour is more likely to be drawn?",
+            2
+          ],
+          [
+            "A normal six-sided die is rolled. Is rolling a number from 1 to 6 certain?",
+            2
+          ],
+          [
+            "Draw a spinner with four equal sections, two red and two blue.",
+            4
+          ]
+        ],
+        "pathway": "Green",
+        "sourceTitle": "Chance and fair games",
+        "sourceLabel": "Green · Build confidence"
+      },
+      {
+        "label": "Blue · Apply independently",
+        "intro": "The diagram shows a fair spinner with four equally sized sectors.",
+        "items": [
+          [
+            "Which letter is most likely to appear?",
+            1
+          ],
+          [
+            "Compare the chances of B and C.",
+            2
+          ],
+          [
+            "Is landing on D impossible? Explain.",
+            2
+          ],
+          [
+            "Change one A sector to B. Which letter is now most likely?",
+            2
+          ],
+          [
+            "Explain why a spinner result cannot be guaranteed on one spin.",
+            3
+          ]
+        ],
+        "diagram": "spinner",
+        "pathway": "Blue",
+        "sourceTitle": "Chance and fair games",
+        "sourceLabel": "Blue · Apply independently"
+      },
+      {
+        "label": "Red · reasoning",
+        "intro": "Explain using the number of equally likely outcomes.",
+        "items": [
+          [
+            "A spinner has six equal sections, four marked A and two B. Is it fair if A and B are competing?",
+            3
+          ],
+          [
+            "A coin lands heads 7 times in 10 tosses. Does this prove the coin is unfair? Explain.",
+            3
+          ],
+          [
+            "Design a fair game for three players using a die.",
+            3
+          ],
+          [
+            "Toss a coin 20 times. Record heads and tails and compare your totals.",
+            4
+          ]
+        ],
+        "pathway": "Red",
+        "reflect": "Can I explain my method without help?",
+        "sourceTitle": "Chance and fair games",
+        "sourceLabel": "Red · reasoning"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "A polygon is a closed flat shape with straight sides. Classify shapes by their properties.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Side • vertex • right angle • parallel • quadrilateral.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "A square has four equal sides and four right angles. It is also a rectangle.",
+            "tone": "plain"
+          },
+          {
+            "label": "SORTING RULE",
+            "text": "In a Venn diagram the overlap is for items that satisfy both rules. A Carroll diagram has four cells for two yes/no rules.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "shapes",
+        "items": [
+          [
+            "Which pictured shapes have four right angles?",
+            1
+          ],
+          [
+            "How many vertices does a triangle have?",
+            1
+          ]
+        ],
+        "sourceTitle": "Shape properties and sorting guide",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Green · Build confidence",
         "intro": "Example: A rectangle has 4 sides, 4 vertices and 4 right angles. Opposite sides are parallel.",
@@ -10649,344 +12344,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Red",
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "2D shapes and properties",
-        "sourceLabel": "Red · reasoning"
-      },
-      {
-        "label": "Green · Build confidence",
-        "intro": "Example: 426 + 185 = 611. Check: 611 - 185 = 426. Show your working.",
-        "items": [
-          [
-            "368 + 247",
-            3,
-            0,
-            "grid"
-          ],
-          [
-            "1,458 + 2,376",
-            3,
-            0,
-            "grid"
-          ],
-          [
-            "904 - 376",
-            3,
-            0,
-            "grid"
-          ],
-          [
-            "5,002 - 1,486",
-            3,
-            0,
-            "grid"
-          ]
-        ],
-        "pathway": "Green",
-        "sourceTitle": "Add, subtract and check",
-        "sourceLabel": "Green · Build confidence"
-      },
-      {
-        "label": "Blue · Apply independently",
-        "intro": "Set out each calculation carefully. Use the blank grids for working.",
-        "items": [
-          [
-            "2,765 + 1,468",
-            5,
-            0,
-            "grid"
-          ],
-          [
-            "6,103 − 2,849",
-            5,
-            0,
-            "grid"
-          ],
-          [
-            "A shop sold 675 tickets on Saturday and 489 on Sunday. How many altogether?",
-            3
-          ],
-          [
-            "Check your answer to question 3 with subtraction.",
-            2
-          ]
-        ],
-        "pathway": "Blue",
-        "sourceTitle": "Add, subtract and check",
-        "sourceLabel": "Blue · Apply independently"
-      },
-      {
-        "label": "Red · reasoning",
-        "intro": "Use an estimate or inverse calculation to check each answer.",
-        "items": [
-          [
-            "A library has 1,248 books and buys 386 more. It then lends 279. How many books remain?",
-            4
-          ],
-          [
-            "Find the missing number: 2,604 + ___ = 4,031.",
-            3
-          ],
-          [
-            "A pupil calculates 701 - 298 = 497. Explain the error using an estimate and find the correct answer.",
-            3
-          ],
-          [
-            "Find two different pairs of whole numbers with a difference of 325.",
-            2
-          ]
-        ],
-        "pathway": "Red",
-        "sourceTitle": "Add, subtract and check",
-        "sourceLabel": "Red · reasoning"
-      },
-      {
-        "label": "Green · Build confidence",
-        "intro": "A factor divides a number exactly. Multiples of 6 include 6, 12 and 18.",
-        "items": [
-          [
-            "List the first five positive multiples of 7.",
-            2
-          ],
-          [
-            "List all positive factors of 24.",
-            2
-          ],
-          [
-            "36 × 4",
-            3
-          ],
-          [
-            "128 × 6",
-            3
-          ],
-          [
-            "Find the missing factor: 8 × ___ = 56.",
-            1
-          ]
-        ],
-        "pathway": "Green",
-        "sourceTitle": "Multiples, factors and multiplication",
-        "sourceLabel": "Green · Build confidence"
-      },
-      {
-        "label": "Blue · Apply independently",
-        "intro": "An array shows equal rows. Use multiplication to describe it.",
-        "items": [
-          [
-            "Write two multiplication facts for the array.",
-            2
-          ],
-          [
-            "List the positive factors of 30.",
-            2
-          ],
-          [
-            "Which of 18, 25, 36 and 42 are multiples of 6?",
-            2
-          ],
-          [
-            "Calculate 207 × 4.",
-            4,
-            0,
-            "grid"
-          ]
-        ],
-        "diagram": "array",
-        "pathway": "Blue",
-        "sourceTitle": "Multiples, factors and multiplication",
-        "sourceLabel": "Blue · Apply independently"
-      },
-      {
-        "label": "Red · reasoning",
-        "intro": "Show calculations and explain patterns.",
-        "items": [
-          [
-            "Find all common positive factors of 18 and 24.",
-            3
-          ],
-          [
-            "Find the smallest positive common multiple of 4 and 6.",
-            2
-          ],
-          [
-            "There are 8 boxes with 136 pencils in each. How many pencils are there?",
-            3
-          ],
-          [
-            "A number is a multiple of 6 and a factor of 48. Find every possibility.",
-            3
-          ],
-          [
-            "Explain why every multiple of 8 is also a multiple of 4.",
-            2
-          ]
-        ],
-        "pathway": "Red",
-        "sourceTitle": "Multiples, factors and multiplication",
-        "sourceLabel": "Red · reasoning"
-      },
-      {
-        "label": "Green · Build confidence",
-        "intro": "Even numbers can be arranged in pairs with none left over.",
-        "items": [
-          [
-            "Copy only the even numbers: 13, 28, 45, 62, 99, 104.",
-            2
-          ],
-          [
-            "Is 317 odd or even? Explain.",
-            2
-          ],
-          [
-            "Calculate 23 + 18. Is the answer odd or even?",
-            2
-          ],
-          [
-            "Calculate 45 + 17. Is the answer odd or even?",
-            2
-          ],
-          [
-            "Continue: 18, 24, 30, ___, ___.",
-            1
-          ]
-        ],
-        "pathway": "Green",
-        "sourceTitle": "Odd and even patterns",
-        "sourceLabel": "Green · Build confidence"
-      },
-      {
-        "label": "Blue · Apply independently",
-        "intro": "Look at the two groups of counters. Pair them without leaving out a counter.",
-        "items": [
-          [
-            "Which group is odd? Explain.",
-            2
-          ],
-          [
-            "Predict the parity of 63 + 51. Check.",
-            2
-          ],
-          [
-            "Predict the parity of 42 + 75. Check.",
-            2
-          ],
-          [
-            "Find three different even numbers that add to 30.",
-            3
-          ]
-        ],
-        "diagram": "pairs",
-        "pathway": "Blue",
-        "sourceTitle": "Odd and even patterns",
-        "sourceLabel": "Blue · Apply independently"
-      },
-      {
-        "label": "Red · reasoning",
-        "intro": "Use examples and a general explanation.",
-        "items": [
-          [
-            "Predict whether the sum of two odd numbers is odd or even. Explain using pairs.",
-            3
-          ],
-          [
-            "Can the sum of an even and an odd number be even? Explain.",
-            3
-          ],
-          [
-            "Find three different pairs of odd numbers with a sum of 40.",
-            3
-          ],
-          [
-            "Explain why an odd number multiplied by an even number is always even.",
-            3
-          ]
-        ],
-        "pathway": "Red",
-        "sourceTitle": "Odd and even patterns",
-        "sourceLabel": "Red · reasoning"
-      },
-      {
-        "label": "Green · Build confidence",
-        "intro": "Use impossible, unlikely, equally likely, likely or certain.",
-        "items": [
-          [
-            "A bag contains 5 red counters and no blue counters. Describe the chance of choosing blue.",
-            2
-          ],
-          [
-            "A fair coin is tossed. Compare the chances of heads and tails.",
-            2
-          ],
-          [
-            "A bag has 8 green and 2 yellow counters. Which colour is more likely to be drawn?",
-            2
-          ],
-          [
-            "A normal six-sided die is rolled. Is rolling a number from 1 to 6 certain?",
-            2
-          ],
-          [
-            "Draw a spinner with four equal sections, two red and two blue.",
-            4
-          ]
-        ],
-        "pathway": "Green",
-        "sourceTitle": "Chance and fair games",
-        "sourceLabel": "Green · Build confidence"
-      },
-      {
-        "label": "Blue · Apply independently",
-        "intro": "The diagram shows a fair spinner with four equally sized sectors.",
-        "items": [
-          [
-            "Which letter is most likely to appear?",
-            1
-          ],
-          [
-            "Compare the chances of B and C.",
-            2
-          ],
-          [
-            "Is landing on D impossible? Explain.",
-            2
-          ],
-          [
-            "Change one A sector to B. Which letter is now most likely?",
-            2
-          ],
-          [
-            "Explain why a spinner result cannot be guaranteed on one spin.",
-            3
-          ]
-        ],
-        "diagram": "spinner",
-        "pathway": "Blue",
-        "sourceTitle": "Chance and fair games",
-        "sourceLabel": "Blue · Apply independently"
-      },
-      {
-        "label": "Red · reasoning",
-        "intro": "Explain using the number of equally likely outcomes.",
-        "items": [
-          [
-            "A spinner has six equal sections, four marked A and two B. Is it fair if A and B are competing?",
-            3
-          ],
-          [
-            "A coin lands heads 7 times in 10 tosses. Does this prove the coin is unfair? Explain.",
-            3
-          ],
-          [
-            "Design a fair game for three players using a die.",
-            3
-          ],
-          [
-            "Toss a coin 20 times. Record heads and tails and compare your totals.",
-            4
-          ]
-        ],
-        "pathway": "Red",
-        "sourceTitle": "Chance and fair games",
         "sourceLabel": "Red · reasoning"
       },
       {
@@ -11054,31 +12413,48 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Red",
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "Sort shapes with Carroll and Venn diagrams",
         "sourceLabel": "Red · Reasoning"
+      },
+      {
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
+        "items": [
+          [
+            "Calculate 648 + 279.",
+            2
+          ],
+          [
+            "Calculate 1,500 − 684.",
+            3
+          ],
+          [
+            "Give three positive multiples of 8 greater than 20.",
+            2
+          ],
+          [
+            "Is 27 + 35 odd or even? Explain using pairs.",
+            3
+          ],
+          [
+            "Draw a quadrilateral with two pairs of parallel sides.",
+            4,
+            0,
+            "drawing"
+          ]
+        ],
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
       [
-        "1. 5 sides and 5 vertices.",
-        "2. Triangle.",
-        "3. 4 right angles.",
-        "4. A rectangle with arrows on two opposite sides.",
-        "5. A square with four right-angle marks.",
-        "6. Hexagon."
-      ],
-      [
-        "1. C.",
-        "2. A and B.",
-        "3. D.",
-        "4. Both have four right angles; B has all sides equal, while A does not.",
-        "5. Accept any four-sided polygon with four vertices correctly marked."
-      ],
-      [
-        "1. No. A rectangle can have two longer sides and two shorter sides; a square has four equal sides.",
-        "2. Example: a square and a non-square rectangle. Both have four sides and four right angles; the square has four equal sides, the non-square rectangle does not.",
-        "3. No. A square must have four right angles.",
-        "4. Answers vary. Check that the clues match the intended shape."
+        "1. 504.",
+        "2. 504 − 158 = 346."
       ],
       [
         "1. 615.",
@@ -11097,6 +12473,10 @@ const RESOURCE_CATALOG=[
         "2. 1,427.",
         "3. 700 - 300 is about 400; correct difference 403.",
         "4. Examples: 500 - 175 and 700 - 375."
+      ],
+      [
+        "1. 1, 2, 3, 4, 6, 12.",
+        "2. 24."
       ],
       [
         "1. 7, 14, 21, 28, 35.",
@@ -11119,6 +12499,10 @@ const RESOURCE_CATALOG=[
         "5. Every group of 8 can be split into two groups of 4, so any multiple of 8 is also a multiple of 4."
       ],
       [
+        "1. Even.",
+        "2. Yes; all objects can still be grouped into pairs."
+      ],
+      [
         "1. 28, 62, 104.",
         "2. Odd; its ones digit is 7.",
         "3. 41, odd.",
@@ -11136,6 +12520,10 @@ const RESOURCE_CATALOG=[
         "2. No; one unpaired item remains.",
         "3. Examples: 1+39, 3+37, 5+35.",
         "4. An even number of equal groups can be paired, so the total is even."
+      ],
+      [
+        "1. A.",
+        "2. Yes, each has one equal section."
       ],
       [
         "1. Impossible.",
@@ -11158,6 +12546,31 @@ const RESOURCE_CATALOG=[
         "4. Results vary; frequencies should total 20. Compare using the actual results."
       ],
       [
+        "1. A and B.",
+        "2. Three."
+      ],
+      [
+        "1. 5 sides and 5 vertices.",
+        "2. Triangle.",
+        "3. 4 right angles.",
+        "4. A rectangle with arrows on two opposite sides.",
+        "5. A square with four right-angle marks.",
+        "6. Hexagon."
+      ],
+      [
+        "1. C.",
+        "2. A and B.",
+        "3. D.",
+        "4. Both have four right angles; B has all sides equal, while A does not.",
+        "5. Accept any four-sided polygon with four vertices correctly marked."
+      ],
+      [
+        "1. No. A rectangle can have two longer sides and two shorter sides; a square has four equal sides.",
+        "2. Example: a square and a non-square rectangle. Both have four sides and four right angles; the square has four equal sides, the non-square rectangle does not.",
+        "3. No. A square must have four right angles.",
+        "4. Answers vary. Check that the clues match the intended shape."
+      ],
+      [
         "1. A, B and D.",
         "2. A and B.",
         "3. C.",
@@ -11171,6 +12584,13 @@ const RESOURCE_CATALOG=[
         "1. Even only: 2, 4, 8; both: 6, 12; multiple of 3 only: 3, 9; outside: 7.",
         "2. It is both even and a multiple of 3.",
         "3. Example: 5, 11 or 13."
+      ],
+      [
+        "1. 927.",
+        "2. 816.",
+        "3. Examples: 24, 32, 40.",
+        "4. Even; two leftover ones form a pair.",
+        "5. Any valid parallelogram, rectangle, rhombus or square."
       ]
     ],
     "sourcePacks": [
@@ -11181,7 +12601,8 @@ const RESOURCE_CATALOG=[
       "maths-probability",
       "maths-sorting"
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "workbook-english-t1b",
@@ -11190,17 +12611,83 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "topic": "Mixed revision",
     "title": "Term 1B English revision workbook",
-    "description": "Combined printable workbook containing 5 topic packs in sequence. Includes 16 learning pages and a separate answer booklet.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 22 pages; separate answer guide.",
     "objective": "Retrieve facts, infer from clues, use first-person past tense in a diary and give reasons in persuasive writing.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 205,
+    "minutes": 225,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "English • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "story-map",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Reading & inference",
+            "page": 3
+          },
+          {
+            "title": "Diary writing",
+            "page": 13
+          },
+          {
+            "title": "Persuasive writing",
+            "page": 18
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 22
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Retrieval answers are found in the text. Inference answers use a clue and your own understanding.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Retrieve • infer • evidence • vocabulary • prediction.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL ANSWER",
+            "text": "Text: Sam gripped the rail and took a deep breath. I think Sam is nervous because he gripped the rail and took a deep breath.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "Do not simply copy the question or give a feeling without explaining the evidence.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "In the example, give one clue from the text.",
+            1
+          ],
+          [
+            "Which word introduces the evidence in the model?",
+            1
+          ]
+        ],
+        "sourceTitle": "Reading between the lines guide",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Green · Build confidence",
         "intro": "Read the story twice. Answer in full sentences.\nMaya stopped at the classroom door. Inside, the other children were chatting excitedly. She held her poster tightly and looked down at her shoes. When her friend waved, Maya smiled and stepped inside. By the end of the lesson, she was standing beside her poster, explaining her ideas to the class.",
@@ -11273,8 +12760,188 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Red",
+        "reflect": "Can I check my evidence, spelling and punctuation?",
         "sourceTitle": "Read between the lines",
         "sourceLabel": "Red · reasoning"
+      },
+      {
+        "label": "Green · Read and retrieve",
+        "intro": "A rover is a robotic vehicle designed to explore a planet's surface. Mars rovers carry cameras and scientific instruments. They take photographs, study rocks and send information back to Earth. The journey is difficult because the surface can be dusty and rocky. Scientists plan routes carefully to avoid hazards. Commands take time to travel between Earth and Mars, so a rover cannot always be controlled instantly.",
+        "items": [
+          [
+            "What is a rover?",
+            2
+          ],
+          [
+            "Name two jobs carried out by Mars rovers.",
+            2
+          ],
+          [
+            "Why do scientists plan routes carefully?",
+            2
+          ],
+          [
+            "What does hazards mean in this text?",
+            2
+          ]
+        ],
+        "pathway": "Green",
+        "sourceTitle": "A rover on Mars",
+        "sourceLabel": "Green · Read and retrieve"
+      },
+      {
+        "label": "Blue · Apply independently",
+        "intro": "Read the rover text on the Green page again. Use information from the passage.",
+        "items": [
+          [
+            "What equipment does the text say Mars rovers carry?",
+            2
+          ],
+          [
+            "Explain why the rover needs to send information back to Earth.",
+            3
+          ],
+          [
+            "Explain the meaning of instantly in this text.",
+            2
+          ],
+          [
+            "Write one fact and one inference from the text.",
+            4
+          ]
+        ],
+        "pathway": "Blue",
+        "sourceTitle": "A rover on Mars",
+        "sourceLabel": "Blue · Apply independently"
+      },
+      {
+        "label": "Red · Infer and explain",
+        "intro": "Refer back to the text on page 1. Give evidence for your answers.",
+        "items": [
+          [
+            "Why might scientists prefer a rover to explore a dangerous area?",
+            3
+          ],
+          [
+            "Why could delayed commands make exploring difficult?",
+            3
+          ],
+          [
+            "Explain how studying rocks may help scientists.",
+            3
+          ],
+          [
+            "Summarise the text in two sentences.",
+            3
+          ]
+        ],
+        "pathway": "Red",
+        "reflect": "Can I check my evidence, spelling and punctuation?",
+        "sourceTitle": "A rover on Mars",
+        "sourceLabel": "Red · Infer and explain"
+      },
+      {
+        "label": "Green · Build confidence",
+        "pathway": "Green",
+        "intro": "The rain had finally stopped. Sunlight shone through tiny drops of water in the air. A bright arc appeared above the trees. Leena stopped running and pointed towards the sky. Her little brother stared, forgetting the puddle beside his boots.",
+        "diagram": "rainbow",
+        "items": [
+          [
+            "What had stopped?",
+            1
+          ],
+          [
+            "What appeared above the trees?",
+            1
+          ],
+          [
+            "What did Leena do?",
+            2
+          ],
+          [
+            "Find one clue that her brother was fascinated.",
+            2
+          ]
+        ],
+        "sourceTitle": "A rainbow after the storm",
+        "sourceLabel": "Green · Build confidence"
+      },
+      {
+        "label": "Blue · Apply independently",
+        "pathway": "Blue",
+        "intro": "A rainbow is seen when light is refracted, reflected inside water droplets and refracted again.",
+        "items": [
+          [
+            "What two things are needed for the rainbow described?",
+            2
+          ],
+          [
+            "What does arc mean here?",
+            1
+          ],
+          [
+            "Why might Leena have stopped running? Use the story on the Green page.",
+            3
+          ]
+        ],
+        "sourceTitle": "A rainbow after the storm",
+        "sourceLabel": "Blue · Apply independently"
+      },
+      {
+        "label": "Red · Reason and challenge",
+        "pathway": "Red",
+        "intro": "Look back at the scene: Leena stopped running and pointed. Her brother stared.",
+        "items": [
+          [
+            "Explain how the writer shows wonder without naming the feeling.",
+            3
+          ],
+          [
+            "Write three vivid sentences describing another natural wonder.",
+            5
+          ],
+          [
+            "Choose a new title and justify it.",
+            3
+          ]
+        ],
+        "reflect": "Can I check my evidence, spelling and punctuation?",
+        "sourceTitle": "A rainbow after the storm",
+        "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "A diary records personal experiences and feelings. It often uses first person and past tense.",
+        "blocks": [
+          {
+            "label": "WRITING STRUCTURE",
+            "text": "Date and opening → events build → exciting or difficult moment → reflection and feelings.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL",
+            "text": "10 October. I stepped onto the deck as the wind tugged at my coat. My heart raced when I spotted land.",
+            "tone": "plain"
+          },
+          {
+            "label": "CHECKLIST",
+            "text": "Use I/we, time clues, past-tense verbs and sensory details. Show feelings through actions.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Change 'I see land' to past tense.",
+            1
+          ],
+          [
+            "Write one first-person sentence showing excitement.",
+            2
+          ]
+        ],
+        "sourceTitle": "Explorer's diary guide",
+        "sourceLabel": "Discover · key ideas"
       },
       {
         "label": "Green · Plan your diary",
@@ -11357,8 +13024,43 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Red",
+        "reflect": "Can I check my evidence, spelling and punctuation?",
         "sourceTitle": "Write an explorer's diary",
         "sourceLabel": "Red · Independent writing (2 of 2)"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "A persuasive letter explains a view and tries to convince a specific reader to act.",
+        "blocks": [
+          {
+            "label": "WRITING STRUCTURE",
+            "text": "Greeting → request → reasons with evidence → polite conclusion and sign-off.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL",
+            "text": "Please consider adding shaded reading areas because children need a comfortable place to read during sunny breaks.",
+            "tone": "plain"
+          },
+          {
+            "label": "CHECKLIST",
+            "text": "Use polite language, clear reasons and connectives such as because, therefore and also.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Write one polite request.",
+            1
+          ],
+          [
+            "Which word introduces a reason in the model?",
+            1
+          ]
+        ],
+        "sourceTitle": "Persuasive letter guide",
+        "sourceLabel": "Discover · key ideas"
       },
       {
         "label": "Green · Plan and persuade",
@@ -11428,154 +13130,43 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Red",
+        "reflect": "Can I check my evidence, spelling and punctuation?",
         "sourceTitle": "Write a letter to improve your school",
         "sourceLabel": "Red · Write the letter"
       },
       {
-        "label": "Green · Read and retrieve",
-        "intro": "A rover is a robotic vehicle designed to explore a planet's surface. Mars rovers carry cameras and scientific instruments. They take photographs, study rocks and send information back to Earth. The journey is difficult because the surface can be dusty and rocky. Scientists plan routes carefully to avoid hazards. Commands take time to travel between Earth and Mars, so a rover cannot always be controlled instantly.",
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
         "items": [
           [
-            "What is a rover?",
-            2
-          ],
-          [
-            "Name two jobs carried out by Mars rovers.",
-            2
-          ],
-          [
-            "Why do scientists plan routes carefully?",
-            2
-          ],
-          [
-            "What does hazards mean in this text?",
-            2
-          ]
-        ],
-        "pathway": "Green",
-        "sourceTitle": "A rover on Mars",
-        "sourceLabel": "Green · Read and retrieve"
-      },
-      {
-        "label": "Blue · Apply independently",
-        "intro": "Read the rover text on the Green page again. Use information from the passage.",
-        "items": [
-          [
-            "What equipment does the text say Mars rovers carry?",
-            2
-          ],
-          [
-            "Explain why the rover needs to send information back to Earth.",
+            "Read: The explorer shaded her eyes as a distant island appeared. She grinned and called to her crew. How did she feel? Use evidence.",
             3
           ],
           [
-            "Explain the meaning of instantly in this text.",
+            "Write a diary sentence about spotting the island, using first person and past tense.",
             2
           ],
           [
-            "Write one fact and one inference from the text.",
-            4
-          ]
-        ],
-        "pathway": "Blue",
-        "sourceTitle": "A rover on Mars",
-        "sourceLabel": "Blue · Apply independently"
-      },
-      {
-        "label": "Red · Infer and explain",
-        "intro": "Refer back to the text on page 1. Give evidence for your answers.",
-        "items": [
-          [
-            "Why might scientists prefer a rover to explore a dangerous area?",
+            "Write a polite persuasive request to protect a beach, including a reason.",
             3
           ],
           [
-            "Why could delayed commands make exploring difficult?",
-            3
-          ],
-          [
-            "Explain how studying rocks may help scientists.",
-            3
-          ],
-          [
-            "Summarise the text in two sentences.",
+            "Write a sentence describing a natural wonder using two sensory details.",
             3
           ]
         ],
-        "pathway": "Red",
-        "sourceTitle": "A rover on Mars",
-        "sourceLabel": "Red · Infer and explain"
-      },
-      {
-        "label": "Green · Build confidence",
-        "pathway": "Green",
-        "intro": "The rain had finally stopped. Sunlight shone through tiny drops of water in the air. A bright arc appeared above the trees. Leena stopped running and pointed towards the sky. Her little brother stared, forgetting the puddle beside his boots.",
-        "diagram": "rainbow",
-        "items": [
-          [
-            "What had stopped?",
-            1
-          ],
-          [
-            "What appeared above the trees?",
-            1
-          ],
-          [
-            "What did Leena do?",
-            2
-          ],
-          [
-            "Find one clue that her brother was fascinated.",
-            2
-          ]
-        ],
-        "sourceTitle": "A rainbow after the storm",
-        "sourceLabel": "Green · Build confidence"
-      },
-      {
-        "label": "Blue · Apply independently",
-        "pathway": "Blue",
-        "intro": "A rainbow is seen when light is refracted, reflected inside water droplets and refracted again.",
-        "items": [
-          [
-            "What two things are needed for the rainbow described?",
-            2
-          ],
-          [
-            "What does arc mean here?",
-            1
-          ],
-          [
-            "Why might Leena have stopped running? Use the story on the Green page.",
-            3
-          ]
-        ],
-        "sourceTitle": "A rainbow after the storm",
-        "sourceLabel": "Blue · Apply independently"
-      },
-      {
-        "label": "Red · Reason and challenge",
-        "pathway": "Red",
-        "intro": "Look back at the scene: Leena stopped running and pointed. Her brother stared.",
-        "items": [
-          [
-            "Explain how the writer shows wonder without naming the feeling.",
-            3
-          ],
-          [
-            "Write three vivid sentences describing another natural wonder.",
-            5
-          ],
-          [
-            "Choose a new title and justify it.",
-            3
-          ]
-        ],
-        "sourceTitle": "A rainbow after the storm",
-        "sourceLabel": "Red · Reason and challenge"
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. Gripped the rail or took a deep breath.",
+        "2. Because."
+      ],
       [
         "1. At the classroom door.",
         "2. Her poster.",
@@ -11593,43 +13184,6 @@ const RESOURCE_CATALOG=[
         "2. They may be friendly and supportive; the wave helped Maya smile and enter.",
         "3. She may have been worried about presenting or wanted to protect her work.",
         "4. Example: Finding My Confidence. It reflects Maya becoming more confident. Accept other supported answers."
-      ],
-      [
-        "1. Example: I stepped onto a sandy beach and saw tall trees.",
-        "2. Example: Later that morning, we followed a narrow path.",
-        "3. Example: I felt nervous when I heard a strange noise.",
-        "4. Example: I hoped tomorrow would bring another discovery."
-      ],
-      [
-        "1. Example: 10 October. I stepped onto the shore just after dawn.",
-        "2. Example: My hands shook as I heard a branch snap.",
-        "3. Example: Later that afternoon, we followed the path.",
-        "4. Example: I hoped we would find shelter before nightfall."
-      ],
-      [
-        "1. Look for setting, first-person pronouns and past tense.",
-        "2. Look for ordered events and time phrases."
-      ],
-      [
-        "1. Look for a clear event and personal reaction.",
-        "2. Look for reflection, feelings and a suitable ending."
-      ],
-      [
-        "1. Example: I believe our school should provide more shaded reading spaces.",
-        "2. Examples: a cooler space and a quiet place to read.",
-        "3. Example: Please consider adding a shaded reading corner.",
-        "4. Example: Although it may cost money, a small shaded area could be created gradually."
-      ],
-      [
-        "1. Example: More shade would provide a cooler place for children to read at lunchtime.",
-        "2. Example: Furthermore, a shaded reading space could encourage more children to enjoy books.",
-        "3. Example: Begin with a small covered seating area.",
-        "4. Example: Thank you for considering my suggestion."
-      ],
-      [
-        "1. Look for a clear purpose and appropriate tone.",
-        "2. Look for at least two relevant reasons with detail.",
-        "3. Look for a polite closing and sign-off."
       ],
       [
         "1. A robotic vehicle designed to explore a planet's surface.",
@@ -11664,6 +13218,57 @@ const RESOURCE_CATALOG=[
         "1. Leena stops and points; her brother stares and forgets the puddle.",
         "2. Accept coherent sensory description with suitable vocabulary and punctuation.",
         "3. Example: Colours in the Sky, because the story centres on a rainbow."
+      ],
+      [
+        "1. I saw land.",
+        "2. Example: I grinned and raced towards the rail."
+      ],
+      [
+        "1. Example: I stepped onto a sandy beach and saw tall trees.",
+        "2. Example: Later that morning, we followed a narrow path.",
+        "3. Example: I felt nervous when I heard a strange noise.",
+        "4. Example: I hoped tomorrow would bring another discovery."
+      ],
+      [
+        "1. Example: 10 October. I stepped onto the shore just after dawn.",
+        "2. Example: My hands shook as I heard a branch snap.",
+        "3. Example: Later that afternoon, we followed the path.",
+        "4. Example: I hoped we would find shelter before nightfall."
+      ],
+      [
+        "1. Look for setting, first-person pronouns and past tense.",
+        "2. Look for ordered events and time phrases."
+      ],
+      [
+        "1. Look for a clear event and personal reaction.",
+        "2. Look for reflection, feelings and a suitable ending."
+      ],
+      [
+        "1. Example: Please consider providing more books.",
+        "2. Because."
+      ],
+      [
+        "1. Example: I believe our school should provide more shaded reading spaces.",
+        "2. Examples: a cooler space and a quiet place to read.",
+        "3. Example: Please consider adding a shaded reading corner.",
+        "4. Example: Although it may cost money, a small shaded area could be created gradually."
+      ],
+      [
+        "1. Example: More shade would provide a cooler place for children to read at lunchtime.",
+        "2. Example: Furthermore, a shaded reading space could encourage more children to enjoy books.",
+        "3. Example: Begin with a small covered seating area.",
+        "4. Example: Thank you for considering my suggestion."
+      ],
+      [
+        "1. Look for a clear purpose and appropriate tone.",
+        "2. Look for at least two relevant reasons with detail.",
+        "3. Look for a polite closing and sign-off."
+      ],
+      [
+        "1. Excited or pleased; she grinned and called to the crew.",
+        "2. Example: I grinned when I spotted the island.",
+        "3. Accept a clear polite request and relevant reason.",
+        "4. Accept a meaningful sentence with two sensory details."
       ]
     ],
     "sourcePacks": [
@@ -11673,7 +13278,8 @@ const RESOURCE_CATALOG=[
       "english-reading-space",
       "english-t1b-natural-wonders"
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "workbook-science-t1b",
@@ -11682,17 +13288,76 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "topic": "Mixed revision",
     "title": "Term 1B Science revision workbook",
-    "description": "Combined printable workbook containing 3 topic packs in sequence. Includes 9 learning pages and a separate answer booklet.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 13 pages; separate answer guide.",
     "objective": "Energy is transferred, not created or destroyed. In a fair test, change one thing and measure the result.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 115,
+    "minutes": 135,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "Science • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "energy",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Energy",
+            "page": 3
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 13
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Energy is transferred between stores and surroundings. It is not created or destroyed.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Energy • transfer • light • sound • heating • movement.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL",
+            "text": "A battery-powered torch transfers energy from its chemical store to the surroundings by light and heating.",
+            "tone": "plain"
+          },
+          {
+            "label": "FAIR TEST",
+            "text": "Change one factor, keep relevant conditions the same, measure consistently and repeat.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "energy",
+        "items": [
+          [
+            "Name two outputs of a switched-on torch.",
+            1
+          ],
+          [
+            "Why repeat a measurement?",
+            2
+          ]
+        ],
+        "sourceTitle": "Energy transfer guide",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Green · Build confidence",
         "intro": "Example: A battery-powered torch transfers energy from its battery to light and thermal energy.",
@@ -11776,6 +13441,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Red",
+        "reflect": "Can I use evidence and scientific words?",
         "sourceTitle": "Energy in everyday life",
         "sourceLabel": "Red · reasoning"
       },
@@ -11854,6 +13520,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Red",
+        "reflect": "Can I use evidence and scientific words?",
         "sourceTitle": "Investigate a moving toy car",
         "sourceLabel": "Red · Record and explain"
       },
@@ -11924,11 +13591,49 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
+        "reflect": "Can I use evidence and scientific words?",
         "sourceTitle": "Energy detectives",
         "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
+        "items": [
+          [
+            "A loudspeaker is switched on. Name its useful output.",
+            1
+          ],
+          [
+            "Why may a motor become warm while running?",
+            2
+          ],
+          [
+            "A ramp is raised from 8 cm to 16 cm. What variable changes?",
+            1
+          ],
+          [
+            "One car travels 31 cm and another trial gives 35 cm at the same height. Why might repeating be helpful?",
+            3
+          ],
+          [
+            "Draw an energy transfer diagram for a battery-powered fan.",
+            4,
+            0,
+            "drawing"
+          ]
+        ],
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. Light and heating.",
+        "2. To check reliability or identify unusual results."
+      ],
       [
         "1. Light energy.",
         "2. Sound energy.",
@@ -11982,6 +13687,13 @@ const RESOURCE_CATALOG=[
         "1. Light and heating of the surroundings.",
         "2. Some energy is transferred by heating its components and surroundings.",
         "3. Battery chemical energy store → torch → light and heating."
+      ],
+      [
+        "1. Sound.",
+        "2. Some energy is transferred by heating.",
+        "3. Ramp height.",
+        "4. It helps check reliability or notice unusual results.",
+        "5. Battery chemical energy store → fan → movement, with possible sound and heating."
       ]
     ],
     "sourcePacks": [
@@ -11989,7 +13701,8 @@ const RESOURCE_CATALOG=[
       "science-energy-investigation",
       "science-t1b-energy-devices"
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "workbook-maths-t2a",
@@ -11998,17 +13711,76 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2A",
     "topic": "Mixed revision",
     "title": "Term 2A Maths revision workbook",
-    "description": "Combined printable workbook containing 3 topic packs in sequence. Includes 9 learning pages and a separate answer booklet.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 13 pages; separate answer guide.",
     "objective": "Refresh multiplication, division, shape properties and basic fraction models before the next units.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 90,
+    "minutes": 110,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": true,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "Maths • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "shapes",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Maths readiness",
+            "page": 3
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 13
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Refresh number facts and shape vocabulary before moving into shapes, fractions and angles.",
+        "blocks": [
+          {
+            "label": "NUMBER CHECK",
+            "text": "6 × 8 = 48, so 48 ÷ 8 = 6. To find 1/4 of 20, divide by 4 to get 5.",
+            "tone": "tint"
+          },
+          {
+            "label": "VISUAL CHECK",
+            "text": "Equal fractions of equal wholes cover the same amount. In the model A and B are equivalent.",
+            "tone": "plain"
+          },
+          {
+            "label": "GEOMETRY CHECK",
+            "text": "Parallel lines never meet in a plane. Perpendicular lines meet at a right angle.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "fraction-bars",
+        "items": [
+          [
+            "Find 1/3 of 18.",
+            1
+          ],
+          [
+            "Which two bars show the same shaded amount?",
+            1
+          ]
+        ],
+        "sourceTitle": "Maths readiness guide",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Green · Build confidence",
         "pathway": "Green",
@@ -12082,6 +13854,7 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "Shape detectives",
         "sourceLabel": "Red · Reason and challenge"
       },
@@ -12159,6 +13932,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "Fraction explorers",
         "sourceLabel": "Red · Reason and challenge"
       },
@@ -12231,11 +14005,49 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "Multiplication mission",
         "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
+        "items": [
+          [
+            "Calculate 8 × 7 and use division to check.",
+            2
+          ],
+          [
+            "Find 1/6 of 36.",
+            2
+          ],
+          [
+            "Draw two parallel lines and two perpendicular lines.",
+            4,
+            0,
+            "drawing"
+          ],
+          [
+            "Write an equivalent fraction for 2/3 with denominator 12.",
+            2
+          ],
+          [
+            "Explain why a square is a rectangle.",
+            3
+          ]
+        ],
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. 6.",
+        "2. A and B."
+      ],
       [
         "1. A and B.",
         "2. C.",
@@ -12285,6 +14097,13 @@ const RESOURCE_CATALOG=[
         "1. 1, 2, 3, 4, 6, 9, 12, 18, 36.",
         "2. 42 ÷ 8 is not a whole number.",
         "3. Example: 8 × 9 = 72; 72 ÷ 8 = 9; 72 ÷ 9 = 8."
+      ],
+      [
+        "1. 56; 56 ÷ 7 = 8 or 56 ÷ 8 = 7.",
+        "2. 6.",
+        "3. Two non-meeting parallel lines; two lines meeting at 90°.",
+        "4. 8/12.",
+        "5. It has four right angles, satisfying the definition of a rectangle."
       ]
     ],
     "sourcePacks": [
@@ -12292,7 +14111,8 @@ const RESOURCE_CATALOG=[
       "maths-t2a-fractions",
       "maths-t2a-multiplication-refresh"
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "workbook-english-t2a",
@@ -12301,17 +14121,76 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2A",
     "topic": "Mixed revision",
     "title": "Term 2A English revision workbook",
-    "description": "Combined printable workbook containing 2 topic packs in sequence. Includes 6 learning pages and a separate answer booklet.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 10 pages; separate answer guide.",
     "objective": "Prepare for adventure reading by using clues, past tense, descriptive words and speech punctuation.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 60,
+    "minutes": 80,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": true,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "English • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "story-map",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Reading & writing readiness",
+            "page": 3
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 10
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Prepare for adventure writing by revisiting past tense, description, speech and evidence.",
+        "blocks": [
+          {
+            "label": "VOCABULARY",
+            "text": "Setting • character • problem • resolution • dialogue.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL",
+            "text": "The narrow gate creaked open. 'Wait!' called Dad. I gripped his hand and stepped closer.",
+            "tone": "plain"
+          },
+          {
+            "label": "CHECKLIST",
+            "text": "Choose vivid verbs, use past tense, punctuate speech and show feelings through actions.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "story-map",
+        "items": [
+          [
+            "Change 'I find a key' to past tense.",
+            1
+          ],
+          [
+            "Give one detail that creates suspense in the model.",
+            1
+          ]
+        ],
+        "sourceTitle": "Adventure language readiness guide",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Green · Build confidence",
         "pathway": "Green",
@@ -12380,6 +14259,7 @@ const RESOURCE_CATALOG=[
             5
           ]
         ],
+        "reflect": "Can I check my evidence, spelling and punctuation?",
         "sourceTitle": "Language launchpad",
         "sourceLabel": "Red · Reason and challenge"
       },
@@ -12448,11 +14328,43 @@ const RESOURCE_CATALOG=[
             5
           ]
         ],
+        "reflect": "Can I check my evidence, spelling and punctuation?",
         "sourceTitle": "The lantern mystery",
         "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
+        "items": [
+          [
+            "Read: Noah held a note in his hand and stared at the unopened box. His fingers trembled. Infer how he felt and give evidence.",
+            3
+          ],
+          [
+            "Change to past tense: I run to the gate and find a clue.",
+            2
+          ],
+          [
+            "Punctuate: Wait called my sister",
+            2
+          ],
+          [
+            "Write two sentences beginning an adventure in a forest. Use a sensory detail.",
+            4
+          ]
+        ],
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. I found a key.",
+        "2. The gate creaked, or the narrator gripped Dad's hand."
+      ],
       [
         "1. Walked.",
         "2. Found.",
@@ -12485,13 +14397,20 @@ const RESOURCE_CATALOG=[
         "1. Example: Moonlight lit the quiet garden.",
         "2. Accept a linked problem and plausible solution.",
         "3. Accept an ending that shows emotion through action."
+      ],
+      [
+        "1. Nervous or anxious; his fingers trembled or he stared at the unopened box.",
+        "2. I ran to the gate and found a clue.",
+        "3. “Wait!” called my sister.",
+        "4. Accept two linked sentences establishing the setting and a sensory detail."
       ]
     ],
     "sourcePacks": [
       "english-t2a-language-bridge",
       "english-t2a-reading-ready"
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "workbook-science-t2a",
@@ -12500,17 +14419,76 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2A",
     "topic": "Mixed revision",
     "title": "Term 2A Science revision workbook",
-    "description": "Combined printable workbook containing 2 topic packs in sequence. Includes 6 learning pages and a separate answer booklet.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 10 pages; separate answer guide.",
     "objective": "Prepare for Materials by observing, comparing, measuring and planning fair tests.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 60,
+    "minutes": 80,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": true,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "Science • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "trial-data",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Working scientifically",
+            "page": 3
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 10
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "A fair investigation changes one variable and measures its effect, while keeping relevant conditions the same.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Observation • prediction • variable • measurement • evidence.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL",
+            "text": "Change ramp height; measure distance travelled; keep the same car, surface and release method.",
+            "tone": "plain"
+          },
+          {
+            "label": "CHECKLIST",
+            "text": "Repeat measurements, record units and use results to support your conclusion.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "trial-data",
+        "items": [
+          [
+            "Which height in the table gave the longest distances?",
+            1
+          ],
+          [
+            "What could stay the same in the ramp test?",
+            1
+          ]
+        ],
+        "sourceTitle": "Investigation readiness guide",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Green · Build confidence",
         "pathway": "Green",
@@ -12576,6 +14554,7 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "reflect": "Can I use evidence and scientific words?",
         "sourceTitle": "Science observation lab",
         "sourceLabel": "Red · Reason and challenge"
       },
@@ -12640,11 +14619,47 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
+        "reflect": "Can I use evidence and scientific words?",
         "sourceTitle": "Fair test workshop",
         "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
+        "items": [
+          [
+            "Name one tool for measuring length and one for temperature.",
+            2
+          ],
+          [
+            "A clear cup lets light through. Name that property.",
+            1
+          ],
+          [
+            "Plan a fair test of which paper towel absorbs more water. Name the variable to change.",
+            2
+          ],
+          [
+            "Name two things to keep the same.",
+            3
+          ],
+          [
+            "Why should the results be recorded using the same units?",
+            3
+          ]
+        ],
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. 20 cm.",
+        "2. For example, the car, surface or release method."
+      ],
       [
         "1. Metal, wood or plastic, depending on the spoon.",
         "2. For example, transparent or lightweight.",
@@ -12675,13 +14690,21 @@ const RESOURCE_CATALOG=[
         "1. Type of paper towel.",
         "2. Size, amount of water, time or testing method.",
         "3. Use the same measurement and units for each sample, and record in a table."
+      ],
+      [
+        "1. Ruler or tape measure; thermometer.",
+        "2. Transparent.",
+        "3. Type of paper towel.",
+        "4. Equal-sized pieces, same water volume, time or method; any two.",
+        "5. To compare results fairly and avoid confusion."
       ]
     ],
     "sourcePacks": [
       "science-t2a-observations",
       "science-t2a-fair-testing"
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "workbook-maths-t2b",
@@ -12690,17 +14713,84 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2B",
     "topic": "Mixed revision",
     "title": "Term 2B Maths revision workbook",
-    "description": "Combined printable workbook containing 8 topic packs in sequence. Includes 24 learning pages and a separate answer booklet.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 30 pages; separate answer guide.",
     "objective": "Explore shape properties, tessellation, symmetry, fractions and angles. Use models and explain your reasoning.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 240,
+    "minutes": 260,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "Maths • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "fraction-bars",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "2D shapes",
+            "page": 3
+          },
+          {
+            "title": "Fractions",
+            "page": 10
+          },
+          {
+            "title": "Angles",
+            "page": 20
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 30
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Identify polygons by their properties. Use shapes to make patterns, reflections and tessellations.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Polygon • quadrilateral • parallel • perpendicular • symmetry • tessellation.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "A non-square rectangle has two lines of symmetry. A square has four. Four square corners meet to make 360°.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "Not every quadrilateral is a rectangle. A tessellation has no gaps or overlaps.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "shapes",
+        "items": [
+          [
+            "Which pictured shape is a triangle?",
+            1
+          ],
+          [
+            "Can identical circles alone tessellate without gaps?",
+            1
+          ]
+        ],
+        "sourceTitle": "Shape explorer's knowledge organiser",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Green · Build confidence",
         "pathway": "Green",
@@ -12772,6 +14862,7 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "Mirror magic",
         "sourceLabel": "Red · Reason and challenge"
       },
@@ -12842,8 +14933,44 @@ const RESOURCE_CATALOG=[
             "grid"
           ]
         ],
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "Tiling the world",
         "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "A fraction represents equal parts of a whole. The denominator gives the number of equal parts; the numerator gives the selected parts.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Numerator • denominator • equivalent • unit fraction • whole.",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "3/4 of 20 = (20 ÷ 4) × 3 = 15. For equivalent fractions, multiply or divide both terms by the same non-zero factor.",
+            "tone": "plain"
+          },
+          {
+            "label": "WATCH OUT",
+            "text": "For equal wholes, a larger denominator does not always mean a greater fraction. 1/8 < 1/4.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "fraction-bars",
+        "items": [
+          [
+            "Which bars show equivalent fractions?",
+            1
+          ],
+          [
+            "Find 2/3 of 18.",
+            2
+          ]
+        ],
+        "sourceTitle": "Fraction explorer's knowledge organiser",
+        "sourceLabel": "Discover · key ideas"
       },
       {
         "label": "Green · Build confidence",
@@ -12916,6 +15043,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "Fraction number-line quest",
         "sourceLabel": "Red · Reason and challenge"
       },
@@ -12988,8 +15116,119 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "Fraction café",
         "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "label": "Green · Build confidence",
+        "pathway": "Green",
+        "intro": "The three equal-length bars show selected parts.",
+        "diagram": "fraction-bars",
+        "items": [
+          [
+            "Write the fraction shown in A and B.",
+            2
+          ],
+          [
+            "Explain what is the same about A and B.",
+            2
+          ],
+          [
+            "Is C equivalent to A?",
+            1
+          ],
+          [
+            "Draw equal bars showing 1/3 and 2/6.",
+            5,
+            0,
+            "drawing"
+          ]
+        ],
+        "sourceTitle": "Equivalent fraction workshop",
+        "sourceLabel": "Green · Build confidence"
+      },
+      {
+        "label": "Blue · Apply independently",
+        "pathway": "Blue",
+        "intro": "Multiply the numerator and denominator by the same positive whole number.",
+        "items": [
+          [
+            "Complete: 2/3 = ___/9.",
+            1
+          ],
+          [
+            "Complete: 3/5 = 6/___.",
+            1
+          ],
+          [
+            "Is 4/8 equivalent to 3/6? Explain.",
+            3
+          ],
+          [
+            "Give two fractions equivalent to 2/5.",
+            2
+          ]
+        ],
+        "sourceTitle": "Equivalent fraction workshop",
+        "sourceLabel": "Blue · Apply independently"
+      },
+      {
+        "label": "Red · Reason and challenge",
+        "pathway": "Red",
+        "intro": "Explain why the rule works.",
+        "items": [
+          [
+            "A pupil changes 2/5 into 3/6 by adding 1 to both numbers. Are they equivalent?",
+            3
+          ],
+          [
+            "Find the missing number: 5/6 = ___/24.",
+            2
+          ],
+          [
+            "Write three different fractions equal to 3/4.",
+            3
+          ]
+        ],
+        "reflect": "Can I explain my method without help?",
+        "sourceTitle": "Equivalent fraction workshop",
+        "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "An angle measures the turn between two rays. The size of an angle does not depend on the length of the rays.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Acute (<90° and >0°) • right (90°) • obtuse (>90° and <180°) • straight (180°).",
+            "tone": "tint"
+          },
+          {
+            "label": "WORKED EXAMPLE",
+            "text": "A quarter-turn is 90°; a half-turn is 180°; a full turn is 360°. Facing north, turn 90° clockwise to face east.",
+            "tone": "plain"
+          },
+          {
+            "label": "PROTRACTOR TIP",
+            "text": "Place the centre on the vertex, align the zero line with one ray, and read the correct scale.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "angle-trio",
+        "items": [
+          [
+            "Which model is obtuse?",
+            1
+          ],
+          [
+            "How many degrees are in three quarter-turns?",
+            1
+          ]
+        ],
+        "sourceTitle": "Angle explorer's knowledge organiser",
+        "sourceLabel": "Discover · key ideas"
       },
       {
         "label": "Green · Build confidence",
@@ -13066,6 +15305,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "Angle explorers",
         "sourceLabel": "Red · Reason and challenge"
       },
@@ -13141,81 +15381,8 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "Compass challenge",
-        "sourceLabel": "Red · Reason and challenge"
-      },
-      {
-        "label": "Green · Build confidence",
-        "pathway": "Green",
-        "intro": "The three equal-length bars show selected parts.",
-        "diagram": "fraction-bars",
-        "items": [
-          [
-            "Write the fraction shown in A and B.",
-            2
-          ],
-          [
-            "Explain what is the same about A and B.",
-            2
-          ],
-          [
-            "Is C equivalent to A?",
-            1
-          ],
-          [
-            "Draw equal bars showing 1/3 and 2/6.",
-            5,
-            0,
-            "drawing"
-          ]
-        ],
-        "sourceTitle": "Equivalent fraction workshop",
-        "sourceLabel": "Green · Build confidence"
-      },
-      {
-        "label": "Blue · Apply independently",
-        "pathway": "Blue",
-        "intro": "Multiply the numerator and denominator by the same positive whole number.",
-        "items": [
-          [
-            "Complete: 2/3 = ___/9.",
-            1
-          ],
-          [
-            "Complete: 3/5 = 6/___.",
-            1
-          ],
-          [
-            "Is 4/8 equivalent to 3/6? Explain.",
-            3
-          ],
-          [
-            "Give two fractions equivalent to 2/5.",
-            2
-          ]
-        ],
-        "sourceTitle": "Equivalent fraction workshop",
-        "sourceLabel": "Blue · Apply independently"
-      },
-      {
-        "label": "Red · Reason and challenge",
-        "pathway": "Red",
-        "intro": "Explain why the rule works.",
-        "items": [
-          [
-            "A pupil changes 2/5 into 3/6 by adding 1 to both numbers. Are they equivalent?",
-            3
-          ],
-          [
-            "Find the missing number: 5/6 = ___/24.",
-            2
-          ],
-          [
-            "Write three different fractions equal to 3/4.",
-            3
-          ]
-        ],
-        "sourceTitle": "Equivalent fraction workshop",
         "sourceLabel": "Red · Reason and challenge"
       },
       {
@@ -13281,11 +15448,53 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "reflect": "Can I explain my method without help?",
         "sourceTitle": "Protractor practice",
         "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
+        "items": [
+          [
+            "How many lines of symmetry does a non-square rectangle have?",
+            1
+          ],
+          [
+            "Find 5/8 of 32. Show your working.",
+            3
+          ],
+          [
+            "Complete: 3/5 = ___/20.",
+            2
+          ],
+          [
+            "A robot faces south and turns 270° clockwise. Where does it face?",
+            2
+          ],
+          [
+            "Explain why four square corners fit around a point.",
+            3
+          ],
+          [
+            "Draw an angle of 110° using a protractor and name its type.",
+            4,
+            0,
+            "drawing"
+          ]
+        ],
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. C.",
+        "2. No."
+      ],
       [
         "1. B.",
         "2. Two.",
@@ -13315,6 +15524,10 @@ const RESOURCE_CATALOG=[
         "1. No; gaps remain between circles.",
         "2. 6, because 6 × 60° = 360°.",
         "3. Accept a no-gap/no-overlap pattern, e.g. squares divided into right triangles."
+      ],
+      [
+        "1. A and B.",
+        "2. 12."
       ],
       [
         "1. 1/4.",
@@ -13351,6 +15564,27 @@ const RESOURCE_CATALOG=[
         "3. 24 apples: 16 ÷ 2 × 3."
       ],
       [
+        "1. A: 1/2; B: 2/4.",
+        "2. They have the same amount shaded.",
+        "3. No, 3/4 is greater than 1/2.",
+        "4. Each bar has one third of its length shaded."
+      ],
+      [
+        "1. 6/9.",
+        "2. 6/10.",
+        "3. Yes; both simplify to 1/2.",
+        "4. Examples: 4/10 and 6/15."
+      ],
+      [
+        "1. No. 2/5 = 4/10, while 3/6 = 5/10.",
+        "2. 20/24.",
+        "3. Examples: 6/8, 9/12, 12/16."
+      ],
+      [
+        "1. C.",
+        "2. 270°."
+      ],
+      [
         "1. A.",
         "2. B.",
         "3. C.",
@@ -13385,23 +15619,6 @@ const RESOURCE_CATALOG=[
         "3. Accept a sequence with a net turn of 0° or a multiple of 360°."
       ],
       [
-        "1. A: 1/2; B: 2/4.",
-        "2. They have the same amount shaded.",
-        "3. No, 3/4 is greater than 1/2.",
-        "4. Each bar has one third of its length shaded."
-      ],
-      [
-        "1. 6/9.",
-        "2. 6/10.",
-        "3. Yes; both simplify to 1/2.",
-        "4. Examples: 4/10 and 6/15."
-      ],
-      [
-        "1. No. 2/5 = 4/10, while 3/6 = 5/10.",
-        "2. 20/24.",
-        "3. Examples: 6/8, 9/12, 12/16."
-      ],
-      [
         "1. 45°; allow a 2° measuring tolerance.",
         "2. 90°; allow 2°.",
         "3. 135°; allow 2°."
@@ -13414,6 +15631,14 @@ const RESOURCE_CATALOG=[
         "1. They may have read the wrong scale, which gives 150° instead of 30°.",
         "2. 70°, allow 2°; vertex marked.",
         "3. 20°."
+      ],
+      [
+        "1. Two.",
+        "2. 32 ÷ 8 × 5 = 20.",
+        "3. 12/20.",
+        "4. East.",
+        "5. Each corner is 90°; 4 × 90° = 360°.",
+        "6. 110° within 2° tolerance; obtuse."
       ]
     ],
     "sourcePacks": [
@@ -13426,7 +15651,8 @@ const RESOURCE_CATALOG=[
       "maths-t2b-equivalent",
       "maths-t2b-angle-measure"
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "workbook-english-t2b",
@@ -13435,17 +15661,80 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2B",
     "topic": "Mixed revision",
     "title": "Term 2B English revision workbook",
-    "description": "Combined printable workbook containing 4 topic packs in sequence. Includes 12 learning pages and a separate answer booklet.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 17 pages; separate answer guide.",
     "objective": "Adventures have characters, settings, problems and resolutions. Travel writing uses precise details and directions.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 120,
+    "minutes": 140,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "English • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "story-map",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Adventures",
+            "page": 3
+          },
+          {
+            "title": "Going places",
+            "page": 10
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 17
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "A good adventure starts with a character and setting, then introduces a problem that creates suspense.",
+        "blocks": [
+          {
+            "label": "STORY STRUCTURE",
+            "text": "Opening → problem → climax → resolution. Link events with time phrases and past-tense verbs.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL",
+            "text": "The wooden bridge creaked. Asha gripped the rail. 'Keep close,' whispered her aunt.",
+            "tone": "plain"
+          },
+          {
+            "label": "CHECKLIST",
+            "text": "Show feelings, use sensory detail, punctuate speech and make the ending resolve the problem.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "story-map",
+        "items": [
+          [
+            "Find one detail that builds suspense in the model.",
+            1
+          ],
+          [
+            "Write a time phrase that could start the next event.",
+            1
+          ]
+        ],
+        "sourceTitle": "Adventure writer's knowledge organiser",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Green · Build confidence",
         "pathway": "Green",
@@ -13511,6 +15800,7 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "reflect": "Can I check my evidence, spelling and punctuation?",
         "sourceTitle": "The island message",
         "sourceLabel": "Red · Reason and challenge"
       },
@@ -13567,8 +15857,44 @@ const RESOURCE_CATALOG=[
             6
           ]
         ],
+        "reflect": "Can I check my evidence, spelling and punctuation?",
         "sourceTitle": "Adventure story builder",
         "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "Use precise place names and directions when giving instructions. Travel writing helps a reader imagine a journey.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Route • station • landmark • direction • journey • destination.",
+            "tone": "tint"
+          },
+          {
+            "label": "MODEL",
+            "text": "From the station, go east to the library, then north to the park. Follow local crossing rules.",
+            "tone": "plain"
+          },
+          {
+            "label": "WRITING CHECK",
+            "text": "A postcard has a greeting, travel details, personal comment and sign-off. Instructions use clear ordered verbs.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "town-map",
+        "items": [
+          [
+            "What is south of the library?",
+            1
+          ],
+          [
+            "Name an imperative verb in the model.",
+            1
+          ]
+        ],
+        "sourceTitle": "Travel writer's knowledge organiser",
+        "sourceLabel": "Discover · key ideas"
       },
       {
         "label": "Green · Build confidence",
@@ -13635,6 +15961,7 @@ const RESOURCE_CATALOG=[
             5
           ]
         ],
+        "reflect": "Can I check my evidence, spelling and punctuation?",
         "sourceTitle": "Explore a town",
         "sourceLabel": "Red · Reason and challenge"
       },
@@ -13699,11 +16026,43 @@ const RESOURCE_CATALOG=[
             10
           ]
         ],
+        "reflect": "Can I check my evidence, spelling and punctuation?",
         "sourceTitle": "Postcard from the coast",
         "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
+        "items": [
+          [
+            "Read: A tiny boat bobbed beside the harbour wall. Mei checked the folded map, then asked her grandfather which path to take. What does Mei's action suggest? Give evidence.",
+            3
+          ],
+          [
+            "Write two clear instructions for a visitor walking from a station to a museum.",
+            3
+          ],
+          [
+            "Rewrite: The cave was scary. Show fear through actions or senses.",
+            3
+          ],
+          [
+            "Write the final two sentences of an adventure story. Resolve the problem and show a feeling.",
+            4
+          ]
+        ],
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. The bridge creaked, or Asha gripped the rail.",
+        "2. Example: A moment later."
+      ],
       [
         "1. Caught among the rocks.",
         "2. Their grandfather.",
@@ -13732,6 +16091,10 @@ const RESOURCE_CATALOG=[
       [
         "1. Accept a logical, engaging response to the problem.",
         "2. Accept a satisfying resolution and emotion shown through action or description."
+      ],
+      [
+        "1. The school.",
+        "2. Go or follow."
       ],
       [
         "1. The park.",
@@ -13763,6 +16126,12 @@ const RESOURCE_CATALOG=[
       [
         "1. Accept three relevant ideas.",
         "2. Accept a coherent postcard with all four features."
+      ],
+      [
+        "1. She is careful or curious because she checked the map and asked for help.",
+        "2. Accept two ordered, specific, sensible instructions.",
+        "3. Example: I shivered as a cold gust whispered through the dark cave.",
+        "4. Accept a linked resolution and feeling shown through description or action."
       ]
     ],
     "sourcePacks": [
@@ -13771,7 +16140,8 @@ const RESOURCE_CATALOG=[
       "english-t2b-going-places",
       "english-t2b-travel-postcard"
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "workbook-science-t2b",
@@ -13780,17 +16150,76 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 2B",
     "topic": "Mixed revision",
     "title": "Term 2B Science revision workbook",
-    "description": "Combined printable workbook containing 3 topic packs in sequence. Includes 9 learning pages and a separate answer booklet.",
+    "description": "Purpose-designed workbook with cover, contents, visual knowledge organisers, differentiated topic practice and a new mixed revision challenge. 13 pages; separate answer guide.",
     "objective": "Solids, liquids and gases have different particle arrangements. Melting and solidifying are changes of state.",
     "type": "Revision workbook",
     "level": "Green / blue / red",
-    "minutes": 90,
+    "minutes": 110,
     "equipment": "Pencil and paper; ruler or protractor where needed.",
-    "parentTip": "Choose one topic at a time. This workbook combines the individual worksheet packs, so there is no need to print them twice. Check answers after each topic.",
+    "parentTip": "Work through one topic at a time. The main activities also appear as separate packs; the workbook includes a new mixed review. Print only the sections you need.",
     "updated": "2026-12-16",
     "featured": true,
     "provisional": false,
     "pages": [
+      {
+        "kind": "cover",
+        "label": "Front cover",
+        "subtitle": "Science • Learn, practise, review",
+        "intro": "Read the knowledge organisers, work through the topic activities and finish with a fresh mixed revision challenge. Print one section at a time if you prefer.",
+        "diagram": "particle-states",
+        "items": []
+      },
+      {
+        "kind": "contents",
+        "label": "Contents",
+        "intro": "Find a topic by its page number.",
+        "entries": [
+          {
+            "title": "Materials",
+            "page": 3
+          },
+          {
+            "title": "Fresh mixed revision",
+            "page": 13
+          }
+        ],
+        "items": []
+      },
+      {
+        "kind": "guide",
+        "label": "Discover · key ideas",
+        "intro": "The particle model helps explain why solids, liquids and gases behave differently. The circles are models, not actual-size particles.",
+        "blocks": [
+          {
+            "label": "KEY WORDS",
+            "text": "Solid • liquid • gas • particle • melting • solidifying.",
+            "tone": "tint"
+          },
+          {
+            "label": "KEY IDEA",
+            "text": "Solid particles vibrate around fixed positions. Liquid particles stay close but move past one another. Gas particles are far apart and move freely.",
+            "tone": "plain"
+          },
+          {
+            "label": "CHANGE OF STATE",
+            "text": "Melting: solid to liquid. Solidifying: liquid to solid. Ice and liquid water are the same substance.",
+            "tone": "plain"
+          }
+        ],
+        "diagram": "particle-states",
+        "items": [
+          [
+            "Which model represents a gas?",
+            1
+          ],
+          [
+            "What is the name of the change from liquid to solid?",
+            1
+          ]
+        ],
+        "sourceTitle": "Materials and particles knowledge organiser",
+        "sourceLabel": "Discover · key ideas"
+      },
       {
         "label": "Green · Build confidence",
         "pathway": "Green",
@@ -13858,6 +16287,7 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "reflect": "Can I use evidence and scientific words?",
         "sourceTitle": "Particle detectives",
         "sourceLabel": "Red · Reason and challenge"
       },
@@ -13926,6 +16356,7 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "reflect": "Can I use evidence and scientific words?",
         "sourceTitle": "Material explorers",
         "sourceLabel": "Red · Reason and challenge"
       },
@@ -14004,11 +16435,47 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
+        "reflect": "Can I use evidence and scientific words?",
         "sourceTitle": "Ice cube investigation",
         "sourceLabel": "Red · Reason and challenge"
+      },
+      {
+        "kind": "review",
+        "label": "Mixed review · independent challenge",
+        "sourceTitle": "Mixed revision challenge",
+        "intro": "Try these new questions without looking at the guide. Then check the answers and revisit any skills that need practice.",
+        "items": [
+          [
+            "Classify a glass marble, orange juice and air by state of matter.",
+            2
+          ],
+          [
+            "Explain why a liquid changes shape when poured.",
+            3
+          ],
+          [
+            "Name the change when wax cools from liquid to solid.",
+            1
+          ],
+          [
+            "Two equal ice cubes melt in 9 and 14 minutes. How much quicker was the first?",
+            2
+          ],
+          [
+            "Explain why keeping the ice cubes the same size makes the comparison fairer.",
+            3
+          ]
+        ],
+        "reflect": "Which skill should I revisit next?"
       }
     ],
     "answers": [
+      [],
+      [],
+      [
+        "1. C.",
+        "2. Solidifying (freezing for water)."
+      ],
       [
         "1. A.",
         "2. B.",
@@ -14058,6 +16525,13 @@ const RESOURCE_CATALOG=[
         "2. 8 minutes.",
         "3. To check reliability and reduce effects of unusual results.",
         "4. Solid ice → melting → liquid water → solidifying → solid ice."
+      ],
+      [
+        "1. Marble: solid; juice: liquid; air: gas.",
+        "2. Its particles are close together but can move past one another.",
+        "3. Solidifying.",
+        "4. 5 minutes.",
+        "5. Size can affect melting time; keep it the same so the chosen variable is compared."
       ]
     ],
     "sourcePacks": [
@@ -14065,7 +16539,8 @@ const RESOURCE_CATALOG=[
       "science-t2b-solids-liquids",
       "science-t2b-melting"
     ],
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "premium": true
   },
   {
     "id": "guide-t1a-place",
