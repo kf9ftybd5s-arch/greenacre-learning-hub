@@ -1,0 +1,15 @@
+
+/* Earlier term Teach Me: staged SVG models and calm, readable motion. */
+.earlySvg{width:100%;height:auto;max-height:340px;display:block;background:linear-gradient(145deg,#f9fcf8,#eef6f4);border-radius:16px}
+.earlyModel{padding:12px;border:1px solid #b7d5c2;border-radius:17px;background:#fff;max-width:720px;margin:14px auto;text-align:center}
+.earlyModel .secondary{font-size:.78em;margin:4px auto}.earlyCaption{font-weight:700;color:#28523f;font-size:.87em;margin:8px 0}
+.earlyAppear{animation:earlyAppear .58s cubic-bezier(.2,.8,.2,1) var(--early-delay,0ms) both;transform-box:fill-box;transform-origin:center}
+@keyframes earlyAppear{from{opacity:0;transform:translateY(12px) scale(.86)}to{opacity:1;transform:translateY(0) scale(1)}}
+.earlyClockHand{animation:earlyClock 1.1s cubic-bezier(.25,.7,.3,1) both;transform:rotate(var(--turn))}
+@keyframes earlyClock{from{transform:rotate(0deg)}to{transform:rotate(var(--turn))}}
+.earlyEnglishArt{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:25px 10px;background:linear-gradient(135deg,#e5f2ec,#faf0d6);border-radius:18px;margin:12px 0}
+.earlyEnglishArt span{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border:2px solid #b7d4be;border-radius:14px;background:#fff;font-weight:700;color:#285943;box-shadow:0 5px 0 #d0e3d4;animation:earlyAppear .6s var(--early-delay) both}
+.earlyReading{animation:earlyAppear .55s ease both}.earlyHeroArt{max-width:570px;margin:0 auto}.earlyHeroArt .earlySvg{max-height:240px}
+.earlyConcept{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-items:center;gap:18px}.earlyConcept .earlyModel{min-width:0;width:100%;box-sizing:border-box}
+@media(max-width:720px){.earlyConcept{grid-template-columns:1fr}.earlySvg{max-height:270px}.earlyEnglishArt{padding:12px;gap:8px}.earlyEnglishArt span{padding:9px 12px}}
+@media(prefers-reduced-motion:reduce){.earlyAppear,.earlyClockHand,.earlyEnglishArt span,.earlyReading{animation:none!important}}
