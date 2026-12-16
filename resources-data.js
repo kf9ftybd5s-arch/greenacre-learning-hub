@@ -1,19 +1,19 @@
 "use strict";
-// Original printable resources. Keep pupil data out of this public catalogue.
+// Original Greenacre printable resources; no pupil data.
 const RESOURCE_CATALOG=[
   {
     "id": "maths-shapes",
     "subject": "Maths",
     "topic": "Geometry",
     "term": "Term 1 revision",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "type": "Worksheet pack",
-    "minutes": 25,
+    "minutes": 35,
     "title": "2D shapes and properties",
     "description": "Recognise sides, vertices, right angles and parallel lines, then explain shape properties.",
     "pages": [
       {
-        "label": "Green practice",
+        "label": "Green · Build confidence",
         "intro": "Example: A rectangle has 4 sides, 4 vertices and 4 right angles. Opposite sides are parallel.",
         "items": [
           [
@@ -40,10 +40,41 @@ const RESOURCE_CATALOG=[
             "A shape has 6 straight sides. What is its name?",
             1
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Red reasoning",
+        "label": "Blue · Apply independently",
+        "intro": "Look at the labelled shapes A–D. Count carefully and use the correct mathematical words.",
+        "items": [
+          [
+            "Which shape has exactly three vertices?",
+            1
+          ],
+          [
+            "Which two shapes have four right angles?",
+            1
+          ],
+          [
+            "Which shape has one pair of parallel sides but no right angles?",
+            2
+          ],
+          [
+            "Write one similarity and one difference between A and B.",
+            3
+          ],
+          [
+            "Draw a different quadrilateral and mark its vertices.",
+            4,
+            0,
+            "drawing"
+          ]
+        ],
+        "diagram": "shapes",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · reasoning",
         "intro": "Explain how you know. Use drawings to support your reasoning.",
         "items": [
           [
@@ -62,7 +93,8 @@ const RESOURCE_CATALOG=[
             "Describe a shape using its sides, vertices and angles. Ask someone to identify it.",
             3
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -75,8 +107,15 @@ const RESOURCE_CATALOG=[
         "6. Hexagon."
       ],
       [
+        "1. C.",
+        "2. A and B.",
+        "3. D.",
+        "4. Both have four right angles; B has all sides equal, while A does not.",
+        "5. Accept any four-sided polygon with four vertices correctly marked."
+      ],
+      [
         "1. No. A rectangle can have two longer sides and two shorter sides; a square has four equal sides.",
-        "2. Example: square and non-square rectangle. Both have four sides; only the square has four equal sides.",
+        "2. Example: a square and a non-square rectangle. Both have four sides and four right angles; the square has four equal sides, the non-square rectangle does not.",
         "3. No. A square must have four right angles.",
         "4. Answers vary. Check that the clues match the intended shape."
       ]
@@ -87,14 +126,14 @@ const RESOURCE_CATALOG=[
     "subject": "English",
     "topic": "Reading comprehension",
     "term": "Term 1 revision",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "type": "Worksheet pack",
-    "minutes": 30,
+    "minutes": 40,
     "title": "Read between the lines",
     "description": "Read a short original story, retrieve information and support inferences with evidence.",
     "pages": [
       {
-        "label": "Green practice",
+        "label": "Green · Build confidence",
         "intro": "Read the story twice. Answer in full sentences.\nMaya stopped at the classroom door. Inside, the other children were chatting excitedly. She held her poster tightly and looked down at her shoes. When her friend waved, Maya smiled and stepped inside. By the end of the lesson, she was standing beside her poster, explaining her ideas to the class.",
         "items": [
           [
@@ -113,10 +152,34 @@ const RESOURCE_CATALOG=[
             "How might Maya have felt at first? Find a clue.",
             3
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Red reasoning",
+        "label": "Blue · Apply independently",
+        "intro": "Read Maya's story on the Green page again. Answer using complete sentences and evidence.",
+        "items": [
+          [
+            "Find the phrase that tells you Maya was holding something firmly.",
+            2
+          ],
+          [
+            "How do we know Maya's friend noticed her?",
+            2
+          ],
+          [
+            "What might Maya have been worried about?",
+            3
+          ],
+          [
+            "Write a sentence explaining why her smile is important.",
+            3
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · reasoning",
         "intro": "Use a clue from the story in each answer. Example: I think Maya felt nervous because she looked down at her shoes.",
         "items": [
           [
@@ -135,7 +198,8 @@ const RESOURCE_CATALOG=[
             "Write a suitable title and explain your choice.",
             3
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -144,6 +208,12 @@ const RESOURCE_CATALOG=[
         "2. Her poster.",
         "3. Her friend waved.",
         "4. She may have felt nervous or shy: she held the poster tightly or looked down at her shoes."
+      ],
+      [
+        "1. 'held her poster tightly'.",
+        "2. Her friend waved.",
+        "3. Example: presenting her poster to the class; she held it tightly and looked down.",
+        "4. It suggests the friend's wave helped her feel more comfortable."
       ],
       [
         "1. Nervous at first, shown by looking down; more confident later, shown by explaining her ideas to the class.",
@@ -158,14 +228,14 @@ const RESOURCE_CATALOG=[
     "subject": "Science",
     "topic": "Energy",
     "term": "Term 1 revision",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "type": "Worksheet pack",
-    "minutes": 25,
+    "minutes": 35,
     "title": "Energy in everyday life",
     "description": "Identify energy transfers and explain everyday examples using scientific vocabulary.",
     "pages": [
       {
-        "label": "Green practice",
+        "label": "Green · Build confidence",
         "intro": "Example: A battery-powered torch transfers energy from its battery to light and thermal energy.",
         "items": [
           [
@@ -188,10 +258,41 @@ const RESOURCE_CATALOG=[
             "Draw a simple energy transfer diagram for a battery-powered fan.",
             4
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Red reasoning",
+        "label": "Blue · Apply independently",
+        "intro": "Look at the energy transfer model. The arrows show where energy is transferred.",
+        "items": [
+          [
+            "Name the energy store in the battery.",
+            2
+          ],
+          [
+            "Which output is useful when a torch is used to see?",
+            1
+          ],
+          [
+            "Which output warms the surroundings?",
+            2
+          ],
+          [
+            "Explain one difference between a torch and a battery-powered fan.",
+            3
+          ],
+          [
+            "Draw an energy transfer model for a loudspeaker.",
+            4,
+            0,
+            "drawing"
+          ]
+        ],
+        "diagram": "energy",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · reasoning",
         "intro": "Use the words energy, transfer and surroundings in your explanations where helpful.",
         "items": [
           [
@@ -203,14 +304,15 @@ const RESOURCE_CATALOG=[
             3
           ],
           [
-            "A toy car travels farther down a steeper ramp. Suggest a fair way to investigate this using the same toy.",
+            "A pupil predicts that a car will travel farther down a steeper ramp. Suggest a fair way to test the prediction.",
             4
           ],
           [
             "Explain one way to reduce unwanted energy transfers at home.",
             3
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -220,6 +322,13 @@ const RESOURCE_CATALOG=[
         "3. It loses kinetic energy as energy is transferred to the surroundings, mainly by heating and sometimes sound.",
         "4. Examples: kettle, radiator or toaster.",
         "5. Energy stored chemically in the battery is transferred electrically to the fan, then to movement, sound and heating."
+      ],
+      [
+        "1. Chemical energy store.",
+        "2. Light.",
+        "3. Heating / thermal energy.",
+        "4. A torch's main useful output is light; a fan's is movement.",
+        "5. Electrical transfer to sound and heating."
       ],
       [
         "1. Energy is not destroyed. Friction and air resistance transfer energy to the surroundings, mainly by heating.",
@@ -245,26 +354,27 @@ const RESOURCE_CATALOG=[
         "intro": "Two letters can work together to represent one sound. Read: ship, chop, thin, ring. Say each sound and blend the word.",
         "items": [
           [
-            "Underline sh: ship, shop, fish, wish.",
+            "Copy the words and underline sh: ship, shop, fish, wish.",
             2
           ],
           [
-            "Underline ch: chat, chin, much, lunch.",
+            "Copy the words and underline ch: chat, chin, much, lunch.",
             2
           ],
           [
-            "Underline th: thin, thick, bath, moth.",
+            "Copy the words and underline th: thin, thick, bath, moth.",
             2
           ],
           [
-            "Underline ng: ring, sing, long, wing.",
+            "Copy the words and underline ng: ring, sing, long, wing.",
             2
           ],
           [
-            "Complete the words using sh, ch, th or ng: __ip, __at, __in, ri__.",
+            "Complete with sh, ch, th or ng: __ip (boat), __at (talk), __in (not thick), ri__ (jewellery).",
             3
           ]
-        ]
+        ],
+        "diagram": "digraph"
       },
       {
         "label": "Apply and write",
@@ -295,11 +405,13 @@ const RESOURCE_CATALOG=[
         "2. ch in chat, chin, much, lunch.",
         "3. th in thin, thick, bath, moth.",
         "4. ng in ring, sing, long, wing.",
-        "5. ship, chat, thin, ring (other valid words can be discussed)."
+        "5. ship, chat, thin, ring."
       ],
       [
-        "1-3. Accept meaningful sentences using the target words, with a capital letter and end punctuation.",
-        "4. ship, chin, bath, song. Check the digraphs and the remaining sounds."
+        "1. Accept a meaningful sentence using fish, with a capital letter and end punctuation.",
+        "2. Accept a meaningful sentence using lunch, with a capital letter and end punctuation.",
+        "3. Accept a meaningful sentence using ring, with a capital letter and end punctuation.",
+        "4. ship, chin, bath, song. Check the digraphs and remaining sounds."
       ]
     ]
   },
@@ -338,7 +450,8 @@ const RESOURCE_CATALOG=[
             "Draw and label three classroom objects.",
             5
           ]
-        ]
+        ],
+        "diagram": "classroom"
       },
       {
         "label": "Sentence practice",
@@ -386,13 +499,13 @@ const RESOURCE_CATALOG=[
     "title": "Place value to 10,000",
     "description": "Read, compare, partition and round whole numbers.",
     "type": "Worksheet pack",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "term": "Term 1 revision",
-    "minutes": 25,
+    "minutes": 35,
     "pages": [
       {
-        "label": "Green practice",
-        "intro": "Example: 3,406 = 3,000 + 400 + 6.",
+        "label": "Green · Build confidence",
+        "intro": "Example: 3,406 = 3,000 + 400 + 6. The zero means there are no tens.",
         "items": [
           [
             "Write 5,083 in words.",
@@ -418,10 +531,39 @@ const RESOURCE_CATALOG=[
             "Write the number 1,000 greater than 6,307.",
             1
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Red reasoning",
+        "label": "Blue · Apply independently",
+        "intro": "Use the place-value chart to help you check the example; then work independently.",
+        "items": [
+          [
+            "Write the number shown in the chart in expanded form.",
+            2
+          ],
+          [
+            "Write 8,000 + 90 + 5 as a number.",
+            1
+          ],
+          [
+            "Round 6,351 to the nearest 10 and nearest 100.",
+            2
+          ],
+          [
+            "Find 100 less than 4,002.",
+            2
+          ],
+          [
+            "Insert <, > or =: 5,709 ___ 5,790.",
+            1
+          ]
+        ],
+        "diagram": "place",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · reasoning",
         "intro": "Explain using the value of each digit.",
         "items": [
           [
@@ -440,7 +582,8 @@ const RESOURCE_CATALOG=[
             "Find a four-digit number with 6 hundreds, 2 tens, 3 ones and twice as many thousands as ones.",
             2
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -451,6 +594,13 @@ const RESOURCE_CATALOG=[
         "4. 2,098; 2,809; 2,890; 2,980.",
         "5. 3,700.",
         "6. 7,307."
+      ],
+      [
+        "1. 4,000 + 600 + 20 + 7.",
+        "2. 8,095.",
+        "3. 6,350; 6,400.",
+        "4. 3,902.",
+        "5. <."
       ],
       [
         "1. Largest 9,620; smallest 2,069.",
@@ -467,34 +617,70 @@ const RESOURCE_CATALOG=[
     "title": "Add, subtract and check",
     "description": "Written calculations, regrouping, estimation and inverse operations.",
     "type": "Worksheet pack",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "term": "Term 1 revision",
-    "minutes": 25,
+    "minutes": 35,
     "pages": [
       {
-        "label": "Green practice",
+        "label": "Green · Build confidence",
         "intro": "Example: 426 + 185 = 611. Check: 611 - 185 = 426. Show your working.",
         "items": [
           [
             "368 + 247",
-            3
+            3,
+            0,
+            "grid"
           ],
           [
             "1,458 + 2,376",
-            3
+            3,
+            0,
+            "grid"
           ],
           [
             "904 - 376",
-            3
+            3,
+            0,
+            "grid"
           ],
           [
             "5,002 - 1,486",
-            3
+            3,
+            0,
+            "grid"
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Red reasoning",
+        "label": "Blue · Apply independently",
+        "intro": "Set out each calculation carefully. Use the blank grids for working.",
+        "items": [
+          [
+            "2,765 + 1,468",
+            5,
+            0,
+            "grid"
+          ],
+          [
+            "6,103 − 2,849",
+            5,
+            0,
+            "grid"
+          ],
+          [
+            "A shop sold 675 tickets on Saturday and 489 on Sunday. How many altogether?",
+            3
+          ],
+          [
+            "Check your answer to question 3 with subtraction.",
+            2
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · reasoning",
         "intro": "Use an estimate or inverse calculation to check each answer.",
         "items": [
           [
@@ -513,7 +699,8 @@ const RESOURCE_CATALOG=[
             "Find two different pairs of whole numbers with a difference of 325.",
             2
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -522,6 +709,12 @@ const RESOURCE_CATALOG=[
         "2. 3,834.",
         "3. 528.",
         "4. 3,516."
+      ],
+      [
+        "1. 4,233.",
+        "2. 3,254.",
+        "3. 1,164.",
+        "4. 1,164 − 489 = 675 (or equivalent)."
       ],
       [
         "1. 1,248 + 386 - 279 = 1,355.",
@@ -538,12 +731,12 @@ const RESOURCE_CATALOG=[
     "title": "Multiples, factors and multiplication",
     "description": "Recall multiplication facts and use them to solve problems.",
     "type": "Worksheet pack",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "term": "Term 1 revision",
-    "minutes": 25,
+    "minutes": 35,
     "pages": [
       {
-        "label": "Green practice",
+        "label": "Green · Build confidence",
         "intro": "A factor divides a number exactly. Multiples of 6 include 6, 12 and 18.",
         "items": [
           [
@@ -566,10 +759,37 @@ const RESOURCE_CATALOG=[
             "Find the missing factor: 8 × ___ = 56.",
             1
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Red reasoning",
+        "label": "Blue · Apply independently",
+        "intro": "An array shows equal rows. Use multiplication to describe it.",
+        "items": [
+          [
+            "Write two multiplication facts for the array.",
+            2
+          ],
+          [
+            "List the positive factors of 30.",
+            2
+          ],
+          [
+            "Which of 18, 25, 36 and 42 are multiples of 6?",
+            2
+          ],
+          [
+            "Calculate 207 × 4.",
+            4,
+            0,
+            "grid"
+          ]
+        ],
+        "diagram": "array",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · reasoning",
         "intro": "Show calculations and explain patterns.",
         "items": [
           [
@@ -592,7 +812,8 @@ const RESOURCE_CATALOG=[
             "Explain why every multiple of 8 is also a multiple of 4.",
             2
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -604,11 +825,17 @@ const RESOURCE_CATALOG=[
         "5. 7."
       ],
       [
+        "1. 3 × 6 = 18; 6 × 3 = 18.",
+        "2. 1, 2, 3, 5, 6, 10, 15, 30.",
+        "3. 18, 36 and 42.",
+        "4. 828."
+      ],
+      [
         "1. 1, 2, 3, 6.",
         "2. 12.",
         "3. 1,088.",
         "4. 6, 12, 24, 48.",
-        "5. 8 = 2 × 4, so 8n = 4 × 2n."
+        "5. Every group of 8 can be split into two groups of 4, so any multiple of 8 is also a multiple of 4."
       ]
     ]
   },
@@ -619,16 +846,16 @@ const RESOURCE_CATALOG=[
     "title": "Odd and even patterns",
     "description": "Predict, test and explain number patterns.",
     "type": "Worksheet pack",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "term": "Term 1 revision",
-    "minutes": 25,
+    "minutes": 35,
     "pages": [
       {
-        "label": "Green practice",
+        "label": "Green · Build confidence",
         "intro": "Even numbers can be arranged in pairs with none left over.",
         "items": [
           [
-            "Circle the even numbers: 13, 28, 45, 62, 99, 104.",
+            "Copy only the even numbers: 13, 28, 45, 62, 99, 104.",
             2
           ],
           [
@@ -647,10 +874,35 @@ const RESOURCE_CATALOG=[
             "Continue: 18, 24, 30, ___, ___.",
             1
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Red reasoning",
+        "label": "Blue · Apply independently",
+        "intro": "Look at the two groups of counters. Pair them without leaving out a counter.",
+        "items": [
+          [
+            "Which group is odd? Explain.",
+            2
+          ],
+          [
+            "Predict the parity of 63 + 51. Check.",
+            2
+          ],
+          [
+            "Predict the parity of 42 + 75. Check.",
+            2
+          ],
+          [
+            "Find three different even numbers that add to 30.",
+            3
+          ]
+        ],
+        "diagram": "pairs",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · reasoning",
         "intro": "Use examples and a general explanation.",
         "items": [
           [
@@ -669,7 +921,8 @@ const RESOURCE_CATALOG=[
             "Explain why an odd number multiplied by an even number is always even.",
             3
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -679,6 +932,12 @@ const RESOURCE_CATALOG=[
         "3. 41, odd.",
         "4. 62, even.",
         "5. 36, 42."
+      ],
+      [
+        "1. B; it has one counter left over after pairing.",
+        "2. Even; 114.",
+        "3. Odd; 117.",
+        "4. Example: 4, 10 and 16."
       ],
       [
         "1. Even; each odd number has one unpaired item, and these form a pair.",
@@ -695,12 +954,12 @@ const RESOURCE_CATALOG=[
     "title": "Chance and fair games",
     "description": "Describe likelihood and compare outcomes of simple experiments.",
     "type": "Worksheet pack",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "term": "Term 1 revision",
-    "minutes": 25,
+    "minutes": 35,
     "pages": [
       {
-        "label": "Green practice",
+        "label": "Green · Build confidence",
         "intro": "Use impossible, unlikely, equally likely, likely or certain.",
         "items": [
           [
@@ -723,10 +982,39 @@ const RESOURCE_CATALOG=[
             "Draw a spinner with four equal sections, two red and two blue.",
             4
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Red reasoning",
+        "label": "Blue · Apply independently",
+        "intro": "The diagram shows a fair spinner with four equally sized sectors.",
+        "items": [
+          [
+            "Which letter is most likely to appear?",
+            1
+          ],
+          [
+            "Compare the chances of B and C.",
+            2
+          ],
+          [
+            "Is landing on D impossible? Explain.",
+            2
+          ],
+          [
+            "Change one A sector to B. Which letter is now most likely?",
+            2
+          ],
+          [
+            "Explain why a spinner result cannot be guaranteed on one spin.",
+            3
+          ]
+        ],
+        "diagram": "spinner",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · reasoning",
         "intro": "Explain using the number of equally likely outcomes.",
         "items": [
           [
@@ -745,7 +1033,8 @@ const RESOURCE_CATALOG=[
             "Toss a coin 20 times. Record heads and tails and compare your totals.",
             4
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -755,6 +1044,13 @@ const RESOURCE_CATALOG=[
         "3. Green.",
         "4. Yes, certain.",
         "5. Four equal sectors; two red and two blue (labels acceptable)."
+      ],
+      [
+        "1. A.",
+        "2. Equally likely.",
+        "3. Yes; there is no D sector.",
+        "4. B.",
+        "5. Unless an event is certain, any of the possible sectors could be selected."
       ],
       [
         "1. No; A has four of six equally likely outcomes, B two of six.",
@@ -791,7 +1087,8 @@ const RESOURCE_CATALOG=[
             "Use the digits 1, 2, 3, 4 once to make two two-digit numbers with the greatest possible sum. Explain.",
             4
           ]
-        ]
+        ],
+        "pathway": "Red"
       },
       {
         "label": "Reason and prove",
@@ -809,7 +1106,8 @@ const RESOURCE_CATALOG=[
             "Can a whole number have exactly three positive factors? Give an example and explain.",
             3
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -832,12 +1130,12 @@ const RESOURCE_CATALOG=[
     "title": "Sentence skills and punctuation",
     "description": "Practise capital letters, punctuation, conjunctions and tense.",
     "type": "Worksheet pack",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "term": "Term 1 revision",
-    "minutes": 25,
+    "minutes": 35,
     "pages": [
       {
-        "label": "Green practice",
+        "label": "Green · Build confidence",
         "intro": "Example: The children were playing when the rain began.",
         "items": [
           [
@@ -860,10 +1158,38 @@ const RESOURCE_CATALOG=[
             "Rewrite in the past tense: She walks to the shop.",
             2
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Red application",
+        "label": "Blue · Apply independently",
+        "intro": "Try the sentences without looking back at the worked example.",
+        "items": [
+          [
+            "Punctuate: did you see the rainbow asked Amira",
+            2
+          ],
+          [
+            "Choose the correct conjunction: I stayed inside (because/but) it was raining.",
+            1
+          ],
+          [
+            "Rewrite in past continuous tense: The children play outside.",
+            2
+          ],
+          [
+            "Add a fronted time phrase to: We walked to the beach.",
+            2
+          ],
+          [
+            "Write a sentence containing an adjective, an adverb and a conjunction.",
+            3
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · application",
         "intro": "Read each sentence aloud and check it makes sense.",
         "items": [
           [
@@ -886,7 +1212,8 @@ const RESOURCE_CATALOG=[
             "Explain how a full stop and a question mark help the reader.",
             3
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -896,6 +1223,13 @@ const RESOURCE_CATALOG=[
         "3. were.",
         "4. I wore a coat because it was cold.",
         "5. She walked to the shop."
+      ],
+      [
+        "1. “Did you see the rainbow?” asked Amira.",
+        "2. because.",
+        "3. The children were playing outside.",
+        "4. Example: After lunch, we walked to the beach.",
+        "5. Example: The small bird flew quickly because it was frightened."
       ],
       [
         "1. Example: The children were reading their books.",
@@ -913,12 +1247,12 @@ const RESOURCE_CATALOG=[
     "title": "Write an explorer's diary",
     "description": "Use first person, past tense, time order and personal feelings.",
     "type": "Worksheet pack",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "term": "Term 1 revision",
-    "minutes": 40,
+    "minutes": 50,
     "pages": [
       {
-        "label": "Plan your diary",
+        "label": "Green · Plan your diary",
         "intro": "Imagine you are an explorer arriving at an unfamiliar island. This is a fictional experience.",
         "items": [
           [
@@ -937,29 +1271,61 @@ const RESOURCE_CATALOG=[
             "Write a reflective final thought.",
             3
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Independent writing",
+        "label": "Blue · Apply independently",
+        "intro": "Write an opening and then practise showing a feeling rather than naming it.",
+        "items": [
+          [
+            "Write a dated diary opening using first person and past tense.",
+            4
+          ],
+          [
+            "Replace 'I was frightened' with a sentence that shows the feeling.",
+            3
+          ],
+          [
+            "Add a time phrase that links two events.",
+            2
+          ],
+          [
+            "Write a reflective ending.",
+            3
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · Independent writing (1 of 2)",
         "intro": "Write a diary entry in four short paragraphs. Include a date, first person, past tense, chronological events and feelings.",
         "items": [
           [
             "Paragraph 1: Arrival and first impressions.",
-            5
+            7
           ],
           [
             "Paragraph 2: What happened next.",
-            5
-          ],
+            7
+          ]
+        ],
+        "pathway": "Red"
+      },
+      {
+        "label": "Red · Independent writing (2 of 2)",
+        "intro": "Continue the diary from the previous page. Finish with a reflection.",
+        "items": [
           [
             "Paragraph 3: A challenge or discovery.",
-            5
+            7
           ],
           [
             "Paragraph 4: Reflection and hopes.",
-            4
+            6
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -970,10 +1336,18 @@ const RESOURCE_CATALOG=[
         "4. Example: I hoped tomorrow would bring another discovery."
       ],
       [
+        "1. Example: 10 October. I stepped onto the shore just after dawn.",
+        "2. Example: My hands shook as I heard a branch snap.",
+        "3. Example: Later that afternoon, we followed the path.",
+        "4. Example: I hoped we would find shelter before nightfall."
+      ],
+      [
         "1. Look for setting, first-person pronouns and past tense.",
-        "2. Look for ordered events and time phrases.",
-        "3. Look for a clear event and personal reaction.",
-        "4. Look for reflection, feelings and a suitable ending."
+        "2. Look for ordered events and time phrases."
+      ],
+      [
+        "1. Look for a clear event and personal reaction.",
+        "2. Look for reflection, feelings and a suitable ending."
       ]
     ]
   },
@@ -984,12 +1358,12 @@ const RESOURCE_CATALOG=[
     "title": "Write a letter to improve your school",
     "description": "Give reasons, support a viewpoint and make a polite request.",
     "type": "Worksheet pack",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "term": "Term 1 revision",
-    "minutes": 40,
+    "minutes": 50,
     "pages": [
       {
-        "label": "Plan and persuade",
+        "label": "Green · Plan and persuade",
         "intro": "Imagine you want the school to provide more shaded reading spaces.",
         "items": [
           [
@@ -1008,10 +1382,34 @@ const RESOURCE_CATALOG=[
             "Write a possible response to someone who disagrees.",
             3
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Write the letter",
+        "label": "Blue · Apply independently",
+        "intro": "Make your reasons convincing. Explain how each idea could help the school.",
+        "items": [
+          [
+            "Improve: We need more shade because it is nice.",
+            3
+          ],
+          [
+            "Write a reason that begins with Furthermore,",
+            3
+          ],
+          [
+            "Suggest a realistic way the school could start the project.",
+            3
+          ],
+          [
+            "Write a polite closing sentence.",
+            2
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · Write the letter",
         "intro": "Include a greeting, clear purpose, reasons with explanations, a request and a polite ending.",
         "items": [
           [
@@ -1020,13 +1418,14 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Main paragraph: Explain your reasons and examples.",
-            6
+            8
           ],
           [
             "Closing: Make a polite request and sign off.",
             5
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -1035,6 +1434,12 @@ const RESOURCE_CATALOG=[
         "2. Examples: a cooler space and a quiet place to read.",
         "3. Example: Please consider adding a shaded reading corner.",
         "4. Example: Although it may cost money, a small shaded area could be created gradually."
+      ],
+      [
+        "1. Example: More shade would provide a cooler place for children to read at lunchtime.",
+        "2. Example: Furthermore, a shaded reading space could encourage more children to enjoy books.",
+        "3. Example: Begin with a small covered seating area.",
+        "4. Example: Thank you for considering my suggestion."
       ],
       [
         "1. Look for a clear purpose and appropriate tone.",
@@ -1050,12 +1455,12 @@ const RESOURCE_CATALOG=[
     "title": "A rover on Mars",
     "description": "Read an original non-fiction text and answer retrieval and inference questions.",
     "type": "Worksheet pack",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "term": "Term 1 revision",
-    "minutes": 25,
+    "minutes": 35,
     "pages": [
       {
-        "label": "Read and retrieve",
+        "label": "Green · Read and retrieve",
         "intro": "A rover is a robotic vehicle designed to explore a planet's surface. Mars rovers carry cameras and scientific instruments. They take photographs, study rocks and send information back to Earth. The journey is difficult because the surface can be dusty and rocky. Scientists plan routes carefully to avoid hazards. Commands take time to travel between Earth and Mars, so a rover cannot always be controlled instantly.",
         "items": [
           [
@@ -1074,10 +1479,34 @@ const RESOURCE_CATALOG=[
             "What does hazards mean in this text?",
             2
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Infer and explain",
+        "label": "Blue · Apply independently",
+        "intro": "Read the rover text on the Green page again. Use information from the passage.",
+        "items": [
+          [
+            "Find two instruments or tools mentioned in the text.",
+            2
+          ],
+          [
+            "Explain why the rover needs to send information back to Earth.",
+            3
+          ],
+          [
+            "Explain the meaning of instantly in this text.",
+            2
+          ],
+          [
+            "Write one fact and one inference from the text.",
+            4
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · Infer and explain",
         "intro": "Refer back to the text on page 1. Give evidence for your answers.",
         "items": [
           [
@@ -1096,7 +1525,8 @@ const RESOURCE_CATALOG=[
             "Summarise the text in two sentences.",
             3
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -1105,6 +1535,12 @@ const RESOURCE_CATALOG=[
         "2. Any two: take photographs, study rocks, send information.",
         "3. To avoid hazards on the dusty, rocky surface.",
         "4. Dangers or obstacles that might cause harm."
+      ],
+      [
+        "1. Cameras and scientific instruments.",
+        "2. So scientists can study and use the findings.",
+        "3. Immediately / without delay.",
+        "4. Fact: rovers carry cameras. Inference: scientists must plan ahead because signals take time."
       ],
       [
         "1. A robot can investigate without putting a person at risk.",
@@ -1121,12 +1557,12 @@ const RESOURCE_CATALOG=[
     "title": "Word patterns and endings",
     "description": "Practise common prefixes, suffixes and homophones.",
     "type": "Worksheet pack",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "term": "Term 1 revision",
-    "minutes": 25,
+    "minutes": 35,
     "pages": [
       {
-        "label": "Green practice",
+        "label": "Green · Build confidence",
         "intro": "Read the word aloud, then check the spelling.",
         "items": [
           [
@@ -1153,10 +1589,38 @@ const RESOURCE_CATALOG=[
             "Write the plural of baby, box and child.",
             2
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Red application",
+        "label": "Blue · Apply independently",
+        "intro": "Apply the spelling patterns independently.",
+        "items": [
+          [
+            "Add -ful to: colour, wonder, use.",
+            2
+          ],
+          [
+            "Add -ing to: hop, ride, wash.",
+            2
+          ],
+          [
+            "Choose: (Their/They're/There) going to the library.",
+            1
+          ],
+          [
+            "Correct: I can here the childrens voices.",
+            2
+          ],
+          [
+            "Write two sentences using here and hear correctly.",
+            3
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · application",
         "intro": "Use the words in meaningful sentences.",
         "items": [
           [
@@ -1175,7 +1639,8 @@ const RESOURCE_CATALOG=[
             "Add -ing to make, run and jump. Explain one spelling change.",
             3
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -1186,6 +1651,13 @@ const RESOURCE_CATALOG=[
         "4. their.",
         "5. hear.",
         "6. babies, boxes, children."
+      ],
+      [
+        "1. colourful, wonderful, useful.",
+        "2. hopping, riding, washing.",
+        "3. They're.",
+        "4. I can hear the children's voices.",
+        "5. Example: Come here. I can hear music."
       ],
       [
         "1. There = place/existence; their = belonging to them; they're = they are.",
@@ -1202,12 +1674,12 @@ const RESOURCE_CATALOG=[
     "title": "Bones, muscles and movement",
     "description": "Identify skeleton functions and compare vertebrates and invertebrates.",
     "type": "Worksheet pack",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "term": "Term 1 revision",
-    "minutes": 25,
+    "minutes": 35,
     "pages": [
       {
-        "label": "Green practice",
+        "label": "Green · Build confidence",
         "intro": "A skeleton supports the body, protects organs and helps movement.",
         "items": [
           [
@@ -1234,10 +1706,39 @@ const RESOURCE_CATALOG=[
             "Draw an arm and label the elbow joint.",
             4
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Red reasoning",
+        "label": "Blue · Apply independently",
+        "intro": "Study this simplified human skeleton. The model shows only some of the bones.",
+        "items": [
+          [
+            "Name the bone structure labelled A.",
+            1
+          ],
+          [
+            "Name the structure labelled B.",
+            1
+          ],
+          [
+            "What is the function of structure C?",
+            2
+          ],
+          [
+            "Describe how the joint at D helps movement.",
+            3
+          ],
+          [
+            "Explain why a fish and a human are both vertebrates.",
+            2
+          ]
+        ],
+        "diagram": "skeleton",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · reasoning",
         "intro": "Use scientific vocabulary.",
         "items": [
           [
@@ -1256,7 +1757,8 @@ const RESOURCE_CATALOG=[
             "Describe one way a bird's skeleton helps its movement.",
             3
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -1267,6 +1769,13 @@ const RESOURCE_CATALOG=[
         "4. Frog.",
         "5. Vertebrates: cat, fish. Invertebrates: snail, earthworm.",
         "6. Recognisable arm with the joint between upper arm and forearm labelled."
+      ],
+      [
+        "1. Skull.",
+        "2. Rib cage.",
+        "3. The backbone supports the body and protects the spinal cord.",
+        "4. The elbow allows the arm to bend and straighten.",
+        "5. Both have backbones."
       ],
       [
         "1. Hard bone helps shield the brain from impact.",
@@ -1283,12 +1792,12 @@ const RESOURCE_CATALOG=[
     "title": "Keeping healthy",
     "description": "Understand germs, ways to reduce infection and safe medicine use.",
     "type": "Worksheet pack",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "term": "Term 1 revision",
-    "minutes": 25,
+    "minutes": 35,
     "pages": [
       {
-        "label": "Green practice",
+        "label": "Green · Build confidence",
         "intro": "Some microorganisms can cause infectious diseases. Good hygiene can reduce their spread.",
         "items": [
           [
@@ -1311,10 +1820,35 @@ const RESOURCE_CATALOG=[
             "Should children share medicine with friends? Explain.",
             2
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Red reasoning",
+        "label": "Blue · Apply independently",
+        "intro": "Use the infection prevention examples to explain safe choices.",
+        "items": [
+          [
+            "Name two places where germs can be transferred by touch.",
+            2
+          ],
+          [
+            "What should you do after coughing into a tissue?",
+            2
+          ],
+          [
+            "Explain why washing hands with soap is useful.",
+            3
+          ],
+          [
+            "A friend offers you their medicine. What should you do?",
+            2
+          ]
+        ],
+        "diagram": "hygiene",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · reasoning",
         "intro": "Explain how everyday choices protect people.",
         "items": [
           [
@@ -1327,13 +1861,16 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Design a poster with three sensible ways to reduce infection.",
-            5
+            5,
+            0,
+            "drawing"
           ],
           [
             "Explain why antibiotics do not treat a common cold.",
             3
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -1343,6 +1880,12 @@ const RESOURCE_CATALOG=[
         "3. To reduce the chance of transferring harmful microorganisms to food or our mouths.",
         "4. A trusted adult following a healthcare professional's or medicine label's instructions.",
         "5. No; a medicine may be unsafe or unsuitable for someone else."
+      ],
+      [
+        "1. Examples: door handles, desks, hands.",
+        "2. Dispose of it appropriately and wash your hands.",
+        "3. It helps remove microorganisms from hands.",
+        "4. Do not take it; ask a trusted adult."
       ],
       [
         "1. It reduces droplets spreading to nearby people and surfaces.",
@@ -1359,12 +1902,12 @@ const RESOURCE_CATALOG=[
     "title": "Investigate a moving toy car",
     "description": "Plan and record a fair test of ramp height and distance.",
     "type": "Worksheet pack",
-    "level": "Green & red",
+    "level": "Green / blue / red",
     "term": "Term 1 revision",
-    "minutes": 40,
+    "minutes": 50,
     "pages": [
       {
-        "label": "Plan a fair test",
+        "label": "Green · Plan a fair test",
         "intro": "Use a toy car, stable ramp, ruler or tape measure and an adult's help. Do not use a steep or unstable setup.",
         "items": [
           [
@@ -1383,15 +1926,42 @@ const RESOURCE_CATALOG=[
             "Name two things you will keep the same.",
             3
           ]
-        ]
+        ],
+        "pathway": "Green"
       },
       {
-        "label": "Record and explain",
+        "label": "Blue · Apply independently",
+        "intro": "Use the example ramp setup. Keep the floor clear; ask an adult to supervise.",
+        "items": [
+          [
+            "Which quantity is shown by the vertical arrow?",
+            2
+          ],
+          [
+            "Which quantity is shown by the horizontal arrow?",
+            2
+          ],
+          [
+            "Why should the car be released without pushing?",
+            3
+          ],
+          [
+            "Why should the same car be used each time?",
+            3
+          ]
+        ],
+        "diagram": "ramp",
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · Record and explain",
         "intro": "Try three safe ramp heights. Repeat each test three times. Record distances in centimetres.",
         "items": [
           [
-            "Draw a table with columns for height, trial 1, trial 2 and trial 3.",
-            6
+            "Record three ramp heights and three trials in the table below. Include centimetres in your measurements.",
+            6,
+            0,
+            "investigation"
           ],
           [
             "Describe a pattern in your results.",
@@ -1405,7 +1975,8 @@ const RESOURCE_CATALOG=[
             "Suggest one improvement to make the results more reliable.",
             3
           ]
-        ]
+        ],
+        "pathway": "Red"
       }
     ],
     "answers": [
@@ -1416,7 +1987,13 @@ const RESOURCE_CATALOG=[
         "4. Examples: car, ramp surface, floor, release point/method."
       ],
       [
-        "1. Table has headings and units; three rows for heights and three trials.",
+        "1. Ramp height.",
+        "2. Distance travelled from the ramp end to the stopping point.",
+        "3. A push changes the starting conditions and could affect distance.",
+        "4. To keep the car's mass, wheels and other properties constant."
+      ],
+      [
+        "1. Record three actual heights and three measured distances for each. All values should be in centimetres.",
         "2. Answers depend on measurements; identify a supported trend.",
         "3. Compare actual results with the original prediction.",
         "4. Example: repeat more times or release without pushing."
@@ -1455,10 +2032,11 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Complete: pl__ (play), gr__n (green), n__t (night), sn__ (snow).",
+            "Choose ay, ee, igh or ow to complete: pl__, gr__n, n__t, sn__.",
             2
           ]
-        ]
+        ],
+        "diagram": "vowels"
       },
       {
         "label": "Read and write",
@@ -1530,7 +2108,8 @@ const RESOURCE_CATALOG=[
             "Read: The frog can jump. Write the animal from the sentence.",
             2
           ]
-        ]
+        ],
+        "diagram": "blending"
       },
       {
         "label": "Sentence writing",
@@ -1601,7 +2180,8 @@ const RESOURCE_CATALOG=[
             "Draw and label the Earth, Sun and Moon.",
             5
           ]
-        ]
+        ],
+        "diagram": "space"
       },
       {
         "label": "Simple sentences",
@@ -1676,7 +2256,8 @@ const RESOURCE_CATALOG=[
             "Describe a place near your home without giving an address.",
             3
           ]
-        ]
+        ],
+        "diagram": "waterfall"
       },
       {
         "label": "Connected writing",
@@ -3055,6 +3636,98 @@ const RESOURCE_CATALOG=[
         "2. Answers depend on measurements; identify a supported trend.",
         "3. Compare actual results with the original prediction.",
         "4. Example: repeat more times or release without pushing."
+      ]
+    ]
+  },
+  {
+    "id": "maths-sorting",
+    "subject": "Maths",
+    "topic": "Sorting and geometry",
+    "title": "Sort shapes with Carroll and Venn diagrams",
+    "description": "Classify polygons by their properties using two-way tables and overlapping sets.",
+    "type": "Worksheet pack",
+    "term": "Term 1 revision",
+    "level": "Green / blue / red",
+    "minutes": 35,
+    "pages": [
+      {
+        "label": "Green · Build confidence",
+        "intro": "Use the labelled shapes A–D. A shape may have more than one property.",
+        "items": [
+          [
+            "List the shapes with four sides.",
+            2
+          ],
+          [
+            "List the shapes with four right angles.",
+            2
+          ],
+          [
+            "Which shape has three sides?",
+            1
+          ],
+          [
+            "Which shape has four equal sides?",
+            1
+          ]
+        ],
+        "diagram": "shapes",
+        "pathway": "Green"
+      },
+      {
+        "label": "Blue · Apply independently",
+        "intro": "Sort the numbers 2, 3, 4, 5, 6, 8, 9, 12 using the Carroll diagram.",
+        "items": [
+          [
+            "Copy each number into exactly one cell of the diagram.",
+            5,
+            0,
+            "carroll"
+          ],
+          [
+            "Which cell contains the fewest numbers?",
+            2
+          ]
+        ],
+        "pathway": "Blue"
+      },
+      {
+        "label": "Red · Reasoning",
+        "intro": "Sort 2, 3, 4, 6, 7, 8, 9 and 12 into the Venn diagram.",
+        "items": [
+          [
+            "Place each number into its correct region.",
+            6,
+            0,
+            "venn"
+          ],
+          [
+            "Explain why 12 belongs in the overlap.",
+            2
+          ],
+          [
+            "Give a new number that belongs outside both circles.",
+            2
+          ]
+        ],
+        "pathway": "Red"
+      }
+    ],
+    "answers": [
+      [
+        "1. A, B and D.",
+        "2. A and B.",
+        "3. C.",
+        "4. B."
+      ],
+      [
+        "1. Even and multiple of 3: 6, 12; even and not multiple of 3: 2, 4, 8; not even and multiple of 3: 3, 9; neither: 5.",
+        "2. Not even and not a multiple of 3 (5)."
+      ],
+      [
+        "1. Even only: 2, 4, 8; both: 6, 12; multiple of 3 only: 3, 9; outside: 7.",
+        "2. It is both even and a multiple of 3.",
+        "3. Example: 5, 11 or 13."
       ]
     ]
   }
