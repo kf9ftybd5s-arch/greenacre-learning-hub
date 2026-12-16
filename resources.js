@@ -10,12 +10,12 @@ function resourceMatches(r,f){
 }
 function resourceOptions(values,label){return '<option value="">'+resourceEsc(label)+'</option>'+[...new Set(values.filter(Boolean))].sort().map(v=>'<option value="'+resourceEsc(v)+'">'+resourceEsc(v)+'</option>').join("")}
 function resourceLibraryPage(){
- return '<div class="resourceLibrary"><a href="#home">← Home</a><section class="hero resourceHero"><div><p class="eyebrow">Year 4 · Independent learning</p><h1>Learning Resources</h1><p>Choose a printable worksheet or workbook, try the activities on paper and check your learning afterwards.</p></div>'+hubIcon("book","hero")+'</section><section aria-labelledby="resourceSubjectsHeading" class="section"><h2 id="resourceSubjectsHeading">Choose a subject</h2><div class="resourceSubjects">'+RESOURCE_SUBJECTS.map(([s,icon,tone])=>'<button type="button" class="resourceSubject homeTone-'+tone+'" data-resource-subject="'+resourceEsc(s)+'" aria-pressed="false">'+hubIcon(icon,"large")+'<span><strong>'+s+'</strong><small>'+RESOURCE_CATALOG.filter(r=>r.subject===s).length+' resource'+(RESOURCE_CATALOG.filter(r=>r.subject===s).length===1?"":"s")+'</small></span></button>').join("")+'</div></section><section class="card resourceFilters" aria-label="Filter resources"><div class="resourceFilterTitle"><h2>Find a resource</h2><button type="button" class="alt" id="resourceReset">Clear filters</button></div><label for="resourceSearch">Search topics or titles</label><input type="search" id="resourceSearch" placeholder="e.g. geometry or reading" autocomplete="off"><div class="resourceFilterGrid">'+[["Subject","subject",RESOURCE_SUBJECTS.map(x=>x[0])],["Topic","topic",RESOURCE_CATALOG.map(r=>r.topic)],["Term","term",RESOURCE_CATALOG.map(r=>r.term)],["Difficulty","level",RESOURCE_CATALOG.map(r=>r.level)],["Resource type","type",RESOURCE_CATALOG.map(r=>r.type)]].map(([label,key,values])=>'<label>'+label+'<select id="resourceFilter-'+key+'">'+resourceOptions(values,"All "+label.toLowerCase()+(label==="Difficulty"?" levels":label==="Resource type"?"s":"s"))+'</select></label>').join("")+'</div></section><p class="muted resourceHelp">All starter packs are original independent practice resources. Maths, English and Science revisit Stage 4 skills; Phonics and EAL provide additional language support. Print in black and white. Try the pupil pack before opening the answers.</p><p id="resourceCount" role="status" aria-live="polite"></p><div class="resourceGrid" id="resourceResults"></div><section class="card resourceFuture"><h2>More resources will be added</h2><p>Look here for new topic workbooks, weekly practice sheets, greater depth challenges and holiday learning packs as they become available.</p><a class="btn alt" href="#lessons">Back to my lessons</a></section></div>';
+ return '<div class="resourceLibrary"><a href="#home">← Home</a><section class="hero resourceHero"><div><p class="eyebrow">Year 4 · Independent learning</p><h1>Learning Resources</h1><p>Choose a printable worksheet, revision workbook or practice assessment. Complete it on paper and check your learning afterwards.</p></div>'+hubIcon("book","hero")+'</section><section aria-labelledby="resourceSubjectsHeading" class="section"><h2 id="resourceSubjectsHeading">Choose a subject</h2><div class="resourceSubjects">'+RESOURCE_SUBJECTS.map(([s,icon,tone])=>'<button type="button" class="resourceSubject homeTone-'+tone+'" data-resource-subject="'+resourceEsc(s)+'" aria-pressed="false">'+hubIcon(icon,"large")+'<span><strong>'+s+'</strong><small>'+RESOURCE_CATALOG.filter(r=>r.subject===s).length+' resource'+(RESOURCE_CATALOG.filter(r=>r.subject===s).length===1?"":"s")+'</small></span></button>').join("")+'</div></section><section class="card resourceFilters" aria-label="Filter resources"><div class="resourceFilterTitle"><h2>Find a resource</h2><button type="button" class="alt" id="resourceReset">Clear filters</button></div><label for="resourceSearch">Search topics or titles</label><input type="search" id="resourceSearch" placeholder="e.g. geometry or reading" autocomplete="off"><div class="resourceFilterGrid">'+[["Subject","subject",RESOURCE_SUBJECTS.map(x=>x[0])],["Topic","topic",RESOURCE_CATALOG.map(r=>r.topic)],["Term","term",RESOURCE_CATALOG.map(r=>r.term)],["Difficulty","level",RESOURCE_CATALOG.map(r=>r.level)],["Resource type","type",RESOURCE_CATALOG.map(r=>r.type)]].map(([label,key,values])=>'<label>'+label+'<select id="resourceFilter-'+key+'">'+resourceOptions(values,label==="Difficulty"?"All levels":label==="Resource type"?"All resource types":"All "+label.toLowerCase()+"s")+'</select></label>').join("")+'</div></section><p class="muted resourceHelp">These original revision resources revisit selected Stage 4 skills and provide Phonics and EAL support. Print in black and white. Parents: keep the marking scheme separate until an assessment is finished. These are home practice assessments, not official Cambridge papers.</p><p id="resourceCount" role="status" aria-live="polite"></p><div class="resourceGrid" id="resourceResults"></div><section class="card resourceFuture"><h2>More resources will be added</h2><p>Find topic worksheets, combined revision workbooks and practice assessments here. More topics and holiday learning packs can be added throughout the year.</p><a class="btn alt" href="#lessons">Back to my lessons</a></section></div>';
 }
 function resourceCard(r){
  const s=RESOURCE_SUBJECTS.find(x=>x[0]===r.subject)||RESOURCE_SUBJECTS[0],pupilCount=r.pupilPages||r.pages?.length,answerCount=r.answerPages||r.answers?.length;
  const controls=(kind,label,count)=>!resourceAvailable(r,kind)?"":'<div class="resourceFileRow"><div><strong>'+label+'</strong><small>'+(count?count+' page'+(count===1?"":"s")+" · ":"")+'PDF</small></div><div class="resourceFileActions"><button type="button" class="alt" data-resource-action="preview" data-resource-kind="'+kind+'">Preview</button><button type="button" data-resource-action="download" data-resource-kind="'+kind+'">'+hubIcon("download","small")+' Download</button></div></div>';
- return '<article class="card resourceCard" data-resource-id="'+resourceEsc(r.id)+'"><div class="resourceCardTop homeTone-'+s[2]+'">'+hubIcon(s[1],"large")+'<div><p class="eyebrow">'+resourceEsc(r.subject)+' · '+resourceEsc(r.topic)+'</p><h2>'+resourceEsc(r.title)+'</h2></div></div><div class="resourceCardBody"><p>'+resourceEsc(r.description)+'</p><div class="resourceTags"><span>'+resourceEsc(r.term)+'</span><span>'+resourceEsc(r.level)+'</span><span>'+resourceEsc(r.type)+'</span><span>'+resourceEsc(r.minutes)+' min</span></div>'+controls("pupil","Pupil pack",pupilCount)+controls("answers","Answer booklet",answerCount)+'<p class="muted resourceAnswerNote">Check the answers after you have tried the activities.</p><p class="resourceStatus" role="status" aria-live="polite"></p><div class="resourcePreview" hidden></div></div></article>';
+ return '<article class="card resourceCard" data-resource-id="'+resourceEsc(r.id)+'"><div class="resourceCardTop homeTone-'+s[2]+'">'+hubIcon(s[1],"large")+'<div><p class="eyebrow">'+resourceEsc(r.subject)+' · '+resourceEsc(r.topic)+'</p><h2>'+resourceEsc(r.title)+'</h2></div></div><div class="resourceCardBody"><p>'+resourceEsc(r.description)+'</p><div class="resourceTags"><span>'+resourceEsc(r.term)+'</span><span>'+resourceEsc(r.level)+'</span><span>'+resourceEsc(r.type)+'</span><span>'+resourceEsc(r.minutes)+' min</span>'+(r.marks?'<span>'+r.marks+' marks</span>':'')+'</div>'+controls("pupil",r.marks?"Assessment paper":"Pupil pack",pupilCount)+controls("answers",r.marks?"Marking scheme":"Answer booklet",answerCount)+'<p class="muted resourceAnswerNote">'+(r.marks?"Parents: keep the marking scheme separate until the assessment is finished.":"Check the answers after you have tried the activities.")+'</p><p class="resourceStatus" role="status" aria-live="polite"></p><div class="resourcePreview" hidden></div></div></article>';
 }
 /* A4 page layout. The same rendered pages are used for preview and PDF export. */
 function resourceRenderPage(r,kind,index,doc=document){
@@ -36,25 +36,28 @@ function resourceRenderPage(r,kind,index,doc=document){
  const answer=kind==="answers",p=r.pages?.[index],total=answer?r.answers.length:r.pages.length;
  paragraph("GREENACRE LEARNING HUB  |  YEAR 4",10,true,6);
  paragraph(r.title,24,true,5);
- paragraph(r.subject+" · "+r.topic+" · "+(answer?"Answer guidance":p.label),15,true,12);
+ paragraph(r.subject+" · "+r.topic+" · "+(answer?(r.marks?"Marking scheme":"Answer guidance"):p.label),15,true,12);
  if(!answer){line("Name: __________________________",M,y+13,13);line("Date: ______________",W-M-165,y+13,13);y+=29;}
  rule(M,W-M,y);y+=12;
+ if(r.marks)paragraph("Total: "+r.marks+" marks · "+r.minutes+" minutes · "+(answer?"Parent marking copy":"Independent practice"),12,true,8);
  if(answer){
-  paragraph("Check your learning after attempting the pupil pack. Accept equivalent correct explanations and drawings.",12,false,12);
+  paragraph(r.marks?"Award marks as shown. Accept equivalent correct answers. Keep this copy separate from the pupil paper.":"Check your learning after attempting the pupil pack. Accept equivalent correct explanations and drawings.",12,false,12);
   paragraph(p?.label||"Answer guidance",16,true,8);
   for(const text of r.answers[index])paragraph(text,14,false,12);
+  if(r.marks){paragraph("Section total: _____ / "+p.items.reduce((s,q)=>s+q[2],0),13,true,8);if(index===total-1)paragraph("Overall score: _____ / "+r.marks,13,true,6)}
  }else{
   paragraph(p.intro,14,false,14);
   for(let i=0;i<p.items.length;i++){
-   const [question,lines]=p.items[i];paragraph((i+1)+". "+question,15,true,5);
+   const [question,lines,marks]=p.items[i];paragraph((i+1)+". "+question+(marks?" ["+marks+"]":""),15,true,5);
    const n=Math.max(1,Math.min(6,Number(lines)||1));
    if(/^Draw\b/i.test(question)){ctx.strokeStyle="#aaa";ctx.lineWidth=.8;ctx.strokeRect(M,y,W-2*M,n*18);y+=n*18+12;}
    else{for(let j=0;j<n;j++){y+=18;rule(M+3,W-M-3,y)}y+=11;}
   }
  }
+ if(!answer&&r.marks){paragraph("Section total: _____ / "+p.items.reduce((s,q)=>s+q[2],0),12,true,4);if(index===total-1)paragraph("Overall score: _____ / "+r.marks,12,true,4)}
  if(y>limit)throw Error("Worksheet page exceeds its printable area: "+r.id+" "+kind+" "+(index+1));
  rule(M,W-M,H-43);
- line("Independent practice · "+(answer?"Answer booklet":"Pupil pack"),M,H-25,10);
+ line("Independent practice · "+(r.marks?(answer?"Marking scheme":"Assessment paper"):(answer?"Answer booklet":"Pupil pack")),M,H-25,10);
  const foot="Page "+(index+1)+" of "+total;font(10,false);line(foot,W-M-ctx.measureText(foot).width,H-25,10);
  return canvas;
 }
@@ -71,7 +74,7 @@ function resourceDownload(r,kind){
  catch(e){if(url)URL.revokeObjectURL(url);a.remove();throw e}
 }
 function resourcePreviewText(r,kind){
- return kind==="answers"?r.answers.map((p,i)=>'<section><h4>Page '+(i+1)+'</h4><ul>'+p.map(x=>'<li>'+resourceEsc(x)+'</li>').join("")+'</ul></section>').join(""):r.pages.map((p,i)=>'<section><h4>Page '+(i+1)+' · '+resourceEsc(p.label)+'</h4><p style="white-space:pre-line">'+resourceEsc(p.intro)+'</p><ol>'+p.items.map(x=>'<li>'+resourceEsc(x[0])+'</li>').join("")+'</ol></section>').join("");
+ return kind==="answers"?r.answers.map((p,i)=>'<section><h4>Page '+(i+1)+'</h4><ul>'+p.map(x=>'<li>'+resourceEsc(x)+'</li>').join("")+'</ul></section>').join(""):r.pages.map((p,i)=>'<section><h4>Page '+(i+1)+' · '+resourceEsc(p.label)+'</h4><p style="white-space:pre-line">'+resourceEsc(p.intro)+'</p><ol>'+p.items.map(x=>'<li>'+resourceEsc(x[0])+(x[2]?" ["+x[2]+"]":"")+'</li>').join("")+'</ol></section>').join("");
 }
 function wireResourceLibrary(){
  const root=document.querySelector(".resourceLibrary");if(!root)return;
@@ -92,7 +95,7 @@ function wireResourceLibrary(){
    if(action==="download"){resourceDownload(r,kind);status.textContent="PDF download requested. Check your downloads folder.";return}
    if(action!=="preview")return;
    result.querySelectorAll(".resourcePreview").forEach(p=>{p.hidden=true;p.innerHTML=""});
-   const file=resourceFile(r,kind),label=kind==="answers"?"Answer booklet":"Pupil pack";
+   const file=resourceFile(r,kind),label=kind==="answers"?(r.marks?"Marking scheme":"Answer booklet"):(r.marks?"Assessment paper":"Pupil pack");
    let body;
    if(file){body='<p><a class="btn" href="'+resourceEsc(file)+'" target="_blank" rel="noopener">Open PDF preview in a new tab ↗</a></p><p class="muted">If your device cannot display the PDF, download it instead.</p>';}
    else{const rendered=resourceRenderImages(r,kind);body='<div class="resourcePreviewPages">'+rendered.pages.map((url,i)=>'<img src="'+url+'" alt="'+resourceEsc(r.title+" · "+label+" · page "+(i+1))+'" width="1240" height="1754">').join("")+'</div><details><summary>Read the worksheet as text</summary>'+resourcePreviewText(r,kind)+'</details>';}
