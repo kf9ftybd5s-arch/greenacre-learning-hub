@@ -62,10 +62,14 @@ const T1A_UNITS=[
     "hours": "6–9 learning hours",
     "lessons": [
       "t1afamily",
+      "t1acommunityvocab",
       "t1asport",
+      "t1aprofile",
       "t1ainterview",
+      "t1ainterviewreport",
       "t1aleaflet",
       "t1astory",
+      "t1astorycraft",
       "t1aproject"
     ]
   },
@@ -76,8 +80,15 @@ const T1A_UNITS=[
     "hours": "Teacher-confirmed writing topic",
     "lessons": [
       "t1apurpose",
+      "t1afactopinion",
+      "t1areasons",
       "t1adevices",
-      "t1aletter"
+      "t1alanguage",
+      "t1acounter",
+      "t1acohesion",
+      "t1aspeech",
+      "t1aletter",
+      "t1aediting"
     ]
   }
 ];
@@ -4644,6 +4655,1293 @@ const T1A_LESSONS=[
     "model": "Sometimes: 2+6=8, but 2+4=6.",
     "extension": "Explain using pairs why an odd number plus an odd number plus an even number is always even.",
     "extensionModel": "Each odd has one leftover; the two leftovers make a pair; even group has only pairs."
+  },
+  {
+    "id": "t1acommunityvocab",
+    "s": "English",
+    "topic": "Term 1A · Our community",
+    "title": "Community vocabulary and context clues",
+    "goal": "Infer the meaning of unfamiliar words from a community text.",
+    "lesson": "Read the sentences around a new word. Look for a definition, an example or a contrast. Substitute your suggested meaning and check that it fits.",
+    "example": "On Saturday, a group of volunteers cleared litter from the park. They gave their time without being paid. Aisha brought gloves and a reusable bag. The team worked together to restore the flowerbeds. By midday, the path was tidy and the benches were clean. A neighbour thanked everyone for their contribution.",
+    "qs": [
+      {
+        "q": "What did volunteers do?",
+        "a": [
+          "Cleared litter",
+          "Sold flowers",
+          "Painted a bus"
+        ],
+        "correct": 0,
+        "why": "The first sentence states the action."
+      },
+      {
+        "q": "What does volunteers mean here?",
+        "a": [
+          "People who refuse to help",
+          "People who give their time freely",
+          "Paid customers"
+        ],
+        "correct": 1,
+        "why": "The next sentence explains."
+      },
+      {
+        "q": "What did Aisha bring?",
+        "a": [
+          "A shovel and a hat",
+          "A book and a pen",
+          "Gloves and a reusable bag"
+        ],
+        "correct": 2,
+        "why": "The text lists both."
+      },
+      {
+        "q": "What does restore mean?",
+        "a": [
+          "Bring back to a good condition",
+          "Hide from view",
+          "Break apart"
+        ],
+        "correct": 0,
+        "why": "The flowerbeds were improved."
+      },
+      {
+        "q": "Which phrase explains volunteers?",
+        "a": [
+          "A reusable bag",
+          "Without being paid",
+          "By midday"
+        ],
+        "correct": 1,
+        "why": "It defines the word."
+      },
+      {
+        "q": "Which word suggests a gift of effort?",
+        "a": [
+          "Bench",
+          "Path",
+          "Contribution"
+        ],
+        "correct": 2,
+        "why": "A contribution is something given to help."
+      },
+      {
+        "q": "How did the park change?",
+        "a": [
+          "It became cleaner",
+          "It became noisier",
+          "It closed forever"
+        ],
+        "correct": 0,
+        "why": "Paths and benches were tidy."
+      },
+      {
+        "q": "Which is a synonym for tidy?",
+        "a": [
+          "Crowded",
+          "Neat",
+          "Broken"
+        ],
+        "correct": 1,
+        "why": "Neat has a similar meaning."
+      },
+      {
+        "q": "Which is a noun naming a person?",
+        "a": [
+          "Cleared",
+          "Reusable",
+          "Neighbour"
+        ],
+        "correct": 2,
+        "why": "Neighbour is a person."
+      },
+      {
+        "q": "Best main idea?",
+        "a": [
+          "Volunteers improved a shared space.",
+          "Aisha lost her gloves.",
+          "The park was sold."
+        ],
+        "correct": 0,
+        "why": "It summarises the event."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1ae1",
+    "challenge": "Explain the meaning of contribution in your own words. Quote a clue and write a new sentence using it.",
+    "model": "A contribution is something someone gives to help. The neighbour thanks everyone for their work. Example: My contribution was a drawing for the display.",
+    "extension": "Write a 70-word notice thanking the volunteers. Include three words from the text, using them accurately.",
+    "extensionModel": "A clear notice identifies the work, thanks the volunteers and accurately uses words such as volunteer, restore and contribution."
+  },
+  {
+    "id": "t1aprofile",
+    "s": "English",
+    "topic": "Term 1A · Our community",
+    "title": "Reading an inspirational profile",
+    "goal": "Retrieve information, infer qualities and support answers with evidence.",
+    "lesson": "A profile describes a person's actions and achievements. Separate a stated fact from an inference; support the inference with a quotation or a specific detail.",
+    "example": "Mali joined the school swimming team last year. During her first race she finished last. Instead of giving up, she asked her coach for advice and practised twice a week. At the next competition she improved her time. She noticed a new swimmer looking worried, so she showed him how to breathe steadily. Mali did not win a medal, but her teammates voted for her as their most supportive swimmer.",
+    "qs": [
+      {
+        "q": "When did Mali join?",
+        "a": [
+          "Last year",
+          "Yesterday",
+          "Five years ago"
+        ],
+        "correct": 0,
+        "why": "The first sentence says last year."
+      },
+      {
+        "q": "What happened in her first race?",
+        "a": [
+          "She did not swim",
+          "She finished last",
+          "She won"
+        ],
+        "correct": 1,
+        "why": "Directly stated."
+      },
+      {
+        "q": "Who gave advice?",
+        "a": [
+          "A neighbour",
+          "A doctor",
+          "Her coach"
+        ],
+        "correct": 2,
+        "why": "She asked her coach."
+      },
+      {
+        "q": "How often did she practise?",
+        "a": [
+          "Twice a week",
+          "Once a month",
+          "Every hour"
+        ],
+        "correct": 0,
+        "why": "The text states twice."
+      },
+      {
+        "q": "Which quality fits Mali?",
+        "a": [
+          "Impatience",
+          "Determination",
+          "Dishonesty"
+        ],
+        "correct": 1,
+        "why": "She kept practising."
+      },
+      {
+        "q": "Which clue supports determination?",
+        "a": [
+          "She joined last year.",
+          "She wore a swimming cap.",
+          "Instead of giving up, she asked for advice."
+        ],
+        "correct": 2,
+        "why": "The first shows persistence."
+      },
+      {
+        "q": "How did she help another swimmer?",
+        "a": [
+          "Showed him how to breathe steadily",
+          "Gave him a medal",
+          "Told him to leave"
+        ],
+        "correct": 0,
+        "why": "The text explains."
+      },
+      {
+        "q": "Why might teammates admire her?",
+        "a": [
+          "She avoided practice",
+          "She supported others",
+          "She always won"
+        ],
+        "correct": 1,
+        "why": "They voted her supportive swimmer."
+      },
+      {
+        "q": "Which is stated, not inferred?",
+        "a": [
+          "She felt proud.",
+          "She was the fastest.",
+          "She improved her time."
+        ],
+        "correct": 2,
+        "why": "The text directly states improvement."
+      },
+      {
+        "q": "Best title?",
+        "a": [
+          "Success beyond medals",
+          "How to buy a medal",
+          "The fastest swimmer in Thailand"
+        ],
+        "correct": 0,
+        "why": "The focus is improvement and support."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1ae1",
+    "challenge": "Answer in full sentences: what difficulty did Mali face, how did she respond, and what shows she is considerate? Use two details from the text.",
+    "model": "She finished last. She asked for advice and practised twice weekly. She helped a worried new swimmer breathe steadily, showing consideration.",
+    "extension": "Write a 90–120-word profile of an imaginary person who improves a skill and helps others. Include a setback, action and outcome.",
+    "extensionModel": "A clear chronological profile gives specific evidence of improvement, an inspiring quality and a thoughtful closing sentence."
+  },
+  {
+    "id": "t1ainterviewreport",
+    "s": "English",
+    "topic": "Term 1A · Our community",
+    "title": "From interview notes to a report",
+    "goal": "Transform spoken responses into an accurate third-person report.",
+    "lesson": "Select important details and organise notes into connected sentences. Use third-person pronouns and keep verb tense consistent. Do not invent quotations.",
+    "example": "Q: What do you do before pupils arrive? A: I unlock the library and check the shelves. Q: What is your busiest time? A: Lunchtime, when pupils borrow books. Q: How can children help? A: Return books to the correct place. Q: What do you enjoy? A: Helping someone find a book they love.",
+    "qs": [
+      {
+        "q": "What does the helper unlock?",
+        "a": [
+          "The library",
+          "The sports hall",
+          "The kitchen"
+        ],
+        "correct": 0,
+        "why": "First answer."
+      },
+      {
+        "q": "Busiest time?",
+        "a": [
+          "Before dawn",
+          "Lunchtime",
+          "Midnight"
+        ],
+        "correct": 1,
+        "why": "Second answer."
+      },
+      {
+        "q": "How can children help?",
+        "a": [
+          "Hide books",
+          "Leave books outdoors",
+          "Return books to the correct place"
+        ],
+        "correct": 2,
+        "why": "Third answer."
+      },
+      {
+        "q": "What does the helper enjoy?",
+        "a": [
+          "Helping someone find a book",
+          "Locking every door",
+          "Selling lunches"
+        ],
+        "correct": 0,
+        "why": "Fourth answer."
+      },
+      {
+        "q": "Which is accurate third-person reporting?",
+        "a": [
+          "The helper builds a library.",
+          "The helper unlocks the library.",
+          "I unlock my library."
+        ],
+        "correct": 1,
+        "why": "Keep the original fact."
+      },
+      {
+        "q": "Which is a concise note?",
+        "a": [
+          "I think the helper is famous",
+          "books books books",
+          "lunchtime: pupils borrow books"
+        ],
+        "correct": 2,
+        "why": "Preserves key information."
+      },
+      {
+        "q": "Which would be invented?",
+        "a": [
+          "The helper owns 100 books.",
+          "The helper checks shelves.",
+          "Pupils borrow books at lunch."
+        ],
+        "correct": 0,
+        "why": "No number was given."
+      },
+      {
+        "q": "Which tense describes a regular routine?",
+        "a": [
+          "Past perfect only",
+          "Present simple",
+          "Future only"
+        ],
+        "correct": 1,
+        "why": "Regular actions use present simple."
+      },
+      {
+        "q": "Which linking phrase adds a point?",
+        "a": [
+          "Once upon a time",
+          "Goodbye",
+          "In addition"
+        ],
+        "correct": 2,
+        "why": "Adds information."
+      },
+      {
+        "q": "Which closing summarises?",
+        "a": [
+          "The helper makes the library welcoming and organised.",
+          "The ocean is deep.",
+          "The library has no books."
+        ],
+        "correct": 0,
+        "why": "Connects actions and impact."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1ae1",
+    "challenge": "Make a four-row notes table with headings Before school, Busy time, Pupil help and Enjoyment. Turn two notes into full third-person sentences.",
+    "model": "Unlocks library/checks shelves; lunchtime/borrowing; return books correctly; helps readers choose books. Example: The helper unlocks the library before school.",
+    "extension": "Write an 80–100-word report about the library helper. Use two paragraphs and a concluding sentence about why the role matters.",
+    "extensionModel": "Include accurate routine, busy period, ways pupils help and enjoyment. Keep third person and present tense."
+  },
+  {
+    "id": "t1astorycraft",
+    "s": "English",
+    "topic": "Term 1A · Our community",
+    "title": "Story structure and viewpoint",
+    "goal": "Identify a story's turning point and write a scene from another viewpoint.",
+    "lesson": "A narrative has a situation, a problem or change, and a resolution. A turning point changes what happens next. First-person writing uses I and we.",
+    "example": "When Ben arrived at the community hall, he could not find his painting for the exhibition. His stomach tightened. He checked the tables twice, then sat quietly near the door. Zara noticed him and asked what was wrong. She remembered moving a painting away from a wet window. Together they found it behind the noticeboard. Ben laughed with relief and offered to help Zara hang the other pictures.",
+    "qs": [
+      {
+        "q": "What was Ben looking for?",
+        "a": [
+          "His painting",
+          "His coat",
+          "A football"
+        ],
+        "correct": 0,
+        "why": "The first sentence."
+      },
+      {
+        "q": "What suggests worry?",
+        "a": [
+          "The hall was large.",
+          "His stomach tightened.",
+          "He laughed."
+        ],
+        "correct": 1,
+        "why": "A physical clue."
+      },
+      {
+        "q": "Who noticed Ben?",
+        "a": [
+          "A coach",
+          "A driver",
+          "Zara"
+        ],
+        "correct": 2,
+        "why": "Zara asked what was wrong."
+      },
+      {
+        "q": "Why had the painting been moved?",
+        "a": [
+          "To protect it from a wet window",
+          "To throw it away",
+          "To sell it"
+        ],
+        "correct": 0,
+        "why": "Zara remembered the reason."
+      },
+      {
+        "q": "Where was it?",
+        "a": [
+          "Outside the gate",
+          "Behind the noticeboard",
+          "Under the floor"
+        ],
+        "correct": 1,
+        "why": "The text states location."
+      },
+      {
+        "q": "Which is the turning point?",
+        "a": [
+          "Ben arrived.",
+          "The hall existed.",
+          "Zara remembered moving the painting."
+        ],
+        "correct": 2,
+        "why": "It leads to resolution."
+      },
+      {
+        "q": "How did Ben feel at the end?",
+        "a": [
+          "Relieved",
+          "Angrier",
+          "Confused forever"
+        ],
+        "correct": 0,
+        "why": "He laughed with relief."
+      },
+      {
+        "q": "Which action shows gratitude?",
+        "a": [
+          "Ben sat alone.",
+          "Ben offered to help Zara.",
+          "Ben checked twice."
+        ],
+        "correct": 1,
+        "why": "He returned the kindness."
+      },
+      {
+        "q": "Which is first person?",
+        "a": [
+          "Ben could not find his painting.",
+          "They found a painting.",
+          "I could not find my painting."
+        ],
+        "correct": 2,
+        "why": "I is first person."
+      },
+      {
+        "q": "Main theme?",
+        "a": [
+          "Helping others solves problems.",
+          "Paintings are always lost.",
+          "Never visit a hall."
+        ],
+        "correct": 0,
+        "why": "The characters cooperate."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1ae1",
+    "challenge": "Write four full-sentence answers explaining the problem, the turning point, the resolution and the theme. Include two textual clues.",
+    "model": "Ben's painting is missing; Zara remembers moving it; they find it behind the board; Ben helps Zara in return. His tightened stomach and relieved laugh show changing feelings.",
+    "extension": "Retell the scene in 100–130 words from Zara's viewpoint. Include what she noticed, remembered and did; use first person and past tense.",
+    "extensionModel": "Start with Zara noticing Ben; include her memory of the wet window, the search and the resolution. Maintain I/my and past tense."
+  },
+  {
+    "id": "t1afactopinion",
+    "s": "English",
+    "topic": "Term 1A · Persuasive writing",
+    "title": "Facts, opinions and reliable evidence",
+    "goal": "Distinguish facts, opinions, reasons and trustworthy evidence.",
+    "lesson": "A fact can be checked. An opinion expresses a belief. Evidence supports a reason only if it is relevant and accurate. Do not invent statistics.",
+    "example": "A fictional school survey asked 40 pupils which lunchtime activity they would prefer. Twenty-four chose a reading club, ten chose a craft club and six chose neither. A pupil wrote: I believe a reading club would make lunchtime calmer. The survey suggests interest, but it does not prove that a club will make every pupil happy.",
+    "qs": [
+      {
+        "q": "How many pupils chose reading?",
+        "a": [
+          "24",
+          "40",
+          "10"
+        ],
+        "correct": 0,
+        "why": "Read the survey."
+      },
+      {
+        "q": "How many chose neither?",
+        "a": [
+          "24",
+          "6",
+          "10"
+        ],
+        "correct": 1,
+        "why": "Directly stated."
+      },
+      {
+        "q": "Which is a fact from the example?",
+        "a": [
+          "Every pupil loves reading.",
+          "Reading is the best hobby.",
+          "40 pupils answered the survey."
+        ],
+        "correct": 2,
+        "why": "The sample size is stated."
+      },
+      {
+        "q": "Which is an opinion?",
+        "a": [
+          "I believe a reading club would make lunchtime calmer.",
+          "Six chose neither.",
+          "Ten chose crafts."
+        ],
+        "correct": 0,
+        "why": "Belief expresses a judgement."
+      },
+      {
+        "q": "Does the survey prove everyone wants reading?",
+        "a": [
+          "It proves no one reads",
+          "No",
+          "Yes"
+        ],
+        "correct": 1,
+        "why": "Only 24 of 40 chose it."
+      },
+      {
+        "q": "Which is relevant evidence for demand?",
+        "a": [
+          "The hall has windows.",
+          "A made-up 100% claim.",
+          "24 of 40 chose reading."
+        ],
+        "correct": 2,
+        "why": "The survey addresses demand."
+      },
+      {
+        "q": "Which is cautious?",
+        "a": [
+          "The results suggest interest.",
+          "All pupils will love it.",
+          "Everyone agrees forever."
+        ],
+        "correct": 0,
+        "why": "Evidence supports a limited conclusion."
+      },
+      {
+        "q": "How many did not choose reading?",
+        "a": [
+          "40",
+          "16",
+          "24"
+        ],
+        "correct": 1,
+        "why": "10 + 6."
+      },
+      {
+        "q": "Which question checks reliability?",
+        "a": [
+          "What colour is the paper?",
+          "How many letters are in club?",
+          "Who was asked and how many answered?"
+        ],
+        "correct": 2,
+        "why": "Check source and sample."
+      },
+      {
+        "q": "Which should a writer avoid?",
+        "a": [
+          "Inventing a statistic",
+          "Reporting the sample size",
+          "Explaining a reason"
+        ],
+        "correct": 0,
+        "why": "Evidence must be truthful."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1aep",
+    "challenge": "Write four sentences: one fact from the survey, one opinion, one reason for a club and one limitation of the evidence.",
+    "model": "24 of 40 chose reading; I think a club is useful; it may offer quiet activity; the survey does not represent every pupil.",
+    "extension": "Write a paragraph of 70–100 words making a case for a reading club using the fictional data accurately. Explain what the survey can and cannot show.",
+    "extensionModel": "Use 24 of 40, not everyone; connect interest to the proposal and acknowledge that preference does not guarantee outcomes."
+  },
+  {
+    "id": "t1areasons",
+    "s": "English",
+    "topic": "Term 1A · Persuasive writing",
+    "title": "Building an argument with reasons and examples",
+    "goal": "Develop a point using reason, example and explanation.",
+    "lesson": "A strong paragraph makes one point, explains why it matters, illustrates it with an example, then links back to the request.",
+    "example": "Our school could create a games zone because pupils need different ways to stay active. For example, a throwing station could give children who do not enjoy football a chance to practise a different skill. This would offer more choice at breaktime and help pupils join an activity they enjoy.",
+    "qs": [
+      {
+        "q": "What is the proposal?",
+        "a": [
+          "A games zone",
+          "A new bus",
+          "A longer exam"
+        ],
+        "correct": 0,
+        "why": "The opening states it."
+      },
+      {
+        "q": "What is the reason?",
+        "a": [
+          "Everyone has a bag.",
+          "Pupils need different ways to stay active.",
+          "The fence is green."
+        ],
+        "correct": 1,
+        "why": "It explains the benefit."
+      },
+      {
+        "q": "Which is the example?",
+        "a": [
+          "The word school",
+          "A sunny day",
+          "A throwing station"
+        ],
+        "correct": 2,
+        "why": "For example introduces it."
+      },
+      {
+        "q": "What links back to the proposal?",
+        "a": [
+          "It would offer more choice at breaktime.",
+          "Football is a word.",
+          "I like lunch."
+        ],
+        "correct": 0,
+        "why": "It explains impact."
+      },
+      {
+        "q": "Which develops a reason?",
+        "a": [
+          "Shade is shade.",
+          "Shade helps pupils rest because it reduces direct sun exposure.",
+          "Shade is good."
+        ],
+        "correct": 1,
+        "why": "Explains why."
+      },
+      {
+        "q": "Which is relevant to a book swap?",
+        "a": [
+          "Trains have wheels.",
+          "A pencil is yellow.",
+          "Pupils could try new stories."
+        ],
+        "correct": 2,
+        "why": "Connect to the request."
+      },
+      {
+        "q": "Which phrase explains a consequence?",
+        "a": [
+          "As a result",
+          "Yesterday",
+          "Under the desk"
+        ],
+        "correct": 0,
+        "why": "Signals impact."
+      },
+      {
+        "q": "Which phrase introduces evidence?",
+        "a": [
+          "Last of all only",
+          "For instance",
+          "Good evening"
+        ],
+        "correct": 1,
+        "why": "Signals an example."
+      },
+      {
+        "q": "How many main points per paragraph?",
+        "a": [
+          "None",
+          "As many unrelated points as possible",
+          "One"
+        ],
+        "correct": 2,
+        "why": "Maintain focus."
+      },
+      {
+        "q": "Which is strongest?",
+        "a": [
+          "A point supported by a reason and example.",
+          "A repeated opinion.",
+          "An unrelated fact."
+        ],
+        "correct": 0,
+        "why": "Develop the argument."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1aep",
+    "challenge": "Identify the point, reason, example and link in the model. Rewrite a weak sentence: We should plant trees because trees are nice.",
+    "model": "Point: games zone; reason: activity choice; example: throwing station; link: more participation. Improved: Trees could provide shade, giving pupils a cooler place to rest.",
+    "extension": "Write two 60–80-word paragraphs proposing a school garden. Give a different reason in each, with an example and explanation.",
+    "extensionModel": "One paragraph could focus on learning about plants; another on responsibility for a shared space. Each reason must be developed, not repeated."
+  },
+  {
+    "id": "t1alanguage",
+    "s": "English",
+    "topic": "Term 1A · Persuasive writing",
+    "title": "Word choice, modal verbs and persuasive tone",
+    "goal": "Choose convincing but respectful language for a specific audience.",
+    "lesson": "Modal verbs such as could, might and should express different strengths. Precise verbs and adjectives help readers imagine benefits. Avoid threats and exaggerated promises.",
+    "example": "Too forceful: You must build a garden now or nobody will be happy. Revised: We believe a small garden could make our school more welcoming. Pupils could care for seedlings and learn how plants grow. We hope you will consider the idea.",
+    "qs": [
+      {
+        "q": "Which is a modal verb?",
+        "a": [
+          "could",
+          "seedling",
+          "welcoming"
+        ],
+        "correct": 0,
+        "why": "Could expresses possibility."
+      },
+      {
+        "q": "Which version is more respectful?",
+        "a": [
+          "Nobody will ever be happy.",
+          "We hope you will consider the idea.",
+          "Build it now or else."
+        ],
+        "correct": 1,
+        "why": "Respectful requests invite consideration."
+      },
+      {
+        "q": "Which expresses strongest obligation?",
+        "a": [
+          "might",
+          "could",
+          "must"
+        ],
+        "correct": 2,
+        "why": "Must is strong obligation."
+      },
+      {
+        "q": "Which expresses possibility?",
+        "a": [
+          "might",
+          "always",
+          "never"
+        ],
+        "correct": 0,
+        "why": "Might is uncertain possibility."
+      },
+      {
+        "q": "Which adjective is precise?",
+        "a": [
+          "stuff",
+          "welcoming",
+          "thing"
+        ],
+        "correct": 1,
+        "why": "It describes the atmosphere."
+      },
+      {
+        "q": "Which avoids exaggeration?",
+        "a": [
+          "Every pupil will be happy forever.",
+          "Nobody will ever disagree.",
+          "Some pupils may benefit."
+        ],
+        "correct": 2,
+        "why": "Avoid absolute claims."
+      },
+      {
+        "q": "Which is appropriate for a school leader?",
+        "a": [
+          "We would appreciate your consideration.",
+          "Oi, do it!",
+          "You are wrong."
+        ],
+        "correct": 0,
+        "why": "Formal and polite."
+      },
+      {
+        "q": "Which verb is more specific than do?",
+        "a": [
+          "nice",
+          "cultivate",
+          "thing"
+        ],
+        "correct": 1,
+        "why": "Cultivate means grow or care for."
+      },
+      {
+        "q": "Which sentence gives a realistic benefit?",
+        "a": [
+          "The garden will solve every problem.",
+          "The garden will make rain stop.",
+          "Pupils could learn how plants grow."
+        ],
+        "correct": 2,
+        "why": "Benefit is plausible."
+      },
+      {
+        "q": "Which improves tone?",
+        "a": [
+          "Replace a demand with a polite request.",
+          "Use more insults.",
+          "Invent a threat."
+        ],
+        "correct": 0,
+        "why": "Persuade respectfully."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1aep",
+    "challenge": "Rewrite three demands as respectful requests: Buy us games now! Make every pupil join! You have to agree! Explain your modal choices.",
+    "model": "Please consider providing games. Pupils could choose to join. We hope you will consider the proposal. Could offers possibility; please softens requests.",
+    "extension": "Write a 90-word proposal for a welcoming quiet space. Use at least three different modal verbs accurately and explain one language choice.",
+    "extensionModel": "Use could for possibility, might for uncertainty and should for a reasoned suggestion. Avoid absolute guarantees."
+  },
+  {
+    "id": "t1acounter",
+    "s": "English",
+    "topic": "Term 1A · Persuasive writing",
+    "title": "Considering objections and responding fairly",
+    "goal": "Acknowledge a reasonable concern and respond with a practical solution.",
+    "lesson": "Persuasion is stronger when a writer considers another viewpoint. Use although, however or some people may worry to introduce the concern, then explain a realistic response.",
+    "example": "Some people may worry that a lunchtime club would cost too much. However, we could begin with donated books and a small group of volunteers. Although space is limited, a spare corner of the library might be enough for a trial. We could review the plan after four weeks.",
+    "qs": [
+      {
+        "q": "What is the first concern?",
+        "a": [
+          "Cost",
+          "Weather",
+          "Uniform colour"
+        ],
+        "correct": 0,
+        "why": "First sentence."
+      },
+      {
+        "q": "Which solution addresses cost?",
+        "a": [
+          "More expensive shelves",
+          "Donated books",
+          "A bigger bus"
+        ],
+        "correct": 1,
+        "why": "Donations reduce purchase cost."
+      },
+      {
+        "q": "What is the second concern?",
+        "a": [
+          "Long holidays",
+          "No pencils",
+          "Limited space"
+        ],
+        "correct": 2,
+        "why": "The text states space."
+      },
+      {
+        "q": "Which introduces contrast?",
+        "a": [
+          "However",
+          "Because of",
+          "And then"
+        ],
+        "correct": 0,
+        "why": "However marks a contrasting response."
+      },
+      {
+        "q": "Which acknowledges an objection?",
+        "a": [
+          "No one has questions.",
+          "Some people may worry about cost.",
+          "Everyone is wrong."
+        ],
+        "correct": 1,
+        "why": "Acknowledges a viewpoint."
+      },
+      {
+        "q": "Which is a fair reply?",
+        "a": [
+          "Ignore those people.",
+          "They must agree.",
+          "We could try a small group first."
+        ],
+        "correct": 2,
+        "why": "Offers a practical compromise."
+      },
+      {
+        "q": "Why review after four weeks?",
+        "a": [
+          "Check whether the trial works",
+          "Avoid all questions",
+          "Promise permanent success"
+        ],
+        "correct": 0,
+        "why": "Review gathers information."
+      },
+      {
+        "q": "Which is a useful solution to noise?",
+        "a": [
+          "Ban reading.",
+          "Agree on quiet rules.",
+          "Add loud music."
+        ],
+        "correct": 1,
+        "why": "Addresses the concern."
+      },
+      {
+        "q": "Which is a concession?",
+        "a": [
+          "I demand…",
+          "Once upon a time…",
+          "Although space is limited…"
+        ],
+        "correct": 2,
+        "why": "Recognises a constraint."
+      },
+      {
+        "q": "Which shows respectful disagreement?",
+        "a": [
+          "I understand the concern, but a trial may help.",
+          "That is a stupid idea.",
+          "Nobody cares."
+        ],
+        "correct": 0,
+        "why": "Respect plus response."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1aep",
+    "challenge": "Write responses to two concerns about a school garden: cost and maintenance. Use although or however.",
+    "model": "Although tools cost money, families could donate suitable items. Some may worry about maintenance; however, a rota could share responsibility.",
+    "extension": "Write a 100-word balanced paragraph proposing a sports equipment station. Acknowledge a safety concern and give a realistic solution.",
+    "extensionModel": "Recognise supervision or safe use; suggest age-appropriate equipment, agreed rules and a supervised trial. Do not dismiss concerns."
+  },
+  {
+    "id": "t1acohesion",
+    "s": "English",
+    "topic": "Term 1A · Persuasive writing",
+    "title": "Paragraphing, linking words and cohesion",
+    "goal": "Organise persuasive ideas so the argument flows logically.",
+    "lesson": "Each paragraph develops one main idea. Use linking words to add, contrast, explain or conclude. Pronouns should refer clearly to earlier nouns.",
+    "example": "First, a school garden could help pupils learn about plants. For example, they could observe seedlings. Furthermore, caring for a shared space could teach responsibility. However, the garden would need regular watering. Therefore, a class rota could help. In conclusion, a small trial would be a useful first step.",
+    "qs": [
+      {
+        "q": "Which introduces the first point?",
+        "a": [
+          "First",
+          "However",
+          "In conclusion"
+        ],
+        "correct": 0,
+        "why": "Signals order."
+      },
+      {
+        "q": "Which introduces an example?",
+        "a": [
+          "However",
+          "For example",
+          "Therefore"
+        ],
+        "correct": 1,
+        "why": "Signals an illustration."
+      },
+      {
+        "q": "Which adds a point?",
+        "a": [
+          "However",
+          "Although",
+          "Furthermore"
+        ],
+        "correct": 2,
+        "why": "Adds another reason."
+      },
+      {
+        "q": "Which contrasts?",
+        "a": [
+          "However",
+          "First",
+          "Moreover"
+        ],
+        "correct": 0,
+        "why": "Marks a contrast."
+      },
+      {
+        "q": "Which signals a result?",
+        "a": [
+          "First",
+          "Therefore",
+          "Yesterday"
+        ],
+        "correct": 1,
+        "why": "Shows consequence."
+      },
+      {
+        "q": "Which concludes?",
+        "a": [
+          "For example",
+          "Although",
+          "In conclusion"
+        ],
+        "correct": 2,
+        "why": "Signals ending."
+      },
+      {
+        "q": "What does they refer to?",
+        "a": [
+          "Pupils",
+          "Seedlings",
+          "Gardens"
+        ],
+        "correct": 0,
+        "why": "Pupils observe seedlings."
+      },
+      {
+        "q": "Which order makes sense?",
+        "a": [
+          "Sign-off then opening",
+          "Request, reasons, concern, conclusion",
+          "Conclusion, random reason, greeting"
+        ],
+        "correct": 1,
+        "why": "Logical sequence."
+      },
+      {
+        "q": "Which should start a new paragraph?",
+        "a": [
+          "Every individual word",
+          "No idea ever",
+          "A different main reason"
+        ],
+        "correct": 2,
+        "why": "Change of focus."
+      },
+      {
+        "q": "Which link suits a second reason?",
+        "a": [
+          "In addition",
+          "On the contrary only",
+          "Good morning"
+        ],
+        "correct": 0,
+        "why": "Adds information."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1aep",
+    "challenge": "Separate the model into four logical paragraphs and label the purpose of each.",
+    "model": "Learning reason; responsibility reason; concern and solution; conclusion. Explain why the order makes sense.",
+    "extension": "Write a four-paragraph proposal for a school art club. Use linking words with at least three different functions.",
+    "extensionModel": "Opening request; first developed reason; second developed reason with appropriate linking; polite conclusion. Use linking words naturally."
+  },
+  {
+    "id": "t1aspeech",
+    "s": "English",
+    "topic": "Term 1A · Persuasive writing",
+    "title": "Reading and writing a persuasive speech",
+    "goal": "Adapt persuasive techniques for speaking to an audience.",
+    "lesson": "A speech addresses listeners directly. Use a clear opening, short memorable phrases, relevant reasons and a final call to action. Read aloud to check rhythm.",
+    "example": "Imagine a playground where every pupil has something enjoyable to do. Wouldn't that be a better break? We could introduce a small games station with activities for different interests. It could encourage teamwork, movement and confidence. Let's start with a simple trial and see what works. Thank you for listening.",
+    "qs": [
+      {
+        "q": "Who is addressed?",
+        "a": [
+          "Listeners",
+          "A single letter recipient only",
+          "A recipe reader"
+        ],
+        "correct": 0,
+        "why": "A speech addresses an audience."
+      },
+      {
+        "q": "What is the opening device?",
+        "a": [
+          "An answer key",
+          "Imagine a situation",
+          "A postal address"
+        ],
+        "correct": 1,
+        "why": "It invites listeners to picture it."
+      },
+      {
+        "q": "Which is a rhetorical question?",
+        "a": [
+          "What is the exact date?",
+          "What is 4 + 5?",
+          "Wouldn’t that be a better break?"
+        ],
+        "correct": 2,
+        "why": "Invites thought."
+      },
+      {
+        "q": "Which phrase lists three benefits?",
+        "a": [
+          "teamwork, movement and confidence",
+          "small games station",
+          "simple trial"
+        ],
+        "correct": 0,
+        "why": "Three-part list."
+      },
+      {
+        "q": "What action is requested?",
+        "a": [
+          "Buy every game",
+          "Start a simple trial",
+          "Close the playground"
+        ],
+        "correct": 1,
+        "why": "The ending asks for a trial."
+      },
+      {
+        "q": "Which is a suitable speech sign-off?",
+        "a": [
+          "Yours faithfully.",
+          "Chapter two.",
+          "Thank you for listening."
+        ],
+        "correct": 2,
+        "why": "Addresses listeners."
+      },
+      {
+        "q": "Which pronoun includes the audience?",
+        "a": [
+          "we",
+          "it",
+          "she"
+        ],
+        "correct": 0,
+        "why": "We can include speaker and listeners."
+      },
+      {
+        "q": "Which sentence is easiest to say aloud?",
+        "a": [
+          "No words at all.",
+          "We can start small and learn together.",
+          "An unnecessarily long sentence without pauses."
+        ],
+        "correct": 1,
+        "why": "Short and clear."
+      },
+      {
+        "q": "Which improves delivery?",
+        "a": [
+          "Speak without breathing.",
+          "Read as fast as possible.",
+          "Pause after an important point."
+        ],
+        "correct": 2,
+        "why": "Pauses aid meaning."
+      },
+      {
+        "q": "Which is a suitable audience question?",
+        "a": [
+          "How could we make breaktime better?",
+          "What is my password?",
+          "Where is the answer sheet?"
+        ],
+        "correct": 0,
+        "why": "Connects to the topic."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1aep",
+    "challenge": "Identify four speech techniques in the model and explain their effect on listeners.",
+    "model": "Imagine creates a picture; rhetorical question invites thought; list of three highlights benefits; we includes listeners; trial is a call to action.",
+    "extension": "Write a 100–130-word speech encouraging pupils to look after shared school spaces. Read it aloud or silently rehearse, then revise one sentence.",
+    "extensionModel": "Address listeners, open strongly, give two realistic reasons, use a rhetorical question or list of three, end with a clear action."
+  },
+  {
+    "id": "t1aediting",
+    "s": "English",
+    "topic": "Term 1A · Persuasive writing",
+    "title": "Editing a persuasive draft for impact",
+    "goal": "Edit for meaning, sentence accuracy, tone and evidence.",
+    "lesson": "Read the draft in three passes: argument and organisation; word choice and tone; spelling and punctuation. Improve specific weaknesses rather than only changing length.",
+    "example": "Draft: dear headteacher we should have a art club. it is good. Everyone will definitely become famous artists. also we can paint and learn new skills. please think about it. Revised opening: Dear Headteacher, I would like to propose an art club because pupils could develop creative skills.",
+    "qs": [
+      {
+        "q": "Which correction fixes the article?",
+        "a": [
+          "an art club",
+          "a art club",
+          "the a art club"
+        ],
+        "correct": 0,
+        "why": "Use an before a vowel sound."
+      },
+      {
+        "q": "Which begins the greeting correctly?",
+        "a": [
+          "Dear headteacher.",
+          "Dear Headteacher,",
+          "dear headteacher"
+        ],
+        "correct": 1,
+        "why": "Conventional greeting and comma."
+      },
+      {
+        "q": "Which claim should be revised?",
+        "a": [
+          "Pupils could develop creative skills.",
+          "The proposal is an art club.",
+          "Everyone will definitely become famous artists."
+        ],
+        "correct": 2,
+        "why": "Unsupported exaggeration."
+      },
+      {
+        "q": "Which improves it is good?",
+        "a": [
+          "It could help pupils develop drawing skills.",
+          "It is very very good.",
+          "Good is good."
+        ],
+        "correct": 0,
+        "why": "Specific benefit."
+      },
+      {
+        "q": "Which corrects a sentence boundary?",
+        "a": [
+          "Also. we can paint.",
+          "Also, we can paint and learn new skills.",
+          "also we can paint and learn new skills"
+        ],
+        "correct": 1,
+        "why": "Capital, punctuation and sense."
+      },
+      {
+        "q": "Which review should come first?",
+        "a": [
+          "Font colour only",
+          "Number of commas only",
+          "Purpose and argument"
+        ],
+        "correct": 2,
+        "why": "Meaning before surface editing."
+      },
+      {
+        "q": "Which adds a supporting example?",
+        "a": [
+          "For example, pupils could practise mixing colours.",
+          "Art exists.",
+          "The club is a club."
+        ],
+        "correct": 0,
+        "why": "Relevant illustration."
+      },
+      {
+        "q": "Which ending is more formal?",
+        "a": [
+          "Whatever.",
+          "Thank you for considering my proposal.",
+          "Do it now!"
+        ],
+        "correct": 1,
+        "why": "Polite closing."
+      },
+      {
+        "q": "Which avoids repetition?",
+        "a": [
+          "Repeat good three times.",
+          "Repeat the opening exactly.",
+          "Use a different second reason."
+        ],
+        "correct": 2,
+        "why": "Develop new information."
+      },
+      {
+        "q": "Which is a final proofreading check?",
+        "a": [
+          "Capitals, full stops, spelling and clear meaning.",
+          "Only word count.",
+          "Only handwriting size."
+        ],
+        "correct": 0,
+        "why": "Check accuracy and meaning."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1aep",
+    "challenge": "Rewrite the whole draft with a polite opening, two distinct reasons and accurate punctuation. Remove the exaggerated claim.",
+    "model": "Example: Dear Headteacher, I would like to propose an art club. Pupils could develop creative skills through painting. They could also learn teamwork by making shared displays. Thank you for considering my idea.",
+    "extension": "Write your own 120–160-word persuasive letter on a new school improvement. Edit it using the three-pass method and explain two changes you made.",
+    "extensionModel": "Check purpose, developed reasons, evidence or examples, respectful tone, paragraphing and accurate sentences. Explain two genuine revisions."
   }
 ];
 const T1A_ASSESSMENTS=[
