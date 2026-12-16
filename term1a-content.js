@@ -7450,7 +7450,7 @@ function t1aResourceBase(id,g,title,description,type){
  return {id,subject:g.s,term:"Term 1A",halfTerm:"Term 1A",topic:g.title,collection:g.title,title,description,objective:description,type,level:"All learners",minutes:20,equipment:"Pencil and paper.",parentTip:"Try independently, then check the separate answer guidance. Accept equivalent reasoning or writing.",updated:"2026-12-16",premium:true,provisional:false,curriculum:{status:"unit-linked",unit:g.title,aim:description,lessons:g.lessons.slice(),note:"Original supplementary learning aligned to the teacher-confirmed Term 1A plan; not official Cambridge material."}};
 }
 function t1aQuestionText(q){return q.q+" ("+q.a.join(" / ")+")";}
-function t1aAnswer(q){return q.a[q.correct]+". "+q.why;}
+function t1aAnswer(q){const a=q.a[q.correct];return a+(/[.!?…]$/.test(a)?" ":". ")+q.why;}
 function t1aAddResources(catalog){
  for(const g of T1A_UNITS){
   const lessons=g.lessons.map(id=>T1A_LESSONS.find(u=>u.id===id)),guideId="guide-"+g.id;
