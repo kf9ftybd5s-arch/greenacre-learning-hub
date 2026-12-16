@@ -7486,4 +7486,4 @@ function t1aAddResources(catalog){
   catalog.push({...t1aResourceBase("assessment-"+g.id,g,g.title+" · end-of-unit check","Independent 10-mark practice assessment and optional written response.","Assessment"),level:"Independent",assessmentKind:"End-of-unit assessment",marks:10,feedbackVersion:1,guideId,pages,answers:[...([0,5].map(n=>a.qs.slice(n,n+5).map((q,i)=>(i+1)+". [1 mark] "+t1aAnswer(q)))),["1. [Unscored] "+a.guide],[]]});
  }
 }
-t1aAddResources(RESOURCE_CATALOG);
+if(typeof RESOURCE_CATALOG!=="undefined")t1aAddResources(RESOURCE_CATALOG);
