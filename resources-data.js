@@ -25461,5 +25461,1372 @@ const RESOURCE_CATALOG=[
         "2. hear."
       ]
     ]
+  },
+  {
+    "id": "game-place-value-trail",
+    "subject": "Maths",
+    "topic": "Place value",
+    "collection": "Place value",
+    "term": "Term 1A",
+    "halfTerm": "Term 1A",
+    "title": "Place-value mountain trail",
+    "description": "Compare and partition four-digit numbers on a printable trail.",
+    "objective": "Compare and partition four-digit numbers on a printable trail.",
+    "type": "Board game",
+    "level": "All learners",
+    "minutes": 20,
+    "equipment": "One die, 2–4 counters and scrap paper.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-t1a-place",
+    "pages": [
+      {
+        "kind": "board",
+        "label": "Play together",
+        "intro": "For 2–4 players. Use a die and a counter each. Start at START. Roll and move along the numbered trail. Answer the square you land on; a partner checks. If incorrect, move back one space without answering again. Reach or pass FINISH to win.",
+        "items": [
+          [
+            "Value of 7 in 7,216?",
+            1
+          ],
+          [
+            "100 more than 4,975?",
+            1
+          ],
+          [
+            "Round 3,462 to nearest 100.",
+            1
+          ],
+          [
+            "Greater: 2,809 or 2,890?",
+            1
+          ],
+          [
+            "Partition 6,052.",
+            1
+          ],
+          [
+            "10 less than 4,003?",
+            1
+          ],
+          [
+            "Round 8,654 to nearest 10.",
+            1
+          ],
+          [
+            "Smaller: 3,705 or 3,507?",
+            1
+          ],
+          [
+            "8,000 + 400 + 9 = ?",
+            1
+          ],
+          [
+            "1,000 more than 5,048?",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 7,000.",
+        "2. 5,075.",
+        "3. 3,500.",
+        "4. 2,890.",
+        "5. 6,000 + 50 + 2.",
+        "6. 3,993.",
+        "7. 8,650.",
+        "8. 3,507.",
+        "9. 8,409.",
+        "10. 6,048."
+      ]
+    ]
+  },
+  {
+    "id": "cards-skeleton-movement",
+    "subject": "Science",
+    "topic": "Skeletons & movement",
+    "collection": "Skeletons & movement",
+    "term": "Term 1A",
+    "halfTerm": "Term 1A",
+    "title": "Skeleton and movement quiz",
+    "description": "Recall bones, joints and animal skeletons.",
+    "objective": "Recall bones, joints and animal skeletons.",
+    "type": "Flashcards",
+    "level": "All learners",
+    "minutes": 15,
+    "equipment": "Scissors with adult help.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-t1a-skeleton",
+    "pages": [
+      {
+        "kind": "cards",
+        "label": "Cut out and quiz",
+        "intro": "Cut along the outlines with adult help. Shuffle the cards, take turns answering and check the numbered answer guide.",
+        "items": [
+          [
+            "What protects the brain?",
+            1
+          ],
+          [
+            "What protects heart and lungs?",
+            1
+          ],
+          [
+            "What is a joint?",
+            1
+          ],
+          [
+            "Name one job of a skeleton.",
+            1
+          ],
+          [
+            "What do muscles do when they contract?",
+            1
+          ],
+          [
+            "Does a snail have a backbone?",
+            1
+          ],
+          [
+            "Name a vertebrate.",
+            1
+          ],
+          [
+            "What is an exoskeleton?",
+            1
+          ],
+          [
+            "Is a crab a vertebrate?",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Skull.",
+        "2. Rib cage.",
+        "3. A place where bones meet.",
+        "4. Support, protection or movement.",
+        "5. They shorten and can pull on bones.",
+        "6. No.",
+        "7. Example: fish, frog or human.",
+        "8. A supporting skeleton outside the body.",
+        "9. No, it is an invertebrate."
+      ]
+    ]
+  },
+  {
+    "id": "project-skeleton-museum",
+    "subject": "Science",
+    "topic": "Skeletons & movement",
+    "collection": "Skeletons & movement",
+    "term": "Term 1A",
+    "halfTerm": "Term 1A",
+    "title": "Animal skeleton museum",
+    "description": "Create a museum display comparing animal support systems.",
+    "objective": "Create a museum display comparing animal support systems.",
+    "type": "Independent project",
+    "level": "All learners",
+    "minutes": 40,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-t1a-skeleton",
+    "pages": [
+      {
+        "kind": "activity",
+        "label": "Plan your museum",
+        "intro": "Compare a fish, crab and earthworm. Use the model and guide.",
+        "diagram": "animal-skeletons",
+        "items": [
+          [
+            "Which has a backbone?",
+            2
+          ],
+          [
+            "Which has a hard outer skeleton?",
+            2
+          ],
+          [
+            "How does an earthworm move without hard bones?",
+            3
+          ]
+        ]
+      },
+      {
+        "kind": "activity",
+        "label": "Design your exhibit",
+        "intro": "Draw the three animals and label how they are supported.",
+        "items": [
+          [
+            "Draw and label your exhibit.",
+            12,
+            0,
+            "drawing"
+          ],
+          [
+            "Explain a similarity and difference.",
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Fish.",
+        "2. Crab.",
+        "3. Muscles act with fluid pressure in its body."
+      ],
+      [
+        "1. Fish: internal skeleton; crab: exoskeleton; earthworm: fluid-supported body.",
+        "2. Accept relevant comparisons, e.g. all move but support systems differ."
+      ]
+    ]
+  },
+  {
+    "id": "reading-library-rescue",
+    "subject": "English",
+    "topic": "Reading & sentence skills",
+    "collection": "Reading & sentence skills",
+    "term": "Term 1A",
+    "halfTerm": "Term 1A",
+    "title": "The library rescue",
+    "description": "Original reading, inference and sentence practice.",
+    "objective": "Original reading, inference and sentence practice.",
+    "type": "Illustrated reading",
+    "level": "All learners",
+    "minutes": 30,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "guideId": "guide-t1a-reading",
+    "pages": [
+      {
+        "kind": "activity",
+        "label": "Read the story",
+        "intro": "Rain tapped against the library windows. Leila noticed books beneath a small leak. She fetched a dry tray and called the librarian. Together they moved the books to a safe shelf. One book had a damp cover, so the librarian laid it open to dry. Leila sighed when she saw the other books were safe. The librarian smiled and thanked her.",
+        "diagram": "classroom",
+        "items": [
+          [
+            "What did Leila notice?",
+            2
+          ],
+          [
+            "Who helped her?",
+            1
+          ],
+          [
+            "What happened to the damp book?",
+            2
+          ]
+        ]
+      },
+      {
+        "kind": "activity",
+        "label": "Read between the lines",
+        "intro": "Return to page 1. Use full sentences and evidence.",
+        "items": [
+          [
+            "What does Leila's behaviour suggest?",
+            3
+          ],
+          [
+            "How might she feel when the books were safe?",
+            3
+          ],
+          [
+            "Give a different title and explain your choice.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Books beneath a leak.",
+        "2. The librarian.",
+        "3. It was laid open to dry."
+      ],
+      [
+        "1. Helpful or responsible; she fetched a tray and called the librarian.",
+        "2. Relieved; she sighed.",
+        "3. Accept a relevant title with a reason."
+      ]
+    ]
+  },
+  {
+    "id": "game-multiplication-market",
+    "subject": "Maths",
+    "topic": "Multiplication & factors",
+    "collection": "Multiplication & factors",
+    "term": "Term 1B",
+    "halfTerm": "Term 1B",
+    "title": "Multiplication market trail",
+    "description": "Play a multiplication, division and factors game.",
+    "objective": "Play a multiplication, division and factors game.",
+    "type": "Board game",
+    "level": "All learners",
+    "minutes": 20,
+    "equipment": "One die, 2–4 counters and scrap paper.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-t1b-factors",
+    "pages": [
+      {
+        "kind": "board",
+        "label": "Play together",
+        "intro": "For 2–4 players. Use a die and a counter each. Start at START. Roll and move along the numbered trail. Answer the square you land on; a partner checks. If incorrect, move back one space without answering again. Reach or pass FINISH to win.",
+        "items": [
+          [
+            "7 × 8",
+            1
+          ],
+          [
+            "54 ÷ 6",
+            1
+          ],
+          [
+            "Factor of 24: 5 or 6?",
+            1
+          ],
+          [
+            "Next: 6, 12, 18, ...",
+            1
+          ],
+          [
+            "9 × 4",
+            1
+          ],
+          [
+            "63 ÷ 7",
+            1
+          ],
+          [
+            "Is 15 a multiple of 5?",
+            1
+          ],
+          [
+            "6 bags of 8 apples",
+            1
+          ],
+          [
+            "Smallest common multiple of 3 and 4?",
+            1
+          ],
+          [
+            "8 × ? = 72",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 56.",
+        "2. 9.",
+        "3. 6.",
+        "4. 24.",
+        "5. 36.",
+        "6. 9.",
+        "7. Yes.",
+        "8. 48 apples.",
+        "9. 12.",
+        "10. 9."
+      ]
+    ]
+  },
+  {
+    "id": "puzzle-calculation-code",
+    "subject": "Maths",
+    "topic": "Addition & subtraction",
+    "collection": "Addition & subtraction",
+    "term": "Term 1B",
+    "halfTerm": "Term 1B",
+    "title": "The missing calculation code",
+    "description": "Solve calculations to reveal a secret four-digit code.",
+    "objective": "Solve calculations to reveal a secret four-digit code.",
+    "type": "Puzzle",
+    "level": "All learners",
+    "minutes": 25,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-t1b-calculation",
+    "pages": [
+      {
+        "kind": "review",
+        "label": "Crack the code",
+        "intro": "Take the ones digit of each answer in order to make the code.",
+        "items": [
+          [
+            "468 + 357",
+            3,
+            0,
+            "grid"
+          ],
+          [
+            "1,205 − 687",
+            3,
+            0,
+            "grid"
+          ],
+          [
+            "2,649 + 1,793",
+            3,
+            0,
+            "grid"
+          ],
+          [
+            "900 − 456",
+            3,
+            0,
+            "grid"
+          ],
+          [
+            "Write the four-digit code.",
+            1
+          ]
+        ]
+      },
+      {
+        "kind": "activity",
+        "label": "Invent a code",
+        "intro": "Make a three-digit code of your own.",
+        "items": [
+          [
+            "Write three calculations with the ones digits forming your code.",
+            6,
+            0,
+            "grid"
+          ],
+          [
+            "Write the answers and code separately for a partner.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 825; digit 5.",
+        "2. 518; digit 8.",
+        "3. 4,442; digit 2.",
+        "4. 444; digit 4.",
+        "5. 5824."
+      ],
+      [
+        "1. Accept valid calculations.",
+        "2. Check the answers and digit order."
+      ]
+    ]
+  },
+  {
+    "id": "cards-energy-transfer",
+    "subject": "Science",
+    "topic": "Energy",
+    "collection": "Energy",
+    "term": "Term 1B",
+    "halfTerm": "Term 1B",
+    "title": "Energy transfer quiz cards",
+    "description": "Recall useful outputs and energy transfers.",
+    "objective": "Recall useful outputs and energy transfers.",
+    "type": "Flashcards",
+    "level": "All learners",
+    "minutes": 15,
+    "equipment": "Scissors with adult help.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-t1b-energy",
+    "pages": [
+      {
+        "kind": "cards",
+        "label": "Cut out and quiz",
+        "intro": "Cut along the outlines with adult help. Shuffle the cards, take turns answering and check the numbered answer guide.",
+        "items": [
+          [
+            "Useful output of a lamp?",
+            1
+          ],
+          [
+            "Useful output of a speaker?",
+            1
+          ],
+          [
+            "Useful output of a fan?",
+            1
+          ],
+          [
+            "Useful output of a kettle?",
+            1
+          ],
+          [
+            "Energy store in a battery?",
+            1
+          ],
+          [
+            "Why can a lamp become warm?",
+            1
+          ],
+          [
+            "Is energy destroyed when a toy slows?",
+            1
+          ],
+          [
+            "What may friction do?",
+            1
+          ],
+          [
+            "Name one extra output of a fan.",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Light.",
+        "2. Sound.",
+        "3. Movement.",
+        "4. Heating water.",
+        "5. Chemical energy store.",
+        "6. Some energy is transferred by heating.",
+        "7. No, it is transferred.",
+        "8. Transfer energy by heating.",
+        "9. Sound or heating."
+      ]
+    ]
+  },
+  {
+    "id": "project-green-playground",
+    "subject": "English",
+    "topic": "Persuasive writing",
+    "collection": "Persuasive writing",
+    "term": "Term 1B",
+    "halfTerm": "Term 1B",
+    "title": "A greener playground campaign",
+    "description": "Create a persuasive poster with reasons and a practical request.",
+    "objective": "Create a persuasive poster with reasons and a practical request.",
+    "type": "Independent project",
+    "level": "All learners",
+    "minutes": 40,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-t1b-persuasive",
+    "pages": [
+      {
+        "kind": "activity",
+        "label": "Plan your message",
+        "intro": "Choose less litter, more shade or saving water. Give an opinion, a reason and a request.",
+        "diagram": "argument-chain",
+        "items": [
+          [
+            "What change would you like?",
+            3
+          ],
+          [
+            "Give two reasons.",
+            4
+          ],
+          [
+            "Write a polite request.",
+            2
+          ]
+        ]
+      },
+      {
+        "kind": "activity",
+        "label": "Design the poster",
+        "intro": "Use a title, two reasons and a polite call to action.",
+        "items": [
+          [
+            "Draw and write your campaign poster.",
+            14,
+            0,
+            "drawing"
+          ],
+          [
+            "Who is your audience?",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Accept a realistic improvement.",
+        "2. Accept two relevant benefits.",
+        "3. Accept a clear, polite request."
+      ],
+      [
+        "1. Accept a clear message, reasons and practical request.",
+        "2. Accept pupils, teachers or school leaders."
+      ]
+    ]
+  },
+  {
+    "id": "investigation-toy-car-ramp",
+    "subject": "Science",
+    "topic": "Energy",
+    "collection": "Energy",
+    "term": "Term 1B",
+    "halfTerm": "Term 1B",
+    "title": "Toy-car ramp challenge",
+    "description": "Conduct a low-risk fair test of ramp height and distance.",
+    "objective": "Conduct a low-risk fair test of ramp height and distance.",
+    "type": "Investigation",
+    "level": "All learners",
+    "minutes": 40,
+    "equipment": "Toy car, firm card, stable books, ruler; adult supervision.",
+    "parentTip": "Use a low stable ramp on a clear floor, with adult supervision.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-t1b-energy",
+    "pages": [
+      {
+        "kind": "investigation",
+        "label": "Plan the test",
+        "intro": "With an adult, use a small toy car, firm card ramp and stable books on a clear floor. Keep the ramp low. Do not use stairs or heavy objects. Release without pushing.",
+        "diagram": "ramp",
+        "items": [
+          [
+            "What will you change?",
+            2
+          ],
+          [
+            "What will you measure?",
+            2
+          ],
+          [
+            "Name two conditions to keep the same.",
+            3
+          ],
+          [
+            "Predict what may happen.",
+            2
+          ]
+        ]
+      },
+      {
+        "kind": "investigation",
+        "label": "Record and explain",
+        "intro": "Test three low ramp heights. Measure distances in centimetres. Repeat each test. Keep people out of the car's path.",
+        "items": [
+          [
+            "Record three heights and three trials for each height.",
+            8,
+            0,
+            "investigation"
+          ],
+          [
+            "Describe the pattern in your results.",
+            3
+          ],
+          [
+            "Why repeat the trials?",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Ramp height.",
+        "2. Distance from the end of the ramp.",
+        "3. Car, surface, release or measurement method.",
+        "4. Accept a justified prediction."
+      ],
+      [
+        "1. Accept measurements with consistent units.",
+        "2. Accept a pattern supported by data.",
+        "3. Check reliability and notice unusual results."
+      ]
+    ]
+  },
+  {
+    "id": "cards-maths-readiness",
+    "subject": "Maths",
+    "topic": "Maths readiness",
+    "collection": "Maths readiness",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "title": "Maths warm-up challenge cards",
+    "description": "Refresh multiplication, fractions and geometry.",
+    "objective": "Refresh multiplication, fractions and geometry.",
+    "type": "Activity cards",
+    "level": "All learners",
+    "minutes": 15,
+    "equipment": "Scissors with adult help.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "guideId": "guide-t2a-maths",
+    "pages": [
+      {
+        "kind": "cards",
+        "label": "Cut out and quiz",
+        "intro": "Cut along the outlines with adult help. Shuffle the cards, take turns answering and check the numbered answer guide.",
+        "items": [
+          [
+            "8 × 7",
+            1
+          ],
+          [
+            "72 ÷ 9",
+            1
+          ],
+          [
+            "1/3 of 18",
+            1
+          ],
+          [
+            "2/4 equals which unit fraction?",
+            1
+          ],
+          [
+            "How many sides has a pentagon?",
+            1
+          ],
+          [
+            "Right angles in a square?",
+            1
+          ],
+          [
+            "Lines meeting at 90°?",
+            1
+          ],
+          [
+            "Next positive multiple of 9 after 18?",
+            1
+          ],
+          [
+            "Give a factor pair of 20.",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 56.",
+        "2. 8.",
+        "3. 6.",
+        "4. 1/2.",
+        "5. 5.",
+        "6. 4.",
+        "7. Perpendicular lines.",
+        "8. 27.",
+        "9. 1 and 20, 2 and 10, or 4 and 5."
+      ]
+    ]
+  },
+  {
+    "id": "reading-garden-map",
+    "subject": "English",
+    "topic": "Reading & writing readiness",
+    "collection": "Reading & writing readiness",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "title": "The garden map",
+    "description": "Prepare for adventure reading with a short mystery.",
+    "objective": "Prepare for adventure reading with a short mystery.",
+    "type": "Illustrated reading",
+    "level": "All learners",
+    "minutes": 30,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "guideId": "guide-t2a-english",
+    "pages": [
+      {
+        "kind": "activity",
+        "label": "Read the mystery",
+        "intro": "Nok unfolded a map at the picnic table. A dotted line led from the gate to an old tree. She asked her grandmother to follow the path with her. At the tree they found a painted stone with a tiny star on it. Nok grinned. Her grandmother pointed to another star drawn on the map. Their treasure hunt had only just begun.",
+        "diagram": "story-map",
+        "items": [
+          [
+            "Where did Nok unfold the map?",
+            1
+          ],
+          [
+            "Where did the dotted line lead?",
+            2
+          ],
+          [
+            "Who went with her?",
+            1
+          ],
+          [
+            "What was painted on the stone?",
+            1
+          ]
+        ]
+      },
+      {
+        "kind": "activity",
+        "label": "Infer and predict",
+        "intro": "Return to the text and give evidence.",
+        "items": [
+          [
+            "How might Nok feel? Give a clue.",
+            3
+          ],
+          [
+            "Why is the final sentence interesting?",
+            3
+          ],
+          [
+            "Predict a safe next event using a clue.",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. At the picnic table.",
+        "2. From the gate to an old tree.",
+        "3. Her grandmother.",
+        "4. A tiny star."
+      ],
+      [
+        "1. Excited or pleased; she grinned.",
+        "2. It suggests more discoveries lie ahead.",
+        "3. Accept a sensible prediction linked to the map or stars."
+      ]
+    ]
+  },
+  {
+    "id": "investigation-paper-towels",
+    "subject": "Science",
+    "topic": "Working scientifically",
+    "collection": "Working scientifically",
+    "term": "Term 2A",
+    "halfTerm": "Term 2A",
+    "title": "Paper towel science challenge",
+    "description": "Compare absorbency using a fair test.",
+    "objective": "Compare absorbency using a fair test.",
+    "type": "Investigation",
+    "level": "All learners",
+    "minutes": 35,
+    "equipment": "Two towel types, trays, measuring cup, water, timer; adult supervision.",
+    "parentTip": "Use small amounts of water and wipe spills promptly.",
+    "updated": "2026-12-16",
+    "provisional": true,
+    "guideId": "guide-t2a-science",
+    "pages": [
+      {
+        "kind": "investigation",
+        "label": "Plan and test",
+        "intro": "With an adult, put equal-sized pieces of two paper towel types on trays. Add the same measured amount of water to each. After the same time, compare how much water remains on each tray. Use small amounts and wipe spills.",
+        "items": [
+          [
+            "What changes?",
+            2
+          ],
+          [
+            "Name two things to keep the same.",
+            3
+          ],
+          [
+            "What will you measure?",
+            3
+          ],
+          [
+            "Predict which towel will absorb more.",
+            2
+          ]
+        ]
+      },
+      {
+        "kind": "investigation",
+        "label": "Record results",
+        "intro": "Record observations or measurements for each towel. Repeat if practical.",
+        "items": [
+          [
+            "Record towel types and water remaining with units if measured.",
+            6
+          ],
+          [
+            "Which towel absorbed more? Explain.",
+            3
+          ],
+          [
+            "How could you improve reliability?",
+            3
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Paper towel type.",
+        "2. Piece size, water volume, time, tray or measurement method.",
+        "3. Water remaining, using the same method for each.",
+        "4. Accept a justified prediction."
+      ],
+      [
+        "1. Accept consistent measurements or clear observations.",
+        "2. The one with less water left, if other conditions are equal.",
+        "3. Repeat and keep the method consistent."
+      ]
+    ]
+  },
+  {
+    "id": "puzzle-compass-code",
+    "subject": "Maths",
+    "topic": "Angles",
+    "collection": "Angles",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "title": "The compass code",
+    "description": "Use angles and turns to unlock a code.",
+    "objective": "Use angles and turns to unlock a code.",
+    "type": "Puzzle",
+    "level": "All learners",
+    "minutes": 25,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-t2b-angles",
+    "pages": [
+      {
+        "kind": "review",
+        "label": "Unlock the code",
+        "intro": "Key: acute = 1; right = 2; obtuse = 3; north = 4; east = 5; south = 6; west = 7.",
+        "diagram": "compass-four",
+        "items": [
+          [
+            "Classify 38°.",
+            1
+          ],
+          [
+            "Face north and turn 90° clockwise.",
+            1
+          ],
+          [
+            "Classify 142°.",
+            1
+          ],
+          [
+            "Face east and turn 180°.",
+            1
+          ],
+          [
+            "Write the four-digit code.",
+            1
+          ]
+        ]
+      },
+      {
+        "kind": "activity",
+        "label": "Create your own",
+        "intro": "Use the same key.",
+        "items": [
+          [
+            "Write two angle clues and two direction clues.",
+            6
+          ],
+          [
+            "Write the code separately.",
+            2
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Acute; 1.",
+        "2. East; 5.",
+        "3. Obtuse; 3.",
+        "4. West; 7.",
+        "5. 1537."
+      ],
+      [
+        "1. Accept valid solvable clues.",
+        "2. Check against the key."
+      ]
+    ]
+  },
+  {
+    "id": "cards-fraction-recall",
+    "subject": "Maths",
+    "topic": "Fractions",
+    "collection": "Fractions",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "title": "Fraction café quick quiz",
+    "description": "Recall equivalent fractions and fractions of quantities.",
+    "objective": "Recall equivalent fractions and fractions of quantities.",
+    "type": "Flashcards",
+    "level": "All learners",
+    "minutes": 15,
+    "equipment": "Scissors with adult help.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-t2b-fractions",
+    "pages": [
+      {
+        "kind": "cards",
+        "label": "Cut out and quiz",
+        "intro": "Cut along the outlines with adult help. Shuffle the cards, take turns answering and check the numbered answer guide.",
+        "items": [
+          [
+            "1/2 of 24?",
+            1
+          ],
+          [
+            "3/4 of 20?",
+            1
+          ],
+          [
+            "1/3 = ?/12",
+            1
+          ],
+          [
+            "2/5 of 30?",
+            1
+          ],
+          [
+            "Greater: 1/4 or 1/8?",
+            1
+          ],
+          [
+            "Simplify 6/10.",
+            1
+          ],
+          [
+            "1/6 of a number is 4. Whole?",
+            1
+          ],
+          [
+            "3/6 equals which unit fraction?",
+            1
+          ],
+          [
+            "Order: 3/8, 1/8, 7/8.",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. 12.",
+        "2. 15.",
+        "3. 4/12.",
+        "4. 12.",
+        "5. 1/4.",
+        "6. 3/5.",
+        "7. 24.",
+        "8. 1/2.",
+        "9. 1/8, 3/8, 7/8."
+      ]
+    ]
+  },
+  {
+    "id": "cards-matter-misconceptions",
+    "subject": "Science",
+    "topic": "Materials",
+    "collection": "Materials",
+    "term": "Term 2B",
+    "halfTerm": "Term 2B",
+    "title": "Matter misconception cards",
+    "description": "Discuss common misconceptions about states of matter.",
+    "objective": "Discuss common misconceptions about states of matter.",
+    "type": "Activity cards",
+    "level": "All learners",
+    "minutes": 15,
+    "equipment": "Scissors with adult help.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-t2b-materials",
+    "pages": [
+      {
+        "kind": "cards",
+        "label": "Cut out and quiz",
+        "intro": "Cut along the outlines with adult help. Shuffle the cards, take turns answering and check the numbered answer guide.",
+        "items": [
+          [
+            "A liquid keeps its own shape.",
+            1
+          ],
+          [
+            "Gas particles are far apart.",
+            1
+          ],
+          [
+            "Solid particles never move.",
+            1
+          ],
+          [
+            "Melting ice makes a new substance.",
+            1
+          ],
+          [
+            "Sand grains are solids.",
+            1
+          ],
+          [
+            "Air is a mixture of gases.",
+            1
+          ],
+          [
+            "A gas fills available space.",
+            1
+          ],
+          [
+            "Freezing changes liquid to solid.",
+            1
+          ],
+          [
+            "Particles get bigger when heated.",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. False; it takes its container's shape.",
+        "2. True.",
+        "3. False; they vibrate.",
+        "4. False; it is still water.",
+        "5. True.",
+        "6. True.",
+        "7. True.",
+        "8. True.",
+        "9. False; motion and spacing may change."
+      ]
+    ]
+  },
+  {
+    "id": "puzzle-digraph-hunt",
+    "subject": "Phonics",
+    "topic": "Digraphs",
+    "collection": "Digraphs",
+    "term": "Any term",
+    "halfTerm": "Anytime & holidays",
+    "title": "Sound detective word hunt",
+    "description": "Decode, sort and write words containing sh, ch, th and ng.",
+    "objective": "Decode, sort and write words containing sh, ch, th and ng.",
+    "type": "Puzzle",
+    "level": "All learners",
+    "minutes": 25,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-digraphs",
+    "pages": [
+      {
+        "kind": "activity",
+        "label": "Find the sounds",
+        "intro": "Read each word aloud. Copy and underline the target sound.",
+        "diagram": "digraph",
+        "items": [
+          [
+            "Copy sh words: ship, chin, shop, ring.",
+            2
+          ],
+          [
+            "Copy ch words: thin, chat, lunch, fish.",
+            2
+          ],
+          [
+            "Copy th words: bath, sing, thick, shell.",
+            2
+          ],
+          [
+            "Copy ng words: long, wish, wing, chop.",
+            2
+          ]
+        ]
+      },
+      {
+        "kind": "activity",
+        "label": "Build and write",
+        "intro": "Blend sounds and write each word.",
+        "items": [
+          [
+            "Complete: __ip (boat), __at (talk), __in (not thick), ri__ (jewellery).",
+            3
+          ],
+          [
+            "Write a sentence with one sh word and one ng word.",
+            4
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. ship, shop.",
+        "2. chat, lunch.",
+        "3. bath, thick.",
+        "4. long, wing."
+      ],
+      [
+        "1. ship, chat, thin, ring.",
+        "2. Accept a meaningful sentence with both sounds."
+      ]
+    ]
+  },
+  {
+    "id": "cards-classroom-speaking",
+    "subject": "EAL",
+    "topic": "School vocabulary",
+    "collection": "School vocabulary",
+    "term": "Any term",
+    "halfTerm": "Anytime & holidays",
+    "title": "Classroom speaking cards",
+    "description": "Practise useful classroom requests and sentences.",
+    "objective": "Practise useful classroom requests and sentences.",
+    "type": "Activity cards",
+    "level": "All learners",
+    "minutes": 15,
+    "equipment": "Scissors with adult help.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-school-words",
+    "pages": [
+      {
+        "kind": "cards",
+        "label": "Cut out and quiz",
+        "intro": "Cut along the outlines with adult help. Shuffle the cards, take turns answering and check the numbered answer guide.",
+        "items": [
+          [
+            "What do you write with?",
+            1
+          ],
+          [
+            "Ask to borrow a ruler.",
+            1
+          ],
+          [
+            "What do you sit on?",
+            1
+          ],
+          [
+            "Where do you keep books?",
+            1
+          ],
+          [
+            "Ask for help.",
+            1
+          ],
+          [
+            "Say what you read.",
+            1
+          ],
+          [
+            "Describe your pencil.",
+            1
+          ],
+          [
+            "What measures length?",
+            1
+          ],
+          [
+            "Ask where the library is.",
+            1
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. I write with a pencil, for example.",
+        "2. Can I borrow a ruler, please?",
+        "3. I sit on a chair.",
+        "4. Example: I keep them in my bag.",
+        "5. Can you help me, please?",
+        "6. Example: I read a book.",
+        "7. Example: My pencil is blue.",
+        "8. I use a ruler.",
+        "9. Where is the library, please?"
+      ]
+    ]
+  },
+  {
+    "id": "project-nature-dictionary",
+    "subject": "EAL",
+    "topic": "Natural world",
+    "collection": "Natural world",
+    "term": "Any term",
+    "halfTerm": "Anytime & holidays",
+    "title": "My nature picture dictionary",
+    "description": "Draw and label a natural place and describe it.",
+    "objective": "Draw and label a natural place and describe it.",
+    "type": "Independent project",
+    "level": "All learners",
+    "minutes": 30,
+    "equipment": "Pencil and paper.",
+    "parentTip": "Try the activities before checking the answer guide. Accept equivalent correct explanations.",
+    "updated": "2026-12-16",
+    "provisional": false,
+    "guideId": "guide-natural-words",
+    "pages": [
+      {
+        "kind": "activity",
+        "label": "Look and label",
+        "intro": "Choose or imagine a mountain, river or forest. Do not share an address.",
+        "diagram": "waterfall",
+        "items": [
+          [
+            "Write four nature words.",
+            3
+          ],
+          [
+            "Write two adjectives.",
+            2
+          ]
+        ]
+      },
+      {
+        "kind": "activity",
+        "label": "Create your picture",
+        "intro": "Draw your place and label at least four objects.",
+        "items": [
+          [
+            "Draw and label your natural place.",
+            10,
+            0,
+            "drawing"
+          ],
+          [
+            "Write three sentences about the picture.",
+            6
+          ]
+        ]
+      }
+    ],
+    "answers": [
+      [
+        "1. Examples: tree, river, rock, waterfall.",
+        "2. Examples: tall, quiet, green, wide."
+      ],
+      [
+        "1. Accept a relevant picture with four meaningful labels.",
+        "2. Accept three understandable complete sentences."
+      ]
+    ]
   }
 ];
