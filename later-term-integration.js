@@ -29,10 +29,12 @@ function registerLaterCurriculum(data,groups,earlier,assessments,catalog){
   catalog.push({...base(guideId,g.title+" · 10-lesson knowledge organiser","Knowledge organiser","Review the key ideas and worked examples."),pages:[0,2,4,6,8].map(n=>({label:"Key ideas · lessons "+(n+1)+"–"+(n+2),intro:"Read the ideas and explain the examples.",items:us.slice(n,n+2).map(u=>[u.title+": "+u.lesson+" Example: "+u.example,0])})),answers:[[],[],[],[],[]]});
   for(const [i,u] of us.entries()){
    const pages=[],answers=[];
-   for(let n=0;n<u.qs.length;n+=3){
-    const part=u.qs.slice(n,n+3);
+   for(let n=0;n<u.qs.length;){
+    const part=[];let chars=0;const budget=u.readingText?430:580;
+    while(n+part.length<u.qs.length&&part.length<5){const q=u.qs[n+part.length],cost=questionText(q).length+15;if(part.length&&chars+cost>budget)break;part.push(q);chars+=cost;}
     pages.push({label:"Green · questions "+(n+1)+"–"+(n+part.length),intro:u.readingText||u.lesson,items:part.map(q=>[questionText(q),1])});
     answers.push(part.map((q,j)=>(j+1)+". "+q.a[q.correct]+". "+(q.why||"")));
+    n+=part.length;
    }
    pages.push({label:"Red · independent application",intro:u.readingText||"Show your thinking. Use a separate sheet if needed.",items:[[u.challenge,4],[u.extension,5]]});answers.push(["1. "+u.model,"2. "+u.extensionModel]);
    catalog.push({...base("later-worksheet-"+u.id,"Lesson "+(i+1)+" · "+u.title,"Worksheet pack",u.goal||u.lesson),guideId,pages,answers});
