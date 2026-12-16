@@ -49,7 +49,7 @@ function resourceDrawAnswerArea(ctx,format,x,y,w,h){
  ctx.save();ctx.translate(x,y);ctx.strokeStyle="#aaa";ctx.fillStyle="#222";ctx.lineWidth=.75;
  const L=(a,b,c,d)=>{ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(c,d);ctx.stroke()};
  const T=(s,x,y)=>{ctx.font="11px Arial, sans-serif";ctx.textAlign="center";ctx.fillText(s,x,y)};
- if(format==="grid"){const size=20,cols=Math.min(12,Math.floor(w/size)),ww=cols*size;ctx.strokeRect(0,0,ww,h);for(let i=1;i<cols;i++)L(i*size,0,i*size,h);for(let yy=size;yy<h;yy+=size)L(0,yy,ww,yy)}
+ if(format==="grid"){const size=20,cols=Math.min(24,Math.floor(w/size)),ww=cols*size;ctx.strokeRect(0,0,ww,h);for(let i=1;i<cols;i++)L(i*size,0,i*size,h);for(let yy=size;yy<h;yy+=size)L(0,yy,ww,yy)}
  else if(format==="investigation"){const cols=4,rows=4;ctx.strokeRect(0,0,w,h);for(let i=1;i<cols;i++)L(i*w/cols,0,i*w/cols,h);for(let i=1;i<rows;i++)L(0,i*h/rows,w,i*h/rows);["Height (cm)","Trial 1 (cm)","Trial 2 (cm)","Trial 3 (cm)"].forEach((s,i)=>T(s,(i+.5)*w/4,16))}
  else if(format==="carroll"){const cw=w/3,rh=h/3;ctx.strokeRect(0,0,w,h);for(let i=1;i<3;i++){L(i*cw,0,i*cw,h);L(0,i*rh,w,i*rh)}T("Multiple of 3",cw*1.5,rh*.6);T("Not a multiple of 3",cw*2.5,rh*.6);T("Even",cw*.5,rh*1.6);T("Not even",cw*.5,rh*2.6)}
  else if(format==="venn"){ctx.strokeRect(0,0,w,h);let r=Math.min(h*.36,w*.18),cy=h*.55,cx=w/2;for(const c of [cx-r*.65,cx+r*.65]){ctx.beginPath();ctx.arc(c,cy,r,0,2*Math.PI);ctx.stroke()}T("Even",cx-r,13);T("Multiple of 3",cx+r,13);T("Outside both",w-53,h-8)}
