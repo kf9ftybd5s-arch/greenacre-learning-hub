@@ -18,6 +18,8 @@ earlySlides=function(d){
  p("Green · Apply","Draw, label or explain",u.challenge,u.model),
  q(2,"Green · Check","Check your understanding"),
  p("Red · Reason","Explain using scientific vocabulary",u.extension,u.extensionModel),
+ q(3,"Review · Apply","Apply the idea to a new example"),
+ q(4,"Exit ticket","One final check"),
  {type:"earlyChecklist",tag:"Review",title:"Check your explanation"},
  {type:"finish",tag:"Ready",title:"Return to independent practice"}
  ];
@@ -35,9 +37,9 @@ function scienceArt(d,phase=1){
  const cup=(x,y,w,h,fill)=>'<path d="M'+x+' '+y+' L'+(x+12)+' '+(y+h)+' H'+(x+w-12)+' L'+(x+w)+' '+y+'" fill="'+fill+'" stroke="'+ink+'" stroke-width="3" stroke-linejoin="round"/>';
  let art="",caption="";
  if(["skeleton","protect"].includes(scene)){
-  art='<g>'+dot(320,51,33,white)+dot(309,48,5,ink)+dot(331,48,5,ink)+line(310,66,330,66,ink,3)+bone(320,84,320,193)+bone(276,102,364,102)+bone(276,102,244,163)+bone(244,163,224,218)+bone(364,102,396,163)+bone(396,163,416,218)+bone(320,193,286,205)+bone(320,193,354,205)+bone(286,205,274,264)+bone(354,205,366,264);
+  art='<g>'+dot(320,51,33,white)+dot(309,48,5,ink)+dot(331,48,5,ink)+line(310,66,330,66,ink,3)+bone(320,84,320,193)+bone(276,102,364,102)+bone(276,102,244,163)+bone(244,163,224,218)+bone(364,102,396,163)+bone(396,163,416,218)+bone(320,193,286,205)+bone(320,193,354,205)+bone(286,195,282,230)+bone(282,230,274,264)+bone(354,195,358,230)+bone(358,230,366,264)+dot(282,230,5,white)+dot(358,230,5,white);
   for(let i=0;i<5;i++)art+='<path d="M320 '+(108+i*12)+' Q'+(260-i*2)+' '+(104+i*12)+' 281 '+(122+i*12)+' M320 '+(108+i*12)+' Q'+(380+i*2)+' '+(104+i*12)+' 359 '+(122+i*12)+'" fill="none" stroke="'+ink+'" stroke-width="4"/>';
-  art+='</g>'+line(160,48,282,48,ink,2)+text(112,43,"Skull")+line(165,132,277,132,ink,2)+text(112,126,"Ribs")+line(400,180,333,180,ink,2)+text(457,175,"Spine")+line(390,232,360,232,ink,2)+text(450,228,"Femur");
+  art+='</g>'+line(160,48,282,48,ink,2)+text(112,43,"Skull")+line(165,132,277,132,ink,2)+text(112,126,"Ribs")+line(400,180,333,180,ink,2)+text(457,175,"Spine")+line(390,211,356,211,ink,2)+text(450,207,"Femur");
   if(scene==="protect")art+='<g class="sciPulse">'+dot(320,49,19,gold)+dot(320,139,17,red)+'</g>';
   caption=scene==="protect"?"The skull and ribs surround vulnerable organs. The coloured shapes represent protected organs.":"The skeleton supports the body. Notice the skull, ribs, spine and thigh bones.";
  }else if(scene==="joint"||scene==="muscle"){
