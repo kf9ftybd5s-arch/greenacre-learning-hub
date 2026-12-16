@@ -1,5 +1,4 @@
 "use strict";
-// Original Greenacre printable resources; no pupil data.
 const RESOURCE_CATALOG=[
   {
     "id": "maths-shapes",
@@ -46,7 +45,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "A quadrilateral has four sides. Trace each side and count each corner once; a right-angle marker looks like a tiny square."
+        "coach": "A quadrilateral has four sides. Trace each side and count each corner once; a right-angle marker looks like a tiny square.",
+        "strategy": "START HERE • Check straight sides, vertices and right angles.",
+        "visual": "shape-lab"
       },
       {
         "label": "Blue · Apply independently",
@@ -76,7 +77,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "shapes",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · reasoning",
@@ -99,6 +101,10 @@ const RESOURCE_CATALOG=[
           [
             "Describe a shape using its sides, vertices and angles. Ask someone to identify it.",
             3
+          ],
+          [
+            "A closed figure has four equal sides but no right angles. Is it a square? Explain.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -125,7 +131,8 @@ const RESOURCE_CATALOG=[
         "1. No. A rectangle can have two longer sides and two shorter sides; a square has four equal sides.",
         "2. Example: a square and a non-square rectangle. Both have four sides and four right angles; the square has four equal sides, the non-square rectangle does not.",
         "3. No. A square must have four right angles.",
-        "4. Answers vary. Check that the clues match the intended shape."
+        "4. Answers vary. Check that the clues match the intended shape.",
+        "5. No. It can be a non-square rhombus; a square must have four right angles."
       ]
     ],
     "objective": "Identify polygons by sides, vertices, right angles and parallel lines.",
@@ -135,7 +142,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "collection": "2D shapes & sorting",
     "guideId": "guide-t1b-shapes",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "english-inference",
@@ -171,7 +179,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "evidence-chain",
-        "coach": "Text: Ben hid his drawing. Inference: He may feel shy. Evidence: he hid it. Join your idea and clue using because."
+        "coach": "Text: Ben hid his drawing. Inference: He may feel shy. Evidence: he hid it. Join your idea and clue using because.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Blue · Apply independently",
@@ -194,7 +203,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · reasoning",
@@ -215,6 +225,10 @@ const RESOURCE_CATALOG=[
           [
             "Write a suitable title and explain your choice.",
             3
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -238,7 +252,8 @@ const RESOURCE_CATALOG=[
         "1. Nervous at first, shown by looking down; more confident later, shown by explaining her ideas to the class.",
         "2. They may be friendly and supportive; the wave helped Maya smile and enter.",
         "3. She may have been worried about presenting or wanted to protect her work.",
-        "4. Example: Finding My Confidence. It reflects Maya becoming more confident. Accept other supported answers."
+        "4. Example: Finding My Confidence. It reflects Maya becoming more confident. Accept other supported answers.",
+        "5. Accept a relevant revision and explanation linked to meaning or audience."
       ]
     ],
     "objective": "Retrieve information and support inferences with evidence.",
@@ -248,7 +263,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "collection": "Reading & inference",
     "guideId": "guide-t1b-reading",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "science-energy",
@@ -289,7 +305,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "A wind-up toy transfers energy from its wound spring to movement and heating of the surroundings."
+        "coach": "A wind-up toy transfers energy from its wound spring to movement and heating of the surroundings.",
+        "strategy": "START HERE • Identify the useful output and other transfers.",
+        "visual": "energy-chain"
       },
       {
         "label": "Blue · Apply independently",
@@ -319,7 +337,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "energy",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · reasoning",
@@ -340,6 +359,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain one way to reduce unwanted energy transfers at home.",
             3
+          ],
+          [
+            "Two torches give the same light but one becomes much warmer. What can you infer about energy transfers?",
+            4
           ]
         ],
         "pathway": "Red",
@@ -365,7 +388,8 @@ const RESOURCE_CATALOG=[
         "1. Energy is not destroyed. Friction and air resistance transfer energy to the surroundings, mainly by heating.",
         "2. Some electrical energy is transferred by heating rather than as useful light.",
         "3. Change ramp height only; use the same car, surface and release method. Measure distance from the ramp and repeat.",
-        "4. Example: insulation reduces unwanted energy transfer by heating. Accept sensible explained examples."
+        "4. Example: insulation reduces unwanted energy transfer by heating. Accept sensible explained examples.",
+        "5. More energy may be transferred by heating in the warmer torch; light alone does not tell us total input."
       ]
     ],
     "objective": "Identify useful outputs and explain energy transfers.",
@@ -375,7 +399,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "collection": "Energy",
     "guideId": "guide-t1b-energy",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "phonics-digraphs",
@@ -389,7 +414,7 @@ const RESOURCE_CATALOG=[
     "description": "Revisit common digraphs through word reading, spelling and sentence writing.",
     "pages": [
       {
-        "label": "Read and practise",
+        "label": "Green · Read and practise",
         "intro": "Two letters can work together to represent one sound. Read: ship, chop, thin, ring. Say each sound and blend the word.",
         "items": [
           [
@@ -414,10 +439,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "digraph",
-        "coach": "Say sh as one sound in shell: sh-e-ll. Blend the sounds, read the word, then cover it and spell it."
+        "coach": "Say sh as one sound in shell: sh-e-ll. Blend the sounds, read the word, then cover it and spell it.",
+        "pathway": "Green",
+        "strategy": "START HERE • Say the sounds, blend, then cover and write."
       },
       {
-        "label": "Apply and write",
+        "label": "Blue · Apply and write",
         "intro": "Read each sentence aloud before writing. Check the digraphs and punctuation.",
         "items": [
           [
@@ -437,7 +464,24 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "reflect": "Can I say, read and write the key words independently?"
+        "reflect": "Can I say, read and write the key words independently?",
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
+      },
+      {
+        "label": "Red · Explain, extend and reflect",
+        "pathway": "Red",
+        "intro": "Try this challenge independently. Show your thinking, then check the answer guidance.",
+        "items": [
+          [
+            "Choose two unfamiliar words using the sounds in this pack. Read, spell and explain the graphemes to an adult.",
+            5
+          ],
+          [
+            "Explain how you checked your response or what you would improve.",
+            3
+          ]
+        ]
       }
     ],
     "answers": [
@@ -453,6 +497,10 @@ const RESOURCE_CATALOG=[
         "2. Accept a meaningful sentence using lunch, with a capital letter and end punctuation.",
         "3. Accept a meaningful sentence using ring, with a capital letter and end punctuation.",
         "4. ship, chin, bath, song. Check the digraphs and remaining sounds."
+      ],
+      [
+        "1. Accept two correctly decoded and spelled words with the target graphemes.",
+        "2. Accept a specific relevant check or improvement."
       ]
     ],
     "objective": "Blend and spell sh, ch, th and ng words.",
@@ -462,7 +510,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Anytime & holidays",
     "collection": "Digraphs",
     "premium": true,
-    "guideId": "guide-digraphs"
+    "guideId": "guide-digraphs",
+    "designVersion": 3
   },
   {
     "id": "eal-school",
@@ -476,7 +525,7 @@ const RESOURCE_CATALOG=[
     "description": "Build school vocabulary, simple descriptions and useful classroom sentences.",
     "pages": [
       {
-        "label": "Vocabulary practice",
+        "label": "Green · Vocabulary practice",
         "intro": "Read the words: pencil, book, ruler, desk, chair, bag. Say each word and point to the object if you can.",
         "items": [
           [
@@ -503,10 +552,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "classroom",
-        "coach": "Say: This is my bag. I carry my books in it. Use This is my ___ to name another object."
+        "coach": "Say: This is my bag. I carry my books in it. Use This is my ___ to name another object.",
+        "pathway": "Green",
+        "strategy": "START HERE • Say the sentence aloud before writing."
       },
       {
-        "label": "Sentence practice",
+        "label": "Blue · Sentence practice",
         "intro": "Example: This is a pencil. I use it to write. Use the word bank from page 1.",
         "items": [
           [
@@ -526,7 +577,24 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "reflect": "Can I say, read and write the key words independently?"
+        "reflect": "Can I say, read and write the key words independently?",
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
+      },
+      {
+        "label": "Red · Explain, extend and reflect",
+        "pathway": "Red",
+        "intro": "Try this challenge independently. Show your thinking, then check the answer guidance.",
+        "items": [
+          [
+            "Ask and answer a new question using two words from this topic. Write both sentences.",
+            5
+          ],
+          [
+            "Explain how you checked your response or what you would improve.",
+            3
+          ]
+        ]
       }
     ],
     "answers": [
@@ -542,6 +610,10 @@ const RESOURCE_CATALOG=[
         "2. Example: I have a book.",
         "3. Example: Can I borrow a pencil?",
         "4. Examples: My desk is brown. The book is on the desk. Accept other meaningful sentences."
+      ],
+      [
+        "1. Accept a meaningful question and answer using two relevant words.",
+        "2. Accept a specific relevant check or improvement."
       ]
     ],
     "objective": "Name classroom objects and use simple classroom sentences.",
@@ -551,7 +623,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Anytime & holidays",
     "collection": "School vocabulary",
     "premium": true,
-    "guideId": "guide-school-words"
+    "guideId": "guide-school-words",
+    "designVersion": 3
   },
   {
     "id": "maths-place-value",
@@ -594,7 +667,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "3,508 = 3,000 + 500 + 8. The zero shows that there are no tens. Compare from the largest place first."
+        "coach": "3,508 = 3,000 + 500 + 8. The zero shows that there are no tens. Compare from the largest place first.",
+        "strategy": "START HERE • Compare digits from the largest place.",
+        "visual": "place-blocks"
       },
       {
         "label": "Blue · Apply independently",
@@ -622,7 +697,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "place",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · reasoning",
@@ -643,6 +719,10 @@ const RESOURCE_CATALOG=[
           [
             "Find a four-digit number with 6 hundreds, 2 tens, 3 ones and twice as many thousands as ones.",
             2
+          ],
+          [
+            "Make a number between 4,300 and 4,400 with a tens digit twice its ones digit. Give two possibilities.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -669,7 +749,8 @@ const RESOURCE_CATALOG=[
         "1. Largest 9,620; smallest 2,069.",
         "2. 3,450 and 3,549.",
         "3. Both have 4 thousands; 0 hundreds is less than 8 hundreds.",
-        "4. 6,623."
+        "4. 6,623.",
+        "5. Examples: 4,321 and 4,342."
       ]
     ],
     "objective": "Read, partition, compare and round whole numbers.",
@@ -679,7 +760,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1A",
     "collection": "Place value",
     "guideId": "guide-t1a-place",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-add-subtract",
@@ -723,7 +805,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "column-addition",
-        "coach": "Example: 258 + 167 = 425. Add ones, then tens, then hundreds; regroup 10 ones as a ten. Check: 425 − 167 = 258."
+        "coach": "Example: 258 + 167 = 425. Add ones, then tens, then hundreds; regroup 10 ones as a ten. Check: 425 − 167 = 258.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works."
       },
       {
         "label": "Blue · Apply independently",
@@ -750,7 +833,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · reasoning",
@@ -771,6 +855,10 @@ const RESOURCE_CATALOG=[
           [
             "Find two different pairs of whole numbers with a difference of 325.",
             2
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -794,7 +882,8 @@ const RESOURCE_CATALOG=[
         "1. 1,248 + 386 - 279 = 1,355.",
         "2. 1,427.",
         "3. 700 - 300 is about 400; correct difference 403.",
-        "4. Examples: 500 - 175 and 700 - 375."
+        "4. Examples: 500 - 175 and 700 - 375.",
+        "5. Accept a valid new problem, correct solution and meaningful check."
       ]
     ],
     "objective": "Use regrouping, inverse operations and estimation.",
@@ -804,7 +893,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "collection": "Addition & subtraction",
     "guideId": "guide-t1b-calculation",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-multiples",
@@ -843,7 +933,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "4 × 5 = 20. Both 4 and 5 divide 20 exactly, so they are factors. 20 is a multiple of both."
+        "coach": "4 × 5 = 20. Both 4 and 5 divide 20 exactly, so they are factors. 20 is a multiple of both.",
+        "strategy": "START HERE • Use factor pairs; stop when the factors meet.",
+        "visual": "factor-tree-pairs"
       },
       {
         "label": "Blue · Apply independently",
@@ -869,7 +961,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "array",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · reasoning",
@@ -894,6 +987,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain why every multiple of 8 is also a multiple of 4.",
             2
+          ],
+          [
+            "A pupil lists 1, 2, 4, 8 as all factors of 24. Correct the list and explain how to check completeness.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -919,7 +1016,8 @@ const RESOURCE_CATALOG=[
         "2. 12.",
         "3. 1,088.",
         "4. 6, 12, 24, 48.",
-        "5. Every group of 8 can be split into two groups of 4, so any multiple of 8 is also a multiple of 4."
+        "5. Every group of 8 can be split into two groups of 4, so any multiple of 8 is also a multiple of 4.",
+        "6. 1, 2, 3, 4, 6, 8, 12, 24; use pairs 1×24, 2×12, 3×8, 4×6."
       ]
     ],
     "objective": "Identify factors and multiples and apply multiplication.",
@@ -929,7 +1027,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "collection": "Multiplication & factors",
     "guideId": "guide-t1b-factors",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-parity",
@@ -968,7 +1067,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "9 + 6 = 15. The odd group leaves one unpaired object; adding an even group leaves that one unpaired."
+        "coach": "9 + 6 = 15. The odd group leaves one unpaired object; adding an even group leaves that one unpaired.",
+        "strategy": "START HERE • Pair objects to decide whether a number is even.",
+        "visual": "odd-pair-model"
       },
       {
         "label": "Blue · Apply independently",
@@ -992,7 +1093,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "pairs",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · reasoning",
@@ -1013,6 +1115,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain why an odd number multiplied by an even number is always even.",
             3
+          ],
+          [
+            "Can three odd numbers have an even sum? Prove your answer using pairs.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -1037,7 +1143,8 @@ const RESOURCE_CATALOG=[
         "1. Even; each odd number has one unpaired item, and these form a pair.",
         "2. No; one unpaired item remains.",
         "3. Examples: 1+39, 3+37, 5+35.",
-        "4. An even number of equal groups can be paired, so the total is even."
+        "4. An even number of equal groups can be paired, so the total is even.",
+        "5. No. Two odd numbers make an even sum; adding a third odd number leaves one unpaired."
       ]
     ],
     "objective": "Explain odd and even number patterns.",
@@ -1047,7 +1154,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "collection": "Odd & even",
     "guideId": "guide-t1b-parity",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-probability",
@@ -1088,7 +1196,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "A fair spinner with three equal sections, X, X and Y, is more likely to land on X. A likely result is not guaranteed."
+        "coach": "A fair spinner with three equal sections, X, X and Y, is more likely to land on X. A likely result is not guaranteed.",
+        "strategy": "START HERE • Compare equal-sized counters, not their colours alone.",
+        "visual": "chance-bag"
       },
       {
         "label": "Blue · Apply independently",
@@ -1116,7 +1226,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "spinner",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · reasoning",
@@ -1136,6 +1247,10 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Toss a coin 20 times. Record heads and tails and compare your totals.",
+            4
+          ],
+          [
+            "Design two bags with different total numbers of counters but the same chance of red. Explain.",
             4
           ]
         ],
@@ -1162,7 +1277,8 @@ const RESOURCE_CATALOG=[
         "1. No; A has four of six equally likely outcomes, B two of six.",
         "2. No. Small experiments can produce unequal totals by chance.",
         "3. Example: 1–2 for player A, 3–4 for B, 5–6 for C.",
-        "4. Results vary; frequencies should total 20. Compare using the actual results."
+        "4. Results vary; frequencies should total 20. Compare using the actual results.",
+        "5. Examples: 1 red and 2 blue; 2 red and 4 blue. Both have red as one third."
       ]
     ],
     "objective": "Compare likelihood and recognise fair games.",
@@ -1172,7 +1288,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "collection": "Probability",
     "guideId": "guide-t1b-probability",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-depth",
@@ -1221,6 +1338,10 @@ const RESOURCE_CATALOG=[
           [
             "Can a whole number have exactly three positive factors? Give an example and explain.",
             3
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -1236,7 +1357,8 @@ const RESOURCE_CATALOG=[
       [
         "1. 62 and 38. Half the sum is 50; half the difference is 12.",
         "2. 1 & 11; 2 & 10; 3 & 9; 4 & 8; 5 & 7; 6 & 6 cm.",
-        "3. Yes; 4 has factors 1, 2, 4. Other examples: 9, 25."
+        "3. Yes; 4 has factors 1, 2, 4. Other examples: 9, 25.",
+        "4. Accept a valid new problem, correct solution and meaningful check."
       ]
     ],
     "objective": "Reason systematically and justify solutions.",
@@ -1246,7 +1368,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1 overview",
     "collection": "Mixed reasoning",
     "premium": true,
-    "guideId": "guide-number-reasoning"
+    "guideId": "guide-number-reasoning",
+    "designVersion": 3
   },
   {
     "id": "english-spag",
@@ -1286,7 +1409,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "sentence-parts",
-        "coach": "Before lunch, the small cat was sleeping quietly. Notice the comma after the time phrase, adjective small and adverb quietly."
+        "coach": "Before lunch, the small cat was sleeping quietly. Notice the comma after the time phrase, adjective small and adverb quietly.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Blue · Apply independently",
@@ -1313,7 +1437,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · application",
@@ -1338,6 +1463,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain how a full stop and a question mark help the reader.",
             3
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -1364,7 +1493,8 @@ const RESOURCE_CATALOG=[
         "2. “I am ready,” said Tom.",
         "3. Example: The small dog ran quickly.",
         "4. Example: Early in the morning, the sky grew dark. We went inside because the rain was heavy.",
-        "5. A full stop ends a statement; a question mark identifies a direct question."
+        "5. A full stop ends a statement; a question mark identifies a direct question.",
+        "6. Accept a relevant revision and explanation linked to meaning or audience."
       ]
     ],
     "objective": "Apply sentence structure, punctuation and tense.",
@@ -1374,7 +1504,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1 overview",
     "collection": "Spelling, punctuation and grammar",
     "premium": true,
-    "guideId": "guide-spag"
+    "guideId": "guide-spag",
+    "designVersion": 3
   },
   {
     "id": "english-diary",
@@ -1410,7 +1541,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "diary-timeline",
-        "coach": "Model: 12 May. I stepped onto the beach at dawn. Later, I heard a rustle and froze. That evening, I felt proud of myself."
+        "coach": "Model: 12 May. I stepped onto the beach at dawn. Later, I heard a rustle and froze. That evening, I felt proud of myself.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Blue · Apply independently",
@@ -1433,7 +1565,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Independent writing (1 of 2)",
@@ -1461,6 +1594,10 @@ const RESOURCE_CATALOG=[
           [
             "Paragraph 4: Reflection and hopes.",
             8
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -1486,7 +1623,8 @@ const RESOURCE_CATALOG=[
       ],
       [
         "1. Look for a clear event and personal reaction.",
-        "2. Look for reflection, feelings and a suitable ending."
+        "2. Look for reflection, feelings and a suitable ending.",
+        "3. Accept a relevant revision and explanation linked to meaning or audience."
       ]
     ],
     "objective": "Plan, write and reflect in first person and past tense.",
@@ -1496,7 +1634,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "collection": "Diary writing",
     "guideId": "guide-t1b-diary",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "english-persuasive",
@@ -1532,7 +1671,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "argument-chain",
-        "coach": "Opinion: Our library needs more seating. Reason: More children could read comfortably. Request: Please consider adding two benches."
+        "coach": "Opinion: Our library needs more seating. Reason: More children could read comfortably. Request: Please consider adding two benches.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Blue · Apply independently",
@@ -1555,7 +1695,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Write the letter",
@@ -1572,6 +1713,10 @@ const RESOURCE_CATALOG=[
           [
             "Closing: Make a polite request and sign off.",
             5
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -1594,7 +1739,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Look for a clear purpose and appropriate tone.",
         "2. Look for at least two relevant reasons with detail.",
-        "3. Look for a polite closing and sign-off."
+        "3. Look for a polite closing and sign-off.",
+        "4. Accept a relevant revision and explanation linked to meaning or audience."
       ]
     ],
     "objective": "Develop an opinion with reasons and a polite request.",
@@ -1604,7 +1750,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "collection": "Persuasive writing",
     "guideId": "guide-t1b-persuasive",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "english-reading-space",
@@ -1640,7 +1787,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "rover-model",
-        "coach": "A robot sent a photo to its team. Fact: it sent a photo. Inference: the team probably wanted to see what the robot had found."
+        "coach": "A robot sent a photo to its team. Fact: it sent a photo. Inference: the team probably wanted to see what the robot had found.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Blue · Apply independently",
@@ -1663,7 +1811,8 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Infer and explain",
@@ -1684,6 +1833,10 @@ const RESOURCE_CATALOG=[
           [
             "Summarise the text in two sentences.",
             3
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -1707,7 +1860,8 @@ const RESOURCE_CATALOG=[
         "1. A robot can investigate without putting a person at risk.",
         "2. Scientists cannot instantly respond to a hazard, so routes and actions must be planned carefully.",
         "3. Rocks can provide evidence about the planet's surface and history.",
-        "4. Accept an accurate summary of rover exploration, instruments and challenges."
+        "4. Accept an accurate summary of rover exploration, instruments and challenges.",
+        "5. Accept a relevant revision and explanation linked to meaning or audience."
       ]
     ],
     "objective": "Retrieve facts and infer from a non-fiction passage.",
@@ -1717,7 +1871,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "collection": "Reading & inference",
     "guideId": "guide-t1b-reading",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "english-spelling",
@@ -1761,7 +1916,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "word-building",
-        "coach": "re- means again: rebuild. -ful means full of: joyful. When adding -ing to hope, drop the final e: hoping."
+        "coach": "re- means again: rebuild. -ful means full of: joyful. When adding -ing to hope, drop the final e: hoping.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Blue · Apply independently",
@@ -1788,7 +1944,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · application",
@@ -1809,6 +1966,10 @@ const RESOURCE_CATALOG=[
           [
             "Add -ing to make, run and jump. Explain one spelling change.",
             3
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -1835,7 +1996,8 @@ const RESOURCE_CATALOG=[
         "1. There = place/existence; their = belonging to them; they're = they are.",
         "2. Example: The helpful pupil made the unhappy child smile.",
         "3. The children were careful with their books.",
-        "4. making, running, jumping. Drop the final e in make; double n in run."
+        "4. making, running, jumping. Drop the final e in make; double n in run.",
+        "5. Accept a relevant revision and explanation linked to meaning or audience."
       ]
     ],
     "objective": "Apply prefixes, suffixes and homophones.",
@@ -1845,7 +2007,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1 overview",
     "collection": "Spelling",
     "premium": true,
-    "guideId": "guide-spelling"
+    "guideId": "guide-spelling",
+    "designVersion": 3
   },
   {
     "id": "science-skeletons",
@@ -1890,7 +2053,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "The knee is a joint. When muscles contract, they pull on bones and movement can occur at a joint."
+        "coach": "The knee is a joint. When muscles contract, they pull on bones and movement can occur at a joint.",
+        "strategy": "START HERE • Bones support; muscles pull across joints.",
+        "visual": "joint-model"
       },
       {
         "label": "Blue · Apply independently",
@@ -1918,7 +2083,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "skeleton",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · reasoning",
@@ -1939,6 +2105,10 @@ const RESOURCE_CATALOG=[
           [
             "Describe one way a bird's skeleton helps its movement.",
             3
+          ],
+          [
+            "A model arm has rigid bones but no moving joint. Explain why adding a pulling string alone is not enough.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -1965,7 +2135,8 @@ const RESOURCE_CATALOG=[
         "1. Hard bone helps shield the brain from impact.",
         "2. Muscles contract and pull on bones at joints; pairs of muscles can move bones in opposite directions.",
         "3. No; it does not have a backbone.",
-        "4. Examples: bones support wings; joints allow wing movement."
+        "4. Examples: bones support wings; joints allow wing movement.",
+        "5. A joint must allow the bones to move relative to each other; the pulling string represents a muscle."
       ]
     ],
     "objective": "Explain skeleton functions, joints and vertebrate classification.",
@@ -1975,7 +2146,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1A",
     "collection": "Skeletons & movement",
     "guideId": "guide-t1a-skeleton",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "science-health",
@@ -2014,7 +2186,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "After playing outside, wash your hands with soap and water before eating. This helps remove microorganisms."
+        "coach": "After playing outside, wash your hands with soap and water before eating. This helps remove microorganisms.",
+        "strategy": "START HERE • Explain how hygiene reduces germ transfer.",
+        "visual": "handwashing-model"
       },
       {
         "label": "Blue · Apply independently",
@@ -2038,7 +2212,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "hygiene",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · reasoning",
@@ -2061,6 +2236,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain why antibiotics do not treat a common cold.",
             3
+          ],
+          [
+            "A pupil says clean-looking hands never carry microorganisms. Explain why this claim is unreliable.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -2085,7 +2264,8 @@ const RESOURCE_CATALOG=[
         "1. It reduces droplets spreading to nearby people and surfaces.",
         "2. Many are harmless or useful; some help make foods or aid digestion.",
         "3. Accept three accurate hygiene or prevention measures with clear wording.",
-        "4. A common cold is caused by viruses; antibiotics target bacteria."
+        "4. A common cold is caused by viruses; antibiotics target bacteria.",
+        "5. Microorganisms can be too small to see; clean-looking hands can still carry them."
       ]
     ],
     "objective": "Describe infection prevention and safe medicine use.",
@@ -2095,7 +2275,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1A",
     "collection": "Health & disease",
     "guideId": "guide-t1a-health",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "science-energy-investigation",
@@ -2130,7 +2311,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "Example test: change the height of a ramp, measure the distance travelled and keep the car and release method the same."
+        "coach": "Example test: change the height of a ramp, measure the distance travelled and keep the car and release method the same.",
+        "strategy": "START HERE • Change one thing, measure the result and control other conditions.",
+        "visual": "fair-test-model"
       },
       {
         "label": "Blue · Apply independently",
@@ -2154,7 +2337,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "ramp",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Record and explain",
@@ -2177,6 +2361,10 @@ const RESOURCE_CATALOG=[
           [
             "Suggest one improvement to make the results more reliable.",
             3
+          ],
+          [
+            "A car rolls farther after both ramp height and surface change. Can you conclude height caused the difference?",
+            4
           ]
         ],
         "pathway": "Red",
@@ -2200,7 +2388,8 @@ const RESOURCE_CATALOG=[
         "1. Record three actual heights and three measured distances for each. All values should be in centimetres.",
         "2. Answers depend on measurements; identify a supported trend.",
         "3. Compare actual results with the original prediction.",
-        "4. Example: repeat more times or release without pushing."
+        "4. Example: repeat more times or release without pushing.",
+        "5. No; both variables changed. Repeat changing only height."
       ]
     ],
     "objective": "Plan, conduct and interpret a fair test.",
@@ -2210,7 +2399,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "collection": "Energy",
     "guideId": "guide-t1b-energy",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "phonics-vowels",
@@ -2224,7 +2414,7 @@ const RESOURCE_CATALOG=[
     "minutes": 25,
     "pages": [
       {
-        "label": "Read and sort",
+        "label": "Green · Read and sort",
         "intro": "Say and blend: play, green, night, snow. In this pack, ow represents the sound in snow.",
         "items": [
           [
@@ -2249,10 +2439,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "vowels",
-        "coach": "Blend r-ay → ray, s-ee → see, h-igh → high and l-ow → low. Each highlighted spelling represents one sound."
+        "coach": "Blend r-ay → ray, s-ee → see, h-igh → high and l-ow → low. Each highlighted spelling represents one sound.",
+        "pathway": "Green",
+        "strategy": "START HERE • Say the sounds, blend, then cover and write."
       },
       {
-        "label": "Read and write",
+        "label": "Blue · Read and write",
         "intro": "Read the words before writing. Ask an adult to listen.",
         "items": [
           [
@@ -2272,7 +2464,24 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "reflect": "Can I say, read and write the key words independently?"
+        "reflect": "Can I say, read and write the key words independently?",
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
+      },
+      {
+        "label": "Red · Explain, extend and reflect",
+        "pathway": "Red",
+        "intro": "Try this challenge independently. Show your thinking, then check the answer guidance.",
+        "items": [
+          [
+            "Choose two unfamiliar words using the sounds in this pack. Read, spell and explain the graphemes to an adult.",
+            5
+          ],
+          [
+            "Explain how you checked your response or what you would improve.",
+            3
+          ]
+        ]
       }
     ],
     "answers": [
@@ -2288,6 +2497,10 @@ const RESOURCE_CATALOG=[
         "2. Accept a meaningful sentence.",
         "3. Accept a meaningful sentence.",
         "4. stay, feet, light, slow."
+      ],
+      [
+        "1. Accept two correctly decoded and spelled words with the target graphemes.",
+        "2. Accept a specific relevant check or improvement."
       ]
     ],
     "objective": "Blend and spell ay, ee, igh and ow as in snow.",
@@ -2297,7 +2510,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Anytime & holidays",
     "collection": "Phonics sounds",
     "guideId": "guide-phonics-vowels",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "phonics-blending",
@@ -2311,7 +2525,7 @@ const RESOURCE_CATALOG=[
     "minutes": 25,
     "pages": [
       {
-        "label": "Word reading",
+        "label": "Green · Word reading",
         "intro": "Say each sound and blend: s-t-o-p, f-r-o-g, s-l-i-p.",
         "items": [
           [
@@ -2332,10 +2546,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "blending",
-        "coach": "Blend s-t-e-p → step. The s and t each have their own sound. Say all the sounds in order without adding an extra vowel."
+        "coach": "Blend s-t-e-p → step. The s and t each have their own sound. Say all the sounds in order without adding an extra vowel.",
+        "pathway": "Green",
+        "strategy": "START HERE • Say the sounds, blend, then cover and write."
       },
       {
-        "label": "Sentence writing",
+        "label": "Blue · Sentence writing",
         "intro": "Remember a capital letter and a full stop.",
         "items": [
           [
@@ -2355,7 +2571,24 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "reflect": "Can I say, read and write the key words independently?"
+        "reflect": "Can I say, read and write the key words independently?",
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
+      },
+      {
+        "label": "Red · Explain, extend and reflect",
+        "pathway": "Red",
+        "intro": "Try this challenge independently. Show your thinking, then check the answer guidance.",
+        "items": [
+          [
+            "Choose two unfamiliar words using the sounds in this pack. Read, spell and explain the graphemes to an adult.",
+            5
+          ],
+          [
+            "Explain how you checked your response or what you would improve.",
+            3
+          ]
+        ]
       }
     ],
     "answers": [
@@ -2370,6 +2603,10 @@ const RESOURCE_CATALOG=[
         "2. Accept a meaningful sentence.",
         "3. Accept a meaningful sentence.",
         "4. step, flag, frog, slip."
+      ],
+      [
+        "1. Accept two correctly decoded and spelled words with the target graphemes.",
+        "2. Accept a specific relevant check or improvement."
       ]
     ],
     "objective": "Blend consonant clusters and short-vowel words.",
@@ -2379,7 +2616,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Anytime & holidays",
     "collection": "Blending and spelling",
     "premium": true,
-    "guideId": "guide-blending"
+    "guideId": "guide-blending",
+    "designVersion": 3
   },
   {
     "id": "eal-space",
@@ -2393,7 +2631,7 @@ const RESOURCE_CATALOG=[
     "minutes": 25,
     "pages": [
       {
-        "label": "Beginner vocabulary",
+        "label": "Green · Beginner vocabulary",
         "intro": "Word bank: Earth, Sun, Moon, star, planet, sky. Say each word aloud.",
         "items": [
           [
@@ -2416,10 +2654,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "space",
-        "coach": "Say: The Sun is a star. Earth is a planet. Start a sentence with The ___ is a ___."
+        "coach": "Say: The Sun is a star. Earth is a planet. Start a sentence with The ___ is a ___.",
+        "pathway": "Green",
+        "strategy": "START HERE • Say the sentence aloud before writing."
       },
       {
-        "label": "Simple sentences",
+        "label": "Blue · Simple sentences",
         "intro": "Example: The Sun is a star.",
         "items": [
           [
@@ -2439,7 +2679,24 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "reflect": "Can I say, read and write the key words independently?"
+        "reflect": "Can I say, read and write the key words independently?",
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
+      },
+      {
+        "label": "Red · Explain, extend and reflect",
+        "pathway": "Red",
+        "intro": "Try this challenge independently. Show your thinking, then check the answer guidance.",
+        "items": [
+          [
+            "Ask and answer a new question using two words from this topic. Write both sentences.",
+            5
+          ],
+          [
+            "Explain how you checked your response or what you would improve.",
+            3
+          ]
+        ]
       }
     ],
     "answers": [
@@ -2454,6 +2711,10 @@ const RESOURCE_CATALOG=[
         "2. Example: Earth is a planet.",
         "3. Example: The Moon orbits Earth.",
         "4. Accept two meaningful sentences using appropriate words."
+      ],
+      [
+        "1. Accept a meaningful question and answer using two relevant words.",
+        "2. Accept a specific relevant check or improvement."
       ]
     ],
     "objective": "Use familiar space vocabulary in short sentences.",
@@ -2463,7 +2724,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "collection": "Earth and beyond",
     "premium": true,
-    "guideId": "guide-space-words"
+    "guideId": "guide-space-words",
+    "designVersion": 3
   },
   {
     "id": "eal-nature",
@@ -2477,7 +2739,7 @@ const RESOURCE_CATALOG=[
     "minutes": 25,
     "pages": [
       {
-        "label": "Vocabulary and reading",
+        "label": "Green · Vocabulary and reading",
         "intro": "A waterfall flows over rocks. The water falls into a pool below. Trees grow nearby, and the air feels cool.",
         "items": [
           [
@@ -2502,10 +2764,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "waterfall",
-        "coach": "Model: The river is wide and quiet. The two adjectives help the reader imagine the place."
+        "coach": "Model: The river is wide and quiet. The two adjectives help the reader imagine the place.",
+        "pathway": "Green",
+        "strategy": "START HERE • Say the sentence aloud before writing."
       },
       {
-        "label": "Connected writing",
+        "label": "Blue · Connected writing",
         "intro": "Use adjectives, conjunctions and full sentences.",
         "items": [
           [
@@ -2521,7 +2785,24 @@ const RESOURCE_CATALOG=[
             6
           ]
         ],
-        "reflect": "Can I say, read and write the key words independently?"
+        "reflect": "Can I say, read and write the key words independently?",
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
+      },
+      {
+        "label": "Red · Explain, extend and reflect",
+        "pathway": "Red",
+        "intro": "Try this challenge independently. Show your thinking, then check the answer guidance.",
+        "items": [
+          [
+            "Ask and answer a new question using two words from this topic. Write both sentences.",
+            5
+          ],
+          [
+            "Explain how you checked your response or what you would improve.",
+            3
+          ]
+        ]
       }
     ],
     "answers": [
@@ -2536,6 +2817,10 @@ const RESOURCE_CATALOG=[
         "1. Example: The tall, rocky mountain rises above the trees.",
         "2. Example: People might visit because the scenery is beautiful.",
         "3. Accept three relevant connected sentences."
+      ],
+      [
+        "1. Accept a meaningful question and answer using two relevant words.",
+        "2. Accept a specific relevant check or improvement."
       ]
     ],
     "objective": "Describe a natural place using connected sentences.",
@@ -2545,7 +2830,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Anytime & holidays",
     "collection": "Natural world",
     "premium": true,
-    "guideId": "guide-natural-words"
+    "guideId": "guide-natural-words",
+    "designVersion": 3
   },
   {
     "id": "assessment-maths-t1",
@@ -3832,7 +4118,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "3,508 = 3,000 + 500 + 8. The zero shows that there are no tens. Compare from the largest place first."
+        "coach": "3,508 = 3,000 + 500 + 8. The zero shows that there are no tens. Compare from the largest place first.",
+        "strategy": "START HERE • Compare digits from the largest place.",
+        "visual": "place-blocks"
       },
       {
         "label": "Place value · Blue · Apply independently",
@@ -3860,7 +4148,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "place",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Place value · Red · reasoning",
@@ -3881,6 +4170,10 @@ const RESOURCE_CATALOG=[
           [
             "Find a four-digit number with 6 hundreds, 2 tens, 3 ones and twice as many thousands as ones.",
             2
+          ],
+          [
+            "Make a number between 4,300 and 4,400 with a tens digit twice its ones digit. Give two possibilities.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -3917,7 +4210,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "column-addition",
-        "coach": "Example: 258 + 167 = 425. Add ones, then tens, then hundreds; regroup 10 ones as a ten. Check: 425 − 167 = 258."
+        "coach": "Example: 258 + 167 = 425. Add ones, then tens, then hundreds; regroup 10 ones as a ten. Check: 425 − 167 = 258.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works."
       },
       {
         "label": "Addition and subtraction · Blue · Apply independently",
@@ -3944,7 +4238,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Addition and subtraction · Red · reasoning",
@@ -3965,6 +4260,10 @@ const RESOURCE_CATALOG=[
           [
             "Find two different pairs of whole numbers with a difference of 325.",
             2
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -3996,7 +4295,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "4 × 5 = 20. Both 4 and 5 divide 20 exactly, so they are factors. 20 is a multiple of both."
+        "coach": "4 × 5 = 20. Both 4 and 5 divide 20 exactly, so they are factors. 20 is a multiple of both.",
+        "strategy": "START HERE • Use factor pairs; stop when the factors meet.",
+        "visual": "factor-tree-pairs"
       },
       {
         "label": "Multiplication and factors · Blue · Apply independently",
@@ -4022,7 +4323,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "array",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Multiplication and factors · Red · reasoning",
@@ -4047,6 +4349,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain why every multiple of 8 is also a multiple of 4.",
             2
+          ],
+          [
+            "A pupil lists 1, 2, 4, 8 as all factors of 24. Correct the list and explain how to check completeness.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -4078,7 +4384,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "9 + 6 = 15. The odd group leaves one unpaired object; adding an even group leaves that one unpaired."
+        "coach": "9 + 6 = 15. The odd group leaves one unpaired object; adding an even group leaves that one unpaired.",
+        "strategy": "START HERE • Pair objects to decide whether a number is even.",
+        "visual": "odd-pair-model"
       },
       {
         "label": "Odd and even numbers · Blue · Apply independently",
@@ -4102,7 +4410,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "pairs",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Odd and even numbers · Red · reasoning",
@@ -4123,6 +4432,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain why an odd number multiplied by an even number is always even.",
             3
+          ],
+          [
+            "Can three odd numbers have an even sum? Prove your answer using pairs.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -4156,7 +4469,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "A fair spinner with three equal sections, X, X and Y, is more likely to land on X. A likely result is not guaranteed."
+        "coach": "A fair spinner with three equal sections, X, X and Y, is more likely to land on X. A likely result is not guaranteed.",
+        "strategy": "START HERE • Compare equal-sized counters, not their colours alone.",
+        "visual": "chance-bag"
       },
       {
         "label": "Probability · Blue · Apply independently",
@@ -4184,7 +4499,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "spinner",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Probability · Red · reasoning",
@@ -4204,6 +4520,10 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Toss a coin 20 times. Record heads and tails and compare your totals.",
+            4
+          ],
+          [
+            "Design two bags with different total numbers of counters but the same chance of red. Explain.",
             4
           ]
         ],
@@ -4244,7 +4564,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "A quadrilateral has four sides. Trace each side and count each corner once; a right-angle marker looks like a tiny square."
+        "coach": "A quadrilateral has four sides. Trace each side and count each corner once; a right-angle marker looks like a tiny square.",
+        "strategy": "START HERE • Check straight sides, vertices and right angles.",
+        "visual": "shape-lab"
       },
       {
         "label": "Geometry · Blue · Apply independently",
@@ -4274,7 +4596,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "shapes",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Geometry · Red · reasoning",
@@ -4297,6 +4620,10 @@ const RESOURCE_CATALOG=[
           [
             "Describe a shape using its sides, vertices and angles. Ask someone to identify it.",
             3
+          ],
+          [
+            "A closed figure has four equal sides but no right angles. Is it a square? Explain.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -4325,7 +4652,8 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "shapes",
         "pathway": "Green",
-        "coach": "For rules 'even' and 'greater than 10', the number 12 belongs in the overlap. The number 7 belongs outside both."
+        "coach": "For rules 'even' and 'greater than 10', the number 12 belongs in the overlap. The number 7 belongs outside both.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works."
       },
       {
         "label": "Sorting and geometry · Blue · Apply independently",
@@ -4342,7 +4670,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Sorting and geometry · Red · Reasoning",
@@ -4361,6 +4690,10 @@ const RESOURCE_CATALOG=[
           [
             "Give a new number that belongs outside both circles.",
             2
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -4568,7 +4901,8 @@ const RESOURCE_CATALOG=[
         "1. Largest 9,620; smallest 2,069.",
         "2. 3,450 and 3,549.",
         "3. Both have 4 thousands; 0 hundreds is less than 8 hundreds.",
-        "4. 6,623."
+        "4. 6,623.",
+        "5. Examples: 4,321 and 4,342."
       ],
       [
         "1. 615.",
@@ -4586,7 +4920,8 @@ const RESOURCE_CATALOG=[
         "1. 1,248 + 386 - 279 = 1,355.",
         "2. 1,427.",
         "3. 700 - 300 is about 400; correct difference 403.",
-        "4. Examples: 500 - 175 and 700 - 375."
+        "4. Examples: 500 - 175 and 700 - 375.",
+        "5. Accept a valid new problem, correct solution and meaningful check."
       ],
       [
         "1. 7, 14, 21, 28, 35.",
@@ -4606,7 +4941,8 @@ const RESOURCE_CATALOG=[
         "2. 12.",
         "3. 1,088.",
         "4. 6, 12, 24, 48.",
-        "5. Every group of 8 can be split into two groups of 4, so any multiple of 8 is also a multiple of 4."
+        "5. Every group of 8 can be split into two groups of 4, so any multiple of 8 is also a multiple of 4.",
+        "6. 1, 2, 3, 4, 6, 8, 12, 24; use pairs 1×24, 2×12, 3×8, 4×6."
       ],
       [
         "1. 28, 62, 104.",
@@ -4625,7 +4961,8 @@ const RESOURCE_CATALOG=[
         "1. Even; each odd number has one unpaired item, and these form a pair.",
         "2. No; one unpaired item remains.",
         "3. Examples: 1+39, 3+37, 5+35.",
-        "4. An even number of equal groups can be paired, so the total is even."
+        "4. An even number of equal groups can be paired, so the total is even.",
+        "5. No. Two odd numbers make an even sum; adding a third odd number leaves one unpaired."
       ],
       [
         "1. Impossible.",
@@ -4645,7 +4982,8 @@ const RESOURCE_CATALOG=[
         "1. No; A has four of six equally likely outcomes, B two of six.",
         "2. No. Small experiments can produce unequal totals by chance.",
         "3. Example: 1–2 for player A, 3–4 for B, 5–6 for C.",
-        "4. Results vary; frequencies should total 20. Compare using the actual results."
+        "4. Results vary; frequencies should total 20. Compare using the actual results.",
+        "5. Examples: 1 red and 2 blue; 2 red and 4 blue. Both have red as one third."
       ],
       [
         "1. 5 sides and 5 vertices.",
@@ -4666,7 +5004,8 @@ const RESOURCE_CATALOG=[
         "1. No. A rectangle can have two longer sides and two shorter sides; a square has four equal sides.",
         "2. Example: a square and a non-square rectangle. Both have four sides and four right angles; the square has four equal sides, the non-square rectangle does not.",
         "3. No. A square must have four right angles.",
-        "4. Answers vary. Check that the clues match the intended shape."
+        "4. Answers vary. Check that the clues match the intended shape.",
+        "5. No. It can be a non-square rhombus; a square must have four right angles."
       ],
       [
         "1. A, B and D.",
@@ -4681,7 +5020,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Even only: 2, 4, 8; both: 6, 12; multiple of 3 only: 3, 9; outside: 7.",
         "2. It is both even and a multiple of 3.",
-        "3. Example: 5, 11 or 13."
+        "3. Example: 5, 11 or 13.",
+        "4. Accept a valid new problem, correct solution and meaningful check."
       ],
       [
         "1. 3,506; 3,560; 3,650.",
@@ -5115,7 +5455,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "evidence-chain",
-        "coach": "Text: Ben hid his drawing. Inference: He may feel shy. Evidence: he hid it. Join your idea and clue using because."
+        "coach": "Text: Ben hid his drawing. Inference: He may feel shy. Evidence: he hid it. Join your idea and clue using because.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Reading comprehension · Blue · Apply independently",
@@ -5138,7 +5479,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Reading comprehension · Red · reasoning",
@@ -5159,6 +5501,10 @@ const RESOURCE_CATALOG=[
           [
             "Write a suitable title and explain your choice.",
             3
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -5191,7 +5537,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "sentence-parts",
-        "coach": "Before lunch, the small cat was sleeping quietly. Notice the comma after the time phrase, adjective small and adverb quietly."
+        "coach": "Before lunch, the small cat was sleeping quietly. Notice the comma after the time phrase, adjective small and adverb quietly.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Spelling, punctuation and grammar · Blue · Apply independently",
@@ -5218,7 +5565,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Spelling, punctuation and grammar · Red · application",
@@ -5243,6 +5591,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain how a full stop and a question mark help the reader.",
             3
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -5271,7 +5623,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "diary-timeline",
-        "coach": "Model: 12 May. I stepped onto the beach at dawn. Later, I heard a rustle and froze. That evening, I felt proud of myself."
+        "coach": "Model: 12 May. I stepped onto the beach at dawn. Later, I heard a rustle and froze. That evening, I felt proud of myself.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Diary writing · Blue · Apply independently",
@@ -5294,7 +5647,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Diary writing · Red · Independent writing (1 of 2)",
@@ -5322,6 +5676,10 @@ const RESOURCE_CATALOG=[
           [
             "Paragraph 4: Reflection and hopes.",
             8
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -5350,7 +5708,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "argument-chain",
-        "coach": "Opinion: Our library needs more seating. Reason: More children could read comfortably. Request: Please consider adding two benches."
+        "coach": "Opinion: Our library needs more seating. Reason: More children could read comfortably. Request: Please consider adding two benches.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Persuasive writing · Blue · Apply independently",
@@ -5373,7 +5732,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Persuasive writing · Red · Write the letter",
@@ -5390,6 +5750,10 @@ const RESOURCE_CATALOG=[
           [
             "Closing: Make a polite request and sign off.",
             5
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -5418,7 +5782,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "rover-model",
-        "coach": "A robot sent a photo to its team. Fact: it sent a photo. Inference: the team probably wanted to see what the robot had found."
+        "coach": "A robot sent a photo to its team. Fact: it sent a photo. Inference: the team probably wanted to see what the robot had found.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Reading comprehension · Blue · Apply independently",
@@ -5441,7 +5806,8 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Reading comprehension · Red · Infer and explain",
@@ -5497,7 +5863,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "diagram": "word-building",
-        "coach": "re- means again: rebuild. -ful means full of: joyful. When adding -ing to hope, drop the final e: hoping."
+        "coach": "re- means again: rebuild. -ful means full of: joyful. When adding -ing to hope, drop the final e: hoping.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Spelling · Blue · Apply independently",
@@ -5524,7 +5891,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Spelling · Red · application",
@@ -5545,6 +5913,10 @@ const RESOURCE_CATALOG=[
           [
             "Add -ing to make, run and jump. Explain one spelling change.",
             3
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -5781,7 +6153,8 @@ const RESOURCE_CATALOG=[
         "1. Nervous at first, shown by looking down; more confident later, shown by explaining her ideas to the class.",
         "2. They may be friendly and supportive; the wave helped Maya smile and enter.",
         "3. She may have been worried about presenting or wanted to protect her work.",
-        "4. Example: Finding My Confidence. It reflects Maya becoming more confident. Accept other supported answers."
+        "4. Example: Finding My Confidence. It reflects Maya becoming more confident. Accept other supported answers.",
+        "5. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
         "1. On Monday we went to school.",
@@ -5802,7 +6175,8 @@ const RESOURCE_CATALOG=[
         "2. “I am ready,” said Tom.",
         "3. Example: The small dog ran quickly.",
         "4. Example: Early in the morning, the sky grew dark. We went inside because the rain was heavy.",
-        "5. A full stop ends a statement; a question mark identifies a direct question."
+        "5. A full stop ends a statement; a question mark identifies a direct question.",
+        "6. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
         "1. Example: I stepped onto a sandy beach and saw tall trees.",
@@ -5822,7 +6196,8 @@ const RESOURCE_CATALOG=[
       ],
       [
         "1. Look for a clear event and personal reaction.",
-        "2. Look for reflection, feelings and a suitable ending."
+        "2. Look for reflection, feelings and a suitable ending.",
+        "3. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
         "1. Example: I believe our school should provide more shaded reading spaces.",
@@ -5839,7 +6214,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Look for a clear purpose and appropriate tone.",
         "2. Look for at least two relevant reasons with detail.",
-        "3. Look for a polite closing and sign-off."
+        "3. Look for a polite closing and sign-off.",
+        "4. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
         "1. A robotic vehicle designed to explore a planet's surface.",
@@ -5878,7 +6254,8 @@ const RESOURCE_CATALOG=[
         "1. There = place/existence; their = belonging to them; they're = they are.",
         "2. Example: The helpful pupil made the unhappy child smile.",
         "3. The children were careful with their books.",
-        "4. making, running, jumping. Drop the final e in make; double n in run."
+        "4. making, running, jumping. Drop the final e in make; double n in run.",
+        "5. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
         "1. Towards the shelter.",
@@ -6246,7 +6623,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "The knee is a joint. When muscles contract, they pull on bones and movement can occur at a joint."
+        "coach": "The knee is a joint. When muscles contract, they pull on bones and movement can occur at a joint.",
+        "strategy": "START HERE • Bones support; muscles pull across joints.",
+        "visual": "joint-model"
       },
       {
         "label": "Living things and skeletons · Blue · Apply independently",
@@ -6274,7 +6653,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "skeleton",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Living things and skeletons · Red · reasoning",
@@ -6295,6 +6675,10 @@ const RESOURCE_CATALOG=[
           [
             "Describe one way a bird's skeleton helps its movement.",
             3
+          ],
+          [
+            "A model arm has rigid bones but no moving joint. Explain why adding a pulling string alone is not enough.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -6326,7 +6710,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "After playing outside, wash your hands with soap and water before eating. This helps remove microorganisms."
+        "coach": "After playing outside, wash your hands with soap and water before eating. This helps remove microorganisms.",
+        "strategy": "START HERE • Explain how hygiene reduces germ transfer.",
+        "visual": "handwashing-model"
       },
       {
         "label": "Medicines and infectious disease · Blue · Apply independently",
@@ -6350,7 +6736,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "hygiene",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Medicines and infectious disease · Red · reasoning",
@@ -6373,6 +6760,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain why antibiotics do not treat a common cold.",
             3
+          ],
+          [
+            "A pupil says clean-looking hands never carry microorganisms. Explain why this claim is unreliable.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -6406,7 +6797,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "A wind-up toy transfers energy from its wound spring to movement and heating of the surroundings."
+        "coach": "A wind-up toy transfers energy from its wound spring to movement and heating of the surroundings.",
+        "strategy": "START HERE • Identify the useful output and other transfers.",
+        "visual": "energy-chain"
       },
       {
         "label": "Energy · Blue · Apply independently",
@@ -6436,7 +6829,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "energy",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Energy · Red · reasoning",
@@ -6457,6 +6851,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain one way to reduce unwanted energy transfers at home.",
             3
+          ],
+          [
+            "Two torches give the same light but one becomes much warmer. What can you infer about energy transfers?",
+            4
           ]
         ],
         "pathway": "Red",
@@ -6484,7 +6882,9 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Green",
-        "coach": "Example test: change the height of a ramp, measure the distance travelled and keep the car and release method the same."
+        "coach": "Example test: change the height of a ramp, measure the distance travelled and keep the car and release method the same.",
+        "strategy": "START HERE • Change one thing, measure the result and control other conditions.",
+        "visual": "fair-test-model"
       },
       {
         "label": "Energy · Blue · Apply independently",
@@ -6508,7 +6908,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "ramp",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Energy · Red · Record and explain",
@@ -6531,6 +6932,10 @@ const RESOURCE_CATALOG=[
           [
             "Suggest one improvement to make the results more reliable.",
             3
+          ],
+          [
+            "A car rolls farther after both ramp height and surface change. Can you conclude height caused the difference?",
+            4
           ]
         ],
         "pathway": "Red",
@@ -6712,7 +7117,8 @@ const RESOURCE_CATALOG=[
         "1. Hard bone helps shield the brain from impact.",
         "2. Muscles contract and pull on bones at joints; pairs of muscles can move bones in opposite directions.",
         "3. No; it does not have a backbone.",
-        "4. Examples: bones support wings; joints allow wing movement."
+        "4. Examples: bones support wings; joints allow wing movement.",
+        "5. A joint must allow the bones to move relative to each other; the pulling string represents a muscle."
       ],
       [
         "1. Able to spread from one organism to another, directly or indirectly.",
@@ -6731,7 +7137,8 @@ const RESOURCE_CATALOG=[
         "1. It reduces droplets spreading to nearby people and surfaces.",
         "2. Many are harmless or useful; some help make foods or aid digestion.",
         "3. Accept three accurate hygiene or prevention measures with clear wording.",
-        "4. A common cold is caused by viruses; antibiotics target bacteria."
+        "4. A common cold is caused by viruses; antibiotics target bacteria.",
+        "5. Microorganisms can be too small to see; clean-looking hands can still carry them."
       ],
       [
         "1. Light energy.",
@@ -6751,7 +7158,8 @@ const RESOURCE_CATALOG=[
         "1. Energy is not destroyed. Friction and air resistance transfer energy to the surroundings, mainly by heating.",
         "2. Some electrical energy is transferred by heating rather than as useful light.",
         "3. Change ramp height only; use the same car, surface and release method. Measure distance from the ramp and repeat.",
-        "4. Example: insulation reduces unwanted energy transfer by heating. Accept sensible explained examples."
+        "4. Example: insulation reduces unwanted energy transfer by heating. Accept sensible explained examples.",
+        "5. More energy may be transferred by heating in the warmer torch; light alone does not tell us total input."
       ],
       [
         "1. Example: How does ramp height affect the distance a toy car travels?",
@@ -6769,7 +7177,8 @@ const RESOURCE_CATALOG=[
         "1. Record three actual heights and three measured distances for each. All values should be in centimetres.",
         "2. Answers depend on measurements; identify a supported trend.",
         "3. Compare actual results with the original prediction.",
-        "4. Example: repeat more times or release without pushing."
+        "4. Example: repeat more times or release without pushing.",
+        "5. No; both variables changed. Repeat changing only height."
       ],
       [
         "1. Worm.",
@@ -6846,7 +7255,8 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "shapes",
         "pathway": "Green",
-        "coach": "For rules 'even' and 'greater than 10', the number 12 belongs in the overlap. The number 7 belongs outside both."
+        "coach": "For rules 'even' and 'greater than 10', the number 12 belongs in the overlap. The number 7 belongs outside both.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works."
       },
       {
         "label": "Blue · Apply independently",
@@ -6863,7 +7273,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reasoning",
@@ -6882,6 +7293,10 @@ const RESOURCE_CATALOG=[
           [
             "Give a new number that belongs outside both circles.",
             2
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -6902,7 +7317,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Even only: 2, 4, 8; both: 6, 12; multiple of 3 only: 3, 9; outside: 7.",
         "2. It is both even and a multiple of 3.",
-        "3. Example: 5, 11 or 13."
+        "3. Example: 5, 11 or 13.",
+        "4. Accept a valid new problem, correct solution and meaningful check."
       ]
     ],
     "objective": "Classify numbers and shapes using Carroll and Venn diagrams.",
@@ -6912,7 +7328,8 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1B",
     "collection": "2D shapes & sorting",
     "guideId": "guide-t1b-shapes",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "holiday-revision-mini",
@@ -7038,7 +7455,8 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
-        "coach": "Imagine extending the two edges of a ruler. They never meet in a plane. Lines that meet at 90° are perpendicular."
+        "coach": "Imagine extending the two edges of a ruler. They never meet in a plane. Lines that meet at 90° are perpendicular.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works."
       },
       {
         "label": "Blue · Apply independently",
@@ -7061,7 +7479,8 @@ const RESOURCE_CATALOG=[
             "Can straight lines intersect without being perpendicular? Explain.",
             2
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -7081,6 +7500,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain why not all intersecting lines are perpendicular.",
             3
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?"
@@ -7101,12 +7524,14 @@ const RESOURCE_CATALOG=[
       [
         "1. It has four right angles.",
         "2. A non-square rhombus.",
-        "3. Only lines meeting at 90° are perpendicular."
+        "3. Only lines meeting at 90° are perpendicular.",
+        "4. Accept a valid new problem, correct solution and meaningful check."
       ]
     ],
     "collection": "Maths readiness",
     "guideId": "guide-t2a-maths",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-t2a-fractions",
@@ -7150,7 +7575,8 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
-        "coach": "Three equal parts make a whole. One selected part is 1/3; two selected parts are 2/3."
+        "coach": "Three equal parts make a whole. One selected part is 1/3; two selected parts are 2/3.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works."
       },
       {
         "label": "Blue · Apply independently",
@@ -7174,7 +7600,8 @@ const RESOURCE_CATALOG=[
             "Explain why 2/4 and 1/2 are equal.",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -7194,6 +7621,10 @@ const RESOURCE_CATALOG=[
           [
             "Find a fraction with denominator 12 equivalent to 3/4.",
             2
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?"
@@ -7215,12 +7646,14 @@ const RESOURCE_CATALOG=[
       [
         "1. More equal parts of the same whole means smaller parts; 1/8 is less than 1/4.",
         "2. Both show half shaded, so yes.",
-        "3. 9/12."
+        "3. 9/12.",
+        "4. Accept a valid new problem, correct solution and meaningful check."
       ]
     ],
     "collection": "Maths readiness",
     "guideId": "guide-t2a-maths",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-t2b-time",
@@ -7262,7 +7695,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "coach": "From 8:45 to 9:00 is 15 minutes; from 9:00 to 9:10 is 10 minutes. Total duration: 25 minutes."
+        "coach": "From 8:45 to 9:00 is 15 minutes; from 9:00 to 9:10 is 10 minutes. Total duration: 25 minutes.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works."
       },
       {
         "label": "Blue · Apply independently",
@@ -7281,7 +7715,8 @@ const RESOURCE_CATALOG=[
             "A bus leaves at 14:45 and arrives at 15:10. How long is the journey?",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -7299,6 +7734,10 @@ const RESOURCE_CATALOG=[
           [
             "Two activities last 35 and 50 minutes, with a 15-minute break between them. Find the total.",
             3
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?"
@@ -7319,12 +7758,14 @@ const RESOURCE_CATALOG=[
       [
         "1. 1 hour 19 minutes.",
         "2. 14:45.",
-        "3. 100 minutes, or 1 hour 40 minutes."
+        "3. 100 minutes, or 1 hour 40 minutes.",
+        "4. Accept a valid new problem, correct solution and meaningful check."
       ]
     ],
     "collection": "Time",
     "premium": true,
-    "guideId": "guide-time"
+    "guideId": "guide-time",
+    "designVersion": 3
   },
   {
     "id": "maths-t2b-symmetry",
@@ -7364,7 +7805,8 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
-        "coach": "A mirror line matches every point on one side with a point the same distance away on the other side. The shape must fit exactly."
+        "coach": "A mirror line matches every point on one side with a point the same distance away on the other side. The shape must fit exactly.",
+        "strategy": "START HERE • Match points at equal perpendicular distances."
       },
       {
         "label": "Blue · Apply independently",
@@ -7387,7 +7829,9 @@ const RESOURCE_CATALOG=[
             "Does every quadrilateral have a line of symmetry?",
             2
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "mirror-grid"
       },
       {
         "label": "Red · Reason and challenge",
@@ -7409,6 +7853,10 @@ const RESOURCE_CATALOG=[
             4,
             0,
             "drawing"
+          ],
+          [
+            "A point is three grid squares left of a vertical mirror and two squares above a marked baseline. Describe its reflection.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?"
@@ -7428,12 +7876,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Its reflection across a diagonal does not coincide with the original rectangle.",
         "2. Example: a non-equilateral isosceles triangle, with an axis through the apex and midpoint of the base.",
-        "3. Example: a scalene triangle; no reflection maps it onto itself."
+        "3. Example: a scalene triangle; no reflection maps it onto itself.",
+        "4. Three squares right of the mirror and two above the same baseline."
       ]
     ],
     "collection": "2D shapes",
     "guideId": "guide-t2b-shapes",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-t1a-number-detectives",
@@ -7475,7 +7925,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "coach": "Compare 5,318 and 5,381. Thousands and hundreds match, so compare the tens: 1 ten is less than 8 tens."
+        "coach": "Compare 5,318 and 5,381. Thousands and hundreds match, so compare the tens: 1 ten is less than 8 tens.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works."
       },
       {
         "label": "Blue · Apply independently",
@@ -7498,7 +7949,8 @@ const RESOURCE_CATALOG=[
             "Make the smallest four-digit number using the same digits once each.",
             2
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -7516,6 +7968,10 @@ const RESOURCE_CATALOG=[
           [
             "What is 100 more than 4,950? Explain.",
             3
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?"
@@ -7537,12 +7993,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Compare the hundreds: 0 hundreds is less than 7 hundreds; 6,071 < 6,701.",
         "2. For example, 5,318 and 5,398.",
-        "3. 5,050; the hundreds regroup into a thousand."
+        "3. 5,050; the hundreds regroup into a thousand.",
+        "4. Accept a valid new problem, correct solution and meaningful check."
       ]
     ],
     "collection": "Place value",
     "guideId": "guide-t1a-place",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "english-t1a-story-clues",
@@ -7584,7 +8042,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "coach": "Text: A child ran to get a blanket for a cold kitten. Inference: the child is caring. The blanket is your evidence."
+        "coach": "Text: A child ran to get a blanket for a cold kitten. Inference: the child is caring. The blanket is your evidence.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Blue · Apply independently",
@@ -7603,7 +8062,8 @@ const RESOURCE_CATALOG=[
             "Write a suitable alternative title.",
             2
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -7621,6 +8081,10 @@ const RESOURCE_CATALOG=[
           [
             "Write a short ending explaining how the owner is found.",
             7
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -7641,12 +8105,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Example: The dog curled up beside Pip's feet. It followed him whenever he moved.",
         "2. An adult can help keep Pip and the unfamiliar dog safe.",
-        "3. Accept a coherent ending, e.g. Dad checks the collar and contacts the owner."
+        "3. Accept a coherent ending, e.g. Dad checks the collar and contacts the owner.",
+        "4. Accept a relevant revision and explanation linked to meaning or audience."
       ]
     ],
     "collection": "Reading & sentence skills",
     "guideId": "guide-t1a-reading",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "english-t1a-sentence-builder",
@@ -7688,7 +8154,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "sentence-parts",
-        "coach": "Build a sentence: The children + played + in the park. Use a capital letter and a full stop."
+        "coach": "Build a sentence: The children + played + in the park. Use a capital letter and a full stop.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Blue · Apply independently",
@@ -7707,7 +8174,8 @@ const RESOURCE_CATALOG=[
             "Improve: The cat sat. Add where and when.",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -7725,6 +8193,10 @@ const RESOURCE_CATALOG=[
           [
             "Write three linked sentences about a busy playground.",
             7
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -7745,12 +8217,14 @@ const RESOURCE_CATALOG=[
       [
         "1. My friend and I walked to the library. It was closed.",
         "2. Example: I wore a coat because it was cold.",
-        "3. Accept three coherent sentences with correct capitals and end punctuation."
+        "3. Accept three coherent sentences with correct capitals and end punctuation.",
+        "4. Accept a relevant revision and explanation linked to meaning or audience."
       ]
     ],
     "collection": "Reading & sentence skills",
     "guideId": "guide-t1a-reading",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "science-t1a-skeleton-types",
@@ -7792,7 +8266,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "coach": "A bird has an internal skeleton and a backbone. An insect has no backbone and has a hard outer covering."
+        "coach": "A bird has an internal skeleton and a backbone. An insect has no backbone and has a hard outer covering.",
+        "strategy": "START HERE • Use a scientific word and explain what evidence supports your idea."
       },
       {
         "label": "Blue · Apply independently",
@@ -7811,7 +8286,8 @@ const RESOURCE_CATALOG=[
             "Why do muscles and bones work together?",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -7829,6 +8305,10 @@ const RESOURCE_CATALOG=[
           [
             "A pupil says all invertebrates are soft. Explain why this is false.",
             3
+          ],
+          [
+            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            4
           ]
         ],
         "reflect": "Can I use evidence and scientific words?"
@@ -7849,12 +8329,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Humans have an internal skeleton; crabs have an external skeleton.",
         "2. Muscles work with fluid pressure in its body to change shape and move.",
-        "3. Some, such as crabs and beetles, have hard exoskeletons."
+        "3. Some, such as crabs and beetles, have hard exoskeletons.",
+        "4. Accept a relevant claim, evidence and reason for revising it."
       ]
     ],
     "collection": "Skeletons & movement",
     "guideId": "guide-t1a-skeleton",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "english-t1b-natural-wonders",
@@ -7896,7 +8378,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "coach": "Model sensory detail: Silver mist drifted over the lake. The adjective silver and verb drifted create a picture."
+        "coach": "Model sensory detail: Silver mist drifted over the lake. The adjective silver and verb drifted create a picture.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Blue · Apply independently",
@@ -7915,7 +8398,8 @@ const RESOURCE_CATALOG=[
             "Why might Leena have stopped running? Use the story on the Green page.",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -7933,6 +8417,10 @@ const RESOURCE_CATALOG=[
           [
             "Choose a new title and justify it.",
             3
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -7953,12 +8441,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Leena stops and points; her brother stares and forgets the puddle.",
         "2. Accept coherent sensory description with suitable vocabulary and punctuation.",
-        "3. Example: Colours in the Sky, because the story centres on a rainbow."
+        "3. Example: Colours in the Sky, because the story centres on a rainbow.",
+        "4. Accept a relevant revision and explanation linked to meaning or audience."
       ]
     ],
     "collection": "Reading & inference",
     "guideId": "guide-t1b-reading",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "science-t1b-energy-devices",
@@ -8000,7 +8490,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "coach": "A moving bicycle transfers energy by movement; friction at its brakes transfers energy by heating."
+        "coach": "A moving bicycle transfers energy by movement; friction at its brakes transfers energy by heating.",
+        "strategy": "START HERE • Use a scientific word and explain what evidence supports your idea."
       },
       {
         "label": "Blue · Apply independently",
@@ -8019,7 +8510,8 @@ const RESOURCE_CATALOG=[
             "Explain the useful energy output of a kettle.",
             2
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -8039,6 +8531,10 @@ const RESOURCE_CATALOG=[
             4,
             0,
             "drawing"
+          ],
+          [
+            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            4
           ]
         ],
         "reflect": "Can I use evidence and scientific words?"
@@ -8059,12 +8555,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Light and heating of the surroundings.",
         "2. Some energy is transferred by heating its components and surroundings.",
-        "3. Battery chemical energy store → torch → light and heating."
+        "3. Battery chemical energy store → torch → light and heating.",
+        "4. Accept a relevant claim, evidence and reason for revising it."
       ]
     ],
     "collection": "Energy",
     "guideId": "guide-t1b-energy",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-t2a-multiplication-refresh",
@@ -8106,7 +8604,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "coach": "5 × 7 = 35. Divide the product by one factor to find the other: 35 ÷ 5 = 7."
+        "coach": "5 × 7 = 35. Divide the product by one factor to find the other: 35 ÷ 5 = 7.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works."
       },
       {
         "label": "Blue · Apply independently",
@@ -8129,7 +8628,8 @@ const RESOURCE_CATALOG=[
             "Share 54 counters equally among 9 children.",
             2
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -8147,6 +8647,10 @@ const RESOURCE_CATALOG=[
           [
             "Make a multiplication and two related division facts using 72.",
             3
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?"
@@ -8168,12 +8672,14 @@ const RESOURCE_CATALOG=[
       [
         "1. 1, 2, 3, 4, 6, 9, 12, 18, 36.",
         "2. 42 ÷ 8 is not a whole number.",
-        "3. Example: 8 × 9 = 72; 72 ÷ 8 = 9; 72 ÷ 9 = 8."
+        "3. Example: 8 × 9 = 72; 72 ÷ 8 = 9; 72 ÷ 9 = 8.",
+        "4. Accept a valid new problem, correct solution and meaningful check."
       ]
     ],
     "collection": "Maths readiness",
     "guideId": "guide-t2a-maths",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "english-t2a-language-bridge",
@@ -8215,7 +8721,8 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "tense-change",
-        "coach": "Present: I take a map. Past: I took a map. Direct speech: 'Come here,' said Mum. Check the punctuation."
+        "coach": "Present: I take a map. Past: I took a map. Direct speech: 'Come here,' said Mum. Check the punctuation.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Blue · Apply independently",
@@ -8238,7 +8745,8 @@ const RESOURCE_CATALOG=[
             "Add a time phrase: The door opened.",
             2
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -8256,6 +8764,10 @@ const RESOURCE_CATALOG=[
           [
             "Write a three-sentence paragraph using past tense and a conjunction.",
             7
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -8277,12 +8789,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Accept two lines of direct speech with correct quotation and end punctuation.",
         "2. Example: His hands shook as he reached for the handle.",
-        "3. Accept coherent past-tense writing with a suitable conjunction."
+        "3. Accept coherent past-tense writing with a suitable conjunction.",
+        "4. Accept a relevant revision and explanation linked to meaning or audience."
       ]
     ],
     "collection": "Reading & writing readiness",
     "guideId": "guide-t2a-english",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "science-t2a-observations",
@@ -8324,7 +8838,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "coach": "Observation: The leaf is green. Prediction: It may wilt tomorrow. An observation describes what you notice now."
+        "coach": "Observation: The leaf is green. Prediction: It may wilt tomorrow. An observation describes what you notice now.",
+        "strategy": "START HERE • Use a scientific word and explain what evidence supports your idea."
       },
       {
         "label": "Blue · Apply independently",
@@ -8343,7 +8858,8 @@ const RESOURCE_CATALOG=[
             "Suggest a question about their materials you could investigate.",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -8361,6 +8877,10 @@ const RESOURCE_CATALOG=[
           [
             "What would you measure?",
             3
+          ],
+          [
+            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            4
           ]
         ],
         "reflect": "Can I use evidence and scientific words?"
@@ -8381,12 +8901,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Use equal-sized pieces, the same amount of water and same time.",
         "2. The type of paper towel.",
-        "3. The amount of water absorbed, or amount left after a fixed time."
+        "3. The amount of water absorbed, or amount left after a fixed time.",
+        "4. Accept a relevant claim, evidence and reason for revising it."
       ]
     ],
     "collection": "Working scientifically",
     "guideId": "guide-t2a-science",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-t2b-tessellation",
@@ -8465,7 +8987,8 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
-        "coach": "A repeating pattern must meet edge-to-edge. Check around a corner: angles must total 360° for a flat, gap-free tiling."
+        "coach": "A repeating pattern must meet edge-to-edge. Check around a corner: angles must total 360° for a flat, gap-free tiling.",
+        "strategy": "START HERE • Check that angles around a meeting point total 360°."
       },
       {
         "label": "Blue · Apply independently",
@@ -8482,7 +9005,9 @@ const RESOURCE_CATALOG=[
             "Why do four squares fit around a point?",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "tile-corner"
       },
       {
         "label": "Red · Reason and challenge",
@@ -8502,6 +9027,10 @@ const RESOURCE_CATALOG=[
             5,
             0,
             "grid"
+          ],
+          [
+            "A regular pentagon has corner angles of 108°. Explain why identical regular pentagons cannot meet edge-to-edge around a point without gaps or overlap.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?"
@@ -8525,12 +9054,14 @@ const RESOURCE_CATALOG=[
       [
         "1. No; gaps remain between circles.",
         "2. 6, because 6 × 60° = 360°.",
-        "3. Accept a no-gap/no-overlap pattern, e.g. squares divided into right triangles."
+        "3. Accept a no-gap/no-overlap pattern, e.g. squares divided into right triangles.",
+        "4. 3 × 108° = 324°, leaving 36°; 4 × 108° = 432°, overlapping. No whole number of corners totals 360°."
       ]
     ],
     "collection": "2D shapes",
     "guideId": "guide-t2b-shapes",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-t2b-fraction-line",
@@ -8572,7 +9103,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "coach": "On a line from 0 to 1 divided into five equal intervals, the second tick after 0 is 2/5. Move right to find larger fractions."
+        "coach": "On a line from 0 to 1 divided into five equal intervals, the second tick after 0 is 2/5. Move right to find larger fractions.",
+        "strategy": "START HERE • Use equal intervals or a common denominator."
       },
       {
         "label": "Blue · Apply independently",
@@ -8595,7 +9127,9 @@ const RESOURCE_CATALOG=[
             "Complete: 3/6 = ___/2.",
             1
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "fraction-comparison"
       },
       {
         "label": "Red · Reason and challenge",
@@ -8615,6 +9149,10 @@ const RESOURCE_CATALOG=[
           [
             "Give a fraction strictly between 1/4 and 3/4.",
             2
+          ],
+          [
+            "Find two different fractions strictly between 1/3 and 1/2. Explain using twelfths or another common denominator.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?"
@@ -8636,12 +9174,14 @@ const RESOURCE_CATALOG=[
       [
         "1. 1/2 at 4/8; 3/4 at 6/8.",
         "2. 5/6 = 10/12; 3/4 = 9/12; 5/6 is greater.",
-        "3. Example: 1/2."
+        "3. Example: 1/2.",
+        "4. Examples: 5/12 and 3/8. Both are greater than 1/3 and less than 1/2; use twenty-fourths: 8/24 < 9/24,10/24 < 12/24."
       ]
     ],
     "collection": "Fractions",
     "guideId": "guide-t2b-fractions",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-t2b-fraction-amounts",
@@ -8683,7 +9223,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "coach": "Find 2/5 of 15: 15 ÷ 5 = 3, then 3 × 2 = 6. Divide into equal groups first, then select the required groups."
+        "coach": "Find 2/5 of 15: 15 ÷ 5 = 3, then 3 × 2 = 6. Divide into equal groups first, then select the required groups.",
+        "strategy": "START HERE • Divide by the denominator, multiply by the numerator."
       },
       {
         "label": "Blue · Apply independently",
@@ -8706,7 +9247,9 @@ const RESOURCE_CATALOG=[
             "Find 5/6 of 42.",
             2
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "fraction-operator"
       },
       {
         "label": "Red · Reason and challenge",
@@ -8724,6 +9267,10 @@ const RESOURCE_CATALOG=[
           [
             "2/3 of the apples in a box are red, which is 16 apples. How many are in the box?",
             3
+          ],
+          [
+            "Two fifths of a box is 12 pencils. A quarter of another box is 8 pencils. Which box contains more? Explain.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?"
@@ -8745,12 +9292,14 @@ const RESOURCE_CATALOG=[
       [
         "1. 35.",
         "2. 18 ÷ 3 = 6; 6 × 4 = 24.",
-        "3. 24 apples: 16 ÷ 2 × 3."
+        "3. 24 apples: 16 ÷ 2 × 3.",
+        "4. First 30 (12 ÷ 2 × 5); second 32 (8 × 4). Second has 2 more."
       ]
     ],
     "collection": "Fractions",
     "guideId": "guide-t2b-fractions",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-t2b-angle-lab",
@@ -8829,7 +9378,8 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
-        "coach": "An angle of 60° is acute; 110° is obtuse. Compare the opening with a right angle, not the length of the rays."
+        "coach": "An angle of 60° is acute; 110° is obtuse. Compare the opening with a right angle, not the length of the rays.",
+        "strategy": "START HERE • Compare the opening with 90° and 180°."
       },
       {
         "label": "Blue · Apply independently",
@@ -8854,7 +9404,9 @@ const RESOURCE_CATALOG=[
             "Classify 180°.",
             1
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "angle-benchmark"
       },
       {
         "label": "Red · Reason and challenge",
@@ -8874,6 +9426,10 @@ const RESOURCE_CATALOG=[
           [
             "What is the difference between 130° and 90°?",
             2
+          ],
+          [
+            "Two angles add to a straight angle. One is acute. Must the other be obtuse? Explain.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?"
@@ -8899,12 +9455,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Size depends on the opening, not arm length.",
         "2. Correctly classified angles.",
-        "3. 40°."
+        "3. 40°.",
+        "4. Yes, if the acute angle is strictly between 0° and 90°, its supplement is strictly between 90° and 180°."
       ]
     ],
     "collection": "Angles",
     "guideId": "guide-t2b-angles",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-t2b-directions",
@@ -8946,7 +9504,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "coach": "Face south and turn 90° anticlockwise: you face east. Draw a compass arrow to track each turn separately."
+        "coach": "Face south and turn 90° anticlockwise: you face east. Draw a compass arrow to track each turn separately.",
+        "strategy": "START HERE • Track each turn with an arrow."
       },
       {
         "label": "Blue · Apply independently",
@@ -8970,7 +9529,8 @@ const RESOURCE_CATALOG=[
             "How many quarter-turns make a full turn?",
             1
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -8990,9 +9550,32 @@ const RESOURCE_CATALOG=[
             5,
             0,
             "drawing"
+          ],
+          [
+            "A robot starts north. It turns 90° clockwise three times. Give a single equivalent turn and explain.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?"
+      },
+      {
+        "kind": "guide",
+        "label": "Visual toolkit · study before practice",
+        "intro": "Use this model to explain the idea. The existing activity pages remain unchanged.",
+        "diagram": "turn-route",
+        "blocks": [
+          {
+            "label": "STRATEGY",
+            "text": "Track each turn with an arrow.",
+            "tone": "plain"
+          }
+        ],
+        "items": [
+          [
+            "Explain one feature of this visual model.",
+            3
+          ]
+        ]
       }
     ],
     "answers": [
@@ -9011,12 +9594,17 @@ const RESOURCE_CATALOG=[
       [
         "1. West.",
         "2. 90° anticlockwise; 270° clockwise, for example.",
-        "3. Accept a sequence with a net turn of 0° or a multiple of 360°."
+        "3. Accept a sequence with a net turn of 0° or a multiple of 360°.",
+        "4. 90° anticlockwise; three clockwise quarter-turns equal 270° clockwise, ending west."
+      ],
+      [
+        "1. Accept an explanation consistent with the model."
       ]
     ],
     "collection": "Angles",
     "guideId": "guide-t2b-angles",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "english-t2b-adventure-reading",
@@ -9058,7 +9646,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "coach": "Text: The door creaked and Jo froze. Inference: Jo may be frightened because she stopped moving when she heard the noise."
+        "coach": "Text: The door creaked and Jo froze. Inference: Jo may be frightened because she stopped moving when she heard the noise.",
+        "strategy": "START HERE • Use a clue from the text to explain each inference."
       },
       {
         "label": "Blue · Apply independently",
@@ -9077,7 +9666,9 @@ const RESOURCE_CATALOG=[
             "Why is this an effective beginning to an adventure?",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "story-arc"
       },
       {
         "label": "Red · Reason and challenge",
@@ -9095,6 +9686,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain why your ending fits the opening.",
             3
+          ],
+          [
+            "Write two possible explanations for a mysterious sound. Explain which detail would help a reader decide between them.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -9115,12 +9710,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Example: The boards creaked beneath their feet. A rope tapped against the rail in the wind.",
         "2. Accept a safe, coherent discovery linked to the note.",
-        "3. Accept a reason connecting the note, pier or bottle to the resolution."
+        "3. Accept a reason connecting the note, pier or bottle to the resolution.",
+        "4. Accept two plausible explanations and a specific discriminating clue."
       ]
     ],
     "collection": "Adventures",
     "guideId": "guide-t2b-adventure",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "english-t2b-adventure-writer",
@@ -9193,7 +9790,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "coach": "Opening: a rainy campsite. Problem: a lost torch. Climax: the group follows a familiar path with an adult. Ending: the torch is found."
+        "coach": "Opening: a rainy campsite. Problem: a lost torch. Climax: the group follows a familiar path with an adult. Ending: the torch is found.",
+        "strategy": "START HERE • Make the resolution connect to the problem."
       },
       {
         "label": "Blue · Apply independently",
@@ -9208,7 +9806,9 @@ const RESOURCE_CATALOG=[
             "Write a problem paragraph with one line of dialogue.",
             8
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "story-arc"
       },
       {
         "label": "Red · Reason and challenge",
@@ -9222,6 +9822,10 @@ const RESOURCE_CATALOG=[
           [
             "Write a resolution paragraph showing how the hero feels afterwards.",
             8
+          ],
+          [
+            "Change your planned ending so a clue from the opening helps solve the problem. Explain why the new ending is stronger.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -9243,12 +9847,14 @@ const RESOURCE_CATALOG=[
       ],
       [
         "1. Accept a logical, engaging response to the problem.",
-        "2. Accept a satisfying resolution and emotion shown through action or description."
+        "2. Accept a satisfying resolution and emotion shown through action or description.",
+        "3. Accept a coherent revised ending that uses an earlier clue and an explanation of the connection."
       ]
     ],
     "collection": "Adventures",
     "guideId": "guide-t2b-adventure",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "english-t2b-going-places",
@@ -9325,7 +9931,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "coach": "Use action verbs and order: Leave the gate, turn left at the tree, then follow the path. Name each landmark clearly."
+        "coach": "Use action verbs and order: Leave the gate, turn left at the tree, then follow the path. Name each landmark clearly.",
+        "strategy": "START HERE • Use ordered verbs and landmarks."
       },
       {
         "label": "Blue · Apply independently",
@@ -9344,7 +9951,9 @@ const RESOURCE_CATALOG=[
             "Improve: go there and turn somewhere",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "route-guide"
       },
       {
         "label": "Red · Reason and challenge",
@@ -9362,6 +9971,10 @@ const RESOURCE_CATALOG=[
           [
             "Write a short guide recommending a place and explaining why.",
             7
+          ],
+          [
+            "A visitor cannot use the shortest route because a path is closed. Write a safe alternative route and explain why your instructions are clear.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -9386,12 +9999,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Example: Welcome to our friendly town!",
         "2. Go south to the library, then west to the station.",
-        "3. Accept a recommendation with a reason and practical advice."
+        "3. Accept a recommendation with a reason and practical advice.",
+        "4. Accept a plausible alternate route with a named landmark, ordered instructions and a reason."
       ]
     ],
     "collection": "Going places",
     "guideId": "guide-t2b-travel",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "english-t2b-travel-postcard",
@@ -9433,7 +10048,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "coach": "Dear Sam, We explored a forest yesterday. The tall trees sheltered us from the rain. I loved the birdsong! From Jo."
+        "coach": "Dear Sam, We explored a forest yesterday. The tall trees sheltered us from the rain. I loved the birdsong! From Jo.",
+        "strategy": "START HERE • Choose details that help the reader picture the journey."
       },
       {
         "label": "Blue · Apply independently",
@@ -9452,7 +10068,9 @@ const RESOURCE_CATALOG=[
             "Write a sentence about how you felt during an imagined trip.",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "postcard-layout"
       },
       {
         "label": "Red · Reason and challenge",
@@ -9466,6 +10084,10 @@ const RESOURCE_CATALOG=[
           [
             "Write a postcard with a greeting, past-tense details, personal comment and sign-off.",
             12
+          ],
+          [
+            "Rewrite the same travel detail for a friend and for a headteacher. Explain how your language changes.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -9485,12 +10107,14 @@ const RESOURCE_CATALOG=[
       ],
       [
         "1. Accept three relevant ideas.",
-        "2. Accept a coherent postcard with all four features."
+        "2. Accept a coherent postcard with all four features.",
+        "3. Accept a friendly informal version and more formal version with a reason about audience."
       ]
     ],
     "collection": "Going places",
     "guideId": "guide-t2b-travel",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "science-t2b-particles",
@@ -9567,7 +10191,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "coach": "Air in a sealed syringe can be compressed because its particles are far apart. The particles themselves do not shrink. This is a model example; no practical is required."
+        "coach": "Air in a sealed syringe can be compressed because its particles are far apart. The particles themselves do not shrink. This is a model example; no practical is required.",
+        "strategy": "START HERE • Model spacing and movement, not particle size."
       },
       {
         "label": "Blue · Apply independently",
@@ -9588,7 +10213,9 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "particle-zoom"
       },
       {
         "label": "Red · Reason and challenge",
@@ -9606,6 +10233,10 @@ const RESOURCE_CATALOG=[
           [
             "A pupil says liquid particles grow when heated. Correct this idea.",
             3
+          ],
+          [
+            "Two sealed containers hold equal numbers of the same gas particles at the same temperature. One is smaller. What differs in the models?",
+            4
           ]
         ],
         "reflect": "Can I use evidence and scientific words?"
@@ -9630,12 +10261,14 @@ const RESOURCE_CATALOG=[
       [
         "1. There is more empty space between gas particles.",
         "2. No; they vibrate about fixed positions.",
-        "3. Particles do not grow; heating increases their motion and may change spacing."
+        "3. Particles do not grow; heating increases their motion and may change spacing.",
+        "4. Average spacing is smaller in the smaller container; particle number and size are unchanged."
       ]
     ],
     "collection": "Materials",
     "guideId": "guide-t2b-materials",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "science-t2b-solids-liquids",
@@ -9677,7 +10310,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "coach": "A stone keeps its shape when moved to a new container. Oil flows and takes the shape of the container."
+        "coach": "A stone keeps its shape when moved to a new container. Oil flows and takes the shape of the container.",
+        "strategy": "START HERE • A liquid changes shape but keeps its volume in ordinary conditions."
       },
       {
         "label": "Blue · Apply independently",
@@ -9696,7 +10330,9 @@ const RESOURCE_CATALOG=[
             "Describe an observation distinguishing a solid block from a liquid.",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "liquid-containers"
       },
       {
         "label": "Red · Reason and challenge",
@@ -9714,6 +10350,10 @@ const RESOURCE_CATALOG=[
           [
             "What result would you expect and why?",
             3
+          ],
+          [
+            "A child pours 60 ml of water into a wider container. The level falls. Does this mean some water has disappeared? Explain.",
+            4
           ]
         ],
         "reflect": "Can I use evidence and scientific words?"
@@ -9734,12 +10374,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Pour the same liquid into differently shaped containers and observe.",
         "2. Use the same liquid and amount.",
-        "3. The shape changes but the amount stays the same if none is spilled."
+        "3. The shape changes but the amount stays the same if none is spilled.",
+        "4. No, if nothing spills or evaporates appreciably. The same volume spreads across a wider base."
       ]
     ],
     "collection": "Materials",
     "guideId": "guide-t2b-materials",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "science-t2b-melting",
@@ -9781,7 +10423,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "coach": "If chocolate melts, it changes from solid to liquid without forming a new substance. Cooling can make it solid again."
+        "coach": "If chocolate melts, it changes from solid to liquid without forming a new substance. Cooling can make it solid again.",
+        "strategy": "START HERE • Separate changes of state from forming new substances."
       },
       {
         "label": "Blue · Apply independently",
@@ -9804,7 +10447,9 @@ const RESOURCE_CATALOG=[
             "Predict a result and give a reason.",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "change-cycle"
       },
       {
         "label": "Red · Reason and challenge",
@@ -9828,6 +10473,10 @@ const RESOURCE_CATALOG=[
             4,
             0,
             "drawing"
+          ],
+          [
+            "Two ice cubes of different sizes melt on different surfaces. How would you redesign the test to compare surfaces fairly?",
+            4
           ]
         ],
         "reflect": "Can I use evidence and scientific words?"
@@ -9850,12 +10499,14 @@ const RESOURCE_CATALOG=[
         "1. A.",
         "2. 8 minutes.",
         "3. To check reliability and reduce effects of unusual results.",
-        "4. Solid ice → melting → liquid water → solidifying → solid ice."
+        "4. Solid ice → melting → liquid water → solidifying → solid ice.",
+        "5. Use equal ice cubes, same starting time and room conditions, change only surface and measure melting time; repeat."
       ]
     ],
     "collection": "Materials",
     "guideId": "guide-t2b-materials",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "english-t2a-reading-ready",
@@ -9897,7 +10548,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "coach": "A prediction uses a clue. Text: A trail of muddy prints crossed the floor. Prediction: Someone may have come inside from the rain."
+        "coach": "A prediction uses a clue. Text: A trail of muddy prints crossed the floor. Prediction: Someone may have come inside from the rain.",
+        "strategy": "START HERE • Read or plan first; choose precise language."
       },
       {
         "label": "Blue · Apply independently",
@@ -9916,7 +10568,8 @@ const RESOURCE_CATALOG=[
             "What might the stars be? Give a sensible prediction.",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -9934,6 +10587,10 @@ const RESOURCE_CATALOG=[
           [
             "Write an ending showing Noor's feelings through actions.",
             5
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?"
@@ -9954,12 +10611,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Example: Moonlight lit the quiet garden.",
         "2. Accept a linked problem and plausible solution.",
-        "3. Accept an ending that shows emotion through action."
+        "3. Accept an ending that shows emotion through action.",
+        "4. Accept a relevant revision and explanation linked to meaning or audience."
       ]
     ],
     "collection": "Reading & writing readiness",
     "guideId": "guide-t2a-english",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "science-t2a-fair-testing",
@@ -9996,7 +10655,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "coach": "To compare paper towel absorbency, use pieces of equal size and the same amount of water. Change only the towel type."
+        "coach": "To compare paper towel absorbency, use pieces of equal size and the same amount of water. Change only the towel type.",
+        "strategy": "START HERE • Use a scientific word and explain what evidence supports your idea."
       },
       {
         "label": "Blue · Apply independently",
@@ -10016,7 +10676,8 @@ const RESOURCE_CATALOG=[
             "Why do we repeat a measurement?",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -10033,6 +10694,10 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Explain how to record results fairly.",
+            4
+          ],
+          [
+            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
             4
           ]
         ],
@@ -10053,12 +10718,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Type of paper towel.",
         "2. Size, amount of water, time or testing method.",
-        "3. Use the same measurement and units for each sample, and record in a table."
+        "3. Use the same measurement and units for each sample, and record in a table.",
+        "4. Accept a relevant claim, evidence and reason for revising it."
       ]
     ],
     "collection": "Working scientifically",
     "guideId": "guide-t2a-science",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-t2b-equivalent",
@@ -10137,7 +10804,8 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
-        "coach": "2/7 = 4/14 because both numerator and denominator are multiplied by 2. The same fraction of the whole is selected."
+        "coach": "2/7 = 4/14 because both numerator and denominator are multiplied by 2. The same fraction of the whole is selected.",
+        "strategy": "START HERE • Scale both parts of a fraction by the same factor."
       },
       {
         "label": "Blue · Apply independently",
@@ -10160,7 +10828,9 @@ const RESOURCE_CATALOG=[
             "Give two fractions equivalent to 2/5.",
             2
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "fraction-comparison"
       },
       {
         "label": "Red · Reason and challenge",
@@ -10178,6 +10848,10 @@ const RESOURCE_CATALOG=[
           [
             "Write three different fractions equal to 3/4.",
             3
+          ],
+          [
+            "A pupil says 3/4 = 9/16. Explain the mistake and correct either the numerator or denominator.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?"
@@ -10203,12 +10877,14 @@ const RESOURCE_CATALOG=[
       [
         "1. No. 2/5 = 4/10, while 3/6 = 5/10.",
         "2. 20/24.",
-        "3. Examples: 6/8, 9/12, 12/16."
+        "3. Examples: 6/8, 9/12, 12/16.",
+        "4. Multiplying 3 by 3 requires 4 × 3 = 12; 9/12 is equivalent. Alternatively 12/16."
       ]
     ],
     "collection": "Fractions",
     "guideId": "guide-t2b-fractions",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "maths-t2b-angle-measure",
@@ -10246,7 +10922,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "coach": "To draw 50°, draw a ray, centre the protractor on its endpoint, read from the correct zero, mark 50° and draw the second ray."
+        "coach": "To draw 50°, draw a ray, centre the protractor on its endpoint, read from the correct zero, mark 50° and draw the second ray.",
+        "strategy": "START HERE • Align the protractor centre and choose the correct zero."
       },
       {
         "label": "Blue · Apply independently",
@@ -10265,7 +10942,9 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "angle-benchmark"
       },
       {
         "label": "Red · Reason and challenge",
@@ -10285,6 +10964,10 @@ const RESOURCE_CATALOG=[
           [
             "What is the difference between 70° and a right angle?",
             2
+          ],
+          [
+            "A pupil reads the two scales of a protractor as 35° and 145°. Describe how to decide which is correct without guessing.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?"
@@ -10303,12 +10986,14 @@ const RESOURCE_CATALOG=[
       [
         "1. They may have read the wrong scale, which gives 150° instead of 30°.",
         "2. 70°, allow 2°; vertex marked.",
-        "3. 20°."
+        "3. 20°.",
+        "4. Identify the aligned ray and zero on that scale; check whether the opening is acute or obtuse."
       ]
     ],
     "collection": "Angles",
     "guideId": "guide-t2b-angles",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "phonics-t2a-vowel-review",
@@ -10350,7 +11035,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "coach": "Say and blend: tr-ay, b-ee, s-igh, bl-ow. The ow spelling here represents the sound in snow."
+        "coach": "Say and blend: tr-ay, b-ee, s-igh, bl-ow. The ow spelling here represents the sound in snow.",
+        "strategy": "START HERE • Say the sounds, blend, then cover and write."
       },
       {
         "label": "Blue · Apply independently",
@@ -10369,7 +11055,8 @@ const RESOURCE_CATALOG=[
             "Write a new sentence using snow and play.",
             3
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards."
       },
       {
         "label": "Red · Reason and challenge",
@@ -10387,6 +11074,10 @@ const RESOURCE_CATALOG=[
           [
             "Write another word that rhymes with night and uses igh.",
             2
+          ],
+          [
+            "Choose two unfamiliar words using the sounds in this pack. Read, spell and explain the graphemes to an adult.",
+            4
           ]
         ],
         "reflect": "Can I say, read and write the key words independently?"
@@ -10407,12 +11098,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Accept two meaningful sentences using at least three listed words.",
         "2. Both rhyme and contain igh.",
-        "3. Example: bright, fight, right, sight."
+        "3. Example: bright, fight, right, sight.",
+        "4. Accept two correctly decoded and spelled words with the target graphemes."
       ]
     ],
     "collection": "Vowel sounds",
     "guideId": "guide-phonics-vowels",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "eal-t2b-travel-words",
@@ -10454,7 +11147,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "coach": "Say: I travelled to the market by bus. I saw fruit stalls. Use travelled to, by and saw to describe a different trip."
+        "coach": "Say: I travelled to the market by bus. I saw fruit stalls. Use travelled to, by and saw to describe a different trip.",
+        "strategy": "START HERE • Say a sentence first, then write it."
       },
       {
         "label": "Blue · Apply independently",
@@ -10477,7 +11171,9 @@ const RESOURCE_CATALOG=[
             "Write a sentence using I walk to...",
             2
           ]
-        ]
+        ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "route-guide"
       },
       {
         "label": "Red · Reason and challenge",
@@ -10497,6 +11193,10 @@ const RESOURCE_CATALOG=[
             5,
             0,
             "drawing"
+          ],
+          [
+            "Tell a visitor how to get to a familiar public place using two ordered directions. Explain which landmark helps them.",
+            4
           ]
         ],
         "reflect": "Can I say, read and write the key words independently?"
@@ -10518,12 +11218,14 @@ const RESOURCE_CATALOG=[
       [
         "1. Example: I went to the park. I travelled by bus. I saw a tree.",
         "2. Example: Where are you going?",
-        "3. Accept relevant labelled drawings."
+        "3. Accept relevant labelled drawings.",
+        "4. Accept understandable ordered directions with a useful landmark; no personal address."
       ]
     ],
     "collection": "Travel vocabulary",
     "guideId": "guide-eal-travel",
-    "premium": true
+    "premium": true,
+    "designVersion": 3
   },
   {
     "id": "assessment-maths-t1a",
@@ -12561,6 +13263,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "coach": "3,508 = 3,000 + 500 + 8. The zero shows that there are no tens. Compare from the largest place first.",
+        "strategy": "START HERE • Compare digits from the largest place.",
+        "visual": "place-blocks",
         "sourceTitle": "Place value to 10,000",
         "sourceLabel": "Green · Build confidence"
       },
@@ -12591,6 +13295,7 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "place",
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Place value to 10,000",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -12613,6 +13318,10 @@ const RESOURCE_CATALOG=[
           [
             "Find a four-digit number with 6 hundreds, 2 tens, 3 ones and twice as many thousands as ones.",
             2
+          ],
+          [
+            "Make a number between 4,300 and 4,400 with a tens digit twice its ones digit. Give two possibilities.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -12644,6 +13353,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "Compare 5,318 and 5,381. Thousands and hundreds match, so compare the tens: 1 ten is less than 8 tens.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works.",
         "sourceTitle": "Number detectives",
         "sourceLabel": "Green · Build confidence"
       },
@@ -12669,6 +13379,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Number detectives",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -12688,6 +13399,10 @@ const RESOURCE_CATALOG=[
           [
             "What is 100 more than 4,950? Explain.",
             3
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?",
@@ -12804,7 +13519,8 @@ const RESOURCE_CATALOG=[
         "1. Largest 9,620; smallest 2,069.",
         "2. 3,450 and 3,549.",
         "3. Both have 4 thousands; 0 hundreds is less than 8 hundreds.",
-        "4. 6,623."
+        "4. 6,623.",
+        "5. Examples: 4,321 and 4,342."
       ],
       [
         "1. 4,627.",
@@ -12821,7 +13537,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Compare the hundreds: 0 hundreds is less than 7 hundreds; 6,071 < 6,701.",
         "2. For example, 5,318 and 5,398.",
-        "3. 5,050; the hundreds regroup into a thousand."
+        "3. 5,050; the hundreds regroup into a thousand.",
+        "4. Accept a valid new problem, correct solution and meaningful check."
       ],
       [
         "1. 900.",
@@ -12990,6 +13707,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "Text: A child ran to get a blanket for a cold kitten. Inference: the child is caring. The blanket is your evidence.",
+        "strategy": "START HERE • Read or plan first; choose precise language.",
         "sourceTitle": "The unexpected visitor",
         "sourceLabel": "Green · Build confidence"
       },
@@ -13011,6 +13729,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "The unexpected visitor",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -13030,6 +13749,10 @@ const RESOURCE_CATALOG=[
           [
             "Write a short ending explaining how the owner is found.",
             7
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -13060,6 +13783,7 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "sentence-parts",
         "coach": "Build a sentence: The children + played + in the park. Use a capital letter and a full stop.",
+        "strategy": "START HERE • Read or plan first; choose precise language.",
         "sourceTitle": "Sentence workshop",
         "sourceLabel": "Green · Build confidence"
       },
@@ -13081,6 +13805,7 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Sentence workshop",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -13100,6 +13825,10 @@ const RESOURCE_CATALOG=[
           [
             "Write three linked sentences about a busy playground.",
             7
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -13203,7 +13932,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Example: The dog curled up beside Pip's feet. It followed him whenever he moved.",
         "2. An adult can help keep Pip and the unfamiliar dog safe.",
-        "3. Accept a coherent ending, e.g. Dad checks the collar and contacts the owner."
+        "3. Accept a coherent ending, e.g. Dad checks the collar and contacts the owner.",
+        "4. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
         "1. The birds flew over the river.",
@@ -13219,7 +13949,8 @@ const RESOURCE_CATALOG=[
       [
         "1. My friend and I walked to the library. It was closed.",
         "2. Example: I wore a coat because it was cold.",
-        "3. Accept three coherent sentences with correct capitals and end punctuation."
+        "3. Accept three coherent sentences with correct capitals and end punctuation.",
+        "4. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
         "1. She is thoughtful or responsible because she checked the label and returned the parcel.",
@@ -13399,6 +14130,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "coach": "The knee is a joint. When muscles contract, they pull on bones and movement can occur at a joint.",
+        "strategy": "START HERE • Bones support; muscles pull across joints.",
+        "visual": "joint-model",
         "sourceTitle": "Bones, muscles and movement",
         "sourceLabel": "Green · Build confidence"
       },
@@ -13429,6 +14162,7 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "skeleton",
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Bones, muscles and movement",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -13451,6 +14185,10 @@ const RESOURCE_CATALOG=[
           [
             "Describe one way a bird's skeleton helps its movement.",
             3
+          ],
+          [
+            "A model arm has rigid bones but no moving joint. Explain why adding a pulling string alone is not enough.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -13482,6 +14220,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "A bird has an internal skeleton and a backbone. An insect has no backbone and has a hard outer covering.",
+        "strategy": "START HERE • Use a scientific word and explain what evidence supports your idea.",
         "sourceTitle": "Animal skeleton explorers",
         "sourceLabel": "Green · Build confidence"
       },
@@ -13503,6 +14242,7 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Animal skeleton explorers",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -13522,6 +14262,10 @@ const RESOURCE_CATALOG=[
           [
             "A pupil says all invertebrates are soft. Explain why this is false.",
             3
+          ],
+          [
+            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            4
           ]
         ],
         "reflect": "Can I use evidence and scientific words?",
@@ -13621,6 +14365,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "coach": "After playing outside, wash your hands with soap and water before eating. This helps remove microorganisms.",
+        "strategy": "START HERE • Explain how hygiene reduces germ transfer.",
+        "visual": "handwashing-model",
         "sourceTitle": "Keeping healthy",
         "sourceLabel": "Green · Build confidence"
       },
@@ -13647,6 +14393,7 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "hygiene",
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Keeping healthy",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -13671,6 +14418,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain why antibiotics do not treat a common cold.",
             3
+          ],
+          [
+            "A pupil says clean-looking hands never carry microorganisms. Explain why this claim is unreliable.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -13792,7 +14543,8 @@ const RESOURCE_CATALOG=[
         "1. Hard bone helps shield the brain from impact.",
         "2. Muscles contract and pull on bones at joints; pairs of muscles can move bones in opposite directions.",
         "3. No; it does not have a backbone.",
-        "4. Examples: bones support wings; joints allow wing movement."
+        "4. Examples: bones support wings; joints allow wing movement.",
+        "5. A joint must allow the bones to move relative to each other; the pulling string represents a muscle."
       ],
       [
         "1. A, the fish.",
@@ -13808,7 +14560,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Humans have an internal skeleton; crabs have an external skeleton.",
         "2. Muscles work with fluid pressure in its body to change shape and move.",
-        "3. Some, such as crabs and beetles, have hard exoskeletons."
+        "3. Some, such as crabs and beetles, have hard exoskeletons.",
+        "4. Accept a relevant claim, evidence and reason for revising it."
       ],
       [
         "1. For example, wash hands with soap and water.",
@@ -13835,7 +14588,8 @@ const RESOURCE_CATALOG=[
         "1. It reduces droplets spreading to nearby people and surfaces.",
         "2. Many are harmless or useful; some help make foods or aid digestion.",
         "3. Accept three accurate hygiene or prevention measures with clear wording.",
-        "4. A common cold is caused by viruses; antibiotics target bacteria."
+        "4. A common cold is caused by viruses; antibiotics target bacteria.",
+        "5. Microorganisms can be too small to see; clean-looking hands can still carry them."
       ],
       [
         "1. Support, protection of the spinal cord, or helping movement.",
@@ -14029,6 +14783,7 @@ const RESOURCE_CATALOG=[
         "pathway": "Green",
         "diagram": "column-addition",
         "coach": "Example: 258 + 167 = 425. Add ones, then tens, then hundreds; regroup 10 ones as a ten. Check: 425 − 167 = 258.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works.",
         "sourceTitle": "Add, subtract and check",
         "sourceLabel": "Green · Build confidence"
       },
@@ -14058,6 +14813,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Add, subtract and check",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -14080,6 +14836,10 @@ const RESOURCE_CATALOG=[
           [
             "Find two different pairs of whole numbers with a difference of 325.",
             2
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -14180,6 +14940,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "coach": "4 × 5 = 20. Both 4 and 5 divide 20 exactly, so they are factors. 20 is a multiple of both.",
+        "strategy": "START HERE • Use factor pairs; stop when the factors meet.",
+        "visual": "factor-tree-pairs",
         "sourceTitle": "Multiples, factors and multiplication",
         "sourceLabel": "Green · Build confidence"
       },
@@ -14208,6 +14970,7 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "array",
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Multiples, factors and multiplication",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -14234,6 +14997,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain why every multiple of 8 is also a multiple of 4.",
             2
+          ],
+          [
+            "A pupil lists 1, 2, 4, 8 as all factors of 24. Correct the list and explain how to check completeness.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -14334,6 +15101,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "coach": "9 + 6 = 15. The odd group leaves one unpaired object; adding an even group leaves that one unpaired.",
+        "strategy": "START HERE • Pair objects to decide whether a number is even.",
+        "visual": "odd-pair-model",
         "sourceTitle": "Odd and even patterns",
         "sourceLabel": "Green · Build confidence"
       },
@@ -14360,6 +15129,7 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "pairs",
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Odd and even patterns",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -14382,6 +15152,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain why an odd number multiplied by an even number is always even.",
             3
+          ],
+          [
+            "Can three odd numbers have an even sum? Prove your answer using pairs.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -14484,6 +15258,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "coach": "A fair spinner with three equal sections, X, X and Y, is more likely to land on X. A likely result is not guaranteed.",
+        "strategy": "START HERE • Compare equal-sized counters, not their colours alone.",
+        "visual": "chance-bag",
         "sourceTitle": "Chance and fair games",
         "sourceLabel": "Green · Build confidence"
       },
@@ -14514,6 +15290,7 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "spinner",
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Chance and fair games",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -14535,6 +15312,10 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Toss a coin 20 times. Record heads and tails and compare your totals.",
+            4
+          ],
+          [
+            "Design two bags with different total numbers of counters but the same chance of red. Explain.",
             4
           ]
         ],
@@ -14644,6 +15425,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "coach": "A quadrilateral has four sides. Trace each side and count each corner once; a right-angle marker looks like a tiny square.",
+        "strategy": "START HERE • Check straight sides, vertices and right angles.",
+        "visual": "shape-lab",
         "sourceTitle": "2D shapes and properties",
         "sourceLabel": "Green · Build confidence"
       },
@@ -14676,6 +15459,7 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "shapes",
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "2D shapes and properties",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -14700,6 +15484,10 @@ const RESOURCE_CATALOG=[
           [
             "Describe a shape using its sides, vertices and angles. Ask someone to identify it.",
             3
+          ],
+          [
+            "A closed figure has four equal sides but no right angles. Is it a square? Explain.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -14731,6 +15519,7 @@ const RESOURCE_CATALOG=[
         "diagram": "shapes",
         "pathway": "Green",
         "coach": "For rules 'even' and 'greater than 10', the number 12 belongs in the overlap. The number 7 belongs outside both.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works.",
         "sourceTitle": "Sort shapes with Carroll and Venn diagrams",
         "sourceLabel": "Green · Build confidence"
       },
@@ -14750,6 +15539,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Sort shapes with Carroll and Venn diagrams",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -14770,6 +15560,10 @@ const RESOURCE_CATALOG=[
           [
             "Give a new number that belongs outside both circles.",
             2
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -14890,7 +15684,8 @@ const RESOURCE_CATALOG=[
         "1. 1,248 + 386 - 279 = 1,355.",
         "2. 1,427.",
         "3. 700 - 300 is about 400; correct difference 403.",
-        "4. Examples: 500 - 175 and 700 - 375."
+        "4. Examples: 500 - 175 and 700 - 375.",
+        "5. Accept a valid new problem, correct solution and meaningful check."
       ],
       [
         "1. 1, 2, 3, 4, 6, 12.",
@@ -14918,7 +15713,8 @@ const RESOURCE_CATALOG=[
         "2. 12.",
         "3. 1,088.",
         "4. 6, 12, 24, 48.",
-        "5. Every group of 8 can be split into two groups of 4, so any multiple of 8 is also a multiple of 4."
+        "5. Every group of 8 can be split into two groups of 4, so any multiple of 8 is also a multiple of 4.",
+        "6. 1, 2, 3, 4, 6, 8, 12, 24; use pairs 1×24, 2×12, 3×8, 4×6."
       ],
       [
         "1. Even.",
@@ -14945,7 +15741,8 @@ const RESOURCE_CATALOG=[
         "1. Even; each odd number has one unpaired item, and these form a pair.",
         "2. No; one unpaired item remains.",
         "3. Examples: 1+39, 3+37, 5+35.",
-        "4. An even number of equal groups can be paired, so the total is even."
+        "4. An even number of equal groups can be paired, so the total is even.",
+        "5. No. Two odd numbers make an even sum; adding a third odd number leaves one unpaired."
       ],
       [
         "1. A.",
@@ -14973,7 +15770,8 @@ const RESOURCE_CATALOG=[
         "1. No; A has four of six equally likely outcomes, B two of six.",
         "2. No. Small experiments can produce unequal totals by chance.",
         "3. Example: 1–2 for player A, 3–4 for B, 5–6 for C.",
-        "4. Results vary; frequencies should total 20. Compare using the actual results."
+        "4. Results vary; frequencies should total 20. Compare using the actual results.",
+        "5. Examples: 1 red and 2 blue; 2 red and 4 blue. Both have red as one third."
       ],
       [
         "1. A and B.",
@@ -15002,7 +15800,8 @@ const RESOURCE_CATALOG=[
         "1. No. A rectangle can have two longer sides and two shorter sides; a square has four equal sides.",
         "2. Example: a square and a non-square rectangle. Both have four sides and four right angles; the square has four equal sides, the non-square rectangle does not.",
         "3. No. A square must have four right angles.",
-        "4. Answers vary. Check that the clues match the intended shape."
+        "4. Answers vary. Check that the clues match the intended shape.",
+        "5. No. It can be a non-square rhombus; a square must have four right angles."
       ],
       [
         "1. A, B and D.",
@@ -15017,7 +15816,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Even only: 2, 4, 8; both: 6, 12; multiple of 3 only: 3, 9; outside: 7.",
         "2. It is both even and a multiple of 3.",
-        "3. Example: 5, 11 or 13."
+        "3. Example: 5, 11 or 13.",
+        "4. Accept a valid new problem, correct solution and meaningful check."
       ],
       [
         "1. 927.",
@@ -15198,6 +15998,7 @@ const RESOURCE_CATALOG=[
         "pathway": "Green",
         "diagram": "evidence-chain",
         "coach": "Text: Ben hid his drawing. Inference: He may feel shy. Evidence: he hid it. Join your idea and clue using because.",
+        "strategy": "START HERE • Read or plan first; choose precise language.",
         "sourceTitle": "Read between the lines",
         "sourceLabel": "Green · Build confidence"
       },
@@ -15223,6 +16024,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Read between the lines",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -15245,6 +16047,10 @@ const RESOURCE_CATALOG=[
           [
             "Write a suitable title and explain your choice.",
             3
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -15276,6 +16082,7 @@ const RESOURCE_CATALOG=[
         "pathway": "Green",
         "diagram": "rover-model",
         "coach": "A robot sent a photo to its team. Fact: it sent a photo. Inference: the team probably wanted to see what the robot had found.",
+        "strategy": "START HERE • Read or plan first; choose precise language.",
         "sourceTitle": "A rover on Mars",
         "sourceLabel": "Green · Read and retrieve"
       },
@@ -15301,6 +16108,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "A rover on Mars",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -15354,6 +16162,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "Model sensory detail: Silver mist drifted over the lake. The adjective silver and verb drifted create a picture.",
+        "strategy": "START HERE • Read or plan first; choose precise language.",
         "sourceTitle": "A rainbow after the storm",
         "sourceLabel": "Green · Build confidence"
       },
@@ -15375,6 +16184,7 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "A rainbow after the storm",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -15394,6 +16204,10 @@ const RESOURCE_CATALOG=[
           [
             "Choose a new title and justify it.",
             3
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -15490,6 +16304,7 @@ const RESOURCE_CATALOG=[
         "pathway": "Green",
         "diagram": "diary-timeline",
         "coach": "Model: 12 May. I stepped onto the beach at dawn. Later, I heard a rustle and froze. That evening, I felt proud of myself.",
+        "strategy": "START HERE • Read or plan first; choose precise language.",
         "sourceTitle": "Write an explorer's diary",
         "sourceLabel": "Green · Plan your diary"
       },
@@ -15515,6 +16330,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Write an explorer's diary",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -15546,6 +16362,10 @@ const RESOURCE_CATALOG=[
           [
             "Paragraph 4: Reflection and hopes.",
             8
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -15643,6 +16463,7 @@ const RESOURCE_CATALOG=[
         "pathway": "Green",
         "diagram": "argument-chain",
         "coach": "Opinion: Our library needs more seating. Reason: More children could read comfortably. Request: Please consider adding two benches.",
+        "strategy": "START HERE • Read or plan first; choose precise language.",
         "sourceTitle": "Write a letter to improve your school",
         "sourceLabel": "Green · Plan and persuade"
       },
@@ -15668,6 +16489,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Write a letter to improve your school",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -15686,6 +16508,10 @@ const RESOURCE_CATALOG=[
           [
             "Closing: Make a polite request and sign off.",
             5
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "pathway": "Red",
@@ -15792,7 +16618,8 @@ const RESOURCE_CATALOG=[
         "1. Nervous at first, shown by looking down; more confident later, shown by explaining her ideas to the class.",
         "2. They may be friendly and supportive; the wave helped Maya smile and enter.",
         "3. She may have been worried about presenting or wanted to protect her work.",
-        "4. Example: Finding My Confidence. It reflects Maya becoming more confident. Accept other supported answers."
+        "4. Example: Finding My Confidence. It reflects Maya becoming more confident. Accept other supported answers.",
+        "5. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
         "1. A robotic vehicle designed to explore a planet's surface.",
@@ -15826,7 +16653,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Leena stops and points; her brother stares and forgets the puddle.",
         "2. Accept coherent sensory description with suitable vocabulary and punctuation.",
-        "3. Example: Colours in the Sky, because the story centres on a rainbow."
+        "3. Example: Colours in the Sky, because the story centres on a rainbow.",
+        "4. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
         "1. I saw land.",
@@ -15854,7 +16682,8 @@ const RESOURCE_CATALOG=[
       ],
       [
         "1. Look for a clear event and personal reaction.",
-        "2. Look for reflection, feelings and a suitable ending."
+        "2. Look for reflection, feelings and a suitable ending.",
+        "3. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
         "1. Example: Please consider providing more books.",
@@ -15879,7 +16708,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Look for a clear purpose and appropriate tone.",
         "2. Look for at least two relevant reasons with detail.",
-        "3. Look for a polite closing and sign-off."
+        "3. Look for a polite closing and sign-off.",
+        "4. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
         "1. Excited or pleased; she grinned and called to the crew.",
@@ -16054,6 +16884,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "coach": "A wind-up toy transfers energy from its wound spring to movement and heating of the surroundings.",
+        "strategy": "START HERE • Identify the useful output and other transfers.",
+        "visual": "energy-chain",
         "sourceTitle": "Energy in everyday life",
         "sourceLabel": "Green · Build confidence"
       },
@@ -16086,6 +16918,7 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "energy",
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Energy in everyday life",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -16108,6 +16941,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain one way to reduce unwanted energy transfers at home.",
             3
+          ],
+          [
+            "Two torches give the same light but one becomes much warmer. What can you infer about energy transfers?",
+            4
           ]
         ],
         "pathway": "Red",
@@ -16138,6 +16975,8 @@ const RESOURCE_CATALOG=[
         ],
         "pathway": "Green",
         "coach": "Example test: change the height of a ramp, measure the distance travelled and keep the car and release method the same.",
+        "strategy": "START HERE • Change one thing, measure the result and control other conditions.",
+        "visual": "fair-test-model",
         "sourceTitle": "Investigate a moving toy car",
         "sourceLabel": "Green · Plan a fair test"
       },
@@ -16164,6 +17003,7 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "ramp",
         "pathway": "Blue",
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Investigate a moving toy car",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -16188,6 +17028,10 @@ const RESOURCE_CATALOG=[
           [
             "Suggest one improvement to make the results more reliable.",
             3
+          ],
+          [
+            "A car rolls farther after both ramp height and surface change. Can you conclude height caused the difference?",
+            4
           ]
         ],
         "pathway": "Red",
@@ -16219,6 +17063,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "A moving bicycle transfers energy by movement; friction at its brakes transfers energy by heating.",
+        "strategy": "START HERE • Use a scientific word and explain what evidence supports your idea.",
         "sourceTitle": "Energy detectives",
         "sourceLabel": "Green · Build confidence"
       },
@@ -16240,6 +17085,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Energy detectives",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -16261,6 +17107,10 @@ const RESOURCE_CATALOG=[
             4,
             0,
             "drawing"
+          ],
+          [
+            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            4
           ]
         ],
         "reflect": "Can I use evidence and scientific words?",
@@ -16380,7 +17230,8 @@ const RESOURCE_CATALOG=[
         "1. Energy is not destroyed. Friction and air resistance transfer energy to the surroundings, mainly by heating.",
         "2. Some electrical energy is transferred by heating rather than as useful light.",
         "3. Change ramp height only; use the same car, surface and release method. Measure distance from the ramp and repeat.",
-        "4. Example: insulation reduces unwanted energy transfer by heating. Accept sensible explained examples."
+        "4. Example: insulation reduces unwanted energy transfer by heating. Accept sensible explained examples.",
+        "5. More energy may be transferred by heating in the warmer torch; light alone does not tell us total input."
       ],
       [
         "1. Example: How does ramp height affect the distance a toy car travels?",
@@ -16398,7 +17249,8 @@ const RESOURCE_CATALOG=[
         "1. Record three actual heights and three measured distances for each. All values should be in centimetres.",
         "2. Answers depend on measurements; identify a supported trend.",
         "3. Compare actual results with the original prediction.",
-        "4. Example: repeat more times or release without pushing."
+        "4. Example: repeat more times or release without pushing.",
+        "5. No; both variables changed. Repeat changing only height."
       ],
       [
         "1. A, the torch.",
@@ -16414,7 +17266,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Light and heating of the surroundings.",
         "2. Some energy is transferred by heating its components and surroundings.",
-        "3. Battery chemical energy store → torch → light and heating."
+        "3. Battery chemical energy store → torch → light and heating.",
+        "4. Accept a relevant claim, evidence and reason for revising it."
       ],
       [
         "1. Sound.",
@@ -16586,6 +17439,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "Imagine extending the two edges of a ruler. They never meet in a plane. Lines that meet at 90° are perpendicular.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works.",
         "sourceTitle": "Shape detectives",
         "sourceLabel": "Green · Build confidence"
       },
@@ -16611,6 +17465,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Shape detectives",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -16632,6 +17487,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain why not all intersecting lines are perpendicular.",
             3
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?",
@@ -16664,6 +17523,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "Three equal parts make a whole. One selected part is 1/3; two selected parts are 2/3.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works.",
         "sourceTitle": "Fraction explorers",
         "sourceLabel": "Green · Build confidence"
       },
@@ -16690,6 +17550,7 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Fraction explorers",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -16711,6 +17572,10 @@ const RESOURCE_CATALOG=[
           [
             "Find a fraction with denominator 12 equivalent to 3/4.",
             2
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?",
@@ -16741,6 +17606,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "5 × 7 = 35. Divide the product by one factor to find the other: 35 ÷ 5 = 7.",
+        "strategy": "START HERE • Use a diagram or calculation; explain why your method works.",
         "sourceTitle": "Multiplication mission",
         "sourceLabel": "Green · Build confidence"
       },
@@ -16766,6 +17632,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Multiplication mission",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -16785,6 +17652,10 @@ const RESOURCE_CATALOG=[
           [
             "Make a multiplication and two related division facts using 72.",
             3
+          ],
+          [
+            "Create a different problem using the same skill, solve it and explain how to check it.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?",
@@ -16900,7 +17771,8 @@ const RESOURCE_CATALOG=[
       [
         "1. It has four right angles.",
         "2. A non-square rhombus.",
-        "3. Only lines meeting at 90° are perpendicular."
+        "3. Only lines meeting at 90° are perpendicular.",
+        "4. Accept a valid new problem, correct solution and meaningful check."
       ],
       [
         "1. 1/2.",
@@ -16917,7 +17789,8 @@ const RESOURCE_CATALOG=[
       [
         "1. More equal parts of the same whole means smaller parts; 1/8 is less than 1/4.",
         "2. Both show half shaded, so yes.",
-        "3. 9/12."
+        "3. 9/12.",
+        "4. Accept a valid new problem, correct solution and meaningful check."
       ],
       [
         "1. 3.",
@@ -16934,7 +17807,8 @@ const RESOURCE_CATALOG=[
       [
         "1. 1, 2, 3, 4, 6, 9, 12, 18, 36.",
         "2. 42 ÷ 8 is not a whole number.",
-        "3. Example: 8 × 9 = 72; 72 ÷ 8 = 9; 72 ÷ 9 = 8."
+        "3. Example: 8 × 9 = 72; 72 ÷ 8 = 9; 72 ÷ 9 = 8.",
+        "4. Accept a valid new problem, correct solution and meaningful check."
       ],
       [
         "1. 56; 56 ÷ 7 = 8 or 56 ÷ 8 = 7.",
@@ -17104,6 +17978,7 @@ const RESOURCE_CATALOG=[
         ],
         "diagram": "tense-change",
         "coach": "Present: I take a map. Past: I took a map. Direct speech: 'Come here,' said Mum. Check the punctuation.",
+        "strategy": "START HERE • Read or plan first; choose precise language.",
         "sourceTitle": "Language launchpad",
         "sourceLabel": "Green · Build confidence"
       },
@@ -17129,6 +18004,7 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Language launchpad",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -17148,6 +18024,10 @@ const RESOURCE_CATALOG=[
           [
             "Write a three-sentence paragraph using past tense and a conjunction.",
             7
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -17178,6 +18058,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "A prediction uses a clue. Text: A trail of muddy prints crossed the floor. Prediction: Someone may have come inside from the rain.",
+        "strategy": "START HERE • Read or plan first; choose precise language.",
         "sourceTitle": "The lantern mystery",
         "sourceLabel": "Green · Build confidence"
       },
@@ -17199,6 +18080,7 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "The lantern mystery",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -17218,6 +18100,10 @@ const RESOURCE_CATALOG=[
           [
             "Write an ending showing Noor's feelings through actions.",
             5
+          ],
+          [
+            "Improve one of your responses for a reader. Explain how your change makes the meaning clearer.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -17322,7 +18208,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Accept two lines of direct speech with correct quotation and end punctuation.",
         "2. Example: His hands shook as he reached for the handle.",
-        "3. Accept coherent past-tense writing with a suitable conjunction."
+        "3. Accept coherent past-tense writing with a suitable conjunction.",
+        "4. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
         "1. A lantern.",
@@ -17338,7 +18225,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Example: Moonlight lit the quiet garden.",
         "2. Accept a linked problem and plausible solution.",
-        "3. Accept an ending that shows emotion through action."
+        "3. Accept an ending that shows emotion through action.",
+        "4. Accept a relevant revision and explanation linked to meaning or audience."
       ],
       [
         "1. Nervous or anxious; his fingers trembled or he stared at the unopened box.",
@@ -17505,6 +18393,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "Observation: The leaf is green. Prediction: It may wilt tomorrow. An observation describes what you notice now.",
+        "strategy": "START HERE • Use a scientific word and explain what evidence supports your idea.",
         "sourceTitle": "Science observation lab",
         "sourceLabel": "Green · Build confidence"
       },
@@ -17526,6 +18415,7 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Science observation lab",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -17545,6 +18435,10 @@ const RESOURCE_CATALOG=[
           [
             "What would you measure?",
             3
+          ],
+          [
+            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
+            4
           ]
         ],
         "reflect": "Can I use evidence and scientific words?",
@@ -17570,6 +18464,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "To compare paper towel absorbency, use pieces of equal size and the same amount of water. Change only the towel type.",
+        "strategy": "START HERE • Use a scientific word and explain what evidence supports your idea.",
         "sourceTitle": "Fair test workshop",
         "sourceLabel": "Green · Build confidence"
       },
@@ -17592,6 +18487,7 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Fair test workshop",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -17610,6 +18506,10 @@ const RESOURCE_CATALOG=[
           ],
           [
             "Explain how to record results fairly.",
+            4
+          ],
+          [
+            "Choose a claim from this topic. Explain what evidence could support it and what might make you change your mind.",
             4
           ]
         ],
@@ -17722,7 +18622,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Use equal-sized pieces, the same amount of water and same time.",
         "2. The type of paper towel.",
-        "3. The amount of water absorbed, or amount left after a fixed time."
+        "3. The amount of water absorbed, or amount left after a fixed time.",
+        "4. Accept a relevant claim, evidence and reason for revising it."
       ],
       [
         "1. Starting height.",
@@ -17737,7 +18638,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Type of paper towel.",
         "2. Size, amount of water, time or testing method.",
-        "3. Use the same measurement and units for each sample, and record in a table."
+        "3. Use the same measurement and units for each sample, and record in a table.",
+        "4. Accept a relevant claim, evidence and reason for revising it."
       ],
       [
         "1. Ruler or tape measure; thermometer.",
@@ -17912,6 +18814,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "A mirror line matches every point on one side with a point the same distance away on the other side. The shape must fit exactly.",
+        "strategy": "START HERE • Match points at equal perpendicular distances.",
         "sourceTitle": "Mirror magic",
         "sourceLabel": "Green · Build confidence"
       },
@@ -17937,6 +18840,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "mirror-grid",
         "sourceTitle": "Mirror magic",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -17960,6 +18865,10 @@ const RESOURCE_CATALOG=[
             4,
             0,
             "drawing"
+          ],
+          [
+            "A point is three grid squares left of a vertical mirror and two squares above a marked baseline. Describe its reflection.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?",
@@ -17992,6 +18901,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "A repeating pattern must meet edge-to-edge. Check around a corner: angles must total 360° for a flat, gap-free tiling.",
+        "strategy": "START HERE • Check that angles around a meeting point total 360°.",
         "sourceTitle": "Tiling the world",
         "sourceLabel": "Green · Build confidence"
       },
@@ -18011,6 +18921,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "tile-corner",
         "sourceTitle": "Tiling the world",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -18032,6 +18944,10 @@ const RESOURCE_CATALOG=[
             5,
             0,
             "grid"
+          ],
+          [
+            "A regular pentagon has corner angles of 108°. Explain why identical regular pentagons cannot meet edge-to-edge around a point without gaps or overlap.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?",
@@ -18128,6 +19044,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "On a line from 0 to 1 divided into five equal intervals, the second tick after 0 is 2/5. Move right to find larger fractions.",
+        "strategy": "START HERE • Use equal intervals or a common denominator.",
         "sourceTitle": "Fraction number-line quest",
         "sourceLabel": "Green · Build confidence"
       },
@@ -18153,6 +19070,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "fraction-comparison",
         "sourceTitle": "Fraction number-line quest",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -18174,6 +19093,10 @@ const RESOURCE_CATALOG=[
           [
             "Give a fraction strictly between 1/4 and 3/4.",
             2
+          ],
+          [
+            "Find two different fractions strictly between 1/3 and 1/2. Explain using twelfths or another common denominator.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?",
@@ -18204,6 +19127,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "Find 2/5 of 15: 15 ÷ 5 = 3, then 3 × 2 = 6. Divide into equal groups first, then select the required groups.",
+        "strategy": "START HERE • Divide by the denominator, multiply by the numerator.",
         "sourceTitle": "Fraction café",
         "sourceLabel": "Green · Build confidence"
       },
@@ -18229,6 +19153,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "fraction-operator",
         "sourceTitle": "Fraction café",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -18248,6 +19174,10 @@ const RESOURCE_CATALOG=[
           [
             "2/3 of the apples in a box are red, which is 16 apples. How many are in the box?",
             3
+          ],
+          [
+            "Two fifths of a box is 12 pencils. A quarter of another box is 8 pencils. Which box contains more? Explain.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?",
@@ -18280,6 +19210,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "2/7 = 4/14 because both numerator and denominator are multiplied by 2. The same fraction of the whole is selected.",
+        "strategy": "START HERE • Scale both parts of a fraction by the same factor.",
         "sourceTitle": "Equivalent fraction workshop",
         "sourceLabel": "Green · Build confidence"
       },
@@ -18305,6 +19236,8 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "fraction-comparison",
         "sourceTitle": "Equivalent fraction workshop",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -18324,6 +19257,10 @@ const RESOURCE_CATALOG=[
           [
             "Write three different fractions equal to 3/4.",
             3
+          ],
+          [
+            "A pupil says 3/4 = 9/16. Explain the mistake and correct either the numerator or denominator.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?",
@@ -18422,6 +19359,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "An angle of 60° is acute; 110° is obtuse. Compare the opening with a right angle, not the length of the rays.",
+        "strategy": "START HERE • Compare the opening with 90° and 180°.",
         "sourceTitle": "Angle explorers",
         "sourceLabel": "Green · Build confidence"
       },
@@ -18449,6 +19387,8 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "angle-benchmark",
         "sourceTitle": "Angle explorers",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -18470,6 +19410,10 @@ const RESOURCE_CATALOG=[
           [
             "What is the difference between 130° and 90°?",
             2
+          ],
+          [
+            "Two angles add to a straight angle. One is acute. Must the other be obtuse? Explain.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?",
@@ -18500,6 +19444,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "Face south and turn 90° anticlockwise: you face east. Draw a compass arrow to track each turn separately.",
+        "strategy": "START HERE • Track each turn with an arrow.",
         "sourceTitle": "Compass challenge",
         "sourceLabel": "Green · Build confidence"
       },
@@ -18526,6 +19471,7 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
         "sourceTitle": "Compass challenge",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -18547,6 +19493,10 @@ const RESOURCE_CATALOG=[
             5,
             0,
             "drawing"
+          ],
+          [
+            "A robot starts north. It turns 90° clockwise three times. Give a single equivalent turn and explain.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?",
@@ -18573,6 +19523,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "To draw 50°, draw a ray, centre the protractor on its endpoint, read from the correct zero, mark 50° and draw the second ray.",
+        "strategy": "START HERE • Align the protractor centre and choose the correct zero.",
         "sourceTitle": "Protractor practice",
         "sourceLabel": "Green · Build confidence"
       },
@@ -18594,6 +19545,8 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "angle-benchmark",
         "sourceTitle": "Protractor practice",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -18615,6 +19568,10 @@ const RESOURCE_CATALOG=[
           [
             "What is the difference between 70° and a right angle?",
             2
+          ],
+          [
+            "A pupil reads the two scales of a protractor as 35° and 145°. Describe how to decide which is correct without guessing.",
+            4
           ]
         ],
         "reflect": "Can I explain my method without help?",
@@ -18733,7 +19690,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Its reflection across a diagonal does not coincide with the original rectangle.",
         "2. Example: a non-equilateral isosceles triangle, with an axis through the apex and midpoint of the base.",
-        "3. Example: a scalene triangle; no reflection maps it onto itself."
+        "3. Example: a scalene triangle; no reflection maps it onto itself.",
+        "4. Three squares right of the mirror and two above the same baseline."
       ],
       [
         "1. Squares.",
@@ -18748,7 +19706,8 @@ const RESOURCE_CATALOG=[
       [
         "1. No; gaps remain between circles.",
         "2. 6, because 6 × 60° = 360°.",
-        "3. Accept a no-gap/no-overlap pattern, e.g. squares divided into right triangles."
+        "3. Accept a no-gap/no-overlap pattern, e.g. squares divided into right triangles.",
+        "4. 3 × 108° = 324°, leaving 36°; 4 × 108° = 432°, overlapping. No whole number of corners totals 360°."
       ],
       [
         "1. A and B.",
@@ -18773,7 +19732,8 @@ const RESOURCE_CATALOG=[
       [
         "1. 1/2 at 4/8; 3/4 at 6/8.",
         "2. 5/6 = 10/12; 3/4 = 9/12; 5/6 is greater.",
-        "3. Example: 1/2."
+        "3. Example: 1/2.",
+        "4. Examples: 5/12 and 3/8. Both are greater than 1/3 and less than 1/2; use twenty-fourths: 8/24 < 9/24,10/24 < 12/24."
       ],
       [
         "1. 4.",
@@ -18790,7 +19750,8 @@ const RESOURCE_CATALOG=[
       [
         "1. 35.",
         "2. 18 ÷ 3 = 6; 6 × 4 = 24.",
-        "3. 24 apples: 16 ÷ 2 × 3."
+        "3. 24 apples: 16 ÷ 2 × 3.",
+        "4. First 30 (12 ÷ 2 × 5); second 32 (8 × 4). Second has 2 more."
       ],
       [
         "1. A: 1/2; B: 2/4.",
@@ -18807,7 +19768,8 @@ const RESOURCE_CATALOG=[
       [
         "1. No. 2/5 = 4/10, while 3/6 = 5/10.",
         "2. 20/24.",
-        "3. Examples: 6/8, 9/12, 12/16."
+        "3. Examples: 6/8, 9/12, 12/16.",
+        "4. Multiplying 3 by 3 requires 4 × 3 = 12; 9/12 is equivalent. Alternatively 12/16."
       ],
       [
         "1. C.",
@@ -18832,7 +19794,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Size depends on the opening, not arm length.",
         "2. Correctly classified angles.",
-        "3. 40°."
+        "3. 40°.",
+        "4. Yes, if the acute angle is strictly between 0° and 90°, its supplement is strictly between 90° and 180°."
       ],
       [
         "1. East.",
@@ -18849,7 +19812,8 @@ const RESOURCE_CATALOG=[
       [
         "1. West.",
         "2. 90° anticlockwise; 270° clockwise, for example.",
-        "3. Accept a sequence with a net turn of 0° or a multiple of 360°."
+        "3. Accept a sequence with a net turn of 0° or a multiple of 360°.",
+        "4. 90° anticlockwise; three clockwise quarter-turns equal 270° clockwise, ending west."
       ],
       [
         "1. 45°; allow a 2° measuring tolerance.",
@@ -18863,7 +19827,8 @@ const RESOURCE_CATALOG=[
       [
         "1. They may have read the wrong scale, which gives 150° instead of 30°.",
         "2. 70°, allow 2°; vertex marked.",
-        "3. 20°."
+        "3. 20°.",
+        "4. Identify the aligned ray and zero on that scale; check whether the opening is acute or obtuse."
       ],
       [
         "1. Two.",
@@ -19043,6 +20008,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "Text: The door creaked and Jo froze. Inference: Jo may be frightened because she stopped moving when she heard the noise.",
+        "strategy": "START HERE • Use a clue from the text to explain each inference.",
         "sourceTitle": "The island message",
         "sourceLabel": "Green · Build confidence"
       },
@@ -19064,6 +20030,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "story-arc",
         "sourceTitle": "The island message",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -19083,6 +20051,10 @@ const RESOURCE_CATALOG=[
           [
             "Explain why your ending fits the opening.",
             3
+          ],
+          [
+            "Write two possible explanations for a mysterious sound. Explain which detail would help a reader decide between them.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -19109,6 +20081,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "Opening: a rainy campsite. Problem: a lost torch. Climax: the group follows a familiar path with an adult. Ending: the torch is found.",
+        "strategy": "START HERE • Make the resolution connect to the problem.",
         "sourceTitle": "Adventure story builder",
         "sourceLabel": "Green · Build confidence"
       },
@@ -19126,6 +20099,8 @@ const RESOURCE_CATALOG=[
             8
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "story-arc",
         "sourceTitle": "Adventure story builder",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -19141,6 +20116,10 @@ const RESOURCE_CATALOG=[
           [
             "Write a resolution paragraph showing how the hero feels afterwards.",
             8
+          ],
+          [
+            "Change your planned ending so a clue from the opening helps solve the problem. Explain why the new ending is stronger.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -19237,6 +20216,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "Use action verbs and order: Leave the gate, turn left at the tree, then follow the path. Name each landmark clearly.",
+        "strategy": "START HERE • Use ordered verbs and landmarks.",
         "sourceTitle": "Explore a town",
         "sourceLabel": "Green · Build confidence"
       },
@@ -19258,6 +20238,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "route-guide",
         "sourceTitle": "Explore a town",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -19277,6 +20259,10 @@ const RESOURCE_CATALOG=[
           [
             "Write a short guide recommending a place and explaining why.",
             7
+          ],
+          [
+            "A visitor cannot use the shortest route because a path is closed. Write a safe alternative route and explain why your instructions are clear.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -19307,6 +20293,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "Dear Sam, We explored a forest yesterday. The tall trees sheltered us from the rain. I loved the birdsong! From Jo.",
+        "strategy": "START HERE • Choose details that help the reader picture the journey.",
         "sourceTitle": "Postcard from the coast",
         "sourceLabel": "Green · Build confidence"
       },
@@ -19328,6 +20315,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "postcard-layout",
         "sourceTitle": "Postcard from the coast",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -19343,6 +20332,10 @@ const RESOURCE_CATALOG=[
           [
             "Write a postcard with a greeting, past-tense details, personal comment and sign-off.",
             12
+          ],
+          [
+            "Rewrite the same travel detail for a friend and for a headteacher. Explain how your language changes.",
+            4
           ]
         ],
         "reflect": "Can I check my evidence, spelling and punctuation?",
@@ -19446,7 +20439,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Example: The boards creaked beneath their feet. A rope tapped against the rail in the wind.",
         "2. Accept a safe, coherent discovery linked to the note.",
-        "3. Accept a reason connecting the note, pier or bottle to the resolution."
+        "3. Accept a reason connecting the note, pier or bottle to the resolution.",
+        "4. Accept two plausible explanations and a specific discriminating clue."
       ],
       [
         "1. Example: a curious, resourceful child.",
@@ -19459,7 +20453,8 @@ const RESOURCE_CATALOG=[
       ],
       [
         "1. Accept a logical, engaging response to the problem.",
-        "2. Accept a satisfying resolution and emotion shown through action or description."
+        "2. Accept a satisfying resolution and emotion shown through action or description.",
+        "3. Accept a coherent revised ending that uses an earlier clue and an explanation of the connection."
       ],
       [
         "1. The school.",
@@ -19483,7 +20478,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Example: Welcome to our friendly town!",
         "2. Go south to the library, then west to the station.",
-        "3. Accept a recommendation with a reason and practical advice."
+        "3. Accept a recommendation with a reason and practical advice.",
+        "4. Accept a plausible alternate route with a named landmark, ordered instructions and a reason."
       ],
       [
         "1. By ferry.",
@@ -19498,7 +20494,8 @@ const RESOURCE_CATALOG=[
       ],
       [
         "1. Accept three relevant ideas.",
-        "2. Accept a coherent postcard with all four features."
+        "2. Accept a coherent postcard with all four features.",
+        "3. Accept a friendly informal version and more formal version with a reason about audience."
       ],
       [
         "1. She is careful or curious because she checked the map and asked for help.",
@@ -19667,6 +20664,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "Air in a sealed syringe can be compressed because its particles are far apart. The particles themselves do not shrink. This is a model example; no practical is required.",
+        "strategy": "START HERE • Model spacing and movement, not particle size.",
         "sourceTitle": "Particle detectives",
         "sourceLabel": "Green · Build confidence"
       },
@@ -19690,6 +20688,8 @@ const RESOURCE_CATALOG=[
             "drawing"
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "particle-zoom",
         "sourceTitle": "Particle detectives",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -19709,6 +20709,10 @@ const RESOURCE_CATALOG=[
           [
             "A pupil says liquid particles grow when heated. Correct this idea.",
             3
+          ],
+          [
+            "Two sealed containers hold equal numbers of the same gas particles at the same temperature. One is smaller. What differs in the models?",
+            4
           ]
         ],
         "reflect": "Can I use evidence and scientific words?",
@@ -19739,6 +20743,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "A stone keeps its shape when moved to a new container. Oil flows and takes the shape of the container.",
+        "strategy": "START HERE • A liquid changes shape but keeps its volume in ordinary conditions.",
         "sourceTitle": "Material explorers",
         "sourceLabel": "Green · Build confidence"
       },
@@ -19760,6 +20765,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "liquid-containers",
         "sourceTitle": "Material explorers",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -19779,6 +20786,10 @@ const RESOURCE_CATALOG=[
           [
             "What result would you expect and why?",
             3
+          ],
+          [
+            "A child pours 60 ml of water into a wider container. The level falls. Does this mean some water has disappeared? Explain.",
+            4
           ]
         ],
         "reflect": "Can I use evidence and scientific words?",
@@ -19809,6 +20820,7 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "coach": "If chocolate melts, it changes from solid to liquid without forming a new substance. Cooling can make it solid again.",
+        "strategy": "START HERE • Separate changes of state from forming new substances.",
         "sourceTitle": "Ice cube investigation",
         "sourceLabel": "Green · Build confidence"
       },
@@ -19834,6 +20846,8 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
+        "strategy": "INDEPENDENT PRACTICE • Try without the guide; check your answer afterwards.",
+        "visual": "change-cycle",
         "sourceTitle": "Ice cube investigation",
         "sourceLabel": "Blue · Apply independently"
       },
@@ -19859,6 +20873,10 @@ const RESOURCE_CATALOG=[
             4,
             0,
             "drawing"
+          ],
+          [
+            "Two ice cubes of different sizes melt on different surfaces. How would you redesign the test to compare surfaces fairly?",
+            4
           ]
         ],
         "reflect": "Can I use evidence and scientific words?",
@@ -19970,7 +20988,8 @@ const RESOURCE_CATALOG=[
       [
         "1. There is more empty space between gas particles.",
         "2. No; they vibrate about fixed positions.",
-        "3. Particles do not grow; heating increases their motion and may change spacing."
+        "3. Particles do not grow; heating increases their motion and may change spacing.",
+        "4. Average spacing is smaller in the smaller container; particle number and size are unchanged."
       ],
       [
         "1. The wooden block.",
@@ -19986,7 +21005,8 @@ const RESOURCE_CATALOG=[
       [
         "1. Pour the same liquid into differently shaped containers and observe.",
         "2. Use the same liquid and amount.",
-        "3. The shape changes but the amount stays the same if none is spilled."
+        "3. The shape changes but the amount stays the same if none is spilled.",
+        "4. No, if nothing spills or evaporates appreciably. The same volume spreads across a wider base."
       ],
       [
         "1. It becomes liquid water.",
@@ -20004,7 +21024,8 @@ const RESOURCE_CATALOG=[
         "1. A.",
         "2. 8 minutes.",
         "3. To check reliability and reduce effects of unusual results.",
-        "4. Solid ice → melting → liquid water → solidifying → solid ice."
+        "4. Solid ice → melting → liquid water → solidifying → solid ice.",
+        "5. Use equal ice cubes, same starting time and room conditions, change only surface and measure melting time; repeat."
       ],
       [
         "1. Marble: solid; juice: liquid; air: gas.",

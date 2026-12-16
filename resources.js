@@ -224,10 +224,12 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
      else{const rows=wrap(p.intro,13.5,false,W-2*M-15);ctx.fillStyle=accent;ctx.fillRect(M,y,3,rows.length*13.5*1.37*density+2);paragraph(p.intro,13.5,false,9,10)}
     }
     if(p.coach&&!r.marks)panel("WORKED EXAMPLE / THINK ALOUD",p.coach,"plain");
+    if(p.strategy&&!r.marks)paragraph(p.strategy,11.5,true,5,0,accent);
     if(p.diagram){
      if(!r.marks&&p.kind!=="guide"&&!cards&&!board){paragraph(theme.modelLabel,9.5,true,2,0,accent)}
      y+=resourceDrawModel(ctx,p.diagram,M,y,W-2*M)+8*density
     }
+    if(p.visual&&!r.marks){paragraph("VISUAL TOOLKIT",10,true,3,0,accent);y+=resourceDrawModel(ctx,p.visual,M,y,W-2*M)+7*density;}
     if(guide||investigation){for(const b of p.blocks||[])panel(b.label,b.text,b.tone||"plain");if(guide&&p.items.length)paragraph("QUICK CHECK  /  Try before looking at the answers",11,true,6,0,accent)}
     if(review)paragraph("MIXED PRACTICE  /  Explain how you know",11,true,5,0,accent);
     if(cards||board){
@@ -278,7 +280,7 @@ function resourceDownload(r,kind,open=false){
 }
 function resourcePreviewText(r,kind){
  const feedbackText=p=>'<p>Overall score: ___ / '+r.marks+'</p>'+p.feedback.map(g=>'<h5>'+resourceEsc(g.title)+' — ___ / '+g.marks+'</h5><p>Questions '+resourceEsc(g.refs.join(", "))+'</p><p>'+resourceEsc(g.action)+'</p>').join("");
- return kind==="answers"?r.answers.map((p,i)=>'<section><h4>Page '+(i+1)+'</h4>'+(r.pages[i].kind==='feedback'?feedbackText(r.pages[i]):'')+'<ul>'+p.map(x=>'<li>'+resourceEsc(x)+'</li>').join("")+'</ul></section>').join(""):r.pages.map((p,i)=>'<section><h4>Page '+(i+1)+' · '+resourceEsc((p.sourceTitle?p.sourceTitle+' · ':'')+p.label)+'</h4><p style="white-space:pre-line">'+resourceEsc(p.intro)+'</p>'+(p.kind==='feedback'?'<p>My score: ___ / '+r.marks+'</p><p>One skill I understand well; one mistake I can correct; one topic to practise next.</p>':'')+(p.coach&&!r.marks?'<h5>Worked example</h5><p>'+resourceEsc(p.coach)+'</p>':'')+((p.entries||[]).map(e=>'<p>'+resourceEsc(e.title)+' — page '+resourceEsc(e.page)+'</p>').join(''))+((p.blocks||[]).map(b=>'<h5>'+resourceEsc(b.label)+'</h5><p>'+resourceEsc(b.text)+'</p>').join(''))+'<ol>'+p.items.map(x=>'<li>'+resourceEsc(x[0])+(x[2]?" ["+x[2]+"]":"")+'</li>').join("")+'</ol></section>').join("");
+ return kind==="answers"?r.answers.map((p,i)=>'<section><h4>Page '+(i+1)+'</h4>'+(r.pages[i].kind==='feedback'?feedbackText(r.pages[i]):'')+'<ul>'+p.map(x=>'<li>'+resourceEsc(x)+'</li>').join("")+'</ul></section>').join(""):r.pages.map((p,i)=>'<section><h4>Page '+(i+1)+' · '+resourceEsc((p.sourceTitle?p.sourceTitle+' · ':'')+p.label)+'</h4><p style="white-space:pre-line">'+resourceEsc(p.intro)+'</p>'+(p.kind==='feedback'?'<p>My score: ___ / '+r.marks+'</p><p>One skill I understand well; one mistake I can correct; one topic to practise next.</p>':'')+(p.strategy&&!r.marks?'<p><strong>Strategy:</strong> '+resourceEsc(p.strategy)+'</p>':'')+(p.coach&&!r.marks?'<h5>Worked example</h5><p>'+resourceEsc(p.coach)+'</p>':'')+((p.entries||[]).map(e=>'<p>'+resourceEsc(e.title)+' — page '+resourceEsc(e.page)+'</p>').join(''))+((p.blocks||[]).map(b=>'<h5>'+resourceEsc(b.label)+'</h5><p>'+resourceEsc(b.text)+'</p>').join(''))+'<ol>'+p.items.map(x=>'<li>'+resourceEsc(x[0])+(x[2]?" ["+x[2]+"]":"")+'</li>').join("")+'</ol></section>').join("");
 }
 
 function resourcePreviewBody(r,kind,start=0){
