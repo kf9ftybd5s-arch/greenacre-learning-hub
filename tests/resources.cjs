@@ -29,6 +29,31 @@ function resourceNumericAudit(records){
  }
  return {checks,errors};
 }
+
+const expanded=vm.runInContext("({T1A_UNITS,T1A_LESSONS,T1A_ASSESSMENTS})",ctx);
+assert.equal(expanded.T1A_UNITS.length,5);
+assert.equal(expanded.T1A_LESSONS.length,50);
+assert.equal(expanded.T1A_ASSESSMENTS.length,5);
+assert.equal(new Set(expanded.T1A_LESSONS.map(u=>u.id)).size,50);
+for(const g of expanded.T1A_UNITS){
+ assert.equal(g.lessons.length,10,g.id);
+ assert.equal(new Set(g.lessons).size,10,g.id);
+ for(const id of g.lessons){
+  const u=expanded.T1A_LESSONS.find(x=>x.id===id&&x.termUnit===g.id);
+  assert(u,id);assert.equal(u.qs.length,10,id);
+  for(const q of u.qs){assert.equal(new Set(q.a).size,3,id);assert(q.a[q.correct]&&q.why,id)}
+  const pack=RESOURCE_CATALOG.find(r=>r.id==="pack-"+id);
+  assert(pack&&pack.halfTerm==="Term 1A",id);
+  assert.deepEqual(Array.from(pack.pages,p=>p.pathway),["Green","Blue","Red"],id);
+  const prompts=pack.pages.flatMap(p=>p.items.map(q=>q[0]));
+  assert(!prompts.some(q=>u.qs.some(x=>q===x.q+" ("+x.a.join(" / ")+")")),id);
+  if(u.s==="English"){assert(u.readingText.length>150&&u.readingQuestions.length===3,id);assert.equal(pack.pages[0].readingText,u.readingText)}
+  else assert.equal(u.writtenPractice.length,5,id);
+ }
+ assert(RESOURCE_CATALOG.some(r=>r.id==="assessment-"+g.id&&r.marks===10),g.id);
+}
+assert.equal(new Set(expanded.T1A_LESSONS.filter(u=>u.s==="English").map(u=>u.readingText)).size,20);
+
 const languagePacks=RESOURCE_CATALOG.filter(r=>r.id.startsWith("language-"));
 assert.equal(languagePacks.filter(r=>r.subject==="Phonics"&&r.type==="Worksheet pack").length,65);
 assert.equal(languagePacks.filter(r=>r.subject==="EAL"&&r.type==="Worksheet pack").length,10);
