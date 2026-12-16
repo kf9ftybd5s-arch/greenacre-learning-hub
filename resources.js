@@ -1,6 +1,6 @@
 "use strict";
 /* Resource library: printable packs are generated locally, or supplied as approved static PDFs. */
-const RESOURCE_TERMS=[["Term 1A","First half · revise"],["Term 1B","Second half · revise"],["Term 2A","Preparation · practise"],["Term 2B","Confirmed units · learn"],["Term 1 overview","Combined revision"],["Anytime & holidays","Extra practice"]];
+const RESOURCE_TERMS=[["Term 1A","First half · revise"],["Term 1B","Second half · revise"],["Term 2A","Current planning · practise"],["Term 1 overview","Combined revision"],["Anytime & holidays","Extra practice"]];
 const RESOURCE_SUBJECTS=[["Maths","calculator","maths"],["English","book","english"],["Science","science","science"],["Phonics","pencil","practice"],["EAL","globe","progress"]];
 function resourceEsc(x){return String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function resourceFile(r,kind){const f=r[kind==="answers"?"answerPdf":"pupilPdf"];return typeof f==="string"&&/^resources\/pdfs\/[a-zA-Z0-9_-]+\.pdf$/.test(f)?f:""}
@@ -50,7 +50,7 @@ function resourceRecommended(f){
  const steps=[];
  const guide=pick(j.records.filter(r=>r.type==="Knowledge organiser"));
  const firstPractice={"2D shapes":"maths-t2b-tessellation","Fractions":"maths-t2b-fraction-line","Angles":"maths-t2b-angle-lab","Adventures":"english-t2b-adventure-reading","Going places":"english-t2b-going-places","Materials":"science-t2b-particles"};
- const preferred=f.term==="Term 2B"&&j.records.find(r=>r.id===firstPractice[f.topic]);
+ const preferred=f.term==="Term 2A"&&j.records.find(r=>r.id===firstPractice[f.topic]);
  const practice=preferred||pick(j.records.filter(r=>r.type==="Worksheet pack"&&r.pages.some(p=>p.pathway==="Green")))||pick(j.records.filter(r=>r.type==="Worksheet pack"));
  const activity=pick(j.records.filter(r=>RESOURCE_ACTIVITY_TYPES.includes(r.type)));
  const check=pick(j.records.filter(r=>r.type==="Assessment"&&r.marks<=10))||pick(j.records.filter(r=>r.type==="Assessment"));
@@ -373,7 +373,7 @@ function wireResourceLibrary(academyOnly=false,initialSubject="",initialTopic=""
  let selectedId="",browseAll=false,topicLibrary=root.classList.contains("p8TopicLibrary");
  const filters=()=>{const f={...Object.fromEntries(keys.map(k=>[k,selects[k].value])),search:search.value};if(globalSearch.checked&&f.search.trim()){f.term="";f.subject="";f.topic=""}return f};
  let limit=12,thumbObserver;
- selects.term.value=RESOURCE_TERMS.some(([t])=>t===initialTerm)?initialTerm:"Term 2B";if(initialTerm)globalSearch.checked=false;
+ selects.term.value=RESOURCE_TERMS.some(([t])=>t===initialTerm)?initialTerm:"Term 2A";if(initialTerm)globalSearch.checked=false;
  if(RESOURCE_SUBJECTS.some(x=>x[0]===initialSubject)){selects.subject.value=initialSubject;globalSearch.checked=false;}
  const loadThumbnails=()=>{thumbObserver?.disconnect();const targets=[...result.querySelectorAll("[data-resource-thumb]")];const render=t=>{const r=RESOURCE_CATALOG.find(x=>x.id===t.closest("[data-resource-id]")?.dataset.resourceId);if(!r||!r.pages?.length||resourceFile(r,"pupil"))return;try{const index=r.pages[0]?.kind==="cover"&&r.pages.length>2?Math.min(r.pages.findIndex(p=>p.items?.length>0)>0?r.pages.findIndex(p=>p.items?.length>0):0,r.pages.length-1):0;const canvas=resourceRenderPage(r,"pupil",index,document,{scale:.7});const img=document.createElement("img");img.alt="";img.width=124;img.height=175;img.loading="lazy";img.decoding="async";img.src=canvas.toDataURL("image/jpeg",.82);t.replaceChildren(img);canvas.width=0;canvas.height=0}catch(e){t.textContent="PDF";console.warn("Resource thumbnail unavailable",r.id)}};if("IntersectionObserver" in window){thumbObserver=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){thumbObserver.unobserve(e.target);render(e.target)}},{rootMargin:"120px"});targets.forEach(t=>thumbObserver.observe(t))}else targets.forEach(render)};
  const topics=()=>{const current=selects.topic.value,list=RESOURCE_CATALOG.filter(r=>resourceMatches(r,{subject:selects.subject.value,term:selects.term.value})).map(resourceTopic);selects.topic.innerHTML=resourceOptions(list,"All topics");if(list.includes(current))selects.topic.value=current;else selects.topic.value=""};
