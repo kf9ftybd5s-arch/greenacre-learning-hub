@@ -143,7 +143,14 @@ const RESOURCE_CATALOG=[
     "collection": "2D shapes & sorting",
     "guideId": "guide-t1b-shapes",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "2D shapes & sorting",
+      "aim": "Identify polygons by sides, vertices, right angles and parallel lines.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "english-inference",
@@ -264,7 +271,14 @@ const RESOURCE_CATALOG=[
     "collection": "Reading & inference",
     "guideId": "guide-t1b-reading",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Reading & inference",
+      "aim": "Retrieve information and support inferences with evidence.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "science-energy",
@@ -400,7 +414,14 @@ const RESOURCE_CATALOG=[
     "collection": "Energy",
     "guideId": "guide-t1b-energy",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Energy",
+      "aim": "Identify useful outputs and explain energy transfers.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "phonics-digraphs",
@@ -511,7 +532,14 @@ const RESOURCE_CATALOG=[
     "collection": "Digraphs",
     "premium": true,
     "guideId": "guide-digraphs",
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Digraphs",
+      "aim": "Blend and spell sh, ch, th and ng words.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "eal-school",
@@ -624,7 +652,14 @@ const RESOURCE_CATALOG=[
     "collection": "School vocabulary",
     "premium": true,
     "guideId": "guide-school-words",
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "flexible",
+      "unit": "School vocabulary",
+      "aim": "Name classroom objects and use simple classroom sentences.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "maths-place-value",
@@ -761,7 +796,14 @@ const RESOURCE_CATALOG=[
     "collection": "Place value",
     "guideId": "guide-t1a-place",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Place value",
+      "aim": "Read, partition, compare and round whole numbers.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "maths-add-subtract",
@@ -894,7 +936,14 @@ const RESOURCE_CATALOG=[
     "collection": "Addition & subtraction",
     "guideId": "guide-t1b-calculation",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Addition & subtraction",
+      "aim": "Use regrouping, inverse operations and estimation.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "maths-multiples",
@@ -1028,7 +1077,14 @@ const RESOURCE_CATALOG=[
     "collection": "Multiplication & factors",
     "guideId": "guide-t1b-factors",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Multiplication & factors",
+      "aim": "Identify factors and multiples and apply multiplication.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "maths-parity",
@@ -1155,7 +1211,14 @@ const RESOURCE_CATALOG=[
     "collection": "Odd & even",
     "guideId": "guide-t1b-parity",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Odd & even",
+      "aim": "Explain odd and even number patterns.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "maths-probability",
@@ -1289,7 +1352,14 @@ const RESOURCE_CATALOG=[
     "collection": "Probability",
     "guideId": "guide-t1b-probability",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Probability",
+      "aim": "Compare likelihood and recognise fair games.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "maths-depth",
@@ -1369,7 +1439,14 @@ const RESOURCE_CATALOG=[
     "collection": "Mixed reasoning",
     "premium": true,
     "guideId": "guide-number-reasoning",
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed reasoning",
+      "aim": "Reason systematically and justify solutions.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "english-spag",
@@ -1505,7 +1582,14 @@ const RESOURCE_CATALOG=[
     "collection": "Spelling, punctuation and grammar",
     "premium": true,
     "guideId": "guide-spag",
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Spelling, punctuation and grammar",
+      "aim": "Apply sentence structure, punctuation and tense.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "english-diary",
@@ -1635,7 +1719,14 @@ const RESOURCE_CATALOG=[
     "collection": "Diary writing",
     "guideId": "guide-t1b-diary",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Diary writing",
+      "aim": "Plan, write and reflect in first person and past tense.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "english-persuasive",
@@ -1751,7 +1842,14 @@ const RESOURCE_CATALOG=[
     "collection": "Persuasive writing",
     "guideId": "guide-t1b-persuasive",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Persuasive writing",
+      "aim": "Develop an opinion with reasons and a polite request.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "english-reading-space",
@@ -1872,7 +1970,14 @@ const RESOURCE_CATALOG=[
     "collection": "Reading & inference",
     "guideId": "guide-t1b-reading",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Reading & inference",
+      "aim": "Retrieve facts and infer from a non-fiction passage.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "english-spelling",
@@ -2008,7 +2113,14 @@ const RESOURCE_CATALOG=[
     "collection": "Spelling",
     "premium": true,
     "guideId": "guide-spelling",
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Spelling",
+      "aim": "Apply prefixes, suffixes and homophones.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "science-skeletons",
@@ -2147,7 +2259,14 @@ const RESOURCE_CATALOG=[
     "collection": "Skeletons & movement",
     "guideId": "guide-t1a-skeleton",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Skeletons & movement",
+      "aim": "Explain skeleton functions, joints and vertebrate classification.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "science-health",
@@ -2276,7 +2395,14 @@ const RESOURCE_CATALOG=[
     "collection": "Health & disease",
     "guideId": "guide-t1a-health",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Health & disease",
+      "aim": "Describe infection prevention and safe medicine use.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "science-energy-investigation",
@@ -2400,7 +2526,14 @@ const RESOURCE_CATALOG=[
     "collection": "Energy",
     "guideId": "guide-t1b-energy",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Energy",
+      "aim": "Plan, conduct and interpret a fair test.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "phonics-vowels",
@@ -2511,7 +2644,14 @@ const RESOURCE_CATALOG=[
     "collection": "Phonics sounds",
     "guideId": "guide-phonics-vowels",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Phonics sounds",
+      "aim": "Blend and spell ay, ee, igh and ow as in snow.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "phonics-blending",
@@ -2617,7 +2757,14 @@ const RESOURCE_CATALOG=[
     "collection": "Blending and spelling",
     "premium": true,
     "guideId": "guide-blending",
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Blending and spelling",
+      "aim": "Blend consonant clusters and short-vowel words.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "eal-space",
@@ -2725,7 +2872,14 @@ const RESOURCE_CATALOG=[
     "collection": "Earth and beyond",
     "premium": true,
     "guideId": "guide-space-words",
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Earth and beyond",
+      "aim": "Use familiar space vocabulary in short sentences.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "eal-nature",
@@ -2831,7 +2985,14 @@ const RESOURCE_CATALOG=[
     "collection": "Natural world",
     "premium": true,
     "guideId": "guide-natural-words",
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Natural world",
+      "aim": "Describe a natural place using connected sentences.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "assessment-maths-t1",
@@ -3093,7 +3254,14 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1 overview",
     "collection": "Mixed revision",
     "assessmentKind": "End-of-term revision",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Check independent understanding of selected Term 1 topics.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "assessment-english-t1",
@@ -3320,7 +3488,14 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1 overview",
     "collection": "Mixed revision",
     "assessmentKind": "End-of-term revision",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Check independent understanding of selected Term 1 topics.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "assessment-science-t1",
@@ -3582,7 +3757,14 @@ const RESOURCE_CATALOG=[
     "halfTerm": "Term 1 overview",
     "collection": "Mixed revision",
     "assessmentKind": "End-of-term revision",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Check independent understanding of selected Term 1 topics.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "workbook-maths-t1",
@@ -5061,7 +5243,14 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Review key skills and identify next steps.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "workbook-english-t1",
@@ -6301,7 +6490,14 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Review key skills and identify next steps.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "workbook-science-t1",
@@ -7219,7 +7415,14 @@ const RESOURCE_CATALOG=[
     "updated": "2026-12-16",
     "halfTerm": "Term 1 overview",
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Review key skills and identify next steps.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "maths-sorting",
@@ -7329,7 +7532,14 @@ const RESOURCE_CATALOG=[
     "collection": "2D shapes & sorting",
     "guideId": "guide-t1b-shapes",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "2D shapes & sorting",
+      "aim": "Classify numbers and shapes using Carroll and Venn diagrams.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "holiday-revision-mini",
@@ -7411,7 +7621,14 @@ const RESOURCE_CATALOG=[
       ]
     ],
     "halfTerm": "Anytime & holidays",
-    "collection": "Mixed revision"
+    "collection": "Mixed revision",
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Mixed revision",
+      "aim": "Keep number and shape skills fresh during the break.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "maths-t2a-lines",
@@ -7531,7 +7748,14 @@ const RESOURCE_CATALOG=[
     "collection": "Maths readiness",
     "guideId": "guide-t2a-maths",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Maths readiness",
+      "aim": "Recognise parallel and perpendicular lines and explain shape properties.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "maths-t2a-fractions",
@@ -7653,7 +7877,14 @@ const RESOURCE_CATALOG=[
     "collection": "Maths readiness",
     "guideId": "guide-t2a-maths",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Maths readiness",
+      "aim": "Recognise and compare fractions of equal wholes.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "maths-t2b-time",
@@ -7765,7 +7996,14 @@ const RESOURCE_CATALOG=[
     "collection": "Time",
     "premium": true,
     "guideId": "guide-time",
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Time",
+      "aim": "Read analogue clocks and calculate durations.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "maths-t2b-symmetry",
@@ -7883,7 +8121,20 @@ const RESOURCE_CATALOG=[
     "collection": "2D shapes",
     "guideId": "guide-t2b-shapes",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "2D shapes",
+      "aim": "Identify lines of symmetry and construct reflections.",
+      "lessons": [
+        {
+          "id": "m62",
+          "title": "Symmetry",
+          "goal": "Recognise and draw reflection symmetry."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "maths-t1a-number-detectives",
@@ -8000,7 +8251,14 @@ const RESOURCE_CATALOG=[
     "collection": "Place value",
     "guideId": "guide-t1a-place",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Place value",
+      "aim": "Represent and compare four-digit numbers.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "english-t1a-story-clues",
@@ -8112,7 +8370,14 @@ const RESOURCE_CATALOG=[
     "collection": "Reading & sentence skills",
     "guideId": "guide-t1a-reading",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Reading & sentence skills",
+      "aim": "Develop retrieval, vocabulary and inference through an original story.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "english-t1a-sentence-builder",
@@ -8224,7 +8489,14 @@ const RESOURCE_CATALOG=[
     "collection": "Reading & sentence skills",
     "guideId": "guide-t1a-reading",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Reading & sentence skills",
+      "aim": "Practise capitals, punctuation, conjunctions and complete sentences.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "science-t1a-skeleton-types",
@@ -8336,7 +8608,14 @@ const RESOURCE_CATALOG=[
     "collection": "Skeletons & movement",
     "guideId": "guide-t1a-skeleton",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Skeletons & movement",
+      "aim": "Compare vertebrates, invertebrates and different types of skeleton.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "english-t1b-natural-wonders",
@@ -8448,7 +8727,14 @@ const RESOURCE_CATALOG=[
     "collection": "Reading & inference",
     "guideId": "guide-t1b-reading",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Reading & inference",
+      "aim": "Read an original natural-wonders text and justify answers with evidence.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "science-t1b-energy-devices",
@@ -8562,7 +8848,14 @@ const RESOURCE_CATALOG=[
     "collection": "Energy",
     "guideId": "guide-t1b-energy",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Energy",
+      "aim": "Identify energy transfers in everyday devices.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "maths-t2a-multiplication-refresh",
@@ -8679,7 +8972,14 @@ const RESOURCE_CATALOG=[
     "collection": "Maths readiness",
     "guideId": "guide-t2a-maths",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Maths readiness",
+      "aim": "Refresh multiplication and division before finding fractions of amounts.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "english-t2a-language-bridge",
@@ -8796,7 +9096,14 @@ const RESOURCE_CATALOG=[
     "collection": "Reading & writing readiness",
     "guideId": "guide-t2a-english",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Reading & writing readiness",
+      "aim": "Refresh past tense, descriptive language and speech punctuation.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "science-t2a-observations",
@@ -8908,7 +9215,14 @@ const RESOURCE_CATALOG=[
     "collection": "Working scientifically",
     "guideId": "guide-t2a-science",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Working scientifically",
+      "aim": "Practise observing, comparing and recording before the Materials unit.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "maths-t2b-tessellation",
@@ -9061,7 +9375,30 @@ const RESOURCE_CATALOG=[
     "collection": "2D shapes",
     "guideId": "guide-t2b-shapes",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "2D shapes",
+      "aim": "Explore combining shapes and tessellation without gaps or overlaps.",
+      "lessons": [
+        {
+          "id": "m6p",
+          "title": "Recognising polygons",
+          "goal": "Identify polygons by counting straight sides and vertices."
+        },
+        {
+          "id": "m6join",
+          "title": "Combining and separating shapes",
+          "goal": "Make new polygons by joining shapes or splitting them into smaller parts."
+        },
+        {
+          "id": "m61",
+          "title": "2D shapes and tessellation",
+          "goal": "Recognise polygons and investigate tiling."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "maths-t2b-fraction-line",
@@ -9181,7 +9518,30 @@ const RESOURCE_CATALOG=[
     "collection": "Fractions",
     "guideId": "guide-t2b-fractions",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Fractions",
+      "aim": "Compare and order fractions using equal intervals.",
+      "lessons": [
+        {
+          "id": "m71",
+          "title": "Understanding fractions",
+          "goal": "Compare equal parts and connect fractions to division."
+        },
+        {
+          "id": "m7compare",
+          "title": "Comparing fractions",
+          "goal": "Compare fractions with the same numerator or denominator."
+        },
+        {
+          "id": "m7order",
+          "title": "Ordering fractions and using a number line",
+          "goal": "Place fractions in order and interpret positions between zero and one."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "maths-t2b-fraction-amounts",
@@ -9299,7 +9659,30 @@ const RESOURCE_CATALOG=[
     "collection": "Fractions",
     "guideId": "guide-t2b-fractions",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Fractions",
+      "aim": "Find fractions of quantities and reconstruct the whole.",
+      "lessons": [
+        {
+          "id": "m72",
+          "title": "Fractions as operators",
+          "goal": "Find unit fractions of quantities."
+        },
+        {
+          "id": "m7part",
+          "title": "Finding non-unit fractions of quantities",
+          "goal": "Find fractions such as 3/4 of a number in two steps."
+        },
+        {
+          "id": "m7whole",
+          "title": "Finding the original whole",
+          "goal": "Work backwards from a given fraction of a quantity."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "maths-t2b-angle-lab",
@@ -9462,7 +9845,30 @@ const RESOURCE_CATALOG=[
     "collection": "Angles",
     "guideId": "guide-t2b-angles",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Angles",
+      "aim": "Classify acute, right, obtuse and straight angles.",
+      "lessons": [
+        {
+          "id": "m81",
+          "title": "Comparing angles",
+          "goal": "Compare openings regardless of arm length."
+        },
+        {
+          "id": "m82",
+          "title": "Acute, right and obtuse angles",
+          "goal": "Classify angles using a right angle."
+        },
+        {
+          "id": "m8bench",
+          "title": "Using right angles as benchmarks",
+          "goal": "Identify angle types by comparing openings with a right angle."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "maths-t2b-directions",
@@ -9604,7 +10010,25 @@ const RESOURCE_CATALOG=[
     "collection": "Angles",
     "guideId": "guide-t2b-angles",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Angles",
+      "aim": "Solve clockwise and anticlockwise quarter-turn problems.",
+      "lessons": [
+        {
+          "id": "m8turn",
+          "title": "Angles as turns",
+          "goal": "Relate turns and degrees to a full rotation."
+        },
+        {
+          "id": "m8dir",
+          "title": "Directions and quarter-turn problems",
+          "goal": "Follow and calculate clockwise and anticlockwise turns."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "english-t2b-adventure-reading",
@@ -9717,7 +10141,25 @@ const RESOURCE_CATALOG=[
     "collection": "Adventures",
     "guideId": "guide-t2b-adventure",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Adventures",
+      "aim": "Read an adventure and support inferences with evidence.",
+      "lessons": [
+        {
+          "id": "e54",
+          "title": "Story adventures",
+          "goal": "Plan, write and edit an adventure."
+        },
+        {
+          "id": "e55",
+          "title": "Reading an adventure",
+          "goal": "Use evidence to infer feelings."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "english-t2b-adventure-writer",
@@ -9854,7 +10296,30 @@ const RESOURCE_CATALOG=[
     "collection": "Adventures",
     "guideId": "guide-t2b-adventure",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Adventures",
+      "aim": "Plan and write a narrative with a problem, climax and resolution.",
+      "lessons": [
+        {
+          "id": "e51",
+          "title": "Creating an adventure story",
+          "goal": "Recognise story features and discuss suspense."
+        },
+        {
+          "id": "e53",
+          "title": "Telling a story",
+          "goal": "Sequence and retell past events."
+        },
+        {
+          "id": "e56",
+          "title": "Adventure project",
+          "goal": "Create a comic strip or alternative ending."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "english-t2b-going-places",
@@ -10006,7 +10471,30 @@ const RESOURCE_CATALOG=[
     "collection": "Going places",
     "guideId": "guide-t2b-travel",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Going places",
+      "aim": "Read a map, give directions and write a visitor guide.",
+      "lessons": [
+        {
+          "id": "e61",
+          "title": "Getting around",
+          "goal": "Compare transport options and retrieve information."
+        },
+        {
+          "id": "e62",
+          "title": "Road safety",
+          "goal": "Read advice and use present simple."
+        },
+        {
+          "id": "e63",
+          "title": "Getting around cities",
+          "goal": "Use direction vocabulary and clear instructions."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "english-t2b-travel-postcard",
@@ -10114,7 +10602,20 @@ const RESOURCE_CATALOG=[
     "collection": "Going places",
     "guideId": "guide-t2b-travel",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Going places",
+      "aim": "Read a travel description and write an engaging postcard.",
+      "lessons": [
+        {
+          "id": "e64",
+          "title": "Travel experiences",
+          "goal": "Write a descriptive imagined journey."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "science-t2b-particles",
@@ -10268,7 +10769,20 @@ const RESOURCE_CATALOG=[
     "collection": "Materials",
     "guideId": "guide-t2b-materials",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Materials",
+      "aim": "Compare particle arrangements in solids, liquids and gases.",
+      "lessons": [
+        {
+          "id": "s31",
+          "title": "Materials, substances and particles",
+          "goal": "Compare solid and liquid particle models."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "science-t2b-solids-liquids",
@@ -10381,7 +10895,20 @@ const RESOURCE_CATALOG=[
     "collection": "Materials",
     "guideId": "guide-t2b-materials",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Materials",
+      "aim": "Observe and compare the behaviour of solids and liquids.",
+      "lessons": [
+        {
+          "id": "s32",
+          "title": "How solids and liquids behave",
+          "goal": "Explain shape and flow, including powders."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "science-t2b-melting",
@@ -10506,7 +11033,20 @@ const RESOURCE_CATALOG=[
     "collection": "Materials",
     "guideId": "guide-t2b-materials",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Materials",
+      "aim": "Explain melting and solidifying and plan a fair test.",
+      "lessons": [
+        {
+          "id": "s33",
+          "title": "Melting and solidifying",
+          "goal": "Describe changes between solids and liquids and compare melting rates."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "english-t2a-reading-ready",
@@ -10618,7 +11158,14 @@ const RESOURCE_CATALOG=[
     "collection": "Reading & writing readiness",
     "guideId": "guide-t2a-english",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Reading & writing readiness",
+      "aim": "Prepare for adventure stories with retrieval, inference and prediction.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "science-t2a-fair-testing",
@@ -10725,7 +11272,14 @@ const RESOURCE_CATALOG=[
     "collection": "Working scientifically",
     "guideId": "guide-t2a-science",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Working scientifically",
+      "aim": "Prepare for investigations by identifying variables and interpreting results.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "maths-t2b-equivalent",
@@ -10884,7 +11438,25 @@ const RESOURCE_CATALOG=[
     "collection": "Fractions",
     "guideId": "guide-t2b-fractions",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Fractions",
+      "aim": "Create equivalent fractions using models and scaling.",
+      "lessons": [
+        {
+          "id": "m7eq",
+          "title": "Equivalent fractions",
+          "goal": "Find equivalent fractions by multiplying or dividing both numbers by the same number."
+        },
+        {
+          "id": "m7compare",
+          "title": "Comparing fractions",
+          "goal": "Compare fractions with the same numerator or denominator."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "maths-t2b-angle-measure",
@@ -10993,7 +11565,30 @@ const RESOURCE_CATALOG=[
     "collection": "Angles",
     "guideId": "guide-t2b-angles",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Angles",
+      "aim": "Measure and draw angles accurately using a protractor.",
+      "lessons": [
+        {
+          "id": "m83",
+          "title": "Estimating angles",
+          "goal": "Estimate using benchmarks."
+        },
+        {
+          "id": "m8measure",
+          "title": "Measuring angles with a protractor",
+          "goal": "Use the centre, baseline and correct scale on a protractor."
+        },
+        {
+          "id": "m8draw",
+          "title": "Drawing angles accurately",
+          "goal": "Construct an angle using a ruler and protractor or sketch an estimate."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "phonics-t2a-vowel-review",
@@ -11105,7 +11700,14 @@ const RESOURCE_CATALOG=[
     "collection": "Vowel sounds",
     "guideId": "guide-phonics-vowels",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Vowel sounds",
+      "aim": "Review ay, ee, igh and ow using decoding, spelling and sentences.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "eal-t2b-travel-words",
@@ -11225,7 +11827,14 @@ const RESOURCE_CATALOG=[
     "collection": "Travel vocabulary",
     "guideId": "guide-eal-travel",
     "premium": true,
-    "designVersion": 3
+    "designVersion": 3,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Travel vocabulary",
+      "aim": "Use place words, directions and simple travel sentences.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "assessment-maths-t1a",
@@ -11369,7 +11978,14 @@ const RESOURCE_CATALOG=[
     ],
     "collection": "Mixed revision",
     "assessmentKind": "Half-term practice",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Review place value, comparing and representing whole numbers.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "assessment-english-t1a",
@@ -11513,7 +12129,14 @@ const RESOURCE_CATALOG=[
     ],
     "collection": "Mixed revision",
     "assessmentKind": "Half-term practice",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Mixed revision",
+      "aim": "Check core reading and sentence-writing skills.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "assessment-science-t1a",
@@ -11674,7 +12297,14 @@ const RESOURCE_CATALOG=[
     ],
     "collection": "Mixed revision",
     "assessmentKind": "Half-term practice",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Review skeletons, movement and keeping healthy.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "assessment-maths-t1b",
@@ -11859,7 +12489,14 @@ const RESOURCE_CATALOG=[
     ],
     "collection": "Mixed revision",
     "assessmentKind": "Half-term practice",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Review operations, factors, probability and shape properties.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "assessment-english-t1b",
@@ -12019,7 +12656,14 @@ const RESOURCE_CATALOG=[
     ],
     "collection": "Mixed revision",
     "assessmentKind": "Half-term practice",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Assess reading inference, persuasive language and diary writing.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "assessment-science-t1b",
@@ -12180,7 +12824,14 @@ const RESOURCE_CATALOG=[
     ],
     "collection": "Mixed revision",
     "assessmentKind": "Half-term practice",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Review energy transfers and fair investigations.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "assessment-maths-t2a",
@@ -12334,7 +12985,14 @@ const RESOURCE_CATALOG=[
     ],
     "collection": "Mixed revision",
     "assessmentKind": "Readiness diagnostic",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Mixed revision",
+      "aim": "Practise prerequisite multiplication, shapes and fraction concepts.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "assessment-english-t2a",
@@ -12478,7 +13136,14 @@ const RESOURCE_CATALOG=[
     ],
     "collection": "Mixed revision",
     "assessmentKind": "Readiness diagnostic",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Mixed revision",
+      "aim": "Review narrative comprehension, past tense and speech punctuation.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "assessment-science-t2a",
@@ -12631,7 +13296,14 @@ const RESOURCE_CATALOG=[
     ],
     "collection": "Mixed revision",
     "assessmentKind": "Readiness diagnostic",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Mixed revision",
+      "aim": "Review observation, measurement and fair testing.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "assessment-maths-t2b",
@@ -12809,7 +13481,14 @@ const RESOURCE_CATALOG=[
     ],
     "collection": "Mixed revision",
     "assessmentKind": "Half-term practice",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "term-overview",
+      "unit": "Mixed revision",
+      "aim": "Check shapes, fractions, angles and turns.",
+      "lessons": [],
+      "note": "Mixed practice for the published Term 2B subject units; not an individual lesson match."
+    }
   },
   {
     "id": "assessment-english-t2b",
@@ -12953,7 +13632,14 @@ const RESOURCE_CATALOG=[
     ],
     "collection": "Mixed revision",
     "assessmentKind": "Half-term practice",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "term-overview",
+      "unit": "Mixed revision",
+      "aim": "Assess Adventures and Going Places reading, grammar and writing.",
+      "lessons": [],
+      "note": "Mixed practice for the published Term 2B subject units; not an individual lesson match."
+    }
   },
   {
     "id": "assessment-science-t2b",
@@ -13114,7 +13800,14 @@ const RESOURCE_CATALOG=[
     ],
     "collection": "Mixed revision",
     "assessmentKind": "Half-term practice",
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "term-overview",
+      "unit": "Mixed revision",
+      "aim": "Assess materials, particle models and changes of state.",
+      "lessons": [],
+      "note": "Mixed practice for the published Term 2B subject units; not an individual lesson match."
+    }
   },
   {
     "id": "workbook-maths-t1a",
@@ -13565,7 +14258,14 @@ const RESOURCE_CATALOG=[
       "maths-t1a-number-detectives"
     ],
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Read place value from left to right. A digit's position determines its value.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "workbook-english-t1a",
@@ -13975,7 +14675,14 @@ const RESOURCE_CATALOG=[
       "english-t1a-sentence-builder"
     ],
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Mixed revision",
+      "aim": "Read carefully, answer with evidence and check capital letters and punctuation.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "workbook-science-t1a",
@@ -14617,7 +15324,14 @@ const RESOURCE_CATALOG=[
       "science-t1a-skeleton-types"
     ],
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Skeletons support, protect and help movement. Vertebrates have backbones. Healthy habits help reduce the spread of disease.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "workbook-maths-t1b",
@@ -15848,7 +16562,14 @@ const RESOURCE_CATALOG=[
       "maths-sorting"
     ],
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Check calculations with inverse operations. Look for factors, multiples, shape properties and probability.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "workbook-english-t1b",
@@ -16737,7 +17458,14 @@ const RESOURCE_CATALOG=[
       "english-t1b-natural-wonders"
     ],
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Retrieve facts, infer from clues, use first-person past tense in a diary and give reasons in persuasive writing.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "workbook-science-t1b",
@@ -17295,7 +18023,14 @@ const RESOURCE_CATALOG=[
       "science-t1b-energy-devices"
     ],
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed revision",
+      "aim": "Energy is transferred, not created or destroyed. In a fair test, change one thing and measure the result.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "workbook-maths-t2a",
@@ -17836,7 +18571,14 @@ const RESOURCE_CATALOG=[
       "maths-t2a-multiplication-refresh"
     ],
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Mixed revision",
+      "aim": "Refresh multiplication, division, shape properties and basic fraction models before the next units.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "workbook-english-t2a",
@@ -18251,7 +18993,14 @@ const RESOURCE_CATALOG=[
       "english-t2a-reading-ready"
     ],
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Mixed revision",
+      "aim": "Prepare for adventure reading by using clues, past tense, descriptive words and speech punctuation.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "workbook-science-t2a",
@@ -18666,7 +19415,14 @@ const RESOURCE_CATALOG=[
       "science-t2a-fair-testing"
     ],
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Mixed revision",
+      "aim": "Prepare for Materials by observing, comparing, measuring and planning fair tests.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "workbook-maths-t2b",
@@ -19862,7 +20618,14 @@ const RESOURCE_CATALOG=[
       "maths-t2b-angle-measure"
     ],
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "term-overview",
+      "unit": "Mixed revision",
+      "aim": "Explore shape properties, tessellation, symmetry, fractions and angles. Use models and explain your reasoning.",
+      "lessons": [],
+      "note": "Mixed practice for the published Term 2B subject units; not an individual lesson match."
+    }
   },
   {
     "id": "workbook-english-t2b",
@@ -20522,7 +21285,14 @@ const RESOURCE_CATALOG=[
       "english-t2b-travel-postcard"
     ],
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "term-overview",
+      "unit": "Mixed revision",
+      "aim": "Adventures have characters, settings, problems and resolutions. Travel writing uses precise details and directions.",
+      "lessons": [],
+      "note": "Mixed practice for the published Term 2B subject units; not an individual lesson match."
+    }
   },
   {
     "id": "workbook-science-t2b",
@@ -21053,7 +21823,14 @@ const RESOURCE_CATALOG=[
       "science-t2b-melting"
     ],
     "collection": "Mixed revision",
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "term-overview",
+      "unit": "Mixed revision",
+      "aim": "Solids, liquids and gases have different particle arrangements. Melting and solidifying are changes of state.",
+      "lessons": [],
+      "note": "Mixed practice for the published Term 2B subject units; not an individual lesson match."
+    }
   },
   {
     "id": "guide-t1a-place",
@@ -21147,7 +21924,14 @@ const RESOURCE_CATALOG=[
         "2. 7,000 + 10 + 6."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Place value",
+      "aim": "Understand and recall the key ideas in Place value.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-t1a-reading",
@@ -21241,7 +22025,14 @@ const RESOURCE_CATALOG=[
         "2. Happy or excited, because Alex smiled or clapped."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Reading & sentence skills",
+      "aim": "Understand and recall the key ideas in Reading & sentence skills.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "guide-t1a-skeleton",
@@ -21335,7 +22126,14 @@ const RESOURCE_CATALOG=[
         "2. They allow movement where bones meet."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Skeletons & movement",
+      "aim": "Understand and recall the key ideas in Skeletons & movement.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-t1a-health",
@@ -21429,7 +22227,14 @@ const RESOURCE_CATALOG=[
         "2. It helps remove germs and reduces their transfer."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Health & disease",
+      "aim": "Understand and recall the key ideas in Health & disease.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-t1b-calculation",
@@ -21523,7 +22328,14 @@ const RESOURCE_CATALOG=[
         "2. 455."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Addition & subtraction",
+      "aim": "Understand and recall the key ideas in Addition & subtraction.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-t1b-factors",
@@ -21617,7 +22429,14 @@ const RESOURCE_CATALOG=[
         "2. 8, 16, 24, 32."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Multiplication & factors",
+      "aim": "Understand and recall the key ideas in Multiplication & factors.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-t1b-parity",
@@ -21711,7 +22530,14 @@ const RESOURCE_CATALOG=[
         "2. Examples: 9 and 11; 7 and 13."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Odd & even",
+      "aim": "Understand and recall the key ideas in Odd & even.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-t1b-probability",
@@ -21805,7 +22631,14 @@ const RESOURCE_CATALOG=[
         "2. Certain."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Probability",
+      "aim": "Understand and recall the key ideas in Probability.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-t1b-shapes",
@@ -21899,7 +22732,14 @@ const RESOURCE_CATALOG=[
         "2. Yes, it has four straight sides."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "2D shapes & sorting",
+      "aim": "Understand and recall the key ideas in 2D shapes & sorting.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-t1b-reading",
@@ -21993,7 +22833,14 @@ const RESOURCE_CATALOG=[
         "2. Example: I think ... because the text says ..."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Reading & inference",
+      "aim": "Understand and recall the key ideas in Reading & inference.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-t1b-diary",
@@ -22087,7 +22934,14 @@ const RESOURCE_CATALOG=[
         "2. Example: I grinned and jumped in the air."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Diary writing",
+      "aim": "Understand and recall the key ideas in Diary writing.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-t1b-persuasive",
@@ -22181,7 +23035,14 @@ const RESOURCE_CATALOG=[
         "2. Example: Thank you for considering my idea."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Persuasive writing",
+      "aim": "Understand and recall the key ideas in Persuasive writing.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-t1b-energy",
@@ -22275,7 +23136,14 @@ const RESOURCE_CATALOG=[
         "2. Some energy is transferred by heating."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Energy",
+      "aim": "Understand and recall the key ideas in Energy.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-t2a-maths",
@@ -22369,7 +23237,14 @@ const RESOURCE_CATALOG=[
         "2. 9."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Maths readiness",
+      "aim": "Understand and recall the key ideas in Maths readiness.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "guide-t2a-english",
@@ -22463,7 +23338,14 @@ const RESOURCE_CATALOG=[
         "2. Example: In the moonlit garden."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Reading & writing readiness",
+      "aim": "Understand and recall the key ideas in Reading & writing readiness.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "guide-t2a-science",
@@ -22557,7 +23439,14 @@ const RESOURCE_CATALOG=[
         "2. So measurements are meaningful and can be compared."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Working scientifically",
+      "aim": "Understand and recall the key ideas in Working scientifically.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "guide-t2b-shapes",
@@ -22651,7 +23540,14 @@ const RESOURCE_CATALOG=[
         "2. Yes, three 120° corners meet at a point."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "unit-linked",
+      "unit": "2D shapes",
+      "aim": "Understand and recall the key ideas in 2D shapes.",
+      "lessons": [],
+      "note": "Supports the published Term 2B unit; not mapped to an individual lesson."
+    }
   },
   {
     "id": "guide-t2b-fractions",
@@ -22745,7 +23641,14 @@ const RESOURCE_CATALOG=[
         "2. 15."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "unit-linked",
+      "unit": "Fractions",
+      "aim": "Understand and recall the key ideas in Fractions.",
+      "lessons": [],
+      "note": "Supports the published Term 2B unit; not mapped to an individual lesson."
+    }
   },
   {
     "id": "guide-t2b-angles",
@@ -22839,7 +23742,14 @@ const RESOURCE_CATALOG=[
         "2. North."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "unit-linked",
+      "unit": "Angles",
+      "aim": "Understand and recall the key ideas in Angles.",
+      "lessons": [],
+      "note": "Supports the published Term 2B unit; not mapped to an individual lesson."
+    }
   },
   {
     "id": "guide-t2b-adventure",
@@ -22933,7 +23843,14 @@ const RESOURCE_CATALOG=[
         "2. Example: Suddenly, without warning."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "unit-linked",
+      "unit": "Adventures",
+      "aim": "Understand and recall the key ideas in Adventures.",
+      "lessons": [],
+      "note": "Supports the published Term 2B unit; not mapped to an individual lesson."
+    }
   },
   {
     "id": "guide-t2b-travel",
@@ -23027,7 +23944,14 @@ const RESOURCE_CATALOG=[
         "2. Any two: greeting, journey details, personal comment, sign-off."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "unit-linked",
+      "unit": "Going places",
+      "aim": "Understand and recall the key ideas in Going places.",
+      "lessons": [],
+      "note": "Supports the published Term 2B unit; not mapped to an individual lesson."
+    }
   },
   {
     "id": "guide-t2b-materials",
@@ -23121,7 +24045,14 @@ const RESOURCE_CATALOG=[
         "2. Its particles can move past one another."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "unit-linked",
+      "unit": "Materials",
+      "aim": "Understand and recall the key ideas in Materials.",
+      "lessons": [],
+      "note": "Supports the published Term 2B unit; not mapped to an individual lesson."
+    }
   },
   {
     "id": "guide-phonics-vowels",
@@ -23215,7 +24146,14 @@ const RESOURCE_CATALOG=[
         "2. Example: grow, show or low."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Phonics sounds",
+      "aim": "Understand and recall the key ideas in Phonics sounds.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "guide-eal-travel",
@@ -23309,7 +24247,14 @@ const RESOURCE_CATALOG=[
         "2. Example: I walk to school."
       ]
     ],
-    "premium": true
+    "premium": true,
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Travel vocabulary",
+      "aim": "Understand and recall the key ideas in Travel vocabulary.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "assessment-maths-t2b-30",
@@ -23554,7 +24499,14 @@ const RESOURCE_CATALOG=[
       ],
       []
     ],
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "term-overview",
+      "unit": "Mixed revision",
+      "aim": "Check independent understanding of Mixed revision.",
+      "lessons": [],
+      "note": "Mixed practice for the published Term 2B subject units; not an individual lesson match."
+    }
   },
   {
     "id": "assessment-english-t2b-30",
@@ -23732,7 +24684,14 @@ const RESOURCE_CATALOG=[
       ],
       []
     ],
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "term-overview",
+      "unit": "Mixed revision",
+      "aim": "Check independent understanding of Mixed revision.",
+      "lessons": [],
+      "note": "Mixed practice for the published Term 2B subject units; not an individual lesson match."
+    }
   },
   {
     "id": "assessment-science-t2b-30",
@@ -23952,7 +24911,14 @@ const RESOURCE_CATALOG=[
       ],
       []
     ],
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "term-overview",
+      "unit": "Mixed revision",
+      "aim": "Check independent understanding of Mixed revision.",
+      "lessons": [],
+      "note": "Mixed practice for the published Term 2B subject units; not an individual lesson match."
+    }
   },
   {
     "id": "assessment-shapes-t2b-topic",
@@ -24057,7 +25023,14 @@ const RESOURCE_CATALOG=[
       ],
       []
     ],
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "unit-linked",
+      "unit": "2D shapes",
+      "aim": "Check independent understanding of 2D shapes.",
+      "lessons": [],
+      "note": "Supports the published Term 2B unit; not mapped to an individual lesson."
+    }
   },
   {
     "id": "assessment-fractions-t2b-topic",
@@ -24160,7 +25133,14 @@ const RESOURCE_CATALOG=[
       ],
       []
     ],
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "unit-linked",
+      "unit": "Fractions",
+      "aim": "Check independent understanding of Fractions.",
+      "lessons": [],
+      "note": "Supports the published Term 2B unit; not mapped to an individual lesson."
+    }
   },
   {
     "id": "assessment-angles-t2b-topic",
@@ -24272,7 +25252,14 @@ const RESOURCE_CATALOG=[
       ],
       []
     ],
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "unit-linked",
+      "unit": "Angles",
+      "aim": "Check independent understanding of Angles.",
+      "lessons": [],
+      "note": "Supports the published Term 2B unit; not mapped to an individual lesson."
+    }
   },
   {
     "id": "assessment-adventures-t2b-topic",
@@ -24367,7 +25354,14 @@ const RESOURCE_CATALOG=[
       ],
       []
     ],
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "unit-linked",
+      "unit": "Adventures",
+      "aim": "Check independent understanding of Adventures.",
+      "lessons": [],
+      "note": "Supports the published Term 2B unit; not mapped to an individual lesson."
+    }
   },
   {
     "id": "assessment-travel-t2b-topic",
@@ -24455,7 +25449,14 @@ const RESOURCE_CATALOG=[
       ],
       []
     ],
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "unit-linked",
+      "unit": "Going places",
+      "aim": "Check independent understanding of Going places.",
+      "lessons": [],
+      "note": "Supports the published Term 2B unit; not mapped to an individual lesson."
+    }
   },
   {
     "id": "assessment-materials-t2b-topic",
@@ -24559,7 +25560,14 @@ const RESOURCE_CATALOG=[
       ],
       []
     ],
-    "feedbackVersion": 1
+    "feedbackVersion": 1,
+    "curriculum": {
+      "status": "unit-linked",
+      "unit": "Materials",
+      "aim": "Check independent understanding of Materials.",
+      "lessons": [],
+      "note": "Supports the published Term 2B unit; not mapped to an individual lesson."
+    }
   },
   {
     "id": "game-fraction-trail",
@@ -24641,7 +25649,35 @@ const RESOURCE_CATALOG=[
         "9. 6/8.",
         "10. 1/3."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Fractions",
+      "aim": "Roll, move and solve fraction challenges on a printable trail.",
+      "lessons": [
+        {
+          "id": "m71",
+          "title": "Understanding fractions",
+          "goal": "Compare equal parts and connect fractions to division."
+        },
+        {
+          "id": "m7eq",
+          "title": "Equivalent fractions",
+          "goal": "Find equivalent fractions by multiplying or dividing both numbers by the same number."
+        },
+        {
+          "id": "m72",
+          "title": "Fractions as operators",
+          "goal": "Find unit fractions of quantities."
+        },
+        {
+          "id": "m7part",
+          "title": "Finding non-unit fractions of quantities",
+          "goal": "Find fractions such as 3/4 of a number in two steps."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "game-angle-trail",
@@ -24723,7 +25759,20 @@ const RESOURCE_CATALOG=[
         "9. 270°.",
         "10. No; angle size depends on the opening."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Angles",
+      "aim": "Practise angle facts and compass turns on a numbered game trail.",
+      "lessons": [
+        {
+          "id": "m8dir",
+          "title": "Directions and quarter-turn problems",
+          "goal": "Follow and calculate clockwise and anticlockwise turns."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "cards-shape-properties",
@@ -24800,7 +25849,35 @@ const RESOURCE_CATALOG=[
         "8. 4.",
         "9. Yes, it has four right angles."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "2D shapes",
+      "aim": "Cut out nine question cards to practise polygon properties and symmetry.",
+      "lessons": [
+        {
+          "id": "m6p",
+          "title": "Recognising polygons",
+          "goal": "Identify polygons by counting straight sides and vertices."
+        },
+        {
+          "id": "m6q",
+          "title": "Properties of quadrilaterals",
+          "goal": "Recognise squares, rectangles, rhombuses, parallelograms and trapezia."
+        },
+        {
+          "id": "m6l",
+          "title": "Parallel and perpendicular lines",
+          "goal": "Distinguish parallel, perpendicular and other intersecting lines."
+        },
+        {
+          "id": "m62",
+          "title": "Symmetry",
+          "goal": "Recognise and draw reflection symmetry."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "cards-materials-vocabulary",
@@ -24877,7 +25954,30 @@ const RESOURCE_CATALOG=[
         "8. What you think may happen based on what you know.",
         "9. Change one variable and keep relevant conditions the same."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Materials",
+      "aim": "Practise explaining the key scientific vocabulary in the Materials unit.",
+      "lessons": [
+        {
+          "id": "s31",
+          "title": "Materials, substances and particles",
+          "goal": "Compare solid and liquid particle models."
+        },
+        {
+          "id": "s32",
+          "title": "How solids and liquids behave",
+          "goal": "Explain shape and flow, including powders."
+        },
+        {
+          "id": "s33",
+          "title": "Melting and solidifying",
+          "goal": "Describe changes between solids and liquids and compare melting rates."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "cards-phonics-vowels",
@@ -24954,7 +26054,14 @@ const RESOURCE_CATALOG=[
         "8. sh-ow; show.",
         "9. l-igh-t; light."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Phonics sounds",
+      "aim": "Nine cut-out reading and spelling cards using familiar vowel sounds.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "cards-eal-travel",
@@ -25031,7 +26138,14 @@ const RESOURCE_CATALOG=[
         "8. Example: Where is the museum?",
         "9. Example: I went to town. I travelled by bus."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Travel vocabulary",
+      "aim": "Practise speaking in complete sentences about places and directions.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "puzzle-maths-number-code",
@@ -25122,7 +26236,14 @@ const RESOURCE_CATALOG=[
         "2. Accept clues with a single correct digit.",
         "3. Check that the digits match the four clues."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Place value",
+      "aim": "Solve place-value clues to crack a six-digit code.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "puzzle-fraction-code",
@@ -25213,7 +26334,25 @@ const RESOURCE_CATALOG=[
         "2. Accept two valid equivalent-fraction questions with single-digit missing values.",
         "3. Check that the four digits match the four clues."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Fractions",
+      "aim": "Solve six fraction clues to reveal a number code, then design your own.",
+      "lessons": [
+        {
+          "id": "m7eq",
+          "title": "Equivalent fractions",
+          "goal": "Find equivalent fractions by multiplying or dividing both numbers by the same number."
+        },
+        {
+          "id": "m7part",
+          "title": "Finding non-unit fractions of quantities",
+          "goal": "Find fractions such as 3/4 of a number in two steps."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "project-shape-mosaic",
@@ -25284,7 +26423,25 @@ const RESOURCE_CATALOG=[
         "1. Accept a repeating tiling that covers the area without gaps or overlaps.",
         "2. Accept a valid description, e.g. angles total 360° at the point."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "2D shapes",
+      "aim": "Plan, create and explain a tessellating mosaic on a printable grid.",
+      "lessons": [
+        {
+          "id": "m6join",
+          "title": "Combining and separating shapes",
+          "goal": "Make new polygons by joining shapes or splitting them into smaller parts."
+        },
+        {
+          "id": "m61",
+          "title": "2D shapes and tessellation",
+          "goal": "Recognise polygons and investigate tiling."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "reading-lighthouse-story",
@@ -25385,7 +26542,25 @@ const RESOURCE_CATALOG=[
         "1. Accept a plausible idea linked to the story.",
         "2. Accept a coherent continuation with sensory detail and correctly punctuated direct speech."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Adventures",
+      "aim": "Read a longer original adventure story, explore vocabulary and write evidence-based answers.",
+      "lessons": [
+        {
+          "id": "e54",
+          "title": "Story adventures",
+          "goal": "Plan, write and edit an adventure."
+        },
+        {
+          "id": "e55",
+          "title": "Reading an adventure",
+          "goal": "Use evidence to infer feelings."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "reading-travel-guide",
@@ -25486,7 +26661,30 @@ const RESOURCE_CATALOG=[
         "1. Accept specific, relevant details.",
         "2. Accept clear, ordered information with all three features."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Going places",
+      "aim": "Read a fictional visitor guide, interpret a simple itinerary and write recommendations.",
+      "lessons": [
+        {
+          "id": "e61",
+          "title": "Getting around",
+          "goal": "Compare transport options and retrieve information."
+        },
+        {
+          "id": "e63",
+          "title": "Getting around cities",
+          "goal": "Use direction vocabulary and clear instructions."
+        },
+        {
+          "id": "e64",
+          "title": "Travel experiences",
+          "goal": "Write a descriptive imagined journey."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "project-travel-brochure",
@@ -25556,7 +26754,20 @@ const RESOURCE_CATALOG=[
         "1. Accept a complete brochure with a clear audience, factual or labelled imaginary details, recommendations, directions and safety advice.",
         "2. Accept a relevant self-assessment."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Going places",
+      "aim": "Design a one-page visitor brochure with information, a map and clear directions.",
+      "lessons": [
+        {
+          "id": "e66",
+          "title": "Travel project",
+          "goal": "Design a safety poster or fictional visit plan."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "project-adventure-comic",
@@ -25625,7 +26836,30 @@ const RESOURCE_CATALOG=[
         "1. Accept four logically sequenced panels, a problem and resolution, and readable text.",
         "2. Accept a relevant reflection."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Adventures",
+      "aim": "Plan and create an illustrated comic with a clear story sequence.",
+      "lessons": [
+        {
+          "id": "e51",
+          "title": "Creating an adventure story",
+          "goal": "Recognise story features and discuss suspense."
+        },
+        {
+          "id": "e53",
+          "title": "Telling a story",
+          "goal": "Sequence and retell past events."
+        },
+        {
+          "id": "e56",
+          "title": "Adventure project",
+          "goal": "Create a comic strip or alternative ending."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "investigation-melting-surfaces",
@@ -25711,7 +26945,20 @@ const RESOURCE_CATALOG=[
         "2. Accept the surface with the shorter measured time, or explain if equal.",
         "3. Accept a sensible improvement, e.g. repeat or control room conditions."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Materials",
+      "aim": "Carry out a safe room-temperature fair test and record melting times.",
+      "lessons": [
+        {
+          "id": "s33",
+          "title": "Melting and solidifying",
+          "goal": "Describe changes between solids and liquids and compare melting rates."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "investigation-materials-detective",
@@ -25785,7 +27032,25 @@ const RESOURCE_CATALOG=[
         "2. Accept two relevant observed or well-established properties with reasons.",
         "3. Accept a plausible material and reason."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Materials",
+      "aim": "Observe safe household objects and compare material properties.",
+      "lessons": [
+        {
+          "id": "s31",
+          "title": "Materials, substances and particles",
+          "goal": "Compare solid and liquid particle models."
+        },
+        {
+          "id": "s32",
+          "title": "How solids and liquids behave",
+          "goal": "Explain shape and flow, including powders."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "holiday-maths-puzzles",
@@ -25895,7 +27160,14 @@ const RESOURCE_CATALOG=[
         "3. Both bars have half shaded.",
         "4. Accept a valid question and correct solution."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Mixed revision",
+      "aim": "Three optional puzzle pages for relaxed number, shape and fraction revision.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "puzzle-energy-detective",
@@ -25977,7 +27249,14 @@ const RESOURCE_CATALOG=[
         "2. Accept a correct clue involving movement.",
         "3. Check that the answers match the clues."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Energy",
+      "aim": "Use clues to identify energy transfers and explain everyday devices.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-digraphs",
@@ -26033,7 +27312,14 @@ const RESOURCE_CATALOG=[
         "1. ch.",
         "2. Example: sing."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Digraphs",
+      "aim": "A digraph is two letters that represent one sound.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "guide-blending",
@@ -26089,7 +27375,14 @@ const RESOURCE_CATALOG=[
         "1. frog.",
         "2. Example: flag or flat."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Blending and spelling",
+      "aim": "Blend sounds in sequence without adding extra vowel sounds.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "guide-school-words",
@@ -26145,7 +27438,14 @@ const RESOURCE_CATALOG=[
         "1. A pencil or pen.",
         "2. Example: pencil."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "flexible",
+      "unit": "School vocabulary",
+      "aim": "Name objects and use them in simple sentences.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "guide-space-words",
@@ -26201,7 +27501,14 @@ const RESOURCE_CATALOG=[
         "1. The Sun.",
         "2. Earth."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Earth and beyond",
+      "aim": "Earth is a planet, the Sun is a star and the Moon orbits Earth.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-natural-words",
@@ -26257,7 +27564,14 @@ const RESOURCE_CATALOG=[
         "1. Example: wide, deep or quiet.",
         "2. Example: The mountain is tall."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Natural world",
+      "aim": "Describe places using nouns, adjectives and complete sentences.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "guide-number-reasoning",
@@ -26313,7 +27627,14 @@ const RESOURCE_CATALOG=[
         "1. 1, 2, 5, 10.",
         "2. 24 and 16."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Mixed reasoning",
+      "aim": "Work systematically and show how you know you found all possibilities.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-time",
@@ -26369,7 +27690,14 @@ const RESOURCE_CATALOG=[
         "1. 120.",
         "2. 25 minutes."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Time",
+      "aim": "Read the short hour hand and the longer minute hand. Count minutes in fives around an analogue clock.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "guide-spag",
@@ -26425,7 +27753,14 @@ const RESOURCE_CATALOG=[
         "1. Where is the book?",
         "2. Example: I stayed home because it was raining."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Spelling, punctuation and grammar",
+      "aim": "Build complete sentences and use punctuation to make meaning clear.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "guide-spelling",
@@ -26481,7 +27816,14 @@ const RESOURCE_CATALOG=[
         "1. restart.",
         "2. hear."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Spelling",
+      "aim": "Prefixes come before a base word; suffixes come after it.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "game-place-value-trail",
@@ -26563,7 +27905,14 @@ const RESOURCE_CATALOG=[
         "9. 8,409.",
         "10. 6,048."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Place value",
+      "aim": "Compare and partition four-digit numbers on a printable trail.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "cards-skeleton-movement",
@@ -26640,7 +27989,14 @@ const RESOURCE_CATALOG=[
         "8. A supporting skeleton outside the body.",
         "9. No, it is an invertebrate."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Skeletons & movement",
+      "aim": "Recall bones, joints and animal skeletons.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "project-skeleton-museum",
@@ -26709,7 +28065,14 @@ const RESOURCE_CATALOG=[
         "1. Fish: internal skeleton; crab: exoskeleton; earthworm: fluid-supported body.",
         "2. Accept relevant comparisons, e.g. all move but support systems differ."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Skeletons & movement",
+      "aim": "Create a museum display comparing animal support systems.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "reading-library-rescue",
@@ -26781,7 +28144,14 @@ const RESOURCE_CATALOG=[
         "2. Relieved; she sighed.",
         "3. Accept a relevant title with a reason."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Reading & sentence skills",
+      "aim": "Original reading, inference and sentence practice.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "game-multiplication-market",
@@ -26863,7 +28233,14 @@ const RESOURCE_CATALOG=[
         "9. 12.",
         "10. 9."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Multiplication & factors",
+      "aim": "Play a multiplication, division and factors game.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "puzzle-calculation-code",
@@ -26949,7 +28326,14 @@ const RESOURCE_CATALOG=[
         "1. Accept valid calculations.",
         "2. Check the answers and digit order."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Addition & subtraction",
+      "aim": "Solve calculations to reveal a secret four-digit code.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "cards-energy-transfer",
@@ -27026,7 +28410,14 @@ const RESOURCE_CATALOG=[
         "8. Transfer energy by heating.",
         "9. Sound or heating."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Energy",
+      "aim": "Recall useful outputs and energy transfers.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "project-green-playground",
@@ -27095,7 +28486,14 @@ const RESOURCE_CATALOG=[
         "1. Accept a clear message, reasons and practical request.",
         "2. Accept pupils, teachers or school leaders."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Persuasive writing",
+      "aim": "Create a persuasive poster with reasons and a practical request.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "investigation-toy-car-ramp",
@@ -27174,7 +28572,14 @@ const RESOURCE_CATALOG=[
         "2. Accept a pattern supported by data.",
         "3. Check reliability and notice unusual results."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "topic-aligned",
+      "unit": "Energy",
+      "aim": "Conduct a low-risk fair test of ramp height and distance.",
+      "lessons": [],
+      "note": "Topic-level match; exact lesson sequence not verified."
+    }
   },
   {
     "id": "cards-maths-readiness",
@@ -27251,7 +28656,14 @@ const RESOURCE_CATALOG=[
         "8. 27.",
         "9. 1 and 20, 2 and 10, or 4 and 5."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Maths readiness",
+      "aim": "Refresh multiplication, fractions and geometry.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "reading-garden-map",
@@ -27328,7 +28740,14 @@ const RESOURCE_CATALOG=[
         "2. It suggests more discoveries lie ahead.",
         "3. Accept a sensible prediction linked to the map or stars."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Reading & writing readiness",
+      "aim": "Prepare for adventure reading with a short mystery.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "investigation-paper-towels",
@@ -27404,7 +28823,14 @@ const RESOURCE_CATALOG=[
         "2. The one with less water left, if other conditions are equal.",
         "3. Repeat and keep the method consistent."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "provisional",
+      "unit": "Working scientifically",
+      "aim": "Compare absorbency using a fair test.",
+      "lessons": [],
+      "note": "Preparation or revision; exact placement needs teacher confirmation."
+    }
   },
   {
     "id": "puzzle-compass-code",
@@ -27481,7 +28907,25 @@ const RESOURCE_CATALOG=[
         "1. Accept valid solvable clues.",
         "2. Check against the key."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Angles",
+      "aim": "Use angles and turns to unlock a code.",
+      "lessons": [
+        {
+          "id": "m82",
+          "title": "Acute, right and obtuse angles",
+          "goal": "Classify angles using a right angle."
+        },
+        {
+          "id": "m8dir",
+          "title": "Directions and quarter-turn problems",
+          "goal": "Follow and calculate clockwise and anticlockwise turns."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "cards-fraction-recall",
@@ -27558,7 +29002,30 @@ const RESOURCE_CATALOG=[
         "8. 1/2.",
         "9. 1/8, 3/8, 7/8."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Fractions",
+      "aim": "Recall equivalent fractions and fractions of quantities.",
+      "lessons": [
+        {
+          "id": "m7eq",
+          "title": "Equivalent fractions",
+          "goal": "Find equivalent fractions by multiplying or dividing both numbers by the same number."
+        },
+        {
+          "id": "m7part",
+          "title": "Finding non-unit fractions of quantities",
+          "goal": "Find fractions such as 3/4 of a number in two steps."
+        },
+        {
+          "id": "m7whole",
+          "title": "Finding the original whole",
+          "goal": "Work backwards from a given fraction of a quantity."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "cards-matter-misconceptions",
@@ -27635,7 +29102,30 @@ const RESOURCE_CATALOG=[
         "8. True.",
         "9. False; motion and spacing may change."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "lesson-linked",
+      "unit": "Materials",
+      "aim": "Discuss common misconceptions about states of matter.",
+      "lessons": [
+        {
+          "id": "s31",
+          "title": "Materials, substances and particles",
+          "goal": "Compare solid and liquid particle models."
+        },
+        {
+          "id": "s32",
+          "title": "How solids and liquids behave",
+          "goal": "Explain shape and flow, including powders."
+        },
+        {
+          "id": "s33",
+          "title": "Melting and solidifying",
+          "goal": "Describe changes between solids and liquids and compare melting rates."
+        }
+      ],
+      "note": "Related Greenacre lesson decks; resource content may cover part of the lesson."
+    }
   },
   {
     "id": "puzzle-digraph-hunt",
@@ -27707,7 +29197,14 @@ const RESOURCE_CATALOG=[
         "1. ship, chat, thin, ring.",
         "2. Accept a meaningful sentence with both sounds."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Digraphs",
+      "aim": "Decode, sort and write words containing sh, ch, th and ng.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "cards-classroom-speaking",
@@ -27784,7 +29281,14 @@ const RESOURCE_CATALOG=[
         "8. I use a ruler.",
         "9. Where is the library, please?"
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "flexible",
+      "unit": "School vocabulary",
+      "aim": "Practise useful classroom requests and sentences.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   },
   {
     "id": "project-nature-dictionary",
@@ -27848,6 +29352,13 @@ const RESOURCE_CATALOG=[
         "1. Accept a relevant picture with four meaningful labels.",
         "2. Accept three understandable complete sentences."
       ]
-    ]
+    ],
+    "curriculum": {
+      "status": "flexible",
+      "unit": "Natural world",
+      "aim": "Draw and label a natural place and describe it.",
+      "lessons": [],
+      "note": "Flexible practice; no fixed teaching date."
+    }
   }
 ];

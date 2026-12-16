@@ -10,12 +10,16 @@ try{
  click('[data-resource-subject="Maths"]');
  click('[data-resource-collection="Fractions"]');
  assert(!$("#resourceJourney").hidden,"Topic journey visible");
+ assert($(".resourceRecommended [data-resource-jump]"),"Parent recommendations visible");
+ click(".resourceRecommended summary");
+ assert($(".resourceRecommended").open,"Parent route expands");
  click('[data-resource-journey-type="Activities"]');
  assert(root.querySelectorAll("#resourceResults [data-resource-id]").length===3,"Fraction activities count");
  click('[data-resource-journey-type="Knowledge organiser"]');
  assert(root.querySelectorAll("#resourceResults [data-resource-id]").length===1,"Guide count");
  click('[data-resource-id="guide-t2b-fractions"] [data-resource-action="preview"][data-resource-kind="pupil"]');
  assert($("#resourceResults .resourcePreview img"),"Actual page image preview");
+ assert($(".resourceCurriculum"),"Curriculum mapping shown");
  click('[data-resource-id="guide-t2b-fractions"] [data-resource-action="close"]');
  click('[data-resource-jump="workbook-maths-t2b"]');
  assert($("#resourceResults [data-resource-id='workbook-maths-t2b']"),"Exact workbook jump");
