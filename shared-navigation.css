@@ -1,5 +1,5 @@
 /* One navigation pattern, two existing visual themes. */
-#hubNav .sharedNav,#bar .sharedNav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:8px 0 0;margin:0;border-top:1px solid #ffffff26;max-height:none;overflow:visible}
+#hubNav .sharedNav,#bar .sharedNav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;padding:8px 0 0;margin:0;border-top:1px solid #ffffff26;max-height:none;overflow:visible}
 #hubNav .sharedNav .sharedNavTab,#bar .sharedNav .sharedNavTab{display:flex;align-items:center;justify-content:center;gap:7px;min-height:46px;padding:7px 6px;border-radius:11px;font-size:.94rem;line-height:1.2;font-weight:750;white-space:normal;text-align:center;text-decoration:none;color:inherit;min-width:0;margin:0;border:1px solid transparent}
 #hubNav .sharedNav .sharedNavTab{color:#f1f8f3}#hubNav .sharedNav .sharedNavTab.active,#hubNav .sharedNav .sharedNavTab:hover{background:#386c55;box-shadow:inset 0 -3px #f6d688}
 #bar .sharedNav .sharedNavTab.active,#bar .sharedNav .sharedNavTab:hover{background:#2b4568;border-color:#8ebed25c;box-shadow:inset 0 -3px #8de0cf}
@@ -56,7 +56,7 @@
  #hubNav.siteMenuOpen .hubAccessHeaderActions>button,#bar.siteMenuOpen .sharedArcActions>button{flex:1 1 auto;min-height:44px;font-size:.82rem;padding:7px 8px;margin:0}
  #hubNav.siteMenuOpen .sharedNav,#bar.siteMenuOpen .sharedNav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding-top:8px;margin-top:8px}
  #hubNav.siteMenuOpen .sharedNav .sharedNavTab,#bar.siteMenuOpen .sharedNav .sharedNavTab{flex-direction:row;justify-content:flex-start;min-height:47px;gap:8px;font-size:.92rem;padding:8px 10px;text-align:left}
- #hubNav.siteMenuOpen .sharedNav .sharedNavTab:last-child,#bar.siteMenuOpen .sharedNav .sharedNavTab:last-child{grid-column:1/-1}
+ #hubNav.siteMenuOpen .sharedNav .sharedNavTab:last-child,#bar.siteMenuOpen .sharedNav .sharedNavTab:last-child{grid-column:auto}
  #bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedArcLocal>button{display:none}
  #bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedArcLocal{display:none}
  #bar[data-mobile-menu-ready=true]:not(.siteMenuOpen) .sharedArcLocal.hasLessonReturn{display:flex;margin-top:6px}
@@ -83,3 +83,9 @@
  .arcHomeWorlds{grid-template-columns:1fr}
 }
 @media print{.sharedMenuButton{display:none!important}}
+
+/* Distinct submission destination, with a full-size touch target. */
+#hubNav .sharedNav .sharedNavTab[data-nav-group="daily-report"],#bar .sharedNav .sharedNavTab[data-nav-group="daily-report"]{background:#f4d58d;color:#243b30;border-color:#e5bd6c}
+#hubNav .sharedNav .sharedNavTab[data-nav-group="daily-report"]:hover,#bar .sharedNav .sharedNavTab[data-nav-group="daily-report"]:hover{background:#ffe7af;color:#243b30}
+#hubNav .sharedNav .sharedNavTab[data-nav-group="daily-report"].active{box-shadow:inset 0 -3px #38815e}
+@media(min-width:701px) and (max-width:900px){#hubNav .sharedNav .sharedNavTab,#bar .sharedNav .sharedNavTab{flex-direction:column;gap:3px;font-size:.82rem}}
