@@ -53,18 +53,32 @@ function dailyFinishCard(prefix=""){
  return '<section class="dailyFinishCard '+(arc?"panel":"card")+'">'+hubIcon("report","large",prefix)+'<div><h2>Finished learning for today?</h2><p>Review your learning and prepare a daily report for your teacher.</p><a class="dailyFinishButton '+(arc?"":"btn")+'" href="'+href+'"'+(arc?' onclick="return confirmHubReturn()"':'')+'>Finish for today →</a></div></section>';
 }
 function dailyReportPage(){
- return '<a href="#home">← Home</a><p class="eyebrow section">Finish for today</p><h1>Review today’s learning</h1><p>See your recorded learning across the Hub and Arcade. Ask a parent or carer to check the report before sharing.</p><section class="card reportControls"><label for="dailyPupil"><strong>Pupil name or school-approved identifier</strong></label><input id="dailyPupil" maxlength="120" autocomplete="off" placeholder="Enter pupil name or identifier" value="'+esc(rewardRead().name)+'"><label><input type="checkbox" id="dailyIncludeWriting" checked> Include today’s dated written responses</label><label><input type="checkbox" id="dailyConfirm"> I confirm that this browser’s Hub and Arcade records belong to this pupil.</label><div class="notice"><strong>Automatic submission is not yet available.</strong> You can download the PDF or open your device’s sharing menu. No report is sent by the website.</div><div class="dailyReportActions"><button id="dailyPdf" disabled>Download daily PDF</button><button id="dailyShare" class="alt" disabled>Share daily PDF</button><a class="btn alt" href="#report">Full learning report</a></div><p id="dailyStatus" role="status" aria-live="polite"></p></section><div id="dailyPreview"></div>';
+ return '<a href="#home">← Home</a><p class="eyebrow section">Finish for today</p><h1>Review today’s learning</h1><p>See your recorded learning across the Hub and Arcade. Ask a parent or carer to check the report before sharing.</p><section class="card reportControls"><label for="dailyPupil"><strong>Pupil name or school-approved identifier</strong></label><input id="dailyPupil" maxlength="120" autocomplete="off" placeholder="Enter pupil name or identifier" value="'+esc(rewardRead().name)+'"><label><input type="checkbox" id="dailyIncludeWriting" checked> Include today’s dated written responses</label><label><input type="checkbox" id="dailyConfirm"> I confirm that this browser’s Hub and Arcade records belong to this pupil.</label><hr><h2>Save your daily report</h2><p>Review the report below and download the PDF. You can also share the PDF using your device’s sharing menu.</p><div class="dailyReportActions"><button id="dailyPdf" disabled>Download daily PDF</button><button id="dailyShare" class="alt" disabled>Share daily PDF</button><a class="btn alt" href="#report">Full learning report</a></div><hr><h2>Email your teacher</h2><label for="dailyTeacherEmail"><strong>Teacher email address</strong></label><input type="email" id="dailyTeacherEmail" maxlength="254" autocomplete="off" inputmode="email" placeholder="Enter your teacher’s school email" value="'+esc(typeof REWARD_EMAIL==="string"?REWARD_EMAIL:"")+'"><button type="button" id="dailyEmail" class="alt" disabled>'+hubIcon("mail","small")+' Open email to teacher</button><p class="muted">Download your daily PDF first. This button opens your email app with the teacher’s address and a prepared message. Attach the PDF, check the recipient and press Send. The website does not send emails automatically.</p><p id="dailyStatus" role="status" aria-live="polite"></p></section><div id="dailyPreview"></div>';
+}
+function dailyTeacherMailto(recipient,pupil,day,filename){
+ const address=String(recipient||"").trim();
+ if(address.length>254||!/^[^\s@?&#,;]+@[^\s@?&#,;]+\.[^\s@?&#,;]+$/.test(address)||/[\u0000-\u001f\u007f]/.test(address))return null;
+ const subject="Daily Learning Report – "+pupil+" – "+day.split("-").reverse().join("/");
+ const body="Dear Teacher,\n\nPlease find attached the daily learning report for "+pupil+".\n\nKind regards,\nParent / Carer\n\n[Please attach "+filename+" before sending.]";
+ return "mailto:"+encodeURIComponent(address)+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
 }
 function dailyReportWire(){
- const name=$("dailyPupil"),include=$("dailyIncludeWriting"),confirmed=$("dailyConfirm"),status=$("dailyStatus"),download=$("dailyPdf"),share=$("dailyShare");
+ const name=$("dailyPupil"),include=$("dailyIncludeWriting"),confirmed=$("dailyConfirm"),status=$("dailyStatus"),download=$("dailyPdf"),share=$("dailyShare"),email=$("dailyEmail"),recipient=$("dailyTeacherEmail");
  const allowed=()=>!!name.value.trim()&&confirmed.checked;
- const render=()=>{const d=dailyLearningData();$("dailyPreview").innerHTML=dailyReportMarkup(d,name.value.trim().slice(0,120),include.checked);download.disabled=share.disabled=!allowed()};
+ const render=()=>{const d=dailyLearningData();$("dailyPreview").innerHTML=dailyReportMarkup(d,name.value.trim().slice(0,120),include.checked);download.disabled=share.disabled=email.disabled=!allowed()};
  const pdf=()=>{if(!allowed())throw Error("Review required");render();return createLearningReportPdf($("dailyReportArticle"))};
  const filename=()=>pdfReportFilename(name.value.trim()).replace(" - Learning Report.pdf"," - Daily Learning Report - "+rewardDate()+".pdf");
  const saveFile=blob=>{const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=filename();document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)};
  const fallback=()=>{try{saveFile(pdf());status.textContent="PDF download requested. Review and send it using your approved school email method."}catch(e){status.textContent="PDF generation failed. Try the full learning report instead."}};
  name.addEventListener("input",()=>{confirmed.checked=false;render()});include.addEventListener("change",render);confirmed.addEventListener("change",render);
  download.onclick=fallback;
+ email.onclick=()=>{
+  if(!allowed())return;
+  const url=dailyTeacherMailto(recipient.value,name.value.trim().slice(0,120),rewardDate(),filename());
+  if(!url){status.textContent="Please enter a valid teacher email address.";recipient.focus();return}
+  status.textContent="Your email app should open. Attach "+filename()+" and press Send. The website has not sent an email.";
+  location.href=url;
+ };
  share.onclick=()=>{try{
   const blob=pdf(),file=new File([blob],filename(),{type:"application/pdf"}),data={title:"Daily Learning Report",files:[file]};
   if(typeof navigator.share!=="function"||typeof navigator.canShare!=="function"||!navigator.canShare(data)){saveFile(blob);status.textContent="Sharing is unavailable. Download requested; attach the file manually.";return}
