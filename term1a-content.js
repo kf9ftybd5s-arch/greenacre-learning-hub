@@ -1,5 +1,5 @@
 "use strict";
-// Original supplementary learning, based on the supplied Term 1A plans.
+// Original supplementary learning based on teacher-confirmed Term 1A units.
 const T1A_UNITS=[
   {
     "id": "t1am1",
@@ -8,11 +8,15 @@ const T1A_UNITS=[
     "hours": "9 learning hours",
     "lessons": [
       "t1acount",
+      "t1anumberline",
       "t1alinear",
       "t1asquare",
+      "t1apatternreason",
       "t1anegative",
       "t1aplace",
-      "t1apowers"
+      "t1acompare",
+      "t1apowers",
+      "t1ainversepowers"
     ]
   },
   {
@@ -22,8 +26,15 @@ const T1A_UNITS=[
     "hours": "6 learning hours",
     "lessons": [
       "t1aunits",
+      "t1aseconds",
+      "t1acalendar",
+      "t1aanalogue",
       "t1aclock",
-      "t1atable"
+      "t1adaynight",
+      "t1atimeline",
+      "t1atable",
+      "t1abusgrid",
+      "t1ajourney"
     ]
   },
   {
@@ -33,9 +44,15 @@ const T1A_UNITS=[
     "hours": "10 learning hours",
     "lessons": [
       "t1amissing",
+      "t1aequations",
+      "t1apartition",
+      "t1aadd",
+      "t1asubtract",
       "t1aregroup",
       "t1aestimate",
-      "t1aparity"
+      "t1awordproblems",
+      "t1aparity",
+      "t1aprove"
     ]
   },
   {
@@ -2638,6 +2655,1995 @@ const T1A_LESSONS=[
     ],
     "halfTerm": "Term 1A",
     "termUnit": "t1aep"
+  },
+  {
+    "id": "t1anumberline",
+    "s": "Maths",
+    "topic": "Term 1A · Numbers and the number system",
+    "title": "Number lines and scale",
+    "goal": "Read labelled and unlabelled intervals on a number line.",
+    "lesson": "Equal physical gaps represent equal numerical steps. Count intervals, not ticks. Find a scale by dividing a known difference by the number of gaps.",
+    "example": "Four equal intervals from −10 to 10 each represent 5: −10, −5, 0, 5, 10.",
+    "qs": [
+      {
+        "q": "Five intervals from 0 to 50: step?",
+        "a": [
+          "10",
+          "5",
+          "50"
+        ],
+        "correct": 0,
+        "why": "50 ÷ 5."
+      },
+      {
+        "q": "Three intervals from −6 to 6: step?",
+        "a": [
+          "6",
+          "4",
+          "3"
+        ],
+        "correct": 1,
+        "why": "12 ÷ 3."
+      },
+      {
+        "q": "Ticks −12, −8, __, 0: missing?",
+        "a": [
+          "4",
+          "−6",
+          "−4"
+        ],
+        "correct": 2,
+        "why": "Step 4."
+      },
+      {
+        "q": "Two equal intervals between 200 and 260: middle?",
+        "a": [
+          "230",
+          "220",
+          "240"
+        ],
+        "correct": 0,
+        "why": "Half of 60 is 30."
+      },
+      {
+        "q": "Ticks 0, 25, 50, __, 100: missing?",
+        "a": [
+          "80",
+          "75",
+          "60"
+        ],
+        "correct": 1,
+        "why": "Step 25."
+      },
+      {
+        "q": "Four intervals from −20 to 0: step?",
+        "a": [
+          "4",
+          "10",
+          "5"
+        ],
+        "correct": 2,
+        "why": "20 ÷ 4."
+      },
+      {
+        "q": "Six intervals from 0 to 300: step?",
+        "a": [
+          "50",
+          "60",
+          "30"
+        ],
+        "correct": 0,
+        "why": "300 ÷ 6."
+      },
+      {
+        "q": "On a line with step 3, two steps left of 2?",
+        "a": [
+          "8",
+          "−4",
+          "−1"
+        ],
+        "correct": 1,
+        "why": "2 − 6."
+      },
+      {
+        "q": "Five ticks make how many gaps?",
+        "a": [
+          "5",
+          "6",
+          "4"
+        ],
+        "correct": 2,
+        "why": "Count spaces."
+      },
+      {
+        "q": "Which is closer to 0?",
+        "a": [
+          "−4",
+          "−9",
+          "8"
+        ],
+        "correct": 0,
+        "why": "Distance is 4."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am1",
+    "challenge": "Draw a number line from −15 to 15 with six equal intervals. Label every tick and explain the scale.",
+    "model": "Step 5; −15, −10, −5, 0, 5, 10, 15.",
+    "extension": "Draw a scale from 120,000 to 180,000 with four equal intervals. Explain where 142,500 belongs.",
+    "extensionModel": "Step 15,000; ticks 120,000, 135,000, 150,000, 165,000, 180,000. 142,500 is halfway between 135,000 and 150,000."
+  },
+  {
+    "id": "t1apatternreason",
+    "s": "Maths",
+    "topic": "Term 1A · Numbers and the number system",
+    "title": "Predicting and explaining growing patterns",
+    "goal": "Connect spatial patterns to changing numerical differences.",
+    "lesson": "Record each figure's size in a table. Compare the increase; a growing pattern may add a different number at every step.",
+    "example": "A row of adjoining squares made from sticks uses 4, 7, 10, 13 sticks: add 3 because each new square shares one side.",
+    "qs": [
+      {
+        "q": "Stick squares: 4, 7, 10, __",
+        "a": [
+          "13",
+          "14",
+          "16"
+        ],
+        "correct": 0,
+        "why": "Add three."
+      },
+      {
+        "q": "A staircase has 1, 3, 6, 10 dots. Next?",
+        "a": [
+          "20",
+          "15",
+          "14"
+        ],
+        "correct": 1,
+        "why": "Add five."
+      },
+      {
+        "q": "Differences in 2, 5, 10, 17?",
+        "a": [
+          "2, 5, 10",
+          "3, 3, 3",
+          "3, 5, 7"
+        ],
+        "correct": 2,
+        "why": "Subtract neighbours."
+      },
+      {
+        "q": "Which pattern grows by a fixed amount?",
+        "a": [
+          "6, 10, 14, 18",
+          "1, 3, 6, 10",
+          "2, 4, 8, 16"
+        ],
+        "correct": 0,
+        "why": "Add four."
+      },
+      {
+        "q": "Triangular dots: 1, 3, 6, 10. Sixth term?",
+        "a": [
+          "20",
+          "21",
+          "18"
+        ],
+        "correct": 1,
+        "why": "Add five then six."
+      },
+      {
+        "q": "Four joined stick squares use 13 sticks. Five use?",
+        "a": [
+          "17",
+          "20",
+          "16"
+        ],
+        "correct": 2,
+        "why": "Add three."
+      },
+      {
+        "q": "Pattern 2, 6, 12, 20. Next using differences 4,6,8?",
+        "a": [
+          "30",
+          "28",
+          "32"
+        ],
+        "correct": 0,
+        "why": "Add ten."
+      },
+      {
+        "q": "Which evidence supports a rule?",
+        "a": [
+          "It uses big numbers.",
+          "It fits every shown step.",
+          "It fits only first step."
+        ],
+        "correct": 1,
+        "why": "Check all shown terms."
+      },
+      {
+        "q": "Which table pairs figure 3 with 9 dots for square arrays?",
+        "a": [
+          "1→1, 2→2, 3→3",
+          "1→2, 2→4, 3→6",
+          "1→1, 2→4, 3→9"
+        ],
+        "correct": 2,
+        "why": "Square the figure number."
+      },
+      {
+        "q": "Why do joined squares need fewer sticks than separate squares?",
+        "a": [
+          "They share sides.",
+          "They have no corners.",
+          "Their sides shrink."
+        ],
+        "correct": 0,
+        "why": "Shared sides are counted once."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am1",
+    "challenge": "Draw figures 1–4 of a dot staircase. Make a table of totals and increases.",
+    "model": "1, 3, 6, 10; increases 2, 3, 4.",
+    "extension": "A row of seven joined squares uses 22 sticks. Explain how to find the number for ten joined squares without drawing all ten.",
+    "extensionModel": "Add 3 per extra square: 22 + 9 = 31. Alternatively 4 + 9 × 3."
+  },
+  {
+    "id": "t1acompare",
+    "s": "Maths",
+    "topic": "Term 1A · Numbers and the number system",
+    "title": "Comparing and ordering large numbers",
+    "goal": "Compare whole numbers by the first differing digit.",
+    "lesson": "Numbers with more digits are larger (for positive integers without leading zero). With equal digit counts compare from left to right.",
+    "example": "562,047 < 562,407 because the hundreds digit is 0 rather than 4.",
+    "qs": [
+      {
+        "q": "Which is larger?",
+        "a": [
+          "712,056",
+          "710,256",
+          "702,156"
+        ],
+        "correct": 0,
+        "why": "Compare thousands."
+      },
+      {
+        "q": "Which sign: 408,321 __ 408,312?",
+        "a": [
+          "=",
+          ">",
+          "<"
+        ],
+        "correct": 1,
+        "why": "Tens digit 2 exceeds 1."
+      },
+      {
+        "q": "Smallest?",
+        "a": [
+          "100,001",
+          "99,900",
+          "90,999"
+        ],
+        "correct": 2,
+        "why": "Fewer digits, then compare."
+      },
+      {
+        "q": "Order ascending: 305, 350, 503",
+        "a": [
+          "305, 350, 503",
+          "503, 350, 305",
+          "350, 305, 503"
+        ],
+        "correct": 0,
+        "why": "Compare hundreds then tens."
+      },
+      {
+        "q": "Which is between 650,000 and 651,000?",
+        "a": [
+          "649,999",
+          "650,901",
+          "651,001"
+        ],
+        "correct": 1,
+        "why": "Within both limits."
+      },
+      {
+        "q": "Digit in 5□2,000 to exceed 562,000?",
+        "a": [
+          "5",
+          "6",
+          "7"
+        ],
+        "correct": 2,
+        "why": "The ten thousands digit must exceed 6."
+      },
+      {
+        "q": "Which is equal to 450,030?",
+        "a": [
+          "400,000 + 50,000 + 30",
+          "400,000 + 5,000 + 30",
+          "450,000 + 300"
+        ],
+        "correct": 0,
+        "why": "Partition accurately."
+      },
+      {
+        "q": "Greatest using 2, 0, 5, 9 once?",
+        "a": [
+          "5,920",
+          "9,520",
+          "9,502"
+        ],
+        "correct": 1,
+        "why": "Order descending."
+      },
+      {
+        "q": "Smallest using 2, 0, 5, 9 once?",
+        "a": [
+          "2,095",
+          "0,259",
+          "2,059"
+        ],
+        "correct": 2,
+        "why": "First digit cannot be zero."
+      },
+      {
+        "q": "Which comparison is correct?",
+        "a": [
+          "99,999 < 100,000",
+          "99,999 > 100,000",
+          "99,999 = 100,000"
+        ],
+        "correct": 0,
+        "why": "One more digit."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am1",
+    "challenge": "Order 507,090; 570,009; 507,900; 570,090 from smallest to largest and explain the decisive digits.",
+    "model": "507,090; 507,900; 570,009; 570,090. Compare ten thousands then hundreds or tens.",
+    "extension": "Make two different six-digit numbers using 0, 1, 2, 4, 7, 8 once. Ensure their difference is exactly 90 and explain.",
+    "extensionModel": "Example 874,210 and 874,120; 210 − 120 = 90."
+  },
+  {
+    "id": "t1ainversepowers",
+    "s": "Maths",
+    "topic": "Term 1A · Numbers and the number system",
+    "title": "Place-value transformations and inverse chains",
+    "goal": "Solve missing factors and reverse successive place-value changes.",
+    "lesson": "Multiplying and dividing by 10 or 100 are inverse operations. Work backwards through a chain in reverse order.",
+    "example": "Start with 530, multiply by 100, divide by 10: 530 → 53,000 → 5,300. Reverse by ×10 then ÷100.",
+    "qs": [
+      {
+        "q": "24 × 10 × 10",
+        "a": [
+          "2,400",
+          "240",
+          "24,000"
+        ],
+        "correct": 0,
+        "why": "Two tens multiply to 100."
+      },
+      {
+        "q": "7,000 ÷ 10 × 100",
+        "a": [
+          "700",
+          "70,000",
+          "7,000"
+        ],
+        "correct": 1,
+        "why": "700 × 100."
+      },
+      {
+        "q": "__ ÷ 100 = 63",
+        "a": [
+          "630",
+          "63,000",
+          "6,300"
+        ],
+        "correct": 2,
+        "why": "Inverse ×100."
+      },
+      {
+        "q": "__ × 100 = 8,400",
+        "a": [
+          "84",
+          "840",
+          "8"
+        ],
+        "correct": 0,
+        "why": "Inverse ÷100."
+      },
+      {
+        "q": "Which undoes ×100 then ÷10?",
+        "a": [
+          "×100 then ÷10",
+          "×10 then ÷100",
+          "÷10 then ×100"
+        ],
+        "correct": 1,
+        "why": "Reverse order and operation."
+      },
+      {
+        "q": "Start 43, finish 430. Operation?",
+        "a": [
+          "÷10",
+          "×100",
+          "×10"
+        ],
+        "correct": 2,
+        "why": "Tenfold increase."
+      },
+      {
+        "q": "Which chain leaves 280 unchanged?",
+        "a": [
+          "×100 then ÷100",
+          "×10 then ÷100",
+          "÷10 then ÷10"
+        ],
+        "correct": 0,
+        "why": "Inverse pair."
+      },
+      {
+        "q": "54,000 ÷ 10 ÷ 100",
+        "a": [
+          "5,400",
+          "54",
+          "540"
+        ],
+        "correct": 1,
+        "why": "Divide by 1,000."
+      },
+      {
+        "q": "__ × 10 ÷ 100 = 25",
+        "a": [
+          "2,500",
+          "25",
+          "250"
+        ],
+        "correct": 2,
+        "why": "Overall ÷10."
+      },
+      {
+        "q": "Which equation is true?",
+        "a": [
+          "16 × 100 = 160 × 10",
+          "16 × 100 = 160 ÷ 10",
+          "16 × 10 = 160 × 10"
+        ],
+        "correct": 0,
+        "why": "Both sides equal 1,600."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am1",
+    "challenge": "Complete and reverse: □ × 100 ÷ 10 = 7,200. Show each step.",
+    "model": "Start 720; 720 × 100 = 72,000; ÷10 = 7,200. Reverse ×10 then ÷100.",
+    "extension": "Find two different two-step chains using ×10, ×100, ÷10 or ÷100 which take 350 to 3,500, or explain why there is only one order pair.",
+    "extensionModel": "×100 then ÷10, or ÷10 then ×100; both have net ×10."
+  },
+  {
+    "id": "t1aseconds",
+    "s": "Maths",
+    "topic": "Term 1A · Time and timetables",
+    "title": "Measuring short durations",
+    "goal": "Use minutes and seconds in practical measurements.",
+    "lesson": "Convert each duration to seconds before comparing. Convert back by grouping 60 seconds into a minute.",
+    "example": "A runner takes 2 min 8 s = 128 s, while another takes 119 s = 1 min 59 s; the second runner is 9 s faster.",
+    "qs": [
+      {
+        "q": "1 min 18 s in seconds?",
+        "a": [
+          "78",
+          "118",
+          "68"
+        ],
+        "correct": 0,
+        "why": "60 + 18."
+      },
+      {
+        "q": "135 s equals?",
+        "a": [
+          "2 min 35 s",
+          "2 min 15 s",
+          "1 min 35 s"
+        ],
+        "correct": 1,
+        "why": "120 + 15."
+      },
+      {
+        "q": "Which is shorter?",
+        "a": [
+          "1 min 45 s",
+          "2 min",
+          "95 s"
+        ],
+        "correct": 2,
+        "why": "95 < 105 < 120."
+      },
+      {
+        "q": "3 min 7 s equals?",
+        "a": [
+          "187 s",
+          "307 s",
+          "177 s"
+        ],
+        "correct": 0,
+        "why": "180 + 7."
+      },
+      {
+        "q": "Difference between 78 s and 91 s?",
+        "a": [
+          "169 s",
+          "13 s",
+          "17 s"
+        ],
+        "correct": 1,
+        "why": "91 − 78."
+      },
+      {
+        "q": "2 min 50 s + 20 s?",
+        "a": [
+          "2 min 70 s",
+          "3 min 20 s",
+          "3 min 10 s"
+        ],
+        "correct": 2,
+        "why": "70 s = 1 min 10 s."
+      },
+      {
+        "q": "5 min minus 45 s?",
+        "a": [
+          "4 min 15 s",
+          "4 min 45 s",
+          "5 min 45 s"
+        ],
+        "correct": 0,
+        "why": "300 − 45 = 255."
+      },
+      {
+        "q": "A timer counts from 1:30 down to 0:48. Elapsed?",
+        "a": [
+          "38 s",
+          "42 s",
+          "82 s"
+        ],
+        "correct": 1,
+        "why": "90 − 48."
+      },
+      {
+        "q": "Three 40-second rounds?",
+        "a": [
+          "1 min 20 s",
+          "3 min",
+          "2 min"
+        ],
+        "correct": 2,
+        "why": "120 s."
+      },
+      {
+        "q": "Closest to 2 min?",
+        "a": [
+          "117 s",
+          "108 s",
+          "130 s"
+        ],
+        "correct": 0,
+        "why": "Difference 3 seconds."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am2",
+    "challenge": "Record times 1 min 42 s, 96 s and 1 min 39 s in seconds. Rank fastest to slowest.",
+    "model": "102 s, 96 s, 99 s; 96, 99, 102.",
+    "extension": "Design a 4-minute exercise circuit of three different timed activities with a 15-second rest between activities. Give a schedule that adds to four minutes.",
+    "extensionModel": "Example 60 + 15 + 75 + 15 + 75 = 240 s."
+  },
+  {
+    "id": "t1acalendar",
+    "s": "Maths",
+    "topic": "Term 1A · Time and timetables",
+    "title": "Days, weeks and calendars",
+    "goal": "Read calendar information and count dates correctly.",
+    "lesson": "Weeks contain seven days. To count elapsed days, do not count the starting date; counting inclusive dates is different.",
+    "example": "If Monday is the 3rd, the following Monday is the 10th: seven days later.",
+    "qs": [
+      {
+        "q": "Monday 3rd plus 7 days?",
+        "a": [
+          "Monday 10th",
+          "Sunday 9th",
+          "Tuesday 11th"
+        ],
+        "correct": 0,
+        "why": "One week later."
+      },
+      {
+        "q": "14 days equals?",
+        "a": [
+          "3 weeks",
+          "2 weeks",
+          "1 week 4 days"
+        ],
+        "correct": 1,
+        "why": "14 ÷ 7."
+      },
+      {
+        "q": "Wednesday 8th plus 3 days?",
+        "a": [
+          "Friday 10th",
+          "Sunday 12th",
+          "Saturday 11th"
+        ],
+        "correct": 2,
+        "why": "Count three days."
+      },
+      {
+        "q": "Friday 21st minus 4 days?",
+        "a": [
+          "Monday 17th",
+          "Tuesday 18th",
+          "Sunday 16th"
+        ],
+        "correct": 0,
+        "why": "Count back four."
+      },
+      {
+        "q": "30-day month, day after the 30th?",
+        "a": [
+          "29th",
+          "1st next month",
+          "31st"
+        ],
+        "correct": 1,
+        "why": "New month begins."
+      },
+      {
+        "q": "From 12th to 19th elapsed days?",
+        "a": [
+          "8",
+          "6",
+          "7"
+        ],
+        "correct": 2,
+        "why": "19 − 12."
+      },
+      {
+        "q": "Including both 12th and 19th, how many dates?",
+        "a": [
+          "8",
+          "7",
+          "6"
+        ],
+        "correct": 0,
+        "why": "Count endpoints too."
+      },
+      {
+        "q": "3 weeks 2 days?",
+        "a": [
+          "21 days",
+          "23 days",
+          "32 days"
+        ],
+        "correct": 1,
+        "why": "21 + 2."
+      },
+      {
+        "q": "If 1st is Tuesday, 15th is?",
+        "a": [
+          "Monday",
+          "Wednesday",
+          "Tuesday"
+        ],
+        "correct": 2,
+        "why": "Two weeks later."
+      },
+      {
+        "q": "Which lasts longest?",
+        "a": [
+          "22 days",
+          "3 weeks",
+          "2 weeks 5 days"
+        ],
+        "correct": 0,
+        "why": "22 > 21 > 19."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am2",
+    "challenge": "Draw a calendar strip beginning Tuesday 1st for 14 dates. Mark the Fridays and explain your pattern.",
+    "model": "Fridays 4th and 11th, seven days apart.",
+    "extension": "An event runs from 6th to 10th inclusive. A second begins three days after it ends. Give its start date and number of dates in the first event.",
+    "extensionModel": "13th; five dates, 6–10 inclusive."
+  },
+  {
+    "id": "t1aanalogue",
+    "s": "Maths",
+    "topic": "Term 1A · Time and timetables",
+    "title": "Reading and drawing analogue clocks",
+    "goal": "Interpret hour and minute hand positions precisely.",
+    "lesson": "The hour hand moves continuously, not just on the hour. The minute hand points to five-minute marks; count small marks for individual minutes.",
+    "example": "At 2:35, the minute hand points at 7; the hour hand is between 2 and 3, nearer 3.",
+    "qs": [
+      {
+        "q": "Minute hand at 4?",
+        "a": [
+          "20 min",
+          "4 min",
+          "40 min"
+        ],
+        "correct": 0,
+        "why": "4 × 5."
+      },
+      {
+        "q": "Hour hand between 6 and 7, minute hand at 6?",
+        "a": [
+          "6:06",
+          "6:30",
+          "7:30"
+        ],
+        "correct": 1,
+        "why": "Half past six."
+      },
+      {
+        "q": "Minute hand at 11, hour hand just before 4?",
+        "a": [
+          "4:55",
+          "4:05",
+          "3:55"
+        ],
+        "correct": 2,
+        "why": "Five to four."
+      },
+      {
+        "q": "At 9:10 where is hour hand?",
+        "a": [
+          "Just past 9",
+          "Exactly 10",
+          "Just before 9"
+        ],
+        "correct": 0,
+        "why": "Ten minutes into nine."
+      },
+      {
+        "q": "Minute hand three small ticks after 2?",
+        "a": [
+          "12 min",
+          "13 min",
+          "23 min"
+        ],
+        "correct": 1,
+        "why": "10 + 3."
+      },
+      {
+        "q": "At 5:45 hour hand is?",
+        "a": [
+          "Exactly 5",
+          "Between 4 and 5",
+          "Nearer 6 than 5"
+        ],
+        "correct": 2,
+        "why": "45 minutes into five."
+      },
+      {
+        "q": "Twenty to eight?",
+        "a": [
+          "7:40",
+          "8:20",
+          "8:40"
+        ],
+        "correct": 0,
+        "why": "20 before eight."
+      },
+      {
+        "q": "At 12:05 minute hand points to?",
+        "a": [
+          "12",
+          "1",
+          "5"
+        ],
+        "correct": 1,
+        "why": "Five minutes."
+      },
+      {
+        "q": "At 1:50 hour hand?",
+        "a": [
+          "Exactly 1",
+          "Nearer 12",
+          "Nearer 2 than 1"
+        ],
+        "correct": 2,
+        "why": "50 minutes into one."
+      },
+      {
+        "q": "Minute hand moves 15 min: fraction of turn?",
+        "a": [
+          "Quarter",
+          "Half",
+          "Whole"
+        ],
+        "correct": 0,
+        "why": "15/60 = 1/4."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am2",
+    "challenge": "Draw faces showing 10:25, 3:50 and 12:05. Describe both hands for each.",
+    "model": "Minute hand at 5, 10, 1; hour hand just under halfway to 11, near 4, just after 12.",
+    "extension": "Explain why drawing the hour hand exactly on 8 at 8:55 is incorrect. Draw a corrected face.",
+    "extensionModel": "55 minutes into eight means the hour hand is nearly at nine."
+  },
+  {
+    "id": "t1adaynight",
+    "s": "Maths",
+    "topic": "Term 1A · Time and timetables",
+    "title": "AM, PM and daily routines",
+    "goal": "Use 12-hour notation to sequence events across a day.",
+    "lesson": "AM runs from midnight to before midday; PM runs from midday to before midnight. Use 24-hour time as a comparison tool.",
+    "example": "8:15 am comes before 12:10 pm, which comes before 6:45 pm.",
+    "qs": [
+      {
+        "q": "Which is earlier?",
+        "a": [
+          "7:40 am",
+          "7:15 pm",
+          "12:05 pm"
+        ],
+        "correct": 0,
+        "why": "Morning comes first."
+      },
+      {
+        "q": "12:00 am means?",
+        "a": [
+          "Afternoon",
+          "Midnight",
+          "Midday"
+        ],
+        "correct": 1,
+        "why": "Start of day."
+      },
+      {
+        "q": "12:00 pm means?",
+        "a": [
+          "Midnight",
+          "Evening",
+          "Midday"
+        ],
+        "correct": 2,
+        "why": "Middle of day."
+      },
+      {
+        "q": "School begins 8:30 am and ends 3 pm. End is?",
+        "a": [
+          "15:00",
+          "03:00",
+          "13:00"
+        ],
+        "correct": 0,
+        "why": "3 pm + 12."
+      },
+      {
+        "q": "Which order is correct?",
+        "a": [
+          "12 pm, 9 am, 2 pm",
+          "9 am, 12 pm, 2 pm",
+          "2 pm, 9 am, 12 pm"
+        ],
+        "correct": 1,
+        "why": "Time order."
+      },
+      {
+        "q": "11:55 am plus 10 min?",
+        "a": [
+          "12:05 am",
+          "11:65 am",
+          "12:05 pm"
+        ],
+        "correct": 2,
+        "why": "Cross midday."
+      },
+      {
+        "q": "11:50 pm plus 20 min?",
+        "a": [
+          "12:10 am next day",
+          "12:10 pm",
+          "11:70 pm"
+        ],
+        "correct": 0,
+        "why": "Cross midnight."
+      },
+      {
+        "q": "Which is a morning time?",
+        "a": [
+          "13:30",
+          "00:45",
+          "19:00"
+        ],
+        "correct": 1,
+        "why": "After midnight."
+      },
+      {
+        "q": "4:05 pm equals?",
+        "a": [
+          "04:05",
+          "14:05",
+          "16:05"
+        ],
+        "correct": 2,
+        "why": "Add twelve."
+      },
+      {
+        "q": "Which is later?",
+        "a": [
+          "8 pm",
+          "11 am",
+          "12 pm"
+        ],
+        "correct": 0,
+        "why": "Evening follows midday."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am2",
+    "challenge": "Put these events in order and write 24-hour times: dinner 6:20 pm, breakfast 7:05 am, lunch 12:15 pm, bedtime 9:30 pm.",
+    "model": "07:05, 12:15, 18:20, 21:30.",
+    "extension": "Write a fictional daily routine with five times, including one before noon and one after noon. Explain how you avoided AM/PM confusion.",
+    "extensionModel": "Accept accurate 12-/24-hour equivalents and chronological order."
+  },
+  {
+    "id": "t1atimeline",
+    "s": "Maths",
+    "topic": "Term 1A · Time and timetables",
+    "title": "Finding start and finish times",
+    "goal": "Solve forward and backward time problems using a timeline.",
+    "lesson": "A start plus duration gives the finish. A finish minus duration gives the start. Break a duration at the hour.",
+    "example": "A workshop ends 14:10 and lasts 45 minutes: back 10 to 14:00 and 35 to 13:25.",
+    "qs": [
+      {
+        "q": "Start 09:35, duration 20 min?",
+        "a": [
+          "09:55",
+          "10:05",
+          "09:15"
+        ],
+        "correct": 0,
+        "why": "Add twenty."
+      },
+      {
+        "q": "Start 10:45, duration 35 min?",
+        "a": [
+          "10:80",
+          "11:20",
+          "11:35"
+        ],
+        "correct": 1,
+        "why": "15 + 20."
+      },
+      {
+        "q": "Finish 12:05, duration 25 min. Start?",
+        "a": [
+          "11:50",
+          "12:30",
+          "11:40"
+        ],
+        "correct": 2,
+        "why": "Back 5 then 20."
+      },
+      {
+        "q": "Start 15:15, duration 1 h 10 min?",
+        "a": [
+          "16:25",
+          "16:15",
+          "15:25"
+        ],
+        "correct": 0,
+        "why": "Add 70 min."
+      },
+      {
+        "q": "Finish 17:00, duration 90 min. Start?",
+        "a": [
+          "15:10",
+          "15:30",
+          "16:30"
+        ],
+        "correct": 1,
+        "why": "Back 1 h 30."
+      },
+      {
+        "q": "Start 08:55, duration 5 min?",
+        "a": [
+          "08:60",
+          "09:05",
+          "09:00"
+        ],
+        "correct": 2,
+        "why": "Next hour."
+      },
+      {
+        "q": "Finish 00:15, duration 30 min. Start?",
+        "a": [
+          "23:45 previous day",
+          "00:45",
+          "23:15 same day"
+        ],
+        "correct": 0,
+        "why": "Cross midnight."
+      },
+      {
+        "q": "Start 13:20, finish 14:05. Duration?",
+        "a": [
+          "35 min",
+          "45 min",
+          "85 min"
+        ],
+        "correct": 1,
+        "why": "40 + 5."
+      },
+      {
+        "q": "Which equation finds start?",
+        "a": [
+          "Finish + duration",
+          "Duration − finish",
+          "Finish − duration"
+        ],
+        "correct": 2,
+        "why": "Reverse addition."
+      },
+      {
+        "q": "A 25-min task starts 09:50 then 10-min break. Finish break?",
+        "a": [
+          "10:25",
+          "10:15",
+          "10:35"
+        ],
+        "correct": 0,
+        "why": "09:50 + 35 min."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am2",
+    "challenge": "A club finishes at 16:25 and lasts 1 h 15 min. Draw a backward timeline.",
+    "model": "15:10 start; back 25 to 16:00, then 50 to 15:10.",
+    "extension": "A film ends 19:05. It lasts 1 h 40 min, including a 10-minute interval. Find start and actual film duration.",
+    "extensionModel": "17:25; actual film 90 minutes."
+  },
+  {
+    "id": "t1abusgrid",
+    "s": "Maths",
+    "topic": "Term 1A · Time and timetables",
+    "title": "Reading a two-way timetable",
+    "goal": "Use rows and columns to retrieve and compare journey information.",
+    "lesson": "A timetable has stops in one direction and services in another. Follow the same service column down the stops; do not combine times from different buses.",
+    "example": "Bus A: Park 08:05, School 08:20, Pier 08:45. Bus B: Park 08:25, School 08:42, Pier 09:00.",
+    "qs": [
+      {
+        "q": "Bus A leaves Park when?",
+        "a": [
+          "08:05",
+          "08:20",
+          "08:25"
+        ],
+        "correct": 0,
+        "why": "Read the first stop for A."
+      },
+      {
+        "q": "Bus B reaches School when?",
+        "a": [
+          "09:00",
+          "08:42",
+          "08:20"
+        ],
+        "correct": 1,
+        "why": "Read B at School."
+      },
+      {
+        "q": "A: Park to School duration?",
+        "a": [
+          "17 min",
+          "25 min",
+          "15 min"
+        ],
+        "correct": 2,
+        "why": "08:20 − 08:05."
+      },
+      {
+        "q": "B: School to Pier duration?",
+        "a": [
+          "18 min",
+          "25 min",
+          "22 min"
+        ],
+        "correct": 0,
+        "why": "09:00 − 08:42."
+      },
+      {
+        "q": "A: Park to Pier duration?",
+        "a": [
+          "20 min",
+          "40 min",
+          "35 min"
+        ],
+        "correct": 1,
+        "why": "08:45 − 08:05."
+      },
+      {
+        "q": "Which bus reaches Pier first?",
+        "a": [
+          "B",
+          "Same time",
+          "A"
+        ],
+        "correct": 2,
+        "why": "08:45 before 09:00."
+      },
+      {
+        "q": "Arrive Park 08:10. Earliest bus?",
+        "a": [
+          "B",
+          "A",
+          "Neither"
+        ],
+        "correct": 0,
+        "why": "A already left."
+      },
+      {
+        "q": "B: Park to Pier duration?",
+        "a": [
+          "25 min",
+          "35 min",
+          "40 min"
+        ],
+        "correct": 1,
+        "why": "09:00 − 08:25."
+      },
+      {
+        "q": "Which service takes less time overall?",
+        "a": [
+          "A",
+          "Both equal",
+          "B"
+        ],
+        "correct": 2,
+        "why": "35 < 40."
+      },
+      {
+        "q": "Time between departures at Park?",
+        "a": [
+          "20 min",
+          "22 min",
+          "15 min"
+        ],
+        "correct": 0,
+        "why": "08:25 − 08:05."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am2",
+    "challenge": "Copy the two-service timetable as a table. Add a Bus C leaving Park at 08:45, taking 16 min to School and 19 more to Pier.",
+    "model": "C: Park 08:45; School 09:01; Pier 09:20.",
+    "extension": "You need to reach the Pier before 09:10 and cannot reach Park until 08:15. Explain which bus works and your total time if you arrive Park at 08:15.",
+    "extensionModel": "B: wait 10 min, journey 35 min, total 45 min; arrive 09:00."
+  },
+  {
+    "id": "t1ajourney",
+    "s": "Maths",
+    "topic": "Term 1A · Time and timetables",
+    "title": "Planning journeys with waiting times",
+    "goal": "Combine travel, waiting and deadline constraints.",
+    "lesson": "Total elapsed time includes waiting as well as travel. Work backwards from a deadline to check a plan is possible.",
+    "example": "Leave at 08:10, walk 12 minutes, wait 8 minutes, bus takes 25 minutes: arrive 08:55.",
+    "qs": [
+      {
+        "q": "Walk 12 min, wait 8, bus 25. Total?",
+        "a": [
+          "45 min",
+          "37 min",
+          "35 min"
+        ],
+        "correct": 0,
+        "why": "12 + 8 + 25."
+      },
+      {
+        "q": "Start 09:15, total 45 min. Arrival?",
+        "a": [
+          "10:15",
+          "10:00",
+          "09:60"
+        ],
+        "correct": 1,
+        "why": "Add duration."
+      },
+      {
+        "q": "Deadline 11:00, journey 35 min. Latest start?",
+        "a": [
+          "10:35",
+          "11:35",
+          "10:25"
+        ],
+        "correct": 2,
+        "why": "Subtract 35."
+      },
+      {
+        "q": "Train arrives 12:10, next leaves 12:24. Wait?",
+        "a": [
+          "14 min",
+          "24 min",
+          "34 min"
+        ],
+        "correct": 0,
+        "why": "24 − 10."
+      },
+      {
+        "q": "Two legs 25 and 35 min, wait 10. Total?",
+        "a": [
+          "80 min",
+          "70 min",
+          "60 min"
+        ],
+        "correct": 1,
+        "why": "25 + 35 + 10."
+      },
+      {
+        "q": "Arrive 14:05, deadline 14:20. Spare time?",
+        "a": [
+          "25 min",
+          "5 min",
+          "15 min"
+        ],
+        "correct": 2,
+        "why": "20 − 5."
+      },
+      {
+        "q": "A leaves 09:00 arrives 09:40; B 09:15 arrives 09:45. Earlier arrival?",
+        "a": [
+          "A",
+          "B",
+          "Same"
+        ],
+        "correct": 0,
+        "why": "09:40 earlier."
+      },
+      {
+        "q": "Which journey shorter?",
+        "a": [
+          "Same",
+          "B (30 min)",
+          "A (40 min)"
+        ],
+        "correct": 1,
+        "why": "30 < 40."
+      },
+      {
+        "q": "Leave 10:50, travel 20, wait 10, travel 15. Arrive?",
+        "a": [
+          "11:25",
+          "11:45",
+          "11:35"
+        ],
+        "correct": 2,
+        "why": "45 minutes later."
+      },
+      {
+        "q": "Why include a buffer?",
+        "a": [
+          "Allow for delays",
+          "Make journey longer on purpose",
+          "Ignore deadlines"
+        ],
+        "correct": 0,
+        "why": "Buffer protects arrival time."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am2",
+    "challenge": "Plan to reach a library by 10:30. Walk 15 min to bus, wait 10 min, ride 25 min, walk 5 min. Find latest departure.",
+    "model": "55 minutes total; leave by 09:35.",
+    "extension": "Two routes: A departs 09:10, rides 40 min, then walks 8; B departs 09:25, rides 20, then walks 12. Which arrives earlier and by how much?",
+    "extensionModel": "A 09:58; B 09:57; B one minute earlier."
+  },
+  {
+    "id": "t1aequations",
+    "s": "Maths",
+    "topic": "Term 1A · Addition and subtraction of whole numbers",
+    "title": "Equality and balanced equations",
+    "goal": "Understand the equals sign as a balance, not a command to calculate.",
+    "lesson": "Both sides of an equals sign have the same value. Adjust one addend and compensate in the other to preserve the sum.",
+    "example": "38 + 27 = 40 + 25 because moving 2 from 27 to 38 keeps the total unchanged.",
+    "qs": [
+      {
+        "q": "36 + 24 = 30 + __",
+        "a": [
+          "30",
+          "24",
+          "60"
+        ],
+        "correct": 0,
+        "why": "Both equal 60."
+      },
+      {
+        "q": "72 − 19 = 73 − __",
+        "a": [
+          "19",
+          "20",
+          "18"
+        ],
+        "correct": 1,
+        "why": "Increase both by one."
+      },
+      {
+        "q": "Which is balanced?",
+        "a": [
+          "18 + 12 = 20 + 12",
+          "18 + 12 = 18 − 12",
+          "18 + 12 = 20 + 10"
+        ],
+        "correct": 2,
+        "why": "Both sides equal 30."
+      },
+      {
+        "q": "56 + 17 = 57 + __",
+        "a": [
+          "16",
+          "18",
+          "17"
+        ],
+        "correct": 0,
+        "why": "Compensate by subtracting 1."
+      },
+      {
+        "q": "82 − 29 = 83 − __",
+        "a": [
+          "29",
+          "30",
+          "28"
+        ],
+        "correct": 1,
+        "why": "Increase both by one."
+      },
+      {
+        "q": "44 + __ = 45 + 18",
+        "a": [
+          "17",
+          "18",
+          "19"
+        ],
+        "correct": 2,
+        "why": "Right total 63."
+      },
+      {
+        "q": "100 − 38 = 99 − __",
+        "a": [
+          "37",
+          "39",
+          "38"
+        ],
+        "correct": 0,
+        "why": "Decrease both by one."
+      },
+      {
+        "q": "Which preserves sum 29 + 16?",
+        "a": [
+          "29 + 15",
+          "30 + 15",
+          "30 + 16"
+        ],
+        "correct": 1,
+        "why": "One up, one down."
+      },
+      {
+        "q": "Which preserves difference 61 − 28?",
+        "a": [
+          "63 − 28",
+          "61 − 30",
+          "63 − 30"
+        ],
+        "correct": 2,
+        "why": "Both increase by two."
+      },
+      {
+        "q": "What does = mean?",
+        "a": [
+          "Both sides have equal value",
+          "Only calculate left to right",
+          "The next number is larger"
+        ],
+        "correct": 0,
+        "why": "Equality is balance."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am3",
+    "challenge": "Complete three balanced equations: 48 + 26 = 50 + □; 93 − 38 = 95 − □; 27 + □ = 30 + 15.",
+    "model": "24; 40; 18. Explain both sides have the same value.",
+    "extension": "Write two equivalent forms of 198 + 357 and two of 503 − 198. Explain compensation.",
+    "extensionModel": "200 + 355; 197 + 358. 505 − 200; 500 − 195."
+  },
+  {
+    "id": "t1apartition",
+    "s": "Maths",
+    "topic": "Term 1A · Addition and subtraction of whole numbers",
+    "title": "Composing and decomposing numbers",
+    "goal": "Partition numbers flexibly to support addition and subtraction.",
+    "lesson": "A number can be regrouped in many equivalent ways, including exchanging thousands for hundreds or hundreds for tens.",
+    "example": "4,205 = 4,000 + 200 + 5 = 3,000 + 1,200 + 5. Flexible partitioning helps subtract 600.",
+    "qs": [
+      {
+        "q": "Which equals 3,425?",
+        "a": [
+          "3,000 + 400 + 20 + 5",
+          "3,000 + 40 + 20 + 5",
+          "3,400 + 25 + 5"
+        ],
+        "correct": 0,
+        "why": "Place values."
+      },
+      {
+        "q": "4,000 exchanged into hundreds?",
+        "a": [
+          "400",
+          "40",
+          "4"
+        ],
+        "correct": 1,
+        "why": "4,000 ÷ 100."
+      },
+      {
+        "q": "Which equals 2,300?",
+        "a": [
+          "2,000 + 30",
+          "1,200 + 1,000",
+          "1,000 + 1,300"
+        ],
+        "correct": 2,
+        "why": "Add parts."
+      },
+      {
+        "q": "Seven hundreds equal how many tens?",
+        "a": [
+          "70",
+          "7",
+          "700"
+        ],
+        "correct": 0,
+        "why": "Each hundred has 10 tens."
+      },
+      {
+        "q": "5,012 = 4,000 + __ + 12",
+        "a": [
+          "10",
+          "1,000",
+          "100"
+        ],
+        "correct": 1,
+        "why": "Remaining thousand."
+      },
+      {
+        "q": "Split 68 to subtract from 204 efficiently.",
+        "a": [
+          "6 + 2",
+          "60 + 18",
+          "4 + 64"
+        ],
+        "correct": 2,
+        "why": "Subtract four to reach 200, then 64."
+      },
+      {
+        "q": "Which is a valid split of 790?",
+        "a": [
+          "700 + 90",
+          "700 + 9",
+          "79 + 90"
+        ],
+        "correct": 0,
+        "why": "Sum equals 790."
+      },
+      {
+        "q": "3,000 + 14 hundreds?",
+        "a": [
+          "3,014",
+          "4,400",
+          "3,140"
+        ],
+        "correct": 1,
+        "why": "14 hundreds = 1,400."
+      },
+      {
+        "q": "Regroup 602 as 5 hundreds + __ tens + 2 ones.",
+        "a": [
+          "1",
+          "6",
+          "10"
+        ],
+        "correct": 2,
+        "why": "Exchange 100 for 10 tens."
+      },
+      {
+        "q": "Which equals 5,006?",
+        "a": [
+          "4,000 + 1,006",
+          "5,000 + 60",
+          "500 + 6"
+        ],
+        "correct": 0,
+        "why": "Add parts."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am3",
+    "challenge": "Write three different partitions of 6,304, including one with more than nine hundreds.",
+    "model": "6,000 + 300 + 4; 5,000 + 1,300 + 4; 6,000 + 290 + 14.",
+    "extension": "Use flexible partitioning to calculate 3,002 − 786. Show each exchange or mental step.",
+    "extensionModel": "3,002 − 800 + 14 = 2,216; or valid regrouping."
+  },
+  {
+    "id": "t1aadd",
+    "s": "Maths",
+    "topic": "Term 1A · Addition and subtraction of whole numbers",
+    "title": "Column addition across place values",
+    "goal": "Add larger whole numbers, including multiple regroupings.",
+    "lesson": "Write digits in the correct columns. When a column totals ten or more, record the ones and regroup the tens into the next column.",
+    "example": "28,746 + 13,985 = 42,731; regroup from ones through thousands.",
+    "qs": [
+      {
+        "q": "5,784 + 2,697",
+        "a": [
+          "8,481",
+          "8,371",
+          "7,481"
+        ],
+        "correct": 0,
+        "why": "Add aligned columns."
+      },
+      {
+        "q": "14,806 + 7,295",
+        "a": [
+          "22,011",
+          "22,101",
+          "21,101"
+        ],
+        "correct": 1,
+        "why": "Regroup across columns."
+      },
+      {
+        "q": "39,999 + 2",
+        "a": [
+          "39,991",
+          "40,002",
+          "40,001"
+        ],
+        "correct": 2,
+        "why": "Carry through nines."
+      },
+      {
+        "q": "6,030 + 4,078",
+        "a": [
+          "10,108",
+          "10,018",
+          "9,108"
+        ],
+        "correct": 0,
+        "why": "Add aligned places."
+      },
+      {
+        "q": "7,687 + 1,326",
+        "a": [
+          "9,103",
+          "9,013",
+          "8,913"
+        ],
+        "correct": 1,
+        "why": "Regroup."
+      },
+      {
+        "q": "52,406 + 8,759",
+        "a": [
+          "60,165",
+          "61,065",
+          "61,165"
+        ],
+        "correct": 2,
+        "why": "Add columns."
+      },
+      {
+        "q": "800 + 79 + 6",
+        "a": [
+          "885",
+          "875",
+          "895"
+        ],
+        "correct": 0,
+        "why": "Combine place values."
+      },
+      {
+        "q": "Which is sensible for 18,998 + 3,004?",
+        "a": [
+          "23,002",
+          "22,002",
+          "21,002"
+        ],
+        "correct": 1,
+        "why": "Near 19,000 + 3,000."
+      },
+      {
+        "q": "In 7 + 8 ones, regroup?",
+        "a": [
+          "15 tens",
+          "5 tens and 1 one",
+          "1 ten and 5 ones"
+        ],
+        "correct": 2,
+        "why": "15 ones."
+      },
+      {
+        "q": "6,999 + 6,999",
+        "a": [
+          "13,998",
+          "12,998",
+          "13,898"
+        ],
+        "correct": 0,
+        "why": "7,000 + 7,000 − 2."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am3",
+    "challenge": "Calculate 47,586 + 28,749 and explain two exchanges.",
+    "model": "76,335. Ones 6+9=15; tens 8+4+1=13; hundreds 5+7+1=13; thousands 7+8+1=16.",
+    "extension": "Three classes collect 1,486, 2,975 and 3,608 points. Show written addition and check with an estimate.",
+    "extensionModel": "8,069; estimate 1,500 + 3,000 + 3,600 = 8,100."
+  },
+  {
+    "id": "t1asubtract",
+    "s": "Maths",
+    "topic": "Term 1A · Addition and subtraction of whole numbers",
+    "title": "Column subtraction across zeros",
+    "goal": "Regroup across empty place values and check with addition.",
+    "lesson": "If the next column has zero, exchange from the nearest non-zero column and pass the value along. Check by adding the difference to the subtracted number.",
+    "example": "20,004 − 8,759 = 11,245. Addition check: 11,245 + 8,759 = 20,004.",
+    "qs": [
+      {
+        "q": "9,000 − 3,486",
+        "a": [
+          "5,514",
+          "5,524",
+          "6,514"
+        ],
+        "correct": 0,
+        "why": "Regroup across zeros."
+      },
+      {
+        "q": "12,005 − 4,786",
+        "a": [
+          "8,219",
+          "7,219",
+          "7,229"
+        ],
+        "correct": 1,
+        "why": "Exchange from thousands."
+      },
+      {
+        "q": "30,000 − 1",
+        "a": [
+          "29,990",
+          "30,001",
+          "29,999"
+        ],
+        "correct": 2,
+        "why": "One less."
+      },
+      {
+        "q": "6,102 − 2,987",
+        "a": [
+          "3,115",
+          "3,125",
+          "4,115"
+        ],
+        "correct": 0,
+        "why": "Regroup."
+      },
+      {
+        "q": "80,030 − 19,058",
+        "a": [
+          "60,982",
+          "60,972",
+          "61,972"
+        ],
+        "correct": 1,
+        "why": "Exchange through zeros."
+      },
+      {
+        "q": "4,800 − 786",
+        "a": [
+          "4,024",
+          "3,014",
+          "4,014"
+        ],
+        "correct": 2,
+        "why": "Align digits."
+      },
+      {
+        "q": "Which checks 6,000 − 1,857 = 4,143?",
+        "a": [
+          "4,143 + 1,857 = 6,000",
+          "4,143 − 1,857 = 6,000",
+          "6,000 + 1,857 = 4,143"
+        ],
+        "correct": 0,
+        "why": "Inverse."
+      },
+      {
+        "q": "When a tens column is zero, what can be exchanged?",
+        "a": [
+          "One ten for ten hundreds",
+          "One hundred for ten tens",
+          "One one for ten tens"
+        ],
+        "correct": 1,
+        "why": "Equivalent values."
+      },
+      {
+        "q": "25,010 − 7,999",
+        "a": [
+          "17,001",
+          "18,011",
+          "17,011"
+        ],
+        "correct": 2,
+        "why": "Subtract 8,000 then add 1."
+      },
+      {
+        "q": "Which is near 12,000 − 3,900?",
+        "a": [
+          "8,100",
+          "15,900",
+          "9,900"
+        ],
+        "correct": 0,
+        "why": "Estimate difference."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am3",
+    "challenge": "Calculate 50,002 − 18,675. Show regrouping and inverse check.",
+    "model": "31,327; 31,327 + 18,675 = 50,002.",
+    "extension": "A stadium has 26,000 tickets; 18,946 sold. Then 125 more sell. How many remain?",
+    "extensionModel": "26,000 − 18,946 − 125 = 6,929."
+  },
+  {
+    "id": "t1awordproblems",
+    "s": "Maths",
+    "topic": "Term 1A · Addition and subtraction of whole numbers",
+    "title": "Multi-step addition and subtraction problems",
+    "goal": "Represent a situation, choose operations and explain an answer in context.",
+    "lesson": "Read the question, identify the quantities and what changes. Draw a bar model or write a calculation for each step, then check the result.",
+    "example": "A shop had 2,480 pencils, sold 675, then received 540: 2,480 − 675 + 540 = 2,345.",
+    "qs": [
+      {
+        "q": "School has 385 pupils, 46 join, 18 leave. Total?",
+        "a": [
+          "413",
+          "449",
+          "431"
+        ],
+        "correct": 0,
+        "why": "385 + 46 − 18."
+      },
+      {
+        "q": "A team scores 1,245 then 986. Total?",
+        "a": [
+          "2,241",
+          "2,231",
+          "2,131"
+        ],
+        "correct": 1,
+        "why": "Add scores."
+      },
+      {
+        "q": "Target 5,000, collected 3,786. More needed?",
+        "a": [
+          "1,224",
+          "8,786",
+          "1,214"
+        ],
+        "correct": 2,
+        "why": "Find difference."
+      },
+      {
+        "q": "A has 860, B has 125 fewer. B?",
+        "a": [
+          "735",
+          "985",
+          "745"
+        ],
+        "correct": 0,
+        "why": "Subtract 125."
+      },
+      {
+        "q": "A 735, B 860. Combined?",
+        "a": [
+          "1,605",
+          "1,595",
+          "1,495"
+        ],
+        "correct": 1,
+        "why": "Add both."
+      },
+      {
+        "q": "Store 4,000, sells 1,298 and 764. Left?",
+        "a": [
+          "2,062",
+          "2,938",
+          "1,938"
+        ],
+        "correct": 2,
+        "why": "4,000 − 2,062."
+      },
+      {
+        "q": "Which expression represents gain 210 then loss 60 from 720?",
+        "a": [
+          "720 + 210 − 60",
+          "720 − 210 + 60",
+          "720 + 210 + 60"
+        ],
+        "correct": 0,
+        "why": "Gain then loss."
+      },
+      {
+        "q": "A walk 4,600 m, another 3,850 m. Difference?",
+        "a": [
+          "850 m",
+          "750 m",
+          "8,450 m"
+        ],
+        "correct": 1,
+        "why": "Subtract."
+      },
+      {
+        "q": "Budget 2,500; spent 1,245 and 390. Left?",
+        "a": [
+          "965",
+          "1,635",
+          "865"
+        ],
+        "correct": 2,
+        "why": "2,500 − 1,635."
+      },
+      {
+        "q": "A number is 450 more than 1,870. Then subtract 180.",
+        "a": [
+          "2,140",
+          "2,500",
+          "1,600"
+        ],
+        "correct": 0,
+        "why": "1,870 + 450 − 180."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am3",
+    "challenge": "A school fair raises 8,240 baht, spends 2,785 on materials and receives another 1,396. Write a calculation and explain the result.",
+    "model": "8,240 − 2,785 + 1,396 = 6,851 baht.",
+    "extension": "Create a two-step comparison problem involving three classes; draw a bar model and solve it.",
+    "extensionModel": "Accept a coherent problem, correct operations and context-labelled answer."
+  },
+  {
+    "id": "t1aprove",
+    "s": "Maths",
+    "topic": "Term 1A · Addition and subtraction of whole numbers",
+    "title": "Testing conjectures and finding counterexamples",
+    "goal": "Distinguish a generalisation, example, counterexample and explanation.",
+    "lesson": "A counterexample disproves an always statement. Examples can suggest a pattern but explaining with pairs or structure makes an argument stronger.",
+    "example": "Claim: an even number plus an odd number is even. Counterexample: 8 + 5 = 13. A paired group plus one leftover gives an odd result.",
+    "qs": [
+      {
+        "q": "Counterexample to every even number ending in 0?",
+        "a": [
+          "14",
+          "20",
+          "30"
+        ],
+        "correct": 0,
+        "why": "14 is even but ends in 4."
+      },
+      {
+        "q": "Which is always true?",
+        "a": [
+          "Even + odd is even",
+          "Even + even is even",
+          "Odd + odd is odd"
+        ],
+        "correct": 1,
+        "why": "Pairs plus pairs."
+      },
+      {
+        "q": "Counterexample to all odd numbers less than 10?",
+        "a": [
+          "7",
+          "3",
+          "11"
+        ],
+        "correct": 2,
+        "why": "11 is odd and greater."
+      },
+      {
+        "q": "Which is a proof idea for odd + odd?",
+        "a": [
+          "Two leftovers form a pair",
+          "One example only",
+          "Choose larger numbers"
+        ],
+        "correct": 0,
+        "why": "Pairing works generally."
+      },
+      {
+        "q": "Claim: odd minus even is even. Counterexample?",
+        "a": [
+          "9 − 3 = 6",
+          "9 − 2 = 7",
+          "8 − 2 = 6"
+        ],
+        "correct": 1,
+        "why": "7 is odd."
+      },
+      {
+        "q": "Even minus even (non-negative) is?",
+        "a": [
+          "Odd",
+          "Always zero",
+          "Even"
+        ],
+        "correct": 2,
+        "why": "Pairs removed from pairs."
+      },
+      {
+        "q": "Which disproves every sum of two odd numbers being divisible by 4?",
+        "a": [
+          "3 + 3 = 6",
+          "1 + 3 = 4",
+          "3 + 5 = 8"
+        ],
+        "correct": 0,
+        "why": "6 is not divisible by 4."
+      },
+      {
+        "q": "Which is sometimes true?",
+        "a": [
+          "Even plus odd is even.",
+          "Two even numbers have sum divisible by 4.",
+          "Two odd numbers have odd sum."
+        ],
+        "correct": 1,
+        "why": "2+2=4 but 2+4=6."
+      },
+      {
+        "q": "What is a conjecture?",
+        "a": [
+          "An answer without a question",
+          "A proven rule by definition",
+          "A statement to test"
+        ],
+        "correct": 2,
+        "why": "Investigate evidence."
+      },
+      {
+        "q": "Odd + odd + odd is?",
+        "a": [
+          "Odd",
+          "Even",
+          "Always 3"
+        ],
+        "correct": 0,
+        "why": "Two odds pair; one leftover remains."
+      }
+    ],
+    "halfTerm": "Term 1A",
+    "termUnit": "t1am3",
+    "challenge": "Decide always, sometimes or never: the sum of two even numbers is a multiple of four. Give examples and a counterexample.",
+    "model": "Sometimes: 2+6=8, but 2+4=6.",
+    "extension": "Explain using pairs why an odd number plus an odd number plus an even number is always even.",
+    "extensionModel": "Each odd has one leftover; the two leftovers make a pair; even group has only pairs."
   }
 ];
 const T1A_ASSESSMENTS=[
@@ -3182,7 +5188,6 @@ const T1A_ASSESSMENTS=[
     ]
   }
 ];
-
 function t1aResourceBase(id,g,title,description,type){
  return {id,subject:g.s,term:"Term 1A",halfTerm:"Term 1A",topic:g.title,collection:g.title,title,description,objective:description,type,level:"All learners",minutes:20,equipment:"Pencil and paper.",parentTip:"Try independently, then check the separate answer guidance. Accept equivalent reasoning or writing.",updated:"2026-12-16",premium:true,provisional:false,curriculum:{status:"unit-linked",unit:g.title,aim:description,lessons:g.lessons.slice(),note:"Original supplementary learning aligned to the teacher-confirmed Term 1A plan; not official Cambridge material."}};
 }
