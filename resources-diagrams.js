@@ -341,7 +341,7 @@ function buildPhonicsAcademy(catalog){
    return soundInfo;
   });
   const guideId="language-guide-"+key;
-  const readerIds=catalog.filter(r=>r.id.startsWith("depth-phonics-reader-")&&r.collection===collection).map(r=>r.id);
+  const readerIds=catalog.filter(r=>(r.id.startsWith("depth-phonics-reader-")||r.id.startsWith("quality-reader-"))&&r.collection===collection).map(r=>r.id);
   const cardId=key==="extended"?null:"depth-phonics-cards-"+key.at(-1);
   const placementId=key==="extended"?null:"depth-placement-set"+key.at(-1);
   const workbookId="academy-workbook-"+key;
@@ -373,7 +373,7 @@ function buildPhonicsAcademy(catalog){
   answers.push(["1. Accept three relevant spellings.","2. Identify specific gaps.","3. Choose a suitable resource with an adult."]);
   contents.forEach((p,i)=>p.entries=entries.slice(i*18,i===contents.length-1?entries.length:(i+1)*18));
   catalog.push({id:workbookId,subject:"Phonics",topic:collection,collection,term:"Anytime & holidays",halfTerm:"Anytime & holidays",type:"Revision workbook",title:label+" · Complete "+title+" workbook",description:"Combined sound practice, worked examples, revision checkpoints and a final independent check. Print the whole book or selected sound packs.",objective:"Practise every taught sound in this set in sequence.",level:"Green / blue / red",minutes:sounds.length*20,updated:"2026-12-16",premium:true,designVersion:3,guideId,sourcePacks:records.map(r=>r.id),equipment:"Pencil and adult guidance.",parentTip:"Print selected sound packs for shorter sessions. Use the workbook only when the relevant sounds have been taught.",curriculum:{status:"flexible",unit:collection,aim:"Practise each taught sound and identify gaps.",lessons:[],note:"Original supplementary materials; not an official RWI workbook."},pages,answers});
-  metadata.push({key,label,title,collection,sounds,guideId,readerIds,cardId,placementId,workbookId});
+  metadata.push({key,label,title,collection,sounds,guideId,readerIds,cardId,placementId,workbookId,teacherId:key==="extended"?null:"quality-teacher-"+key.at(-1)});
  }
  return metadata;
 }
@@ -437,4 +437,42 @@ function strengthenPhonics(catalog){
  }
 }
 strengthenPhonics(RESOURCE_CATALOG);
+function enrichReading(catalog){
+ const stories=[
+ [1,"First word cards","d, a, s, m, t","am, dad, sad, mat, sat, at","", "Dad sat. Sam sat.", "Who sat?","Dad and Sam.","Say one word you can read.","Any of the words."],
+ [1,"Tin and pin","Through p; short a and i","pin, tin, tap, pat","", "A tin. A pin. A tin and a pin.", "Name the two things.","A tin and a pin.","Which word begins with p?","pin."],
+ [1,"A cat on a mat","Through c","cat, mat, sat, nap","a, on","A cat sat on a mat. A cat had a nap.", "Where did the cat sit?","On a mat.","What did the cat do next?","Had a nap."],
+ [1,"A dog in a tub","Through b","dog, tub, mud, pup","a","A pup sat in a tub. A dog got in. Mud got on a dog.", "What did the pup sit in?","A tub.","What got on a dog?","Mud."],
+ [1,"The red hen","Through r","red, hen, pen, ran","the","A red hen ran. The hen ran in a pen. The hen had a rest.", "What colour was the hen?","Red.","Where did it run?","In a pen."],
+ [1,"A vet and a cat","Through v","vet, cat, leg, rub","the","A cat had a bad leg. A vet had a look. The vet did not rub it.", "What was wrong with the cat?","It had a bad leg.","Who looked at it?","A vet."],
+ [1,"A ship at dusk","Through ch; short vowels","ship, dock, dusk, chat","the; ck in dock","A ship sat at a dock. A man had a chat. The sun set. The ship did not go.", "Where was the ship?","At a dock.","What happened to the sun?","It set."],
+ [1,"A pink shell","All Set 1 plus ck","pink, shell, rock, sand","the; ll in shell","A pink shell sat on a rock. A crab ran past. The shell did not move.", "What colour was the shell?","Pink.","What ran past?","A crab."],
+ [2,"Play in the park","ay, ee, ar","play, park, green, day","the, we","We can play in the park. A green bag sat on a bench. Jay ran to get it. Jay had a fun day.", "Where did Jay play?","In the park.","What colour was the bag?","Green."],
+ [2,"The moon and the pool","oo (moon), oo (book), igh","moon, pool, look, night","the, was","The moon was up. A bright light fell on a pool. A cat sat at the pool. It had a look, then ran off.", "What shone above the pool?","The moon.","What animal looked at the pool?","A cat."],
+ [2,"A chair in the yard","air, ar, ir","chair, yard, bird, shirt","the, was","A chair was in the yard. A bird sat on the chair. It had a bit of string. Mark sat still and did not scare it.", "What did the bird hold?","A bit of string.","Why did Mark sit still?","So he would not scare the bird."],
+ [2,"A round toy","ou, oy, or","round, toy, boy, storm","the, was","A boy had a round toy. A storm hit the town. The boy ran in with his toy. He sat on a rug.", "What shape was the toy?","Round.","Why did the boy run in?","A storm hit the town."],
+ [3,"A boat and a coat","oa, ai, a-e","boat, coat, rain, lake","the, was","The rain fell on the lake. Jane had a coat. A boat came in. Jane got in the boat and sat still.", "What did Jane wear?","A coat.","What came in?","A boat."],
+ [3,"A coin in the sand","oi, ea, i-e","coin, beach, time, seat","the, was","A coin lay in the sand. Mike sat on a seat at the beach. He saw the coin. He ran to pick it up.", "Where was the coin?","In the sand.","What did Mike do?","Ran to pick it up."],
+ [3,"A fern in the garden","er, ur, aw","fern, turn, draw, saw","the, was","A fern grew in a pot. Sam saw it in the sun. He sat to draw the fern. He did not turn the pot.", "What did Sam draw?","A fern.","Why might he sit in the sun?","Accept a sensible explanation, such as to see the plant clearly."],
+ [3,"A fire at the campsite","ire, ear, ow","fire, near, down, cow","the, was","A fire was near a camp. A cow ran down a hill. Ben did not go near the fire. He told an adult.", "What ran down the hill?","A cow.","Why did Ben tell an adult?","The fire could be dangerous."]
+ ];
+ const cols=["","RWI Set 1 · Foundations","RWI Set 2 · Vowels","RWI Set 3 · Alternatives"];
+ // Explicitly mark help words rather than pretending all stories are fully decodable.
+ const help=["a (article); Sam (capital letter)","a (article), and","a (article), on; cat and mat use only the listed spellings","a (article)","the; rest includes a consonant cluster","a (article), the, look (short oo)","a, the, go, dock (ck); ship and chat use taught digraphs","a, the, shell (ll), move (o-e pronounced differently), rock (ck)","we, the, a, to; capital Jay","the, was, a, off (ff)","a, the, was, scare (are, Set 3); bit and string require taught Set 1","a, the, was, he, town (ow, Set 3)","the, a, came, in; Jane (capital letter)","a, the, he, to; lay and saw (earlier taught patterns), pick (ck)","a, the, he, to; grew (ew), saw (aw), draw (aw)","a, the, was, he, go, told, adult; adult support for multisyllable words"];
+ stories.forEach((st,i)=>{
+  const [set,title,focus,bank,unused,story,q1,a1,q2,a2]=st,collection=cols[set],id="quality-reader-"+(i+1);
+  const words=bank.split(", ");
+  const items=[["Read the word bank with an adult: "+bank+".",2],["Tell an adult the meaning of one word.",2]];
+  const pages=[{label:"Green · Prepare to read",pathway:"Green",intro:"Prerequisite: "+focus+". Adult-help words: "+help[i]+". This is supported controlled reading, not an independently decodable assessment.",coach:"Say the known sounds, blend the word, then reread it naturally. An adult models unfamiliar spellings separately.",items},{label:"Blue · Read and understand",pathway:"Blue",readingText:story,intro:"Read the text twice. Adult helps only where needed; ask the questions orally if writing is a barrier.",items:[[q1,2],[q2,2],["Read one sentence again with expression.",2]]},{label:"Red · Retell and write",pathway:"Red",readingText:story,intro:"Say your answer before writing. An adult may scribe if writing is not secure.",items:[["Retell the text in your own words.",3],["Choose a word from the bank and use it in a new spoken sentence.",3],["Cover the text. Adult dictates the word in answer 3.",2]]}];
+  const answers=[["1. Adult checks each word read accurately.","2. Accept a correct meaning."],["1. "+a1,"2. "+a2,"3. Adult checks accurate rereading."],["1. Accept an accurate retelling.","2. Accept a meaningful sentence.","3. "+words.at(-1)]];
+  catalog.push({id,subject:"Phonics",topic:collection,collection,term:"Anytime & holidays",halfTerm:"Anytime & holidays",type:"Worksheet pack",title:"Supported reader "+String(i+1).padStart(2,"0")+" · "+title,description:"Controlled reading, comprehension and oral retelling. Check prerequisite sounds and adult-help words.",objective:"Read accurately and discuss meaning using known spellings.",level:"Green / blue / red",minutes:20,equipment:"Pencil; adult guidance.",parentTip:"Model listed help words before the child reads. Do not use pictures to guess words.",updated:"2026-12-16",premium:true,designVersion:3,guideId:"language-guide-set-"+set,curriculum:{status:"flexible",unit:collection,aim:"Read accurately and discuss meaning.",lessons:[],note:"Original supplementary controlled reading; not official RWI storybooks."},pages,answers,listen:{words,example:story,mode:"after-reading"}});
+ });
+ const parts=[
+ ["Session structure","2 min review: show previously taught graphemes and record hesitation. 3 min model: say the sound, show its spelling and demonstrate formation. 5 min guided blending and segmentation. 5 min independent practice using taught sounds. 2 min review and next step."],
+ ["Respond to errors","If a child guesses a word, cover any picture and direct attention to the graphemes. Model the sounds, blend, then ask the child to repeat. If a child cannot hear a phoneme, use adult-led oral blending and segmenting before writing."],
+ ["Check and plan","Record the specific sound, blending or spelling error. Revisit that skill before introducing the next sound. Practised does not mean mastered. Use the informal placement checks with observation, not a total-score threshold."]
+ ];
+ for(const [set,collection] of cols.entries()){if(!set)continue;const pages=parts.map(([label,content])=>({kind:"guide",label,intro:content,items:[["Record one observation and the next practice step.",3]]}));catalog.push({id:"quality-teacher-"+set,subject:"Phonics",topic:collection,collection,term:"Anytime & holidays",halfTerm:"Anytime & holidays",type:"Knowledge organiser",title:"Adult intervention guide · Set "+set,description:"Short session routine, error correction and observation notes.",objective:"Support consistent adult-led intervention.",level:"Adult-led",minutes:17,equipment:"Sound cards and selected pupil pack.",parentTip:"Select according to assessed sound knowledge.",updated:"2026-12-16",premium:true,designVersion:3,curriculum:{status:"flexible",unit:collection,aim:"Support adult-led intervention.",lessons:[],note:"Original guidance, not official RWI training."},pages,answers:pages.map(()=>["1. Note the specific observation and a realistic next step."])});}
+}
+enrichReading(RESOURCE_CATALOG);
 const PHONICS_ACADEMY=buildPhonicsAcademy(RESOURCE_CATALOG);
