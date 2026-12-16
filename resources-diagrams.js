@@ -327,3 +327,65 @@ const ids=new Set(catalog.map(r=>r.id));for(const r of added){if(ids.has(r.id))t
 catalog.push(...added);return added;
 }
 addLanguageDepth(RESOURCE_CATALOG);
+
+// Phase 5: structured phonics catalogue and combined set workbooks.
+function buildPhonicsAcademy(catalog){
+ const sets=[["set-1","Set 1","Foundation sounds","RWI Set 1 · Foundations"],["set-2","Set 2","Vowel sounds","RWI Set 2 · Vowels"],["set-3","Set 3","Alternative spellings","RWI Set 3 · Alternatives"],["extended","Extension","Extended spelling","RWI extended spelling"]];
+ const metadata=[];
+ for(const [key,label,title,collection] of sets){
+  const records=catalog.filter(r=>new RegExp("^language-"+key+"-\\d+$").test(r.id)).sort((a,b)=>Number(a.id.split("-").at(-1))-Number(b.id.split("-").at(-1)));
+  const sounds=records.map(r=>{
+   const match=r.title.match(/^\d+ · (.+) — read, spell and apply$/);if(!match)throw Error("Unrecognised sound title "+r.id);
+   const sound=match[1],grapheme=sound.split(" as in ")[0],example=r.pages[0].diagram.split("|")[2],words=r.pages[0].items[1][0].replace("Find and underline the target spelling in these words: ","").replace(/\.$/,"").split(", ");
+   const distractor=r.pages[0].items[3][0].match(/^Look at (.+?)\. Find/)[1].split(", ")[1];
+   const soundInfo={id:r.id,sound,grapheme,example,words,distractor,coach:r.pages[0].coach};
+   r.phonics=soundInfo;
+   // Make the individual page labels and headings consistently identify the skill.
+   r.pages[0].label="Green · Recognise and write";
+   r.pages[1].label="Blue · Blend, read and spell";
+   r.pages[2].label="Red · Apply and explain";
+   r.pages[0].strategy="SAY → SPOT → BLEND → WRITE";
+   r.pages[1].strategy="READ → COVER → WRITE → CHECK";
+   r.pages[2].strategy="SAY IT ALOUD BEFORE WRITING";
+   // Make the fourth recognition task a genuine word-bank comparison.
+   r.pages[0].items[3][0]="Read or listen with an adult: "+[words[0],distractor,words[2]].join(", ")+". Which two belong to the target word bank? Copy them.";
+   return soundInfo;
+  });
+  const guideId="language-guide-"+key;
+  const readerIds=catalog.filter(r=>r.id.startsWith("depth-phonics-reader-")&&r.collection===collection).map(r=>r.id);
+  const cardId=key==="extended"?null:"depth-phonics-cards-"+key.at(-1);
+  const placementId=key==="extended"?null:"depth-placement-set"+key.at(-1);
+  const workbookId="academy-workbook-"+key;
+  const pages=[{kind:"cover",label:"Front cover",subtitle:label+" · "+title,intro:"Work through one taught sound at a time. Say, blend, read and spell. Use the answer booklet with an adult; choose only the pages you need.",diagram:"lang-sound|"+sounds[0].grapheme+"|"+sounds[0].example,items:[]},{kind:"contents",label:"Contents · Part 1",entries:[],items:[]}],answers=[[],[]];
+  // Split long contents over two pages so a full Set 1 workbook remains printable.
+  if(sounds.length>18){pages.push({kind:"contents",label:"Contents · Part 2",entries:[],items:[]});answers.push([])}
+  const contents=pages.filter(p=>p.kind==="contents");
+  const entries=[];
+  for(const [i,info] of sounds.entries()){
+   const r=records[i];entries.push({title:(i+1)+". "+info.sound,page:pages.length+1});
+   r.pages.forEach((p,j)=>{pages.push({...p,sourceTitle:info.sound+" · "+label,sourceLabel:p.label,items:p.items.map(x=>[...x])});answers.push([...r.answers[j]])});
+   if((i+1)%6===0||i===sounds.length-1){
+    const recent=sounds.slice(Math.floor(i/6)*6,i+1),q=[
+     ["Say the sound or spelling pattern for each: "+recent.map(x=>x.sound).join(", ")+".",2],
+     ["Read these words aloud: "+recent.map(x=>x.example).join(", ")+". Ask an adult to help with any other untaught sound.",2],
+     ["Cover the word list. Ask an adult to dictate two words from answer 3.",3],
+     ["Choose one sound to practise again. Explain what you find difficult.",2]
+    ];
+    pages.push({label:"Revision checkpoint · sounds "+(Math.floor(i/6)*6+1)+"–"+(i+1),sourceTitle:label+" · Review",intro:"Try independently if the sounds have been taught. An adult can read the instructions.",items:q});
+    answers.push(["1. Adult checks the taught sounds, including the example-specific pronunciation.","2. Adult checks accurate blending and reading.","3. Dictate "+recent[0].example+" and "+recent.at(-1).example+".","4. Accept a specific difficulty and revisit the matching sound page."]);
+   }
+  }
+  entries.push({title:"Independent check · new questions",page:pages.length+1});
+  const fresh=sounds.filter((x,i)=>i%Math.max(1,Math.floor(sounds.length/5))===0).slice(0,5);
+  pages.push({label:"Independent check · new questions",sourceTitle:label+" · Final check",intro:"Ask an adult to record reading and spelling accurately. This is a practice check, not an official placement assessment.",items:[["Read these words aloud: "+fresh.map(x=>x.words[1]).join(", ")+".",2],["Ask an adult to dictate the words in answer 2 without showing you.",4],["Write or say one meaningful sentence using a word you read.",3]]});
+  answers.push(["1. Adult checks each word read accurately.","2. Dictate "+fresh.map(x=>x.words[2]).join(", ")+".","3. Accept a meaningful sentence."]);
+  entries.push({title:"My revision plan",page:pages.length+1});
+  pages.push({label:"Reflect and plan",sourceTitle:"My revision plan",intro:"Choose what to practise next with your adult.",items:[["Which three spellings can you recognise quickly?",3],["Which two spellings do you need to revisit?",3],["Choose a sound pack or reading booklet for your next session.",2]]});
+  answers.push(["1. Accept three relevant spellings.","2. Identify specific gaps.","3. Choose a suitable resource with an adult."]);
+  contents.forEach((p,i)=>p.entries=entries.slice(i*18,i===contents.length-1?entries.length:(i+1)*18));
+  catalog.push({id:workbookId,subject:"Phonics",topic:collection,collection,term:"Anytime & holidays",halfTerm:"Anytime & holidays",type:"Revision workbook",title:label+" · Complete "+title+" workbook",description:"Combined sound practice, worked examples, revision checkpoints and a final independent check. Print the whole book or selected sound packs.",objective:"Practise every taught sound in this set in sequence.",level:"Green / blue / red",minutes:sounds.length*20,updated:"2026-12-16",premium:true,designVersion:3,guideId,sourcePacks:records.map(r=>r.id),equipment:"Pencil and adult guidance.",parentTip:"Print selected sound packs for shorter sessions. Use the workbook only when the relevant sounds have been taught.",curriculum:{status:"flexible",unit:collection,aim:"Practise each taught sound and identify gaps.",lessons:[],note:"Original supplementary materials; not an official RWI workbook."},pages,answers});
+  metadata.push({key,label,title,collection,sounds,guideId,readerIds,cardId,placementId,workbookId});
+ }
+ return metadata;
+}
+const PHONICS_ACADEMY=buildPhonicsAcademy(RESOURCE_CATALOG);
