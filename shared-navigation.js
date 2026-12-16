@@ -1,14 +1,10 @@
 "use strict";
-// The eight destinations are identical on both sites. Local game controls remain separate.
+// The four destinations are identical on both sites. Local game controls remain separate.
 const SHARED_NAV_ITEMS=[
  ["home","Home","home","index.html#home"],
- ["lessons","Subjects","book","index.html#lessons"],
- ["academies","Academies","cap","index.html#academies"],
- ["arcade","Arcade","arcade","arcade/"],
- ["progress","My progress","progress","index.html#progress"],
- ["rewards","My rewards","trophy","index.html#rewards"],
- ["resources","Learning resources","subjects","index.html#resources"],
- ["daily-report","Submit learning","mail","index.html#daily-report"]
+ ["learn","Learn","book","index.html#lessons"],
+ ["arcade","Play","arcade","arcade/"],
+ ["my-learning","My learning","progress","index.html#my-learning"]
 ];
 function sharedNavLinks(area,active){
  const arcade=area==="arcade",prefix=arcade?"../":"";
@@ -24,12 +20,8 @@ function sharedNavCurrent(root,active,exact=false){
 }
 function sharedHubGroup(r){
  if(!r||r==="home")return "home";
- if(r==="rewards")return "rewards";
- if(r==="daily-report")return "daily-report";
- if(r==="resources"||r.startsWith("resources/"))return "resources";
- if(["academies","phonics-academy","eal-academy","eal"].includes(r)||r.startsWith("eal/"))return "academies";
- if(r==="progress"||r==="report")return "progress";
- return "lessons";
+ if(["my-learning","progress","report","rewards","daily-report","parents"].includes(r))return "my-learning";
+ return "learn";
 }
 // Exact lesson return links only accept existing lesson/game mappings.
 function sharedLessonOrigin(params,find){
@@ -60,7 +52,7 @@ function hubQuizState(u,choices){
  return {passed,first,seen,tries};
 }
 
-/* Compact phone menu: preserve the same eight destinations on every screen. */
+/* Compact phone menu: preserve the same four destinations on every screen. */
 function sharedMobileMenu(root){
  if(!root||root.dataset.mobileMenuReady==="true")return;
  const toggle=root.querySelector("[data-shared-menu]");
