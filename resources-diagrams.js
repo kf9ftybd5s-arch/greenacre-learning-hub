@@ -149,7 +149,7 @@ const set1=[
 const set2=[
 ["ay","day play stay","rain","We can play."],["ee","see feet green","bed","I see green trees."],["igh","night light bright","sit","The light is bright."],["ow","snow grow slow","cow","Snow is on the hill.","snow"],["oo","moon food pool","book","The moon is up.","moon"],["oo","book look foot","moon","Look at my book.","book"],["ar","car park farm","cat","A car is at the farm."],["or","fork sort storm","shop","A storm is coming."],["air","hair fair chair","car","Sit on the chair."],["ir","bird shirt first","fish","A bird sat on the branch."],["ou","out loud round","soup","The dog ran out."],["oy","boy toy enjoy","day","The boy has a toy."]];
 const set3=[
-["ea","leaf team seat","feet","The leaf fell."],["oi","coin join point","toy","I found a coin."],["a-e","cake name game","day","We made a cake."],["i-e","bike time slide","light","I ride my bike."],["o-e","home bone rope","snow","The dog has a bone."],["u-e","cube tune mule","moon","I made a cube."],["aw","saw claw draw","fork","Draw a bird."],["are","care share scare","hair","We share the cake."],["ur","turn burn curl","bird","Turn to the left."],["er","letter better under","shirt","The letter is on the desk."],["ow","cow town down","snow","The cow sat down.","cow"],["ai","rain train paint","play","The train is late."],["oa","boat coat road","snow","The boat is on the lake."],["ew","grew blew flew","moon","The wind blew."],["ire","fire wire hire","fear","Keep away from the fire."],["ear","hear near dear","hair","Can you hear the bell?"],["ure","pure cure secure","chair","The water is pure."]];
+["ea","leaf team seat","feet","The leaf fell."],["oi","coin join point","toy","I found a coin."],["a-e","cake name game","day","We made a cake."],["i-e","bike time slide","light","I ride my bike."],["o-e","home bone rope","snow","The dog has a bone."],["u-e","cube tune mule","moon","I made a cube."],["aw","saw claw draw","fork","Draw a bird."],["are","care share scare","hair","We share the cake."],["ur","turn burn curl","bird","Turn to the left."],["er","fern term her","shirt","The fern is green."],["ow","cow town down","snow","The cow sat down.","cow"],["ai","rain train paint","play","The train is late."],["oa","boat coat road","snow","The boat is on the lake."],["ew","grew blew flew","moon","The wind blew."],["ire","fire wire hire","fear","Keep away from the fire."],["ear","hear near dear","hair","Can you hear the bell?"],["ure","pure cure secure","chair","The water is pure."],["e","me he we","bed","We can see the moon."]];
 const ext=[["tion","action station motion","ship","The train stopped at the station."],["tious","cautious ambitious nutritious","station","Be cautious near the road."],["cious","precious delicious spacious","cautious","The soup is delicious."]];
 const date="2026-12-16",added=[];
 function record(id,subject,collection,title,type,objective,pages,answers,guideId,halfTerm="Anytime & holidays"){
@@ -165,7 +165,7 @@ for(const [group,col,rows] of groups){
 const gid="language-guide-"+group;
 guide(gid,"Phonics",col,"Start here · "+col,"Original supplementary practice aligned to the published RWI sound list, not official RWI worksheets. Choose a pattern already introduced in lessons. Set 1 may need adult-led oral work before independent reading.","Say the sound without adding an uh. Look at the spelling, say the sounds, blend them, then write the word from memory. For split digraphs, keep the two vowel letters together in your thinking.","lang-sound|"+rows[0][0]+"|"+rows[0][1].split(" ")[0]);
 rows.forEach(([g,bank,other,sentence,tag],index)=>{
-const words=bank.split(" "),[a,b,c]=words;const early=group==="set-1";const split=g.includes("-");const gap=w=>{if(split){const [v,e]=g.split("-");const i=w.indexOf(v),j=w.lastIndexOf(e);return w.slice(0,i)+"__"+w.slice(i+1,j)+"__"+w.slice(j+1)}return w.replace(g,"___")};
+const words=bank.split(" "),[a,b,c]=words;const early=group==="set-1";const split=g.includes("-");const gap=w=>{if(g==="e"&&group==="set-3")return w.slice(0,-1)+"___";if(split){const [v,e]=g.split("-");const i=w.indexOf(v),j=w.lastIndexOf(e);return w.slice(0,i)+"__"+w.slice(i+1,j)+"__"+w.slice(j+1)}return w.replace(g,"___")};
 const title=`${String(index+1).padStart(2,"0")} · ${g}${tag?" as in "+tag:""} — read, spell and apply`;
 const intro=early?"Say the target sound. An adult reads any words with sounds you have not yet learnt. Blend independently only when all the spellings are familiar.":"Say the sound, then read the words. Ask an adult to help with any unfamiliar spellings.";
 const soundExamples={
@@ -175,9 +175,9 @@ const soundModel=soundExamples[a]?" Worked blend: "+soundExamples[a]+" → "+a+"
 const model=split?`In ${a}, the vowel letters ${g} work together with a consonant between them. Say the sounds in order and blend: ${a}.`:`In ${a}, find ${g}. Say the target sound, then blend the word when you know its other sounds.${soundModel}`;
 const gq=[[`Copy the target spelling three times: ${g}. Say its sound as you write.`,2,`Three recognisable copies of ${g}; for split digraphs accept ${g} with a gap.`],[`Find and underline the target spelling in these words: ${words.join(", ")}.`,2,`Underline ${g} in each word${split?" (both vowel letters)":""}.`],[`Complete the spelling: ${gap(b)}. Then read it or say it with an adult.`,2,b],[`Listen to an adult say ${a}, ${other}, ${c}. Which two have the target sound as taught?${early&&["c","k","ck"].includes(g)?" Focus on the spelling in the next task.":""}`,2,["c","k","ck"].includes(g)?`All may contain /k/. The two target spellings are ${a} and ${c}; discuss alternatives.`:`${a} and ${c}.`]];
 // For ambiguous alternative spellings or identical graphemes with two sounds, use explicit visual recognition instead of a misleading sound sort.
-gq[3]=[`Look at ${a}, ${other}, ${c}. Copy the two words from today's word bank (${a}, ${c}), then say their target sound.`,2,`${a}, ${c}. Adult checks the target pronunciation.`];
+gq[3]=[`Look at ${a}, ${other}, ${c}. Find the two words from today's word bank, then say their target sound.`,2,`${a}, ${c}. Adult checks the target pronunciation.`];
 const bq=[[`Fill the gaps: ${gap(a)}; ${gap(c)}.`,2,`${a}; ${c}.`],[`Copy ${b}. Cover it, write it from memory, and check each letter.`,2,b],[`Read ${words.join(", ")} three times. Cover this page. Ask an adult to dictate the last two words from the answer guide.`,2,`${b}; ${c}. Adult checks accurate reading and spelling.`],[`Choose one of the words and explain its meaning or use it orally.`,2,"Accept a correct meaning or meaningful oral use."]];
-const rq=sentence?[[`Read: ${sentence} Underline a word containing ${g}.`,2,`Accept the target word in the sentence, e.g. ${sentence.toLowerCase().split(/\W+/).find(w=>split?(w.includes(g[0])&&w.endsWith("e")):w.includes(g))||a}; check the intended sound.`],[`Write a new sentence using ${b}.`,3,`Accept a meaningful sentence containing ${b}.`],[`Ask an adult to dictate the word from answer 3, then write it and check the target spelling.`,2,a]]:[[`Say ${a} and ${b}. With an adult, tap the sounds in each word; write them if you know the spellings.`,3,`Adult checks oral segmentation and, if attempted, ${a}, ${b}.`],[`Draw something that represents ${c}, or act it out if it is an action. Write the word with help if needed.`,3,`Accept a sensible representation or action for ${c}.`],[`Say a new word with the target sound. Ask an adult to help you find the spelling.`,2,`Accept a word containing the target sound; discuss alternative spellings.`]];
+const rq=sentence?[[`Read: ${sentence} Underline a word using today’s sound spelling ${g}.`,2,`Accept the target word in the sentence, e.g. ${(g==="e"&&group==="set-3"?"we":sentence.toLowerCase().split(/\W+/).find(w=>split?(w.includes(g[0])&&w.endsWith("e")):w.includes(g)))||a}; check the intended sound.`],[`Write a new sentence using ${b}.`,3,`Accept a meaningful sentence containing ${b}.`],[`Ask an adult to dictate the word from answer 3, then write it and check the target spelling.`,2,a]]:[[`Say ${a} and ${b}. With an adult, tap the sounds in each word; write them if you know the spellings.`,3,`Adult checks oral segmentation and, if attempted, ${a}, ${b}.`],[`Draw something that represents ${c}, or act it out if it is an action. Write the word with help if needed.`,3,`Accept a sensible representation or action for ${c}.`],[`Say a new word with the target sound. Ask an adult to help you find the spelling.`,2,`Accept a word containing the target sound; discuss alternative spellings.`]];
 record(`language-${group}-${index+1}`,"Phonics",col,title,"Worksheet pack",`Recognise and apply ${g}${tag?" as in "+tag:""} through reading, spelling and oral or written application.`,[page("Green · Learn and recognise","Green",intro,gq,model,`lang-sound|${g}|${a}`),page("Blue · Blend and spell","Blue","Read, cover, write and check. An adult can read instructions and dictate words.",bq),page("Red · Apply and explain","Red",early?"Practise oral language and use only known spellings independently.":"Use the sound in a meaningful sentence. Ask an adult to help if needed.",rq)],[ans(gq),ans(bq),ans(rq)],gid);
 });
 }
@@ -206,3 +206,124 @@ const ids=new Set(catalog.map(x=>x.id));for(const r of added){if(ids.has(r.id))t
 catalog.push(...added);return added;
 }
 languageExpansion(RESOURCE_CATALOG);
+
+// Phases 4.3–4.6: controlled reading, visual workbooks, informal checks and printable games.
+function addLanguageDepth(catalog){
+const added=[],term="Anytime & holidays",date="2026-12-16";
+const page=(label,items,extra={})=>({label,items:items.map(q=>[q[0],q[1],...(q[3]?[0,q[3]]:[])]),...extra});
+const answers=items=>items.map((q,i)=>`${i+1}. ${q[2]}`);
+const add=(id,subject,collection,title,type,objective,parts,extra={})=>{
+const r={id,subject,collection,topic:collection,title,type,description:objective,objective,halfTerm:term,term,level:"Green / blue / red",minutes:25,equipment:"Pencil and paper; an adult or partner for speaking and dictation.",parentTip:subject==="Phonics"?"Select by secure sound knowledge. Model pure sounds; do not ask pupils to guess from pictures.":"Model spoken English first; allow pointing, home-language discussion and repeated rehearsal.",updated:date,designVersion:3,premium:true,curriculum:{status:"flexible",unit:collection,aim:objective,lessons:[],note:"Original intervention material; select according to assessed readiness."},pages:parts.map(p=>page(p.label,p.q,p.extra)),answers:parts.map(p=>answers(p.q)),...extra};
+if(r.halfTerm!==term)r.term=r.halfTerm;added.push(r);return r};
+const part=(label,q,extra={})=>({label,q,extra});
+const pictures=(words,labeled=false)=>"lang-pics|"+(labeled?"label":"blank")+"|"+words.join(",");
+const path={1:"RWI Set 1 · Foundations",2:"RWI Set 2 · Vowels",3:"RWI Set 3 · Alternatives"};
+// 4.3: original controlled reading; adult instructions are separate from the reading text.
+const stories=[
+[1,"Sam and Tim","a, i, m, s, t, n, d, p","sat, mat, nap, pat","none","Sam sat. Tim sat. Sam sat on a mat. Tim had a nap.","Who had a nap?","Tim.","Where did Sam sit?","On a mat.","mat","Assumes Set 1 through h, including o, a and d."],
+[1,"The red bag","short vowels; b, g, r","red, bag, lid, zip","the","A red bag sat on a bed. Meg got a pen. Meg put it in the bag. Meg did up the zip.","What did Meg put in the bag?","A pen.","What colour was the bag?","Red.","bag","Teach the irregular word the first; put uses the /oo/ sound as in book."],
+[1,"A fish in a pond","sh, ch, th","fish, pond, chop, thin","the","A fish swam in a pond. A cat sat on the bank. The cat did not jump in. The fish hid.","What sat on the bank?","A cat.","What did the fish do at the end?","It hid.","fish","Also requires nk in bank and the irregular word the."],
+[1,"A quick dash","qu, ng, nk, ck","quick, ring, pink, duck","the","A duck ran past a pond. A pink pig ran up to the duck. The pig did a quick dash. The duck sank in the mud. The pig dug it up.","Which animal was pink?","The pig.","What happened to the duck?","It sank in the mud; the pig dug it up.","duck","Review all Set 1 including supplementary ck; adult helps with to and the."],
+[2,"A day at the bay","ay, ee","day, play, see, green","the, we","We can play at the bay. Jay can see a green crab. The crab ran past a rock. Jay sat on a log.","What colour was the crab?","Green.","Where did Jay sit?","On a log.","play","Set 1 plus ay, ee; preteach we and the."],
+[2,"A bright night","igh, ow (snow)","night, light, snow, glow","the, was","The night was cold. A bright light lit the snow. Dan had a torch. Dan ran back to his hut.","What lit the snow?","A bright light.","Where did Dan run?","Back to his hut.","night","Set 1 plus earlier Set 2, including or for torch; cold is an adult-help word."],
+[2,"A book at the farm","oo (book/moon), ar, or","book, look, moon, farm","the, was","A book was in a barn. Mark sat on a stool. He took the book to the farm shop. He had a look at it.","Where was the book at first?","In a barn.","What did Mark sit on?","A stool.","book","Preteach he, the, was, to."],
+[2,"A bird and a toy","air, ir, ou, oy","chair, bird, round, toy","the, was","A bird sat on a chair. A boy put a toy on the ground. The bird flew down. The boy ran out to look.","What sat on a chair?","A bird.","What did the boy put on the ground?","A toy.","round","Adult helps with flew (Set 3), put and to."],
+[3,"The train ride","ai, a-e, ea","train, late, seat, cake","the, was","The train was late. Jane sat on a seat with a cake. Rain hit the window. At last the train set off.","What was late?","The train.","What did Jane have?","A cake.","train","Review Set 1–2 and ai, a-e, ea. Adult helps with window if needed."],
+[3,"The bike ride","i-e, o-e, oa","bike, ride, home, road","the, was","Mike went on a bike ride. He rode along a road. He saw a boat on a lake. Then he went home.","What did Mike ride?","A bike.","What did Mike see on the lake?","A boat.","bike","Also needs aw, a-e and he; select after these patterns are taught."],
+[3,"A storm at the coast","oa, aw, ur, er","coast, claw, turn, fern","the, was","A storm hit the coast. A crab hid under a rock. Its claw stuck out. A gust shook a fern. The crab did not turn back.","Where did the crab hide?","Under a rock.","What stuck out?","Its claw.","coast","Adult helps with under if unstressed er has not been taught; shook uses short oo."],
+[3,"A coin near the fire","oi, ear, ire, ow","coin, near, fire, down","the, was","A coin lay near a fire. Sam saw it but did not go near the fire. He told Mum. Mum took the coin out when the fire was cold.","Where was the coin?","Near a fire.","Why did Sam tell Mum?","The fire could be dangerous; he needed adult help.","coin","Adult helps with he, the, was, go and cold."]
+];
+for(const [i,st] of stories.entries()){
+const [set,title,focus,bank,exceptions,story,q1,a1,q2,a2,dictation,note]=st, words=bank.split(", "),col=path[set];
+const p1=[["Read these four words aloud twice: "+bank+".",2,"Adult listens for accurate blending of all four words."],[`Copy ${words[0]} and ${words[1]}. Mark the focus spelling or say each sound with an adult.`,2,`Accept correct copies and accurate oral segmentation or focus spelling.`],[`Say a sentence using ${words[2]}.`,2,`Accept a meaningful oral sentence using ${words[2]}.`]];
+const p2=[[q1,2,a1],[q2,2,a2],["Read the text again. Find one word you can now read more smoothly.",2,"Accept a word from the text; adult checks accurate reading."]];
+const p3=[["Tell a partner what happened in the text, in order.",3,"Accept a short accurate retelling."],[`Write one sentence using ${words[3]}, or say it to an adult if you are not yet ready to write.`,3,`Accept a meaningful sentence using ${words[3]}.`],["Cover the text. Ask an adult to dictate the word in answer 3.",2,dictation]];
+add("depth-phonics-reader-"+(i+1),"Phonics",col,`Reading booklet ${String(i+1).padStart(2,"0")} · ${title}`,"Worksheet pack",`Practise reading a short original controlled text with ${focus}, then retrieve and retell information.`,[
+part("Green · Warm up",p1,{pathway:"Green",intro:`Focus: ${focus}. Adult-help words: ${exceptions}. ${note}`,coach:`Look at ${words[0]}, say the known sounds, blend the word and say it again naturally. Ask an adult to model any new spelling.`}),
+part("Blue · Read and understand",p2,{pathway:"Blue",intro:"Read the story twice. An adult can read the instructions and help only with the listed unfamiliar spellings.",readingText:story}),
+part("Red · Retell and write",p3,{pathway:"Red",intro:"Use the story to answer, then close it before spelling.",readingText:story})
+],{guideId:"language-guide-set-"+set,minutes:20,listen:{words,example:story,mode:"after-reading"}});
+}
+// 4.4: extend each existing visual topic into seven pages with retrieval and sentence frames.
+const topics=[
+["school","School vocabulary",["pencil","book","ruler","bag"],"I have a pencil.","I read a book.","Can I borrow a ruler, please?","I put my pencil in my bag.","Term 1A"],
+["food","Food and drink",["apple","banana","bread","milk"],"I have an apple.","I eat bread.","Can I have some milk, please?","I eat a banana and drink milk.",term],
+["clothes","Clothes and weather",["shirt","trousers","hat","shoes"],"I wear a shirt.","I wear shoes on my feet.","Where is my hat?","I wear trousers and shoes.",term],
+["travel","Travel vocabulary",["bus","car","boat","bike"],"I travel by bus.","A boat travels on water.","How do you travel to school?","I can ride a bike.","Term 2B"],
+["weather","Weather and seasons",["sun","cloud","rain","snow"],"I can see the sun.","Rain falls from clouds.","What is the weather like?","I can see a cloud in the sky.",term],
+["animals","Animals and habitats",["fish","bird","cat","dog"],"I can see a fish.","A bird has wings.","Which animal do you like?","A fish swims and a bird flies.",term],
+["home","Home vocabulary",["bed","chair","table","door"],"This is a bed.","I sit on a chair.","Where is the door?","I put a book on the table.",term],
+["feelings","Feelings and wellbeing",["happy","sad","angry","worried"],"I feel happy.","I feel sad sometimes.","How do you feel today?","I feel worried when I need help.","Term 1A"],
+["space","Earth and beyond",["sun","moon","star","rocket"],"I can see a star.","A rocket travels into space.","What can you see in the sky?","The Moon orbits Earth.","Term 1B"],
+["nature","Natural world",["tree","flower","mountain","river"],"I can see a tree.","A river flows.","What can you see outside?","A flower grows near a tree.",term]];
+for(const [id,col,words,m1,m2,question,example,halfTerm] of topics){
+const [a,b,c,d]=words,rot=[c,a,d,b],rot2=[b,d,a,c],letters=["A","B","C","D"];
+const match=(order)=>order.map((w,i)=>`${letters[i]} — ${w}`).join("; ");
+const practice=[
+part("01 · Picture dictionary",[
+["Point to each picture and say its word.",2,"Adult listens to each word; accept pointing before speech."],[`Copy the four words: ${words.join(", ")}.`,3,words.join(", ")],[`Find ${c}. Draw it and label it.`,4,`Recognisable drawing labelled ${c}.`,"drawing"]],{pathway:"Green",diagram:pictures(words,true),coach:m1,intro:"Learn the words with an adult, then say them without help."}),
+part("02 · Match and recall",[
+[`Write the letter for each word: ${words.join(", ")}.`,4,match(rot)],[`Which word matches picture B?`,1,a],[`Which word matches picture D?`,1,b],[`Cover the word list and try spelling two picture words.`,2,"Accept any two correctly spelt picture words."]],{pathway:"Green",diagram:pictures(rot),intro:"Use the pictures and word list. Say the word before writing it."}),
+part("03 · Build sentences",[
+[`Copy this sentence: ${m1}`,2,m1],[`Copy this sentence: ${m2}`,2,m2],[`Say and write a new sentence about picture C.`,3,`Accept a meaningful sentence about ${d}.`]],{pathway:"Blue",diagram:pictures(rot,true),coach:m1+" "+m2,intro:"Find the capital letter, spaces and full stop. Say your sentence first."}),
+part("04 · Listen and respond",[
+["Ask an adult to read the four words from answer 1 in order. Write the picture letters you hear.",2,`${d}, ${a}, ${c}, ${b}: B, C, D, A.`],[`Ask an adult to read: ${question} Say or write an answer.`,3,"Accept a relevant spoken or written response."],[`Say two words from the pictures without looking at the answer guide.`,2,"Accept two correct picture names."]],{pathway:"Blue",diagram:pictures(rot2),intro:"An adult reads from the answer guide. Keep it out of sight."}),
+part("05 · Read and understand",[
+[`Read: ${example} Which picture words appear in this sentence?`,2,`Accept the relevant target word(s) in the sentence (${words.filter(w=>example.toLowerCase().includes(w.toLowerCase())).join(", ")||"adult checks meaning"}).`],[`Write the word for picture D.`,1,c],[`Draw a scene that matches the sentence.`,5,"Accept a drawing consistent with the sentence.","drawing"]],{pathway:"Blue",diagram:pictures(rot2),coach:example,intro:"Read the sentence together and use the pictures to discuss what it means."}),
+part("06 · Talk with a partner",[
+[`Ask your partner: ${question} Write their answer.`,3,"Accept a meaningful response to the question."],[`Choose picture A or B and ask your partner a new question about it.`,3,"Accept a relevant question."],[`Write a complete sentence about picture D.`,3,`Accept a sentence about ${b}.`]],{pathway:"Red",diagram:pictures(rot),coach:question,intro:"Take turns speaking and listening; try not to translate every word."}),
+part("07 · Independent mini-check",[
+["Name all four pictures without a word bank.",3,match(rot2)],[`Write one sentence about picture A and one about picture C.`,4,`Accept understandable sentences about ${b} and ${a}.`],[`Choose one word to practise and write it twice.`,2,"Accept an accurate self-selected word." ]],{pathway:"Red",diagram:pictures(rot2),intro:"Do this page without the dictionary first. Check after finishing."})
+];
+add("depth-eal-workbook-"+id,"EAL",col,"Extended visual workbook · "+col,"Worksheet pack",`Seven pages of illustrated vocabulary, matching, oral language, listening, reading, writing and independent retrieval.`,practice,{halfTerm,minutes:65,guideId:"language-eal-guide-"+id,listen:{words,example,mode:"eal"}});
+}
+// 4.5: genuine scored, adult-led diagnostic checks. Score observations, not grade or official RWI group.
+function check(id,subject,col,title,guideId,sections,action){
+let pages=[],all=[],refs=[],marks=0;
+sections.forEach((section,i)=>{const [label,questions,diagram]=section;const items=questions.map((q,j)=>{marks+=q[2];refs.push(String.fromCharCode(65+i)+(j+1));return [q[0],q[1],q[2]]});pages.push({label,intro:"Adult reads instructions only. Record responses; do not teach during the check. Stop if the learner becomes distressed.",items,objectives:questions.map(q=>q[4]||"Independent response"),...(diagram?{diagram}:{})});all.push(questions.map((q,j)=>`${j+1}. [${q[2]} mark${q[2]===1?"":"s"}] ${q[3]}`))});
+pages.push({kind:"feedback",label:"After marking · my next steps",items:[],objectives:[],feedback:[{guideId,title:"Revisit the starting guide",action,marks,refs}]});all.push([]);
+add(id,subject,col,title,"Assessment","Informally identify next practice needs; adult observation is essential. Not a standardised or official placement test.",[],{guideId,level:"Adult-led",assessmentKind:"Informal placement check",minutes:15,marks,pages,answers:all,parentTip:"Record which sounds, words or language tasks are secure. A total score is not a placement threshold. Recheck gaps individually before selecting the next resource."});
+}
+check("depth-placement-set1","Phonics",path[1],"Placement check · Set 1", "language-guide-set-1",[
+["A · Say the sounds",[["Say the sounds: m a s d t i n p g o.",2,10,"Award 1 per accurately produced sound; do not require a letter name.","Sound recognition"],["Say the sounds: c k u b f e l h sh r.",2,10,"Award 1 per accurately produced sound.","Sound recognition"],["Say the sounds: j v y w th z ch qu x ng nk.",3,11,"Award 1 per accurate taught sound or sound combination.","Sound recognition"]]],
+["B · Blend and spell",[["Read aloud: mat, sit, shop, ring, pink.",2,5,"1 each for accurate reading.","Blending"],["Adult dictates the five words in the answer guide. Write each word.",4,5,"1 each: dog, pen, chat, cup, duck (supplementary ck).","Spelling"]]]
+],"Revisit each missed sound separately, then check blending using only secure graphemes.");
+check("depth-placement-set2","Phonics",path[2],"Placement check · Set 2","language-guide-set-2",[
+["A · Read the words",[["Read aloud: day, see, night, snow, moon, book.",2,6,"1 each for accurate reading.","Set 2 blending"],["Read aloud: car, fork, hair, bird, out, boy.",2,6,"1 each for accurate reading.","Set 2 blending"]]],
+["B · Spell and read",[["Adult dictates six words from answer 1.",4,6,"1 each: play, feet, light, grow, food, look.","Set 2 spelling"],["Read: A boy sat on a chair. A bird flew down. (Adult may help with flew and down.)",2,2,"1 each for reading boy and chair correctly.","Application"]]]
+],"Use the corresponding sound pack for each error; recheck Set 1 if blending is insecure.");
+check("depth-placement-set3","Phonics",path[3],"Placement check · Set 3","language-guide-set-3",[
+["A · Alternative spellings",[["Read aloud: leaf, coin, cake, bike, home, cube.",2,6,"1 each for accurate reading.","Set 3 blending"],["Read aloud: saw, care, turn, fern, cow, rain, boat, grew.",3,8,"1 each for accurate reading.","Set 3 blending"],["Read aloud: fire, hear, pure, me.",2,4,"1 each for accurate reading (accept consistent accent variation).","Set 3 blending"]]],
+["B · Spell",[["Adult dictates six words from the guide. Write them.",4,6,"1 each: team, join, name, time, rope, train.","Alternative spellings"]]]
+],"Identify specific alternative spellings to reteach. Use the extension packs only after core sounds are secure.");
+check("depth-placement-eal","EAL","School vocabulary","Placement check · Everyday English","language-eal-guide-school",[
+["A · Listen and point",[["Adult says the four words from answer 1. Point to each matching picture.",2,4,"1 each: book (B), bag (D), pencil (A), ruler (C).","Listening"],["Name all four pictures aloud.",2,4,"1 each: pencil, book, ruler, bag.","Speaking"]],pictures(["pencil","book","ruler","bag"])],
+["B · Read and write",[["Match A–D to these words: cat, dog, bird, fish.",3,4,"1 each: A fish, B bird, C cat, D dog.","Reading"],["Say one sentence about a picture.",2,2,"1 for relevant meaning; 1 for understandable complete sentence.","Speaking"],["Write one sentence about a different picture.",3,2,"1 for relevant meaning; 1 for an understandable complete sentence. Note spelling separately.","Writing"]],pictures(["fish","bird","cat","dog"])]
+],"Consider listening, speaking, reading and writing separately. Learners may have different strengths; choose practice by skill.");
+// 4.6: printable picture cards and bingo with picture-only boards, plus sound cards.
+for(const [id,col,words,m1,m2,question,example,halfTerm] of topics){
+const [a,b,c,d]=words;
+const activities=[
+part("Cut-out picture cards",[],{intro:"Cut around the four outlined picture cards. Say each word, then match each picture to the word cards on page 2.",diagram:pictures(words)}),
+part("Cut-out word cards",words.map(w=>[w,1,`Match to the ${w} picture.`]),{kind:"cards",intro:"Cut these word cards apart. Shuffle and match to the pictures."}),
+part("Picture bingo · board A",[],{diagram:pictures([a,b,c,d]),intro:"Use counters or pencil marks. Adult calls words in random order; cover the matching picture. First to cover all four says Bingo!"}),
+part("Picture bingo · board B",[],{diagram:pictures([c,a,d,b]),intro:"Swap boards or play with a partner. Adult calls each of the four words once in random order."}),
+part("Memory and speaking",[
+["Turn the picture and word cards face down. Find matching pairs.",1,"Four correct picture-word pairs."],[`Choose a card and say a sentence about it.`,2,"Accept a meaningful sentence."],[`Ask your partner to choose a picture. Ask a question about it.`,2,"Accept a relevant question."]],{diagram:pictures(words,true),intro:"Play again with a partner, then try the speaking challenge."})
+];
+add("depth-eal-game-"+id,"EAL",col,"Picture cards, bingo and memory · "+col,"Activity cards",`Cut, match and play with ${words.join(", ")}; practise spoken vocabulary.`,activities,{halfTerm,level:"Support",minutes:20,guideId:"language-eal-guide-"+id});
+}
+const phonicsCardGroups=[
+[1,["m","a","s","d","t","i","n","p","g","o","c","k","u","b","f","e","l","h","sh","r","j","v","y","w","th","z","ch","qu","x","ng","nk","ck"]],
+[2,["ay","ee","igh","ow (snow)","oo (moon)","oo (book)","ar","or","air","ir","ou","oy"]],
+[3,["ea","oi","a-e","i-e","o-e","u-e","aw","are","ur","er","ow (cow)","ai","oa","ew","ire","ear","ure","e (me)","tion","tious","cious"]]];
+for(const [set,graphemes] of phonicsCardGroups){
+const parts=[];for(let i=0;i<graphemes.length;i+=6){const cards=graphemes.slice(i,i+6);parts.push(part(`Sound cards · ${i+1}–${i+cards.length}`,cards.map(g=>[g,1,`Adult models the taught sound for ${g}; accept accurate pronunciation.`]),{kind:"cards",intro:"Cut apart. Adult says a taught sound; find a matching card. For spellings with several sounds, use the example word to identify the sound."}))}
+parts.push(part("Play · sound hunt",[
+["Shuffle only the sounds you have already learnt. Say each sound.",2,"Adult checks accurate sounds."],["Ask an adult for a word containing a known sound. Choose the correct spelling card.",2,"Accept a spelling that matches the dictated example."],["Choose two cards and write one word for each.",3,"Accept words using the intended sound-spelling correspondences."]],{intro:"Practise for five minutes. Put uncertain cards in a separate pile and revisit with an adult."}));
+add("depth-phonics-cards-"+set,"Phonics",path[set],`Sound flashcards and games · Set ${set}`,"Flashcards","Review previously taught sound spellings through retrieval and word building.",parts,{guideId:"language-guide-set-"+set,minutes:15,level:"Support"});
+}
+const ids=new Set(catalog.map(r=>r.id));for(const r of added){if(ids.has(r.id))throw Error("Duplicate "+r.id);ids.add(r.id);if(r.pages.length!==r.answers.length||r.pages.some((p,i)=>p.items.length!==r.answers[i].length))throw Error("Answer mismatch "+r.id)}
+catalog.push(...added);return added;
+}
+addLanguageDepth(RESOURCE_CATALOG);
