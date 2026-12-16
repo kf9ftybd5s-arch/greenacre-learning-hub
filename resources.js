@@ -16,7 +16,7 @@ function resourceTypeMatches(r,type){return !type||(type==="Activities"?RESOURCE
 function resourceRank(v,order){const i=order.indexOf(v);return i<0?order.length:i}
 function resourceMatches(r,f){
  const query=String(f.search||"").trim().toLowerCase().split(/\s+/).filter(Boolean);
- return (!f.subject||r.subject===f.subject)&&(!f.topic||resourceTopic(r)===f.topic||r.topic===f.topic)&&(!f.term||r.halfTerm===f.term||r.term===f.term)&&(!f.level||r.level===f.level)&&resourceTypeMatches(r,f.type)&&query.every(word=>[r.title,r.description,r.subject,r.topic,resourceTopic(r),r.term,r.halfTerm,r.level,r.type,r.assessmentKind,...(r.curriculum?.lessons||[]).flatMap(l=>[l.title,l.goal])].join(" ").toLowerCase().includes(word));
+ return (!f.subject||r.subject===f.subject)&&(!f.topic||resourceTopic(r)===f.topic)&&(!f.term||r.halfTerm===f.term||r.term===f.term)&&(!f.level||r.level===f.level)&&resourceTypeMatches(r,f.type)&&query.every(word=>[r.title,r.description,r.subject,r.topic,resourceTopic(r),r.term,r.halfTerm,r.level,r.type,r.assessmentKind,...(r.curriculum?.lessons||[]).flatMap(l=>[l.title,l.goal])].join(" ").toLowerCase().includes(word));
 }
 function resourceOptions(values,label){return '<option value="">'+resourceEsc(label)+'</option>'+[...new Set(values.filter(Boolean))].sort().map(v=>'<option value="'+resourceEsc(v)+'">'+resourceEsc(v)+'</option>').join("")}
 function resourceSortCompare(a,b,mode){
