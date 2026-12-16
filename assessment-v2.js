@@ -59,10 +59,17 @@ function upgradeAssessments(assessments,groups,earlier,catalog){
   const term=g.term||"Term 1A",id="online-assessment-"+a.unit;
   const old=catalog.find(r=>r.id==="later-assessment-"+a.unit||r.id==="assessment-"+a.unit);
   const pages=[],answers=[];
-  for(let n=0;n<20;n+=2){
-   const part=a.qs.slice(n,n+2);
-   pages.push({label:"Questions "+(n+1)+"–"+(n+2),intro:"Choose one answer per question. Each question is worth 1 mark.",items:part.map(q=>[q.q+"  "+q.a.map((v,i)=>String.fromCharCode(65+i)+". "+v).join("  "),1,1])});
+  // Group short questions together, leaving space for longer source passages.
+  for(let n=0;n<20;){
+   const part=[];let chars=0;
+   while(n+part.length<20&&part.length<6){
+    const q=a.qs[n+part.length],cost=q.q.length+q.a.join("  ").length+24;
+    if(part.length&&chars+cost>680)break;
+    part.push(q);chars+=cost;
+   }
+   pages.push({label:"Questions "+(n+1)+"–"+(n+part.length),intro:"Choose one answer per question. Each question is worth 1 mark.",items:part.map(q=>[q.q+"  "+q.a.map((v,i)=>String.fromCharCode(65+i)+". "+v).join("  "),1,1])});
    answers.push(part.map((q,j)=>(j+1)+". [1 mark] "+q.a[q.correct]));
+   n+=part.length;
   }
   const pack={id:old?.id||id,subject:g.s,topic:g.title,collection:g.title,term,halfTerm:term,level:"Independent",type:"Assessment",minutes:30,title:g.title+" · 20-mark unit assessment",description:"20 objective questions. Pass mark: 15/20 (75%). Matching printable version of the online assessment.",assessmentKind:"End-of-unit assessment",marks:20,pages,answers,curriculum:{status:"confirmed",unit:g.title,aim:"Assess the unit's key knowledge and skills.",lessons:[]}};
   if(old){const idx=catalog.indexOf(old);catalog[idx]={...pack,guideId:old.guideId}}else catalog.push(pack);
