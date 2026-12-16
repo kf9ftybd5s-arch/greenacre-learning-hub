@@ -8208,7 +8208,7 @@ const RESOURCE_CATALOG=[
             1
           ],
           [
-            "What is 100 less than 6,028?",
+            "What is 100 less than 6,028? Show your working.",
             2,
             2
           ],
@@ -8228,7 +8228,7 @@ const RESOURCE_CATALOG=[
     "answers": [
       [
         "1. [1 mark] 8,000.",
-        "2. [2 marks] 5,000 + 70 + 2. Award 1 for all non-zero parts and 1 for correct values.",
+        "2. [2 marks] 5,000 + 70 + 2. 1 mark for recognising thousands, tens and ones; 1 for all correct values.",
         "3. [1 mark] 4,903.",
         "4. [2 marks] 2,405; 2,450; 2,504; 2,540. 2 all correct; 1 for one adjacent swap.",
         "5. [4 marks] 6,410 and 1,046. 2 each (1 for valid four-digit number using all digits, 1 for extremum)."
@@ -8236,7 +8236,7 @@ const RESOURCE_CATALOG=[
       [
         "1. [1 mark] <.",
         "2. [1 mark] 4,005.",
-        "3. [2 marks] 5,928.",
+        "3. [2 marks] 5,928. Award 1 for a valid subtraction method and 1 for the answer.",
         "4. [2 marks] Any two distinct valid numbers, e.g. 2,815 and 2,875. 1 each.",
         "5. [4 marks] Both have 4 thousands (1); 6 hundreds compared with 0 hundreds (2); conclusion correct (1)."
       ]
@@ -8281,7 +8281,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "What changed by lunchtime?",
+            "What changed by lunchtime, and what did this mean for Milo's raincoat?",
             2,
             2
           ],
@@ -8623,7 +8623,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Write an opening diary paragraph about an exciting day at school.",
+            "Write an opening diary paragraph about an exciting day at school. Include when or where it happened and your feelings.",
             9,
             6
           ]
@@ -8696,7 +8696,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Explain why energy is not used up when a lamp is on.",
+            "Explain why energy is not used up when a lamp is on. Name two ways it is transferred.",
             3,
             4
           ]
@@ -8746,7 +8746,7 @@ const RESOURCE_CATALOG=[
         "3. [1 mark] Fan (C).",
         "4. [1 mark] Some energy is transferred by heating.",
         "5. [2 marks] Light and heating. 1 each.",
-        "6. [4 marks] Energy is transferred (2) to surroundings as light or heating (2)."
+        "6. [4 marks] Energy is not destroyed (1); it is transferred (1), as light (1) and by heating (1)."
       ],
       [
         "1. [1 mark] 15 cm.",
@@ -8802,7 +8802,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Complete: 1/2 = ___/10.",
+            "Complete: 1/2 = ___/10. Explain or show a model.",
             2,
             2
           ],
@@ -8999,7 +8999,7 @@ const RESOURCE_CATALOG=[
             1
           ],
           [
-            "Which is an observation: 'The spoon is shiny' or 'The spoon is expensive'?",
+            "Which describes a directly visible property: 'The spoon is shiny' or 'The spoon is expensive'?",
             1,
             1
           ],
@@ -9104,7 +9104,7 @@ const RESOURCE_CATALOG=[
             1
           ],
           [
-            "Complete: 3/4 = ___/12.",
+            "Complete: 3/4 = ___/12. Show your method.",
             2,
             2
           ],
@@ -9253,7 +9253,7 @@ const RESOURCE_CATALOG=[
             2
           ],
           [
-            "Write a postcard about an imagined journey, including greeting, travel details and sign-off.",
+            "Write a postcard about an imagined journey, including a greeting, transport, the place visited, how you felt and a sign-off.",
             9,
             6
           ]
@@ -9407,7 +9407,7 @@ const RESOURCE_CATALOG=[
     "provisional": false,
     "pages": [
       {
-        "label": "Place value to 10,000 · Green",
+        "label": "Green · Build confidence",
         "intro": "Example: 3,406 = 3,000 + 400 + 6. The zero means there are no tens.",
         "items": [
           [
@@ -9435,10 +9435,12 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "Place value to 10,000",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Place value to 10,000 · Blue",
+        "label": "Blue · Apply independently",
         "intro": "Use the place-value chart to help you check the example; then work independently.",
         "items": [
           [
@@ -9463,10 +9465,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "place",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "Place value to 10,000",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Place value to 10,000 · Red",
+        "label": "Red · reasoning",
         "intro": "Explain using the value of each digit.",
         "items": [
           [
@@ -9486,10 +9490,12 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Place value to 10,000",
+        "sourceLabel": "Red · reasoning"
       },
       {
-        "label": "Number detectives · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Use the place-value chart. Each column has a different value.",
         "diagram": "place",
@@ -9510,10 +9516,12 @@ const RESOURCE_CATALOG=[
             "Write the number with 3 thousands, 0 hundreds, 8 tens and 2 ones.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Number detectives",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Number detectives · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Read the numbers: 3,560; 3,506; 3,650; 3,605.",
         "items": [
@@ -9533,10 +9541,12 @@ const RESOURCE_CATALOG=[
             "Make the smallest four-digit number using the same digits once each.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Number detectives",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Number detectives · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Explain your choices using place value.",
         "items": [
@@ -9552,7 +9562,9 @@ const RESOURCE_CATALOG=[
             "What is 100 more than 4,950? Explain.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Number detectives",
+        "sourceLabel": "Red · Reason and challenge"
       }
     ],
     "answers": [
@@ -9619,7 +9631,7 @@ const RESOURCE_CATALOG=[
     "provisional": true,
     "pages": [
       {
-        "label": "The unexpected visitor · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "At dusk, Pip heard a scratch at the back door. A tiny dog stood on the step, its fur soaked by the rain. Pip fetched a towel and called his dad. The dog wagged its tail when they offered it water.",
         "diagram": "dog-story",
@@ -9640,10 +9652,12 @@ const RESOURCE_CATALOG=[
             "Why did Pip fetch a towel?",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "The unexpected visitor",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "The unexpected visitor · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Read the story on the previous page again.",
         "items": [
@@ -9659,10 +9673,12 @@ const RESOURCE_CATALOG=[
             "Write a suitable alternative title.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "The unexpected visitor",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "The unexpected visitor · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Imagine what happens next.",
         "items": [
@@ -9678,10 +9694,12 @@ const RESOURCE_CATALOG=[
             "Write a short ending explaining how the owner is found.",
             5
           ]
-        ]
+        ],
+        "sourceTitle": "The unexpected visitor",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Sentence workshop · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "A sentence expresses a complete idea. Start with a capital and end with suitable punctuation.",
         "items": [
@@ -9701,10 +9719,12 @@ const RESOURCE_CATALOG=[
             "Write a question about school.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Sentence workshop",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Sentence workshop · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Use and, but, because or so to join ideas.",
         "items": [
@@ -9720,10 +9740,12 @@ const RESOURCE_CATALOG=[
             "Improve: The cat sat. Add where and when.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Sentence workshop",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Sentence workshop · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Read your sentences aloud. Check they make sense.",
         "items": [
@@ -9739,7 +9761,9 @@ const RESOURCE_CATALOG=[
             "Write three linked sentences about a busy playground.",
             5
           ]
-        ]
+        ],
+        "sourceTitle": "Sentence workshop",
+        "sourceLabel": "Red · Reason and challenge"
       }
     ],
     "answers": [
@@ -9800,7 +9824,7 @@ const RESOURCE_CATALOG=[
     "provisional": false,
     "pages": [
       {
-        "label": "Bones, muscles and movement · Green",
+        "label": "Green · Build confidence",
         "intro": "A skeleton supports the body, protects organs and helps movement.",
         "items": [
           [
@@ -9828,10 +9852,12 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "Bones, muscles and movement",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Bones, muscles and movement · Blue",
+        "label": "Blue · Apply independently",
         "intro": "Study this simplified human skeleton. The model shows only some of the bones.",
         "items": [
           [
@@ -9856,10 +9882,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "skeleton",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "Bones, muscles and movement",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Bones, muscles and movement · Red",
+        "label": "Red · reasoning",
         "intro": "Use scientific vocabulary.",
         "items": [
           [
@@ -9879,10 +9907,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Bones, muscles and movement",
+        "sourceLabel": "Red · reasoning"
       },
       {
-        "label": "Keeping healthy · Green",
+        "label": "Green · Build confidence",
         "intro": "Some microorganisms can cause infectious diseases. Good hygiene can reduce their spread.",
         "items": [
           [
@@ -9906,10 +9936,12 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "Keeping healthy",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Keeping healthy · Blue",
+        "label": "Blue · Apply independently",
         "intro": "Use the infection prevention examples to explain safe choices.",
         "items": [
           [
@@ -9930,10 +9962,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "hygiene",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "Keeping healthy",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Keeping healthy · Red",
+        "label": "Red · reasoning",
         "intro": "Explain how everyday choices protect people.",
         "items": [
           [
@@ -9955,10 +9989,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Keeping healthy",
+        "sourceLabel": "Red · reasoning"
       },
       {
-        "label": "Animal skeleton explorers · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "A vertebrate has a backbone. An invertebrate does not.",
         "diagram": "animal-skeletons",
@@ -9979,10 +10015,12 @@ const RESOURCE_CATALOG=[
             "Name one job of a human skeleton.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Animal skeleton explorers",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Animal skeleton explorers · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "A crab has an exoskeleton. A fish has an internal skeleton.",
         "items": [
@@ -9998,10 +10036,12 @@ const RESOURCE_CATALOG=[
             "Why do muscles and bones work together?",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Animal skeleton explorers",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Animal skeleton explorers · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Use scientific words to compare animals.",
         "items": [
@@ -10017,7 +10057,9 @@ const RESOURCE_CATALOG=[
             "A pupil says all invertebrates are soft. Explain why this is false.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Animal skeleton explorers",
+        "sourceLabel": "Red · Reason and challenge"
       }
     ],
     "answers": [
@@ -10103,7 +10145,7 @@ const RESOURCE_CATALOG=[
     "provisional": false,
     "pages": [
       {
-        "label": "2D shapes and properties · Green",
+        "label": "Green · Build confidence",
         "intro": "Example: A rectangle has 4 sides, 4 vertices and 4 right angles. Opposite sides are parallel.",
         "items": [
           [
@@ -10131,10 +10173,12 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "2D shapes and properties",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "2D shapes and properties · Blue",
+        "label": "Blue · Apply independently",
         "intro": "Look at the labelled shapes A–D. Count carefully and use the correct mathematical words.",
         "items": [
           [
@@ -10161,10 +10205,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "shapes",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "2D shapes and properties",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "2D shapes and properties · Red",
+        "label": "Red · reasoning",
         "intro": "Explain how you know. Use drawings to support your reasoning.",
         "items": [
           [
@@ -10184,10 +10230,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "2D shapes and properties",
+        "sourceLabel": "Red · reasoning"
       },
       {
-        "label": "Add, subtract and check · Green",
+        "label": "Green · Build confidence",
         "intro": "Example: 426 + 185 = 611. Check: 611 - 185 = 426. Show your working.",
         "items": [
           [
@@ -10215,10 +10263,12 @@ const RESOURCE_CATALOG=[
             "grid"
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "Add, subtract and check",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Add, subtract and check · Blue",
+        "label": "Blue · Apply independently",
         "intro": "Set out each calculation carefully. Use the blank grids for working.",
         "items": [
           [
@@ -10242,10 +10292,12 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "Add, subtract and check",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Add, subtract and check · Red",
+        "label": "Red · reasoning",
         "intro": "Use an estimate or inverse calculation to check each answer.",
         "items": [
           [
@@ -10265,10 +10317,12 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Add, subtract and check",
+        "sourceLabel": "Red · reasoning"
       },
       {
-        "label": "Multiples, factors and multiplication · Green",
+        "label": "Green · Build confidence",
         "intro": "A factor divides a number exactly. Multiples of 6 include 6, 12 and 18.",
         "items": [
           [
@@ -10292,10 +10346,12 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "Multiples, factors and multiplication",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Multiples, factors and multiplication · Blue",
+        "label": "Blue · Apply independently",
         "intro": "An array shows equal rows. Use multiplication to describe it.",
         "items": [
           [
@@ -10318,10 +10374,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "array",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "Multiples, factors and multiplication",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Multiples, factors and multiplication · Red",
+        "label": "Red · reasoning",
         "intro": "Show calculations and explain patterns.",
         "items": [
           [
@@ -10345,10 +10403,12 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Multiples, factors and multiplication",
+        "sourceLabel": "Red · reasoning"
       },
       {
-        "label": "Odd and even patterns · Green",
+        "label": "Green · Build confidence",
         "intro": "Even numbers can be arranged in pairs with none left over.",
         "items": [
           [
@@ -10372,10 +10432,12 @@ const RESOURCE_CATALOG=[
             1
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "Odd and even patterns",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Odd and even patterns · Blue",
+        "label": "Blue · Apply independently",
         "intro": "Look at the two groups of counters. Pair them without leaving out a counter.",
         "items": [
           [
@@ -10396,10 +10458,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "pairs",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "Odd and even patterns",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Odd and even patterns · Red",
+        "label": "Red · reasoning",
         "intro": "Use examples and a general explanation.",
         "items": [
           [
@@ -10419,10 +10483,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Odd and even patterns",
+        "sourceLabel": "Red · reasoning"
       },
       {
-        "label": "Chance and fair games · Green",
+        "label": "Green · Build confidence",
         "intro": "Use impossible, unlikely, equally likely, likely or certain.",
         "items": [
           [
@@ -10446,10 +10512,12 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "Chance and fair games",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Chance and fair games · Blue",
+        "label": "Blue · Apply independently",
         "intro": "The diagram shows a fair spinner with four equally sized sectors.",
         "items": [
           [
@@ -10474,10 +10542,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "spinner",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "Chance and fair games",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Chance and fair games · Red",
+        "label": "Red · reasoning",
         "intro": "Explain using the number of equally likely outcomes.",
         "items": [
           [
@@ -10497,10 +10567,12 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Chance and fair games",
+        "sourceLabel": "Red · reasoning"
       },
       {
-        "label": "Sort shapes with Carroll and Venn diagrams · Green",
+        "label": "Green · Build confidence",
         "intro": "Use the labelled shapes A–D. A shape may have more than one property.",
         "items": [
           [
@@ -10521,10 +10593,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "shapes",
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "Sort shapes with Carroll and Venn diagrams",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Sort shapes with Carroll and Venn diagrams · Blue",
+        "label": "Blue · Apply independently",
         "intro": "Sort the numbers 2, 3, 4, 5, 6, 8, 9, 12 using the Carroll diagram.",
         "items": [
           [
@@ -10538,10 +10612,12 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "Sort shapes with Carroll and Venn diagrams",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Sort shapes with Carroll and Venn diagrams · Red",
+        "label": "Red · Reasoning",
         "intro": "Sort 2, 3, 4, 6, 7, 8, 9 and 12 into the Venn diagram.",
         "items": [
           [
@@ -10559,7 +10635,9 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Sort shapes with Carroll and Venn diagrams",
+        "sourceLabel": "Red · Reasoning"
       }
     ],
     "answers": [
@@ -10705,7 +10783,7 @@ const RESOURCE_CATALOG=[
     "provisional": false,
     "pages": [
       {
-        "label": "Read between the lines · Green",
+        "label": "Green · Build confidence",
         "intro": "Read the story twice. Answer in full sentences.\nMaya stopped at the classroom door. Inside, the other children were chatting excitedly. She held her poster tightly and looked down at her shoes. When her friend waved, Maya smiled and stepped inside. By the end of the lesson, she was standing beside her poster, explaining her ideas to the class.",
         "items": [
           [
@@ -10725,10 +10803,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "Read between the lines",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Read between the lines · Blue",
+        "label": "Blue · Apply independently",
         "intro": "Read Maya's story on the Green page again. Answer using complete sentences and evidence.",
         "items": [
           [
@@ -10748,10 +10828,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "Read between the lines",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Read between the lines · Red",
+        "label": "Red · reasoning",
         "intro": "Use a clue from the story in each answer. Example: I think Maya felt nervous because she looked down at her shoes.",
         "items": [
           [
@@ -10771,10 +10853,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Read between the lines",
+        "sourceLabel": "Red · reasoning"
       },
       {
-        "label": "Write an explorer's diary · Green",
+        "label": "Green · Plan your diary",
         "intro": "Imagine you are an explorer arriving at an unfamiliar island. This is a fictional experience.",
         "items": [
           [
@@ -10794,10 +10878,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "Write an explorer's diary",
+        "sourceLabel": "Green · Plan your diary"
       },
       {
-        "label": "Write an explorer's diary · Blue",
+        "label": "Blue · Apply independently",
         "intro": "Write an opening and then practise showing a feeling rather than naming it.",
         "items": [
           [
@@ -10817,10 +10903,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "Write an explorer's diary",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Write an explorer's diary · Red",
+        "label": "Red · Independent writing (1 of 2)",
         "intro": "Write a diary entry in four short paragraphs. Include a date, first person, past tense, chronological events and feelings.",
         "items": [
           [
@@ -10832,10 +10920,12 @@ const RESOURCE_CATALOG=[
             7
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Write an explorer's diary",
+        "sourceLabel": "Red · Independent writing (1 of 2)"
       },
       {
-        "label": "Write an explorer's diary · Red",
+        "label": "Red · Independent writing (2 of 2)",
         "intro": "Continue the diary from the previous page. Finish with a reflection.",
         "items": [
           [
@@ -10847,10 +10937,12 @@ const RESOURCE_CATALOG=[
             6
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Write an explorer's diary",
+        "sourceLabel": "Red · Independent writing (2 of 2)"
       },
       {
-        "label": "Write a letter to improve your school · Green",
+        "label": "Green · Plan and persuade",
         "intro": "Imagine you want the school to provide more shaded reading spaces.",
         "items": [
           [
@@ -10870,10 +10962,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "Write a letter to improve your school",
+        "sourceLabel": "Green · Plan and persuade"
       },
       {
-        "label": "Write a letter to improve your school · Blue",
+        "label": "Blue · Apply independently",
         "intro": "Make your reasons convincing. Explain how each idea could help the school.",
         "items": [
           [
@@ -10893,10 +10987,12 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "Write a letter to improve your school",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Write a letter to improve your school · Red",
+        "label": "Red · Write the letter",
         "intro": "Include a greeting, clear purpose, reasons with explanations, a request and a polite ending.",
         "items": [
           [
@@ -10912,10 +11008,12 @@ const RESOURCE_CATALOG=[
             5
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Write a letter to improve your school",
+        "sourceLabel": "Red · Write the letter"
       },
       {
-        "label": "A rover on Mars · Green",
+        "label": "Green · Read and retrieve",
         "intro": "A rover is a robotic vehicle designed to explore a planet's surface. Mars rovers carry cameras and scientific instruments. They take photographs, study rocks and send information back to Earth. The journey is difficult because the surface can be dusty and rocky. Scientists plan routes carefully to avoid hazards. Commands take time to travel between Earth and Mars, so a rover cannot always be controlled instantly.",
         "items": [
           [
@@ -10935,10 +11033,12 @@ const RESOURCE_CATALOG=[
             2
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "A rover on Mars",
+        "sourceLabel": "Green · Read and retrieve"
       },
       {
-        "label": "A rover on Mars · Blue",
+        "label": "Blue · Apply independently",
         "intro": "Read the rover text on the Green page again. Use information from the passage.",
         "items": [
           [
@@ -10958,10 +11058,12 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "A rover on Mars",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "A rover on Mars · Red",
+        "label": "Red · Infer and explain",
         "intro": "Refer back to the text on page 1. Give evidence for your answers.",
         "items": [
           [
@@ -10981,10 +11083,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "A rover on Mars",
+        "sourceLabel": "Red · Infer and explain"
       },
       {
-        "label": "A rainbow after the storm · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "The rain had finally stopped. Sunlight shone through tiny drops of water in the air. A bright arc appeared above the trees. Leena stopped running and pointed towards the sky. Her little brother stared, forgetting the puddle beside his boots.",
         "diagram": "rainbow",
@@ -11005,10 +11109,12 @@ const RESOURCE_CATALOG=[
             "Find one clue that her brother was fascinated.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "A rainbow after the storm",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "A rainbow after the storm · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "A rainbow is seen when light is refracted, reflected inside water droplets and refracted again.",
         "items": [
@@ -11024,10 +11130,12 @@ const RESOURCE_CATALOG=[
             "Why might Leena have stopped running? Use the story on the Green page.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "A rainbow after the storm",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "A rainbow after the storm · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Look back at the scene: Leena stopped running and pointed. Her brother stared.",
         "items": [
@@ -11043,7 +11151,9 @@ const RESOURCE_CATALOG=[
             "Choose a new title and justify it.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "A rainbow after the storm",
+        "sourceLabel": "Red · Reason and challenge"
       }
     ],
     "answers": [
@@ -11164,7 +11274,7 @@ const RESOURCE_CATALOG=[
     "provisional": false,
     "pages": [
       {
-        "label": "Energy in everyday life · Green",
+        "label": "Green · Build confidence",
         "intro": "Example: A battery-powered torch transfers energy from its battery to light and thermal energy.",
         "items": [
           [
@@ -11188,10 +11298,12 @@ const RESOURCE_CATALOG=[
             4
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "Energy in everyday life",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Energy in everyday life · Blue",
+        "label": "Blue · Apply independently",
         "intro": "Look at the energy transfer model. The arrows show where energy is transferred.",
         "items": [
           [
@@ -11218,10 +11330,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "energy",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "Energy in everyday life",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Energy in everyday life · Red",
+        "label": "Red · reasoning",
         "intro": "Use the words energy, transfer and surroundings in your explanations where helpful.",
         "items": [
           [
@@ -11241,10 +11355,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Energy in everyday life",
+        "sourceLabel": "Red · reasoning"
       },
       {
-        "label": "Investigate a moving toy car · Green",
+        "label": "Green · Plan a fair test",
         "intro": "Use a toy car, stable ramp, ruler or tape measure and an adult's help. Do not use a steep or unstable setup.",
         "items": [
           [
@@ -11264,10 +11380,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Green"
+        "pathway": "Green",
+        "sourceTitle": "Investigate a moving toy car",
+        "sourceLabel": "Green · Plan a fair test"
       },
       {
-        "label": "Investigate a moving toy car · Blue",
+        "label": "Blue · Apply independently",
         "intro": "Use the example ramp setup. Keep the floor clear; ask an adult to supervise.",
         "items": [
           [
@@ -11288,10 +11406,12 @@ const RESOURCE_CATALOG=[
           ]
         ],
         "diagram": "ramp",
-        "pathway": "Blue"
+        "pathway": "Blue",
+        "sourceTitle": "Investigate a moving toy car",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Investigate a moving toy car · Red",
+        "label": "Red · Record and explain",
         "intro": "Try three safe ramp heights. Repeat each test three times. Record distances in centimetres.",
         "items": [
           [
@@ -11313,10 +11433,12 @@ const RESOURCE_CATALOG=[
             3
           ]
         ],
-        "pathway": "Red"
+        "pathway": "Red",
+        "sourceTitle": "Investigate a moving toy car",
+        "sourceLabel": "Red · Record and explain"
       },
       {
-        "label": "Energy detectives · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Energy can be transferred. A device may produce more than one output.",
         "diagram": "energy-devices",
@@ -11337,10 +11459,12 @@ const RESOURCE_CATALOG=[
             "Name another output a torch may produce.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Energy detectives",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Energy detectives · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Think about useful energy transfers.",
         "items": [
@@ -11356,10 +11480,12 @@ const RESOURCE_CATALOG=[
             "Explain the useful energy output of a kettle.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Energy detectives",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Energy detectives · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Energy is not created or destroyed; it is transferred.",
         "items": [
@@ -11377,7 +11503,9 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "sourceTitle": "Energy detectives",
+        "sourceLabel": "Red · Reason and challenge"
       }
     ],
     "answers": [
@@ -11461,7 +11589,7 @@ const RESOURCE_CATALOG=[
     "provisional": true,
     "pages": [
       {
-        "label": "Shape detectives · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Look at shapes A–D. A right angle is a square corner.",
         "diagram": "shapes",
@@ -11484,10 +11612,12 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "sourceTitle": "Shape detectives",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Shape detectives · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Parallel lines never meet when extended. Perpendicular lines meet at 90°.",
         "items": [
@@ -11507,10 +11637,12 @@ const RESOURCE_CATALOG=[
             "Can straight lines intersect without being perpendicular? Explain.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Shape detectives",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Shape detectives · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Think like a shape detective. Explain your reasoning.",
         "items": [
@@ -11528,10 +11660,12 @@ const RESOURCE_CATALOG=[
             "Explain why not all intersecting lines are perpendicular.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Shape detectives",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Fraction explorers · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "The bars are equal in length. Shading shows the selected equal parts.",
         "diagram": "fraction-bars",
@@ -11554,10 +11688,12 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "sourceTitle": "Fraction explorers",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Fraction explorers · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Equivalent fractions cover the same amount of an equal whole.",
         "diagram": "fraction-bars",
@@ -11578,10 +11714,12 @@ const RESOURCE_CATALOG=[
             "Explain why 2/4 and 1/2 are equal.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Fraction explorers",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Fraction explorers · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Use diagrams or numbers to explain.",
         "items": [
@@ -11599,10 +11737,12 @@ const RESOURCE_CATALOG=[
             "Find a fraction with denominator 12 equivalent to 3/4.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Fraction explorers",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Multiplication mission · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Equal groups can be represented as an array.",
         "diagram": "array",
@@ -11623,10 +11763,12 @@ const RESOURCE_CATALOG=[
             "Calculate 7 × 8.",
             1
           ]
-        ]
+        ],
+        "sourceTitle": "Multiplication mission",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Multiplication mission · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Multiplication and division are inverse operations.",
         "items": [
@@ -11646,10 +11788,12 @@ const RESOURCE_CATALOG=[
             "Share 54 counters equally among 9 children.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Multiplication mission",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Multiplication mission · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Show your thinking.",
         "items": [
@@ -11665,7 +11809,9 @@ const RESOURCE_CATALOG=[
             "Make a multiplication and two related division facts using 72.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Multiplication mission",
+        "sourceLabel": "Red · Reason and challenge"
       }
     ],
     "answers": [
@@ -11745,7 +11891,7 @@ const RESOURCE_CATALOG=[
     "provisional": true,
     "pages": [
       {
-        "label": "Language launchpad · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Most adventure stories describe events that have already happened.",
         "items": [
@@ -11765,10 +11911,12 @@ const RESOURCE_CATALOG=[
             "Add two adjectives to: a path.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Language launchpad",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Language launchpad · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Direct speech records the exact words spoken.",
         "items": [
@@ -11788,10 +11936,12 @@ const RESOURCE_CATALOG=[
             "Add a time phrase: The door opened.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Language launchpad",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Language launchpad · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Check tense, spelling and punctuation.",
         "items": [
@@ -11807,10 +11957,12 @@ const RESOURCE_CATALOG=[
             "Write a three-sentence paragraph using past tense and a conjunction.",
             5
           ]
-        ]
+        ],
+        "sourceTitle": "Language launchpad",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "The lantern mystery · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "A lantern glowed beside the garden gate. Noor called her aunt and waited. Together, they looked along the path. A small note lay beneath the lantern. It read: 'Follow the stars to the surprise.'",
         "diagram": "story-map",
@@ -11831,10 +11983,12 @@ const RESOURCE_CATALOG=[
             "What did the note say?",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "The lantern mystery",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "The lantern mystery · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Read the note and story on the Green page again.",
         "items": [
@@ -11850,10 +12004,12 @@ const RESOURCE_CATALOG=[
             "What might the stars be? Give a sensible prediction.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "The lantern mystery",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "The lantern mystery · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Plan a short adventure with a safe ending.",
         "items": [
@@ -11869,7 +12025,9 @@ const RESOURCE_CATALOG=[
             "Write an ending showing Noor's feelings through actions.",
             5
           ]
-        ]
+        ],
+        "sourceTitle": "The lantern mystery",
+        "sourceLabel": "Red · Reason and challenge"
       }
     ],
     "answers": [
@@ -11931,7 +12089,7 @@ const RESOURCE_CATALOG=[
     "provisional": true,
     "pages": [
       {
-        "label": "Science observation lab · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "An observation describes what you notice. An inference explains what it might mean.",
         "diagram": "materials-objects",
@@ -11952,10 +12110,12 @@ const RESOURCE_CATALOG=[
             "Name a tool for measuring temperature.",
             1
           ]
-        ]
+        ],
+        "sourceTitle": "Science observation lab",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Science observation lab · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Compare two safe objects you have at home.",
         "items": [
@@ -11971,10 +12131,12 @@ const RESOURCE_CATALOG=[
             "Suggest a question about their materials you could investigate.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Science observation lab",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Science observation lab · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Plan a fair comparison. Use safe materials only.",
         "items": [
@@ -11990,10 +12152,12 @@ const RESOURCE_CATALOG=[
             "What would you measure?",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Science observation lab",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Fair test workshop · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "A fair comparison changes one thing and keeps other relevant conditions the same.",
         "items": [
@@ -12009,10 +12173,12 @@ const RESOURCE_CATALOG=[
             "What could you measure?",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Fair test workshop",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Fair test workshop · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Example results: ramp height 5 cm, distances 23 and 25 cm; height 10 cm, distances 40 and 42 cm; height 20 cm, distances 64 and 66 cm.",
         "diagram": "trial-data",
@@ -12029,10 +12195,12 @@ const RESOURCE_CATALOG=[
             "Why do we repeat a measurement?",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Fair test workshop",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Fair test workshop · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "A scientist compares paper towels using equal pieces and equal amounts of water.",
         "items": [
@@ -12048,7 +12216,9 @@ const RESOURCE_CATALOG=[
             "Explain how to record results fairly.",
             4
           ]
-        ]
+        ],
+        "sourceTitle": "Fair test workshop",
+        "sourceLabel": "Red · Reason and challenge"
       }
     ],
     "answers": [
@@ -12108,7 +12278,7 @@ const RESOURCE_CATALOG=[
     "provisional": false,
     "pages": [
       {
-        "label": "Mirror magic · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "A line of symmetry divides a shape into matching mirror halves.",
         "diagram": "shapes",
@@ -12127,10 +12297,12 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "sourceTitle": "Mirror magic",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Mirror magic · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "A reflection has the same size and shape as the original.",
         "items": [
@@ -12150,10 +12322,12 @@ const RESOURCE_CATALOG=[
             "Does every quadrilateral have a line of symmetry?",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Mirror magic",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Mirror magic · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Use drawings to explain your ideas.",
         "items": [
@@ -12173,10 +12347,12 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "sourceTitle": "Mirror magic",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Tiling the world · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "A tessellation covers a flat surface without gaps or overlaps.",
         "diagram": "tile-pattern",
@@ -12199,10 +12375,12 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "sourceTitle": "Tiling the world",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Tiling the world · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Use the grid to make a repeating pattern.",
         "items": [
@@ -12216,10 +12394,12 @@ const RESOURCE_CATALOG=[
             "Why do four squares fit around a point?",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Tiling the world",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Tiling the world · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Explain why patterns work.",
         "items": [
@@ -12237,10 +12417,12 @@ const RESOURCE_CATALOG=[
             0,
             "grid"
           ]
-        ]
+        ],
+        "sourceTitle": "Tiling the world",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Fraction number-line quest · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "The number line is divided into four equal intervals.",
         "diagram": "quarter-line",
@@ -12261,10 +12443,12 @@ const RESOURCE_CATALOG=[
             "Which is greater, 1/4 or 3/4?",
             1
           ]
-        ]
+        ],
+        "sourceTitle": "Fraction number-line quest",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Fraction number-line quest · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Compare fractions of the same whole.",
         "items": [
@@ -12284,10 +12468,12 @@ const RESOURCE_CATALOG=[
             "Complete: 3/6 = ___/2.",
             1
           ]
-        ]
+        ],
+        "sourceTitle": "Fraction number-line quest",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Fraction number-line quest · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Draw or calculate to justify your reasoning.",
         "items": [
@@ -12305,10 +12491,12 @@ const RESOURCE_CATALOG=[
             "Give a fraction strictly between 1/4 and 3/4.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Fraction number-line quest",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Fraction café · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "To find 1/3 of 12, divide 12 into three equal groups.",
         "diagram": "fraction-groups",
@@ -12329,10 +12517,12 @@ const RESOURCE_CATALOG=[
             "Find 1/4 of 20.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Fraction café",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Fraction café · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Divide by the denominator, then multiply by the numerator.",
         "items": [
@@ -12352,10 +12542,12 @@ const RESOURCE_CATALOG=[
             "Find 5/6 of 42.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Fraction café",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Fraction café · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Use inverse operations to find the whole.",
         "items": [
@@ -12371,10 +12563,12 @@ const RESOURCE_CATALOG=[
             "2/3 of the apples in a box are red, which is 16 apples. How many are in the box?",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Fraction café",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Angle explorers · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Angles measure turns. A right angle is 90°.",
         "diagram": "angle-trio",
@@ -12397,10 +12591,12 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "sourceTitle": "Angle explorers",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Angle explorers · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "An acute angle is less than 90°. An obtuse angle is greater than 90° but less than 180°.",
         "items": [
@@ -12422,10 +12618,12 @@ const RESOURCE_CATALOG=[
             "Classify 180°.",
             1
           ]
-        ]
+        ],
+        "sourceTitle": "Angle explorers",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Angle explorers · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Use angle vocabulary and explain.",
         "items": [
@@ -12443,10 +12641,12 @@ const RESOURCE_CATALOG=[
             "What is the difference between 130° and 90°?",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Angle explorers",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Compass challenge · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "A quarter-turn is 90°. Use the compass.",
         "diagram": "compass-four",
@@ -12467,10 +12667,12 @@ const RESOURCE_CATALOG=[
             "How many degrees is a half-turn?",
             1
           ]
-        ]
+        ],
+        "sourceTitle": "Compass challenge",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Compass challenge · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Keep track of the direction after every turn.",
         "diagram": "compass-four",
@@ -12491,10 +12693,12 @@ const RESOURCE_CATALOG=[
             "How many quarter-turns make a full turn?",
             1
           ]
-        ]
+        ],
+        "sourceTitle": "Compass challenge",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Compass challenge · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Draw arrows or a compass to show your route.",
         "items": [
@@ -12512,10 +12716,12 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "sourceTitle": "Compass challenge",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Equivalent fraction workshop · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "The three equal-length bars show selected parts.",
         "diagram": "fraction-bars",
@@ -12538,10 +12744,12 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "sourceTitle": "Equivalent fraction workshop",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Equivalent fraction workshop · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Multiply the numerator and denominator by the same positive whole number.",
         "items": [
@@ -12561,10 +12769,12 @@ const RESOURCE_CATALOG=[
             "Give two fractions equivalent to 2/5.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Equivalent fraction workshop",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Equivalent fraction workshop · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Explain why the rule works.",
         "items": [
@@ -12580,10 +12790,12 @@ const RESOURCE_CATALOG=[
             "Write three different fractions equal to 3/4.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Equivalent fraction workshop",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Protractor practice · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Use a protractor: put its centre over the vertex, line up one ray with zero and read the scale starting from that zero.",
         "diagram": "angle-trio",
@@ -12600,10 +12812,12 @@ const RESOURCE_CATALOG=[
             "Measure angle C.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Protractor practice",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Protractor practice · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Estimate first. Then use a ruler and protractor.",
         "items": [
@@ -12619,10 +12833,12 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "sourceTitle": "Protractor practice",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Protractor practice · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Check your protractor's zero before reading.",
         "items": [
@@ -12640,7 +12856,9 @@ const RESOURCE_CATALOG=[
             "What is the difference between 70° and a right angle?",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Protractor practice",
+        "sourceLabel": "Red · Reason and challenge"
       }
     ],
     "answers": [
@@ -12804,7 +13022,7 @@ const RESOURCE_CATALOG=[
     "provisional": false,
     "pages": [
       {
-        "label": "The island message · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Jai and his sister saw a bottle caught among the rocks. A folded note was inside. Their grandfather helped read the faded words: 'Look beside the old pier.' Jai tucked the note safely into his pocket. His sister grinned. Their ordinary morning had suddenly changed.",
         "diagram": "island-scene",
@@ -12825,10 +13043,12 @@ const RESOURCE_CATALOG=[
             "Which word suggests the note was difficult to read?",
             1
           ]
-        ]
+        ],
+        "sourceTitle": "The island message",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "The island message · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Read the final lines on the Green page again.",
         "items": [
@@ -12844,10 +13064,12 @@ const RESOURCE_CATALOG=[
             "Why is this an effective beginning to an adventure?",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "The island message",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "The island message · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Imagine the family visits the pier together.",
         "items": [
@@ -12863,10 +13085,12 @@ const RESOURCE_CATALOG=[
             "Explain why your ending fits the opening.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "The island message",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Adventure story builder · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "An adventure needs a character, setting, problem and resolution.",
         "diagram": "story-map",
@@ -12883,10 +13107,12 @@ const RESOURCE_CATALOG=[
             "Write a problem your hero can solve safely.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Adventure story builder",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Adventure story builder · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Use past tense. Show a character's feelings through actions.",
         "items": [
@@ -12898,10 +13124,12 @@ const RESOURCE_CATALOG=[
             "Write a problem paragraph with one line of dialogue.",
             5
           ]
-        ]
+        ],
+        "sourceTitle": "Adventure story builder",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Adventure story builder · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Finish the story with a climax, resolution and final feeling.",
         "items": [
@@ -12913,10 +13141,12 @@ const RESOURCE_CATALOG=[
             "Write a resolution paragraph showing how the hero feels afterwards.",
             6
           ]
-        ]
+        ],
+        "sourceTitle": "Adventure story builder",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Explore a town · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Use the map. North is at the top. Lines are paths.",
         "diagram": "town-map",
@@ -12937,10 +13167,12 @@ const RESOURCE_CATALOG=[
             "Give directions from the station to the park through the library.",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Explore a town",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Explore a town · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Instructions should be ordered, clear and polite. Use the Green page map.",
         "items": [
@@ -12956,10 +13188,12 @@ const RESOURCE_CATALOG=[
             "Improve: go there and turn somewhere",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Explore a town",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Explore a town · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Imagine you are writing a visitor guide for a family.",
         "items": [
@@ -12975,10 +13209,12 @@ const RESOURCE_CATALOG=[
             "Write a short guide recommending a place and explaining why.",
             5
           ]
-        ]
+        ],
+        "sourceTitle": "Explore a town",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Postcard from the coast · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Dear Alex, We took a ferry across the bay this morning. The sea sparkled in the sunshine and the wind blew my hat sideways. We walked along a quiet path to a lighthouse. I climbed the steps with Mum and saw boats far below. Wish you were here! From Robin.",
         "diagram": "island-scene",
@@ -12999,10 +13235,12 @@ const RESOURCE_CATALOG=[
             "Who climbed the steps with Robin?",
             1
           ]
-        ]
+        ],
+        "sourceTitle": "Postcard from the coast",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Postcard from the coast · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "A postcard is short and personal, with a greeting and sign-off.",
         "items": [
@@ -13018,10 +13256,12 @@ const RESOURCE_CATALOG=[
             "Write a sentence about how you felt during an imagined trip.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Postcard from the coast",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Postcard from the coast · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Write to a friend about a real or imagined journey.",
         "items": [
@@ -13033,7 +13273,9 @@ const RESOURCE_CATALOG=[
             "Write a postcard with a greeting, past-tense details, personal comment and sign-off.",
             10
           ]
-        ]
+        ],
+        "sourceTitle": "Postcard from the coast",
+        "sourceLabel": "Red · Reason and challenge"
       }
     ],
     "answers": [
@@ -13124,7 +13366,7 @@ const RESOURCE_CATALOG=[
     "provisional": false,
     "pages": [
       {
-        "label": "Particle detectives · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "The circles represent particles. They are not drawn to scale.",
         "diagram": "particle-states",
@@ -13145,10 +13387,12 @@ const RESOURCE_CATALOG=[
             "In which state are particles usually far apart?",
             1
           ]
-        ]
+        ],
+        "sourceTitle": "Particle detectives",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Particle detectives · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Solids keep their shape. Liquids flow and take the shape of their container. Gases spread to fill available space.",
         "items": [
@@ -13166,10 +13410,12 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "sourceTitle": "Particle detectives",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Particle detectives · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Use the particle model to explain properties.",
         "items": [
@@ -13185,10 +13431,12 @@ const RESOURCE_CATALOG=[
             "A pupil says liquid particles grow when heated. Correct this idea.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Particle detectives",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Material explorers · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Look at the wooden block, water in a cup and water in a dish.",
         "diagram": "solid-liquid",
@@ -13209,10 +13457,12 @@ const RESOURCE_CATALOG=[
             "Give another example of a solid.",
             1
           ]
-        ]
+        ],
+        "sourceTitle": "Material explorers",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Material explorers · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "A powder can pour, but each grain remains a solid.",
         "items": [
@@ -13228,10 +13478,12 @@ const RESOURCE_CATALOG=[
             "Describe an observation distinguishing a solid block from a liquid.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Material explorers",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Material explorers · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Plan an investigation using safe objects at room temperature.",
         "items": [
@@ -13247,10 +13499,12 @@ const RESOURCE_CATALOG=[
             "What result would you expect and why?",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Material explorers",
+        "sourceLabel": "Red · Reason and challenge"
       },
       {
-        "label": "Ice cube investigation · Green",
+        "label": "Green · Build confidence",
         "pathway": "Green",
         "intro": "Melting changes a solid to a liquid. Solidifying changes a liquid to a solid.",
         "diagram": "melting-cycle",
@@ -13271,10 +13525,12 @@ const RESOURCE_CATALOG=[
             "Does melting make a new substance?",
             2
           ]
-        ]
+        ],
+        "sourceTitle": "Ice cube investigation",
+        "sourceLabel": "Green · Build confidence"
       },
       {
-        "label": "Ice cube investigation · Blue",
+        "label": "Blue · Apply independently",
         "pathway": "Blue",
         "intro": "Compare identical ice cubes in two safe places at room temperature. Do not use hot water or heaters.",
         "items": [
@@ -13294,10 +13550,12 @@ const RESOURCE_CATALOG=[
             "Predict a result and give a reason.",
             3
           ]
-        ]
+        ],
+        "sourceTitle": "Ice cube investigation",
+        "sourceLabel": "Blue · Apply independently"
       },
       {
-        "label": "Ice cube investigation · Red",
+        "label": "Red · Reason and challenge",
         "pathway": "Red",
         "intro": "Example results for equal ice cubes: plate A melted in 12 minutes; plate B in 20 minutes.",
         "items": [
@@ -13319,7 +13577,9 @@ const RESOURCE_CATALOG=[
             0,
             "drawing"
           ]
-        ]
+        ],
+        "sourceTitle": "Ice cube investigation",
+        "sourceLabel": "Red · Reason and challenge"
       }
     ],
     "answers": [
