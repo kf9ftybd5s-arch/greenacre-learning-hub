@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'resources*.js'
+      - 'term1a-content.js'
       - 'resources.css'
       - 'report-pdf.js'
       - 'tests/resource*'
