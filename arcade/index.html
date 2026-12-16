@@ -513,6 +513,7 @@ document.addEventListener("keydown",e=>{if(!arcModalEl||$("hubAccessDialog")?.op
 
 function openRequestedGame(){
  const params=new URLSearchParams(location.search),raw=params.get("game"),skill=params.get("skill"),mode=params.get("mode"),requestedView=params.get("view");
+ const zone=params.get("zone");if(raw===null&&["maths","english"].includes(zone)){history.replaceState(null,"",location.pathname+location.hash);chooseZone(zone);return}
  if(raw===null&&["progress","rewards"].includes(requestedView)){history.replaceState(null,"",location.pathname+location.hash);go(requestedView==="progress"?"dashboard":"shop");return}
  if(raw===null||!/^(0|[1-9]\d*)$/.test(raw)||!arcInt(+raw,0,14))return;
  const id=+raw;const retained=arcLessonOrigin?("?fromLesson="+encodeURIComponent(arcLessonOrigin.lesson)+"&fromGame="+arcLessonOrigin.game):"";history.replaceState(null,"",location.pathname+retained+location.hash);
