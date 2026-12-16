@@ -1543,7 +1543,7 @@ const RESOURCE_CATALOG=[
         "intro": "Read the rover text on the Green page again. Use information from the passage.",
         "items": [
           [
-            "Find two instruments or tools mentioned in the text.",
+            "What equipment does the text say Mars rovers carry?",
             2
           ],
           [
@@ -2810,7 +2810,14 @@ const RESOURCE_CATALOG=[
             "Explain why the same car and surface should be used.",
             3,
             2
-          ],
+          ]
+        ],
+        "diagram": "trial-data"
+      },
+      {
+        "label": "Section E · Apply scientific ideas",
+        "intro": "Use your scientific knowledge to explain your answers.",
+        "items": [
           [
             "Name a useful energy output of a battery-powered fan and one unwanted output.",
             2,
@@ -2821,8 +2828,7 @@ const RESOURCE_CATALOG=[
             3,
             2
           ]
-        ],
-        "diagram": "trial-data"
+        ]
       }
     ],
     "answers": [
@@ -2849,9 +2855,11 @@ const RESOURCE_CATALOG=[
         "1. [1 mark] 20 cm (1).",
         "2. [1 mark] 42 cm (1).",
         "3. [2 marks] As ramp height increases (1), distance travelled increases (1).",
-        "4. [2 marks] Keeping them the same makes the test fair (1); changes could affect friction or movement/distance (1).",
-        "5. [2 marks] Movement/kinetic energy (1); sound or heating (1).",
-        "6. [2 marks] A snail has a shell (1) but no backbone, so it is an invertebrate (1)."
+        "4. [2 marks] Keeping them the same makes the test fair (1); changes could affect friction or movement/distance (1)."
+      ],
+      [
+        "1. [2 marks] Movement/kinetic energy (1); sound or heating (1).",
+        "2. [2 marks] A snail has a shell (1) but no backbone, so it is an invertebrate (1)."
       ]
     ],
     "featured": true,
@@ -3994,7 +4002,7 @@ const RESOURCE_CATALOG=[
         "intro": "Read the rover text on the Green page again. Use information from the passage.",
         "items": [
           [
-            "Find two instruments or tools mentioned in the text.",
+            "What equipment does the text say Mars rovers carry?",
             2
           ],
           [
