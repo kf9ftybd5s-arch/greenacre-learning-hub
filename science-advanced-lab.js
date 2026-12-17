@@ -139,7 +139,7 @@ earlyMarkup=function(d,s,heading){
  }
  if(spec&&s.type==="scienceModel"&&s.phase===2)return heading+s14bLab(d)+'<p class="s14bNote">Explain one thing this model represents accurately and one limitation.</p>';
  if(s.type==="scienceEvidence")return heading+(spec?s14bLab(d):scienceStudioModel(d,0,true))+'<div class="s14bEvidence"><div><b>01 · Predict</b><p>Write a prediction before running the model.</p></div><div><b>02 · Observe</b><p>Describe what changes and what stays the same.</p></div><div><b>03 · Explain</b><p>Use scientific vocabulary. Model results are not real measurements.</p></div></div>';
- if(s.type==="earlyChecklist")return heading+scienceStudioModel(d,2)+'<div class="s14bEvidence"><div><b>Recall</b><p>State the key scientific idea.</p></div><div><b>Explain</b><p>Explain what the model shows.</p></div><div><b>Evaluate</b><p>Identify one limitation.</p></div></div>';
+ if(s.type==="earlyChecklist")return s14bOldMarkup(d,s,heading)+scienceStudioModel(d,2);
  return s14bOldMarkup(d,s,heading);
 };
 wireEarly=function(root,d,s){s14bOldWire(root,d,s);if(d.science)s14bWire(root,d);};
