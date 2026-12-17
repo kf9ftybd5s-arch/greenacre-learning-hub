@@ -213,3 +213,16 @@ function ealPremiumDraw(ctx,key,x,y,w,letterOffset=0){
 // Dispatch only Phase 12 EAL picture keys; all other artwork uses the unchanged renderer.
 const ealLegacyDrawModel=resourceDrawModel;
 resourceDrawModel=function(ctx,key,x,y,w){return typeof key==="string"&&key.startsWith("eal-premium|")?ealPremiumDraw(ctx,key,x,y,w):ealLegacyDrawModel(ctx,key,x,y,w)};
+
+ // Add compact visual prompts to previously text-only practice pages.
+ // Do not modify assessments, questions, answer guides or resource IDs.
+ (function addEalContextPanels(catalog){
+  for(const r of catalog){
+   if(!r.ealPremium||!r.pages||r.ealSequence===10)continue;
+   const target=r.ealSequence===6||r.ealSequence===8?1:r.ealSequence===7?2:-1;
+   if(target<0||!r.pages[target]||r.pages[target].diagram)continue;
+   const source=r.pages[0].diagram;
+   if(typeof source!=="string"||!source.startsWith("eal-premium|"))continue;
+   r.pages[target].diagram=source.replace(/\|(label|grid|blank)\|/,"|scene|");
+  }
+ })(RESOURCE_CATALOG);
