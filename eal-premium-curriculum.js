@@ -163,16 +163,17 @@ function redesignPremiumEal(catalog,topics){
   ],{readingText:t.text,reflect:"I can find answers in a text."})
  ]],
  ["07","Play with words","Puzzle","Recall and explore",t=>{
-  const w=t.words,a=[w[2],w[0],w[3],w[1]],b=[w[5],w[7],w[4],w[6]];
-  return [part("Picture bingo · board A","Green","Adult calls the four words in random order. Cover the matching picture. First to cover all four says Bingo! Play again with board B.",[
+  const w=t.words,a=[w[2],w[0],w[3],w[1]],b=[w[1],w[3],w[0],w[2]];
+  return [part("Picture bingo · board A","Green","Adult calls the four words in random order. Cover the matching picture. First to cover two pictures in one row or column says Bingo! Swap boards and play again. Ties are allowed.",[
    ["Write the words for any two pictures after playing.",2,"Accept two correct picture labels."],
    ["Say a sentence about one of the pictures.",2,open]
-  ],{diagram:pic(t,a)}),part("Picture bingo · board B","Green","Use this board for a second round. Adult calls the four words in random order.",[
+   ],{diagram:pic(t,a).replace("|blank|","|grid|")}),part("Picture bingo · board B","Green","Play with a partner using board A, or use this board for a second round. Adult calls the same four words in random order.",[
    ["Write the words for any two pictures after playing.",2,"Accept two correct picture labels."],
    ["Choose a word. Give a clue for your partner to guess.",2,"Accept an accurate clue."]
-  ],{diagram:pic(t,b)}),part("Word detective","Blue","Match the definitions to this word bank: "+w.slice(4).join("  •  ")+".",[
+   ],{diagram:pic(t,b).replace("|blank|","|grid|")}),part("Word detective","Blue","Match the definitions to this word bank: "+w.slice(4).join("  •  ")+".",[
    ...t.definitions.slice(4).map((d,i)=>[d.charAt(0).toUpperCase()+d.slice(1)+".",1,w[i+4]+"."]),
    ["Invent a clue for a different word.",3,"Accept an accurate clue with the matching answer."],
+   ["Cover the word bank. Write two more topic words from memory.",3,"Accept two accurately spelt target words."],
    ["Write a sentence using one word you found.",3,open]
   ])]
  }],
@@ -182,16 +183,16 @@ function redesignPremiumEal(catalog,topics){
    ["Write four words or phrases you want to use.",3,"Accept four relevant words or phrases."],
    ["Say two sentences to a partner and write them.",4,open]
   ],{diagram:pic(t,t.words.slice(0,4),true),coach:t.model}),part("Write and improve","Red",t.write,[
-   ["Write your response. Use the vocabulary you practised.",10,"Accept a relevant response meeting the prompt; for beginners accept short meaningful sentences."],
+   ["Write your response. Use the vocabulary you practised.",14,"Accept a relevant response meeting the prompt; for beginners accept short meaningful sentences."],
    ["Reread your work. Check capital letters, full stops and meaning. Rewrite one improved sentence.",3,open]
   ],{reflect:"I can write a clear message using topic words."})
  ]],
  ["09","My independent project","Independent project","Apply your English",t=>[
   part("Create a mini poster","Blue","Make an original poster about "+t.name.toLowerCase()+". Use pictures, labels and short explanations. You may invent a scene; no personal details are needed.",[
-   ["Draw four pictures or symbols that show four target words. Label each one.",10,"Accept four relevant pictures or symbols with accurate labels.","drawing"],
+   ["Draw four pictures or symbols that show four target words. Label each one.",15,"Accept four relevant pictures or symbols with accurate labels.","drawing"],
    ["Write one sentence explaining a picture.",2,open]
   ],{coach:t.model}),part("Present your work","Red","Use your poster to talk to an adult or partner. "+frame(t),[
-   ["Write three short facts, instructions or sentences about your poster.",6,"Accept three relevant, accurate statements or instructions."],
+   ["Write three short facts, instructions or sentences about your poster.",9,"Accept three relevant, accurate statements or instructions."],
    ["Write one question your partner could answer using the poster.",3,"Accept a relevant answerable question."],
    ["What can you now say in English that you could not say before?",3,"Accept a meaningful reflection."]
   ])]
