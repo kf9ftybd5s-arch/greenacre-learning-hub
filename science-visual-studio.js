@@ -7,7 +7,13 @@ function scienceStudioFrame(d,step){
  const panel=(x,y,w,h,title,fill=white)=>r(x,y,w,h,fill,16)+t(x+w/2,y+32,title,19);
  const arr=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join("");
  const particle=(x,y,i,m,fill=blue,rad=8)=>c(x,y,rad,fill,`class="${m==="solid"?"s14vibrate":m==="liquid"?"s14liquid":""}" style="--s14delay:-${(i%7)*.17}s"`);
- const pack=(x,y,mode,fill=blue,n=24)=>arr(n,i=>particle(x+i%6*19+(mode==="liquid"?(i*7)%5-2:0),y+Math.floor(i/6)*19+(mode==="liquid"?(i*11)%5-2:0),i,mode,fill,7));
+ const pack=(x,y,mode,fill=blue)=>{
+  if(mode==="solid")return arr(24,i=>particle(x+i%6*19,y+Math.floor(i/6)*19,i,"solid",fill,7));
+  // Four particles exchange neighbouring positions in each small group. A schematic, not molecular dynamics.
+  return arr(6,i=>{const cx=x+11+(i%3)*43,cy=y+11+Math.floor(i/3)*43;
+   return g(arr(4,j=>c(cx+(j%2?10:-10),cy+(j>=2?10:-10),6,fill)),`class="s14exchange" style="transform-origin:${cx}px ${cy}px;--s14delay:-${i*.37}s"`);
+  });
+ };
  const vessel=(x,y,w,h,depth,fill=blue)=>p(`M${x} ${y} L${x+9} ${y+h} H${x+w-9} L${x+w} ${y}`,"none",ink,3)+p(`M${x+9} ${y+h-depth} H${x+w-9} V${y+h-2} H${x+9} Z`,fill,"none",0);
  const skeleton=()=>{
   let s=c(320,55,34,"#fff7df")+c(308,52,4,ink)+c(332,52,4,ink)+l(310,71,330,71,ink,3)+bone(320,88,320,185)+bone(278,108,362,108)+bone(278,108,247,166)+bone(247,166,226,216)+bone(362,108,393,166)+bone(393,166,414,216)+p("M289 176 Q320 198 351 176 L344 205 Q320 222 296 205 Z","#fff7df",ink,3)+bone(302,205,282,259)+bone(282,259,274,307)+bone(338,205,358,259)+bone(358,259,366,307);
@@ -24,7 +30,7 @@ function scienceStudioFrame(d,step){
   if(id==="science1-1"&&step===0)art=g(p("M320 19 A35 35 0 1 0 320 89 A35 35 0 1 0 320 19 M278 105 Q320 90 362 105 L413 215 L387 227 L352 166 L352 211 L382 307 L351 312 L320 235 L289 312 L258 307 L288 211 V166 L253 227 L227 215 Z","#c9ded4",green,3))+t(320,343,"A framework inside the body",21);
   else{art=skeleton();
    if(id==="science1-3"){if(step>=1)art+=appear(c(320,55,22,gold)+p("M307 135 C288 112 280 148 320 168 C360 148 352 112 333 135 Q320 143 307 135",red,ink,2),1);if(step===2)art+=label(165,55,286,55,"Skull")+label(455,143,357,143,"Ribs");}
-   else {art+=appear(label(168,53,283,53,"Skull")+label(170,130,280,130,"Ribs")+label(450,165,327,165,"Spine"),0);if(step===2||id==="science1-2")art+=appear(label(165,164,248,154,"Humerus")+label(455,201,348,201,"Pelvis")+label(450,242,348,240,"Femur"),2);}
+   else {art+=appear(label(168,53,283,53,"Skull")+label(170,130,280,130,"Ribs")+label(450,165,327,165,"Spine"),0);if(step>=1)art+=appear(label(165,164,266,133,"Humerus"),1);if(step===2)art+=appear(label(455,201,348,201,"Pelvis")+label(450,242,348,240,"Femur"),2);}
   }
   caption=id==="science1-3"?stage("Bones provide firm support.","The skull surrounds the brain; the rib cage protects organs in the chest.","Protection is not perfect: bones and organs can still be injured."):id==="science1-2"?stage("Locate the bones in the head and chest.","Find the humerus and spine.","Name the pelvis and femur."):stage("Look at the shape of the body.","The skeleton is a framework of bones.","Bones support the body and help it move.");
   prompt=id==="science1-3"?"Which bones protect the brain and heart?":id==="science1-2"?"Point to and name three bones.":"How does a skeleton help us stand?";break;}
@@ -77,12 +83,12 @@ function scienceStudioFrame(d,step){
   prompt="Trace the energy transfers using the arrows.";break;}
  case "science2-3":case "science2-8":case "science2-10":{
   if(id==="science2-10"){
-   art=panel(25,25,590,294,"Cooling in ten minutes · model data")+l(120,260,560,260)+l(120,78,120,260)+arr(5,i=>t(92,264-i*36,String(i*2),14)+l(113,260-i*36,120,260-i*36,grey,2))+t(86,63,"°C lost",14);
+   art=panel(25,25,590,294,"Cooling in ten minutes · model data")+l(120,260,560,260)+l(120,78,120,260)+arr(6,i=>t(92,264-i*36,String(i*2),14)+l(113,260-i*36,120,260-i*36,grey,2))+t(86,63,"°C lost",14);
    if(step>=1)art+=appear(r(205,188,105,72,green,4)+t(257,179,"4°C",18)+t(257,290,"Cup A",17),0);
    if(step>=2)art+=appear(r(380,98,105,162,blue,4)+t(432,89,"9°C",18)+t(432,290,"Cup B",17),1);
    caption=stage("Compare the temperature decrease over the same time.","Cup A loses 4°C in this model dataset.","Cup B loses 9°C; the data suggest A insulates better if other conditions are equal.");
   }else{
-   art=cup(100,99,id==="science2-8"&&step>=1)+t(165,70,id==="science2-8"&&step>=1?"Insulated cup":"Warm cup",19)+r(421,92,150,145,pale,16)+t(496,70,"Cooler air",19)+arr(step===0?0:step===1?3:id==="science2-8"?1:3,i=>arrow(240,127+i*34,410,127+i*34,red));
+   art=cup(100,99,id==="science2-8"&&step>=1)+t(165,70,id==="science2-8"&&step>=1?"Insulated cup":"Warm cup",19)+r(421,92,150,145,pale,16)+t(496,70,"Cooler air",19)+arr(id==="science2-8"?(step===0?3:1):(step===0?0:3),i=>arrow(240,127+i*34,410,127+i*34,red));
    caption=id==="science2-8"?stage("The warm cup transfers energy to cooler surroundings.","A sleeve reduces the rate of energy transfer.","Insulation slows cooling; it does not stop it."):stage("Compare a warm object and its cooler surroundings.","Energy naturally transfers from warmer to cooler objects.","The temperature difference tends to decrease.");
   }
   prompt=id==="science2-10"?"What conclusion does the model data support?":"Which direction does energy transfer by heating?";break;}
@@ -102,15 +108,14 @@ function scienceStudioFrame(d,step){
   art=arr(3,i=>panel(20+i*207,30,190,270,names[i])+g(c(0,-24,27,fills[i])+r(-8,3,16,91,fills[i],7),`transform="translate(${115+i*207} 140)"`)+(step===2?t(115+i*207,269,["Grain","Shiny surface","Lightweight example"][i],15):""));
   caption=stage("All three objects are spoons.","They can be made from different materials.","Materials have properties that make them suitable for different uses.");prompt="Which is the object, and which words name materials?";break;}
  case "science3-2":{
-  art=r(135,50,370,237,pale,8)+t(320,33,"Food colouring in still water",20)+arr(60,i=>{const col=i%10,row=Math.floor(i/10),x=160+col*35,y=75+row*36;return c(x,y,6,blue)});
-  const positions=step===0?[[320,70],[332,79],[308,85],[320,93],[340,92],[307,70]]:step===1?[[264,112],[332,148],[308,85],[390,167],[287,184],[360,102]]:[[177,110],[332,228],[308,85],[459,167],[217,220],[420,102]];
-  art+=positions.map(([x,y],i)=>appear(c(x,y,7,red),i)).join("");
-  caption=stage("A drop of colouring is placed in still water.","Colouring particles spread as particles move.","The model is simplified: real particles are too small to see directly.");prompt="Why does the colour spread without stirring?";break;}
+  const colourIndices=step===0?[6,7,8,20,21,22]:step===1?[4,8,19,36,49,65]:[2,24,43,67,85,108];
+  art=r(135,50,370,237,pale,8)+t(320,33,"Food colouring in still water",20)+arr(112,i=>{const col=i%14,row=Math.floor(i/14),x=160+col*24,y=78+row*27;return particle(x,y,i,"liquid",colourIndices.includes(i)?red:blue,9)});
+  caption=stage("A drop of colouring is placed in still water.","Colouring particles spread as particles move.","The six red markers are spread through the water. The model is not to scale.");prompt="Why does the colour spread without stirring?";break;}
  case "science3-3":case "science3-4":{
   const mode=id==="science3-3"?"solid":"liquid";
-  art=panel(25,27,280,284,mode==="solid"?"Ice cube":"Liquid water")+panel(335,27,280,284,"Particle model")+(mode==="solid"?p("M75 112 L180 85 L255 134 V232 L150 264 L75 210 Z","#dceefb",blue,3)+p("M75 112 L150 155 L255 134 M150 155 V264","none",blue,3):vessel(83,88,160,175,step===2?66:104,blue))+g(pack(413,116,mode),`transform="translate(0 0)"`)+t(475,276,"24 model particles",15);
+  art=panel(25,27,280,284,mode==="solid"?"Ice cube":"Liquid water")+panel(335,27,280,284,"Particle model")+(mode==="solid"?p("M75 112 L180 85 L255 134 V232 L150 264 L75 210 Z","#dceefb",blue,3)+p("M75 112 L150 155 L255 134 M150 155 V264","none",blue,3):(step===2?vessel(52,146,226,117,71,blue):vessel(83,88,160,175,104,blue)))+g(pack(413,116,mode),`transform="translate(0 0)"`)+t(475,276,"24 model particles",15);
   if(step===2)art+=mode==="solid"?t(165,294,"Keeps its own shape",15):t(165,294,"Takes container shape",15);
-  caption=mode==="solid"?stage("A solid keeps its own shape.","Particles are closely packed and vibrate around fixed positions.","They do not move freely past one another in a solid."):stage("A liquid flows and changes shape.","Liquid particles are close together but can move past one another.","A liquid takes the shape of its container while keeping approximately the same volume.");
+  caption=mode==="solid"?stage("A solid keeps its own shape.","Particles are closely packed and vibrate around fixed positions.","They do not move freely past one another in a solid."):stage("A liquid flows and changes shape.","Liquid particles are close together but can move past one another.","A liquid takes the shape of its container while keeping approximately the same volume. The moving-particle model is simplified.");
   prompt=mode==="solid"?"Are particles in a solid completely still?":"How can a liquid flow if its particles are close together?";break;}
  case "science3-5":case "science3-6":{
   const grain=id==="science3-6",x=step===0?105:380;
@@ -123,9 +128,9 @@ function scienceStudioFrame(d,step){
   prompt=grain?"Why is rice not a liquid even though it pours?":"What changes and what stays the same?";break;}
  case "science3-7":case "science3-8":case "science3-9":case "science3-10":{
   const freezing=id==="science3-8",cycle=id==="science3-10",test=id==="science3-9";
-  const liquid=freezing?step===0:cycle?step===1:step===2;
   if(test){
-   art=panel(26,25,588,286,"Equal ice cubes · model comparison")+t(176,95,"Warmer room",18)+t(464,95,"Cooler room",18)+r(117,130,118,85,step===0?pale:step===1?blue:white,5)+r(405,130,118,85,step===2?blue:pale,5);
+   const ice=(xx)=>p(`M${xx} 153 L${xx+54} 128 L${xx+108} 153 V211 L${xx+54} 235 L${xx} 211 Z`,pale,blue,3)+p(`M${xx} 153 L${xx+54} 178 L${xx+108} 153 M${xx+54} 178 V235`,"none",blue,3);const puddle=xx=>p(`M${xx-12} 209 Q${xx+15} 174 ${xx+45} 197 Q${xx+87} 165 ${xx+118} 208 Q${xx+130} 230 ${xx+53} 235 Q${xx-22} 233 ${xx-12} 209 Z`,pale,blue,3);
+   art=panel(26,25,588,286,"Equal ice cubes · model comparison")+t(176,95,"Warmer room",18)+t(464,95,"Cooler room",18)+(step===0?ice(122):puddle(122))+(step===2?puddle(410):ice(410));
    if(step>=1)art+=t(176,258,"8 minutes",22);if(step===2)art+=t(464,258,"15 minutes",22);
    caption=stage("Start with equal ice cubes in identical dishes.","Model result: the warmer room cube melts in 8 minutes.","Model result: the cooler room cube melts in 15 minutes. Measure actual times in your test.");prompt="Which variable is changed, and what must stay the same?";break;
   }
@@ -134,7 +139,7 @@ function scienceStudioFrame(d,step){
   if(phase)art+=vessel(82,104,165,150,74,blue);
   else art+=p("M82 122 L175 92 L246 139 V226 L155 256 L82 210 Z",pale,blue,3)+p("M82 122 L155 163 L246 139 M155 163 V256","none",blue,3);
   art+=pack(427,128,phase?"liquid":"solid",blue)+t(475,274,"Same 24 particles",16);
-  if(step===1)art+=arrow(phase?300:315,79,phase?332:285,79,freezing?blue:red)+t(320,60,freezing?"Cooling":"Heating",15);
+  if(step===1)art+=t(320,343,freezing?"Energy transfers out by heating":"Energy transfers in by heating",17,freezing?blue:red);
   if(step===2&&cycle)art+=t(165,293,"Frozen again",17);
   caption=freezing?stage("Liquid water begins with closely packed moving particles.","Energy transfers to cooler surroundings.","Water solidifies; particles vibrate around fixed positions."):cycle?stage("Start with solid ice.","Heating melts the ice into liquid water.","Cooling can freeze the same water again."):stage("Start with solid ice.","Energy transfers into the ice from warmer surroundings.","Melting produces liquid water: the substance is still water.");
   prompt=cycle?"Why is melting and freezing a reversible change?":freezing?"What happens to particle movement as water freezes?":"Does melting create a new substance?";break;}
@@ -165,7 +170,7 @@ earlyMarkup=function(d,s,heading){
  if(s.type==="scienceWonder")return heading+scienceStudioModel(d,0,true)+'<div class="notice"><strong>Think · Pair · Share</strong><p>Describe what you see. Predict what the next step will show.</p></div>';
  if(s.type==="scienceModel")return heading+scienceStudioModel(d,s.phase===0?0:s.phase===1?1:0)+'<p class="conceptText">'+esc(s.phase===0?u.lesson:s.phase===1?u.example:u.goal)+'</p>'+(s.phase===2?'<p>Explain the model to a partner. What is one limitation?</p>':'');
  if(s.type==="scienceExample")return heading+scienceStudioModel(d,1)+'<div class="notice"><strong>Worked example</strong><p>'+esc(u.example)+'</p></div>';
- if(s.type==="scienceEvidence")return heading+scienceStudioModel(d,0)+'<div class="sciSteps"><article><b>Predict</b>Write your prediction before advancing.</article><article><b>Observe</b>Describe what changes.</article><article><b>Explain</b>Use scientific vocabulary. Model observations are not measured results.</article></div>';
+ if(s.type==="scienceEvidence")return heading+scienceStudioModel(d,0,true)+'<div class="sciSteps"><article><b>Predict</b>Write your prediction before advancing.</article><article><b>Observe</b>Describe what changes.</article><article><b>Explain</b>Use scientific vocabulary. Model observations are not measured results.</article></div>';
  const original=s14OldMarkup(d,s,heading);return original;
 };
 wireEarly=function(root,d,s){
