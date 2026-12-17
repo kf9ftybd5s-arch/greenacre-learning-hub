@@ -46,7 +46,7 @@ function ealPremiumDraw(ctx,key,x,y,w,letterOffset=0){
    case "scarf":poly([[-34,-22],[24,-22],[34,-11],[24,0],[8,0],[8,32],[-8,32],[-8,0],[-34,0]],pink);for(let j=-5;j<9;j+=4)L(j,32,j,39);break;
    case "train":rect(-41,-20,58,39,blue);rect(17,-30,25,49,green);rect(22,-23,14,13,white);for(let i=0;i<3;i++)rect(-34+i*16,-13,11,14,white);for(const a of [-28,2,28])circ(a,21,8,grey);L(-45,33,45,33);break;
    case "plane":poly([[-43,0],[-14,-5],[-27,-29],[-11,-30],[10,-6],[38,-5],[43,0],[38,5],[10,6],[-11,30],[-27,29],[-14,5]],blue);break;
-   case "ticket":rect(-43,-22,86,44,gold);for(let j=-19;j<22;j+=7)L(18,j,18,j+3);txt("TICKET",-12,2,13);L(-33,12,8,12);break;
+   case "ticket":rect(-43,-22,86,44,gold);for(let j=-19;j<22;j+=7)L(18,j,18,j+3);txt("A12",-12,2,13);L(-33,12,8,12);break;
    case "station":poly([[-43,-11],[0,-34],[43,-11]],green);rect(-37,-11,74,40,white);rect(-9,2,18,27,blue);rect(-29,-3,13,13,blue);rect(16,-3,13,13,blue);L(-43,34,43,34);break;
    case "wind":for(let j=0;j<3;j++){ctx.beginPath();ctx.moveTo(-42,-19+j*20);ctx.lineTo(17,-19+j*20);ctx.quadraticCurveTo(43,-19+j*20,34,-32+j*20);ctx.stroke()}break;
    case "storm":ell(-17,-13,22,17,grey);ell(4,-23,25,17,grey);ell(22,-9,22,17,grey);poly([[-2,4],[14,4],[4,21],[18,21],[-8,42],[-1,23],[-15,23]],gold);L(-30,12,-38,29);L(29,12,21,29);break;
@@ -77,7 +77,7 @@ function ealPremiumDraw(ctx,key,x,y,w,letterOffset=0){
   const word=words[i],cx=x+(i+.5)*cw;
   ctx.fillStyle="#f7faf7";ctx.fillRect(x+i*cw+gap/2,y,cw-gap,112);
   ctx.strokeStyle="#b9cfc1";ctx.lineWidth=.8;ctx.strokeRect(x+i*cw+gap/2,y,cw-gap,112);
-  const s=Math.min(count===2?1.4:1.15,(cw-gap-10)/100);
+  const s=Math.min(count===2?1.24:1.15,(cw-gap-10)/100);
   ctx.save();ctx.translate(cx,y+56);ctx.scale(s,s);
   const custom=topic==="school"||!legacyTopics.has(topic)&&!(oldWords[topic]||[]).includes(word);
   if(custom){if(!drawIcon(word))throw Error("Missing premium EAL picture: "+topic+"/"+word)}
