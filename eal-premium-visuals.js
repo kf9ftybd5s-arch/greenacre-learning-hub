@@ -86,3 +86,7 @@ function ealPremiumDraw(ctx,key,x,y,w){
  }
  ctx.restore();return mode==="label"?h:132;
 }
+
+// Dispatch only Phase 12 EAL picture keys; all other artwork uses the unchanged renderer.
+const ealLegacyDrawModel=resourceDrawModel;
+resourceDrawModel=function(ctx,key,x,y,w){return typeof key==="string"&&key.startsWith("eal-premium|")?ealPremiumDraw(ctx,key,x,y,w):ealLegacyDrawModel(ctx,key,x,y,w)};
