@@ -24,7 +24,7 @@ function resourceSortCompare(a,b,mode){
  const byTitle=a.title.localeCompare(b.title),bySubject=rank(a.subject,b.subject,RESOURCE_SUBJECTS.map(x=>x[0])),byTerm=rank(a.halfTerm,b.halfTerm,RESOURCE_TERMS.map(x=>x[0])),byTopic=rank(resourceTopic(a),resourceTopic(b),RESOURCE_COLLECTION_ORDER)||resourceTopic(a).localeCompare(resourceTopic(b)),byType=rank(a.type,b.type,RESOURCE_TYPE_ORDER);
  if(mode==="title")return byTitle;
  if(mode==="recent")return String(b.updated||"").localeCompare(String(a.updated||""))||byTitle;
- return byTerm||bySubject||byTopic||byType||Number(!!b.featured)-Number(!!a.featured)||byTitle;
+ return byTerm||bySubject||byTopic||(a.ealPremium&&b.ealPremium?a.ealSequence-b.ealSequence:0)||byType||Number(!!b.featured)-Number(!!a.featured)||byTitle;
 }
 function resourceCollections(filters){
  const groups=new Map();
@@ -356,7 +356,7 @@ function resourceRenderPage(r,kind,index,doc=document,opts={}){
  throw Error("Worksheet page exceeds its printable area: "+r.id+" "+kind+" "+(index+1));
 }
 function resourceRenderImages(r,kind,maxPages=Infinity,start=0,opts={}){
- if(typeof resourcePrepareDensity==="function")resourcePrepareDensity(r,opts.doc||document);
+ if(!r.ealPremium&&typeof resourcePrepareDensity==="function")resourcePrepareDensity(r,opts.doc||document);
  const total=kind==="answers"?r.answers?.length:r.pages?.length;
  if(!total||start<0||start>=total)throw Error("No printable pages");
  const length=Math.min(maxPages,total-start),pages=[];let width=0,height=0;
@@ -369,7 +369,7 @@ function resourceDownload(r,kind,open=false){
  catch(e){if(url)URL.revokeObjectURL(url);a.remove();throw e}
 }
 function resourcePreviewText(r,kind){
- if(typeof resourcePrepareDensity==="function")resourcePrepareDensity(r);
+ if(!r.ealPremium&&typeof resourcePrepareDensity==="function")resourcePrepareDensity(r);
  const feedbackText=p=>'<p>Overall score: ___ / '+r.marks+'</p>'+p.feedback.map(g=>'<h5>'+resourceEsc(g.title)+' — ___ / '+g.marks+'</h5><p>Questions '+resourceEsc(g.refs.join(", "))+'</p><p>'+resourceEsc(g.action)+'</p>').join("");
  return kind==="answers"?r.answers.map((p,i)=>'<section><h4>Page '+(i+1)+'</h4>'+(r.pages[i].kind==='feedback'?feedbackText(r.pages[i]):'')+'<ul>'+p.map(x=>'<li>'+resourceEsc(x)+'</li>').join("")+'</ul></section>').join(""):r.pages.map((p,i)=>'<section><h4>Page '+(i+1)+' · '+resourceEsc((p.sourceTitle?p.sourceTitle+' · ':'')+p.label)+'</h4><p style="white-space:pre-line">'+resourceEsc(p.intro)+'</p>'+(p.readingText?'<h5>Read the text</h5><p>'+resourceEsc(p.readingText)+'</p>':'')+(p.kind==='feedback'?'<p>My score: ___ / '+r.marks+'</p><p>One skill I understand well; one mistake I can correct; one topic to practise next.</p>':'')+(p.strategy&&!r.marks?'<p><strong>Strategy:</strong> '+resourceEsc(p.strategy)+'</p>':'')+(p.coach&&!r.marks?'<h5>Worked example</h5><p>'+resourceEsc(p.coach)+'</p>':'')+((p.entries||[]).map(e=>'<p>'+resourceEsc(e.title)+' — page '+resourceEsc(e.page)+'</p>').join(''))+((p.blocks||[]).map(b=>'<h5>'+resourceEsc(b.label)+'</h5><p>'+resourceEsc(b.text)+'</p>').join(''))+'<ol>'+p.items.map(x=>'<li>'+resourceEsc(x[0])+(x[2]?" ["+x[2]+"]":"")+'</li>').join("")+'</ol></section>').join("");
 }
@@ -535,7 +535,7 @@ function ealAcademyMarkup(level="all"){
  const topicIcon=col=>/Maths|Number/.test(col)?"calculator":/Science|Natural world/.test(col)?"science":/Space|Earth/.test(col)?"rocket":/Direction|Travel|Position/.test(col)?"map":/Action|Routine/.test(col)?"clock":/School/.test(col)?"pencil":/Body|Feeling/.test(col)?"parents":/Animal|Nature/.test(col)?"tree":/Food/.test(col)?"pizza":"book";
  const infer=r=>r.ealLevel||(/Space|Earth|Natural world/.test(r.collection)?3:/Travel|Weather|Feelings|Clothes/.test(r.collection)?2:1);
  const resources=RESOURCE_CATALOG.filter(r=>r.subject==="EAL"),groups=level==="all"?[1,2,3]:[Number(level)];
- let body='<header class="academyHeader"><p class="eyebrow">GREENACRE · LANGUAGE SUPPORT</p><h1 id="ealAcademyHeading" tabindex="-1">EAL Academy</h1><p>See · Say · Listen · Read · Write</p><p>Choose a topic according to language confidence, not school term. These are flexible support levels, not formal proficiency grades.</p></header><nav class="academyTabs" aria-label="English learning levels">'+[["all","All levels"],...Object.entries(labels)].map(([k,v])=>'<button type="button" class="alt" data-eal-level="'+k+'" aria-pressed="'+(String(level)===String(k))+'">'+e(v)+'</button>').join("")+'</nav>';
+ let body='<header class="academyHeader"><p class="eyebrow">GREENACRE · LANGUAGE SUPPORT</p><h1 id="ealAcademyHeading" tabindex="-1">EAL Academy</h1><p>See · Say · Listen · Read · Write</p><p>Choose a topic according to language confidence, not school term. Start with the picture dictionary and follow the ten numbered resources at your own pace. These are flexible support levels, not formal proficiency grades.</p></header><nav class="academyTabs" aria-label="English learning levels">'+[["all","All levels"],...Object.entries(labels)].map(([k,v])=>'<button type="button" class="alt" data-eal-level="'+k+'" aria-pressed="'+(String(level)===String(k))+'">'+e(v)+'</button>').join("")+'</nav>';
  for(const n of groups){const rs=resources.filter(r=>infer(r)===n),collections=[...new Set(rs.map(r=>r.collection))];body+='<section class="academySection"><h2>Level '+n+' · '+e(labels[n])+'</h2><div class="academySetGrid">'+collections.map(col=>{const matches=rs.filter(r=>r.collection===col).sort((a,b)=>(a.ealSequence||99)-(b.ealSequence||99)),primary=matches.find(r=>r.ealSequence===1)||matches.find(r=>r.id.startsWith("quality-eal-")&&r.type==="Worksheet pack")||matches.find(r=>r.id.startsWith("depth-eal-workbook-"))||matches.find(r=>r.type==="Worksheet pack")||matches[0];const picture=primary.pages?.find(p=>/^(?:lang-pics|quality-eal|eal-premium)\|/.test(p.diagram||""))?.diagram||"";return '<div class="card academyEalCard p7EalTopic"><div class="p8EalArt" data-eal-art="'+e(picture)+'" aria-hidden="true"><div class="p7EalTopicIcon">'+hubIcon(topicIcon(col),"large")+'</div></div><div><h3>'+e(col)+'</h3><p>'+matches.length+' resource'+(matches.length===1?"":"s")+'</p></div><button type="button" data-eal-resource="'+e(primary.id)+'">'+ (primary.ealPremium?"01 · Start with the picture dictionary":"Open learning pack")+'</button>'+(matches.length>1?'<details><summary>'+ (primary.ealPremium?"Continue the learning journey · Steps 02–10":"More resources · "+(matches.length-1))+'</summary>'+matches.filter(r=>r.id!==primary.id).map(r=>'<button type="button" class="alt academyResource" data-eal-resource="'+e(r.id)+'"><strong>'+e(r.title)+'</strong><small>'+e(r.ealSkill||r.type)+'</small></button>').join("")+'</details>':"")+'</div>'}).join("")+'</div></section>'}
  return body;
 }
