@@ -1,7 +1,14 @@
 "use strict";
 // Phase 12: original low-ink vector illustrations; no external images or fonts.
-function ealPremiumDraw(ctx,key,x,y,w){
- const [,mode,topic,raw]=key.split("|"),words=raw.split(","),count=words.length,cw=w/count,gap=8,h=148;
+function ealPremiumDraw(ctx,key,x,y,w,letterOffset=0){
+ const [,mode,topic,raw]=key.split("|"),words=raw.split(",");
+ if(mode==="grid"){
+  if(words.length!==4)throw Error("Bingo board requires four pictures");
+  const row1=ealPremiumDraw(ctx,"eal-premium|blank|"+topic+"|"+words.slice(0,2).join(","),x,y,w,0);
+  const row2=ealPremiumDraw(ctx,"eal-premium|blank|"+topic+"|"+words.slice(2).join(","),x,y+row1+12,w,2);
+  return row1+12+row2;
+ }
+ const count=words.length,cw=w/count,gap=8,h=148;
  const legacyTopics=new Set(["body","numbers","actions","positions","directions","routines","maths","science"]);
  const oldWords={food:["apple","banana","bread","milk"],clothes:["shirt","trousers","hat","shoes"],travel:["bus","car","boat","bike"],weather:["sun","cloud","rain","snow"],animals:["fish","bird","cat","dog"],home:["bed","chair","table","door"],feelings:["happy","sad","angry","worried"],space:["sun","moon","star","rocket"],nature:["tree","flower","mountain","river"]};
  const ink="#29443e",green="#cce1cc",blue="#d8e9f4",gold="#f8e7b7",pink="#f3d8d2",white="#ffffff",grey="#e6eae8";
@@ -70,7 +77,7 @@ function ealPremiumDraw(ctx,key,x,y,w){
   const word=words[i],cx=x+(i+.5)*cw;
   ctx.fillStyle="#f7faf7";ctx.fillRect(x+i*cw+gap/2,y,cw-gap,112);
   ctx.strokeStyle="#b9cfc1";ctx.lineWidth=.8;ctx.strokeRect(x+i*cw+gap/2,y,cw-gap,112);
-  const s=Math.min(1.15,(cw-gap-10)/100);
+  const s=Math.min(count===2?1.4:1.15,(cw-gap-10)/100);
   ctx.save();ctx.translate(cx,y+56);ctx.scale(s,s);
   const custom=topic==="school"||!legacyTopics.has(topic)&&!(oldWords[topic]||[]).includes(word);
   if(custom){if(!drawIcon(word))throw Error("Missing premium EAL picture: "+topic+"/"+word)}
@@ -81,7 +88,7 @@ function ealPremiumDraw(ctx,key,x,y,w){
   }
   ctx.restore();
   ctx.textAlign="center";ctx.fillStyle=ink;ctx.font="bold 12px Arial";
-  ctx.fillText(String.fromCharCode(65+i),cx,y+126);
+  ctx.fillText(String.fromCharCode(65+letterOffset+i),cx,y+126);
   if(mode==="label"){ctx.font="bold "+(word.length>12?11:14)+"px Arial";ctx.fillText(word==="eraser"?"rubber / eraser":word,cx,y+143,cw-gap)}
  }
  ctx.restore();return mode==="label"?h:132;
