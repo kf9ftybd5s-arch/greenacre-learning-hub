@@ -93,7 +93,7 @@ function s14bFrame(d,value,progress){
   art=panel(25,26,280,290,"Visible change")+panel(335,26,280,290,"Particle model");
   if(melt>0.001)art+=`<ellipse cx="165" cy="243" rx="${74*Math.sqrt(melt)}" ry="${17*Math.sqrt(melt)}" fill="url(#bBlue)" opacity=".7" stroke="${blue}" stroke-width="2"/>`;
   if(ice>0.001){const size=100*Math.cbrt(ice),x=165-size/2,y=238-size;art+=path(`M${x} ${y} L${x+size*.58} ${y-size*.24} L${x+size} ${y+size*.06} V${y+size*.78} L${x+size*.48} ${y+size} L${x} ${y+size*.73} Z`,"url(#bIce)",blue,2)+path(`M${x} ${y} L${x+size*.48} ${y+size*.29} L${x+size} ${y+size*.06} M${x+size*.48} ${y+size*.29} V${y+size}`,"none",blue,2);}
-  const moving=Math.round(24*melt);for(let i=0;i<24;i++){const sx=410+i%6*26,sy=122+Math.floor(i/6)*26;const gx=Math.floor(i%6/2),gy=Math.floor(Math.floor(i/6)/2),cx=410+13+gx*52,cy=122+13+gy*52,a=(i%2+2*(Math.floor(i/6)%2))*Math.PI/2+z*10;const x=i<moving?cx+11*Math.cos(a):sx+Math.sin(z*44+i)*1.2,y=i<moving?cy+11*Math.sin(a):sy+Math.cos(z*44+i)*1.2;art+=circle(x,y,8,"url(#bBlue)");}
+  for(let i=0;i<24;i++){const col=i%6,row=Math.floor(i/6),gx=Math.floor(col/2),gy=Math.floor(row/2),cx=410+13+gx*52,cy=122+13+gy*52;const baseAngle=Math.atan2(row%2?13:-13,col%2?13:-13),a=baseAngle+z*10*melt,rad=13*Math.SQRT2-3*melt;const x=cx+rad*Math.cos(a)+Math.sin(z*44+i)*.8*(1-melt),y=cy+rad*Math.sin(a)+Math.cos(z*44+i)*.8*(1-melt);art+=circle(x,y,7,"url(#bBlue)");}
   art+=tx(475,277,"Same 24 markers",16)+tx(165,287,melt<.01?"Solid ice":melt>.99?"Liquid water":"Ice and liquid water",17);
   caption="Melting and freezing are changes of state. Water remains the same substance. The 24 markers are a simplified model; real particles are far smaller. Rate settings are qualitative, not temperatures.";
   result=k==="cycle"?(z<.5?"Heating stage":"Cooling stage"):(k==="freeze"?"Cooling stage":"Heating stage");
@@ -120,6 +120,15 @@ function s14bWire(root,d){
  pause.onclick=()=>{stop();run.textContent="▶ Resume";status.textContent="Paused. Describe what you notice.";};
  reset.onclick=()=>{input.value=String(spec.initial);value=spec.initial;output.textContent=value+(spec.unit?" "+spec.unit:"");clear();};
 }
+// Add depth to the existing original diagrams without altering their geometry or scientific labels.
+const s14bOriginalArt=scienceStudioArt;
+scienceStudioArt=function(d,step=0){
+ const svg=s14bOriginalArt(d,step);
+ const colours={"#ffc86b":"s14bGold","#ef856f":"s14bRed","#69a9e8":"s14bBlue","#50b8a0":"s14bTeal","#fffef2":"s14bBone","#e6f4ff":"s14bIce","#f4d6ad":"s14bSkin","#fff":"s14bPanel","#fff7df":"s14bBone","#dceefb":"s14bIce","#dcefe5":"s14bPanel","#efbb58":"s14bGold","#ce6652":"s14bRed","#529bd0":"s14bBlue","#3c9575":"s14bTeal","#efd9a9":"s14bBone"};
+ const palette={s14bGold:["#fff2bb","#e3a345"],s14bRed:["#ffddd2","#d06a56"],s14bBlue:["#dbf2ff","#549bce"],s14bTeal:["#c9efdb","#429b7b"],s14bBone:["#fffefa","#e6d8b7"],s14bIce:["#faffff","#a5d7ed"],s14bSkin:["#ffe6c9","#dfb07e"],s14bPanel:["#ffffff","#f6fbf8"]};
+ const defs=Object.entries(palette).map(([id,c])=>'<linearGradient id="'+id+'" x1="0" y1="0" x2="1" y2="1"><stop stop-color="'+c[0]+'"/><stop offset="1" stop-color="'+c[1]+'"/></linearGradient>').join("");
+ return svg.replace("</defs>",defs+"</defs>").replace(/<(?:rect|circle|ellipse|path)\b[^>]*>/g,tag=>tag.replace(/fill="([^"]+)"/,(m,fill)=>colours[fill]?'fill="url(#'+colours[fill]+')"':m));
+};
 const s14bOldMarkup=earlyMarkup,s14bOldWire=wireEarly;
 earlyMarkup=function(d,s,heading){
  if(!d.science)return s14bOldMarkup(d,s,heading);
