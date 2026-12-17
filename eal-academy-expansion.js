@@ -30,7 +30,7 @@ function expandEalAcademy2026(catalog){
  const formats=[
  ["reading","Illustrated reading","Read and understand",t=>{
  const w=t.words;return [
- part("Read · find the facts","Green","Read the short text with an adult if needed. Point to familiar words.",t.qa.slice(0,3).map(([q,a])=>[q,2,a]),{readingText:t.text}),
+ part("Read · find the facts","Green","Read the short text with an adult if needed. Point to familiar words.",t.qa.slice(0,3).map(([q,a])=>[q,2,a]),{readingText:t.text,diagram:picture(t,w.slice(0,4),true)}),
  part("Read again · explain","Blue","Find evidence in the text before answering.",[[t.qa[3][0],2,t.qa[3][1]],["Find and copy two topic words or phrases from the text.",2,"Accept two target words or recognisable inflected forms appearing in the text."],["Retell two events or facts from the text in your own words.",3,"Accept two accurate details from the text."],["Write one new question about the text and its answer.",3,"Accept a relevant answerable question and an accurate answer."]],{readingText:t.text})]}],
  ["writing","Worksheet pack","Write with confidence",t=>[
  part("Plan · say it first","Green","Say your ideas to a partner. Use the word bank if needed: "+t.words.join(", ")+".",[[`Copy this model sentence: ${t.model}`,2,t.model],["Choose four useful words for your own writing.",3,"Accept four relevant words."],["Say two sentences about your planned writing, then write them.",4,"Accept two relevant understandable sentences."]]),
